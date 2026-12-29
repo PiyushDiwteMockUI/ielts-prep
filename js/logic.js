@@ -437,6 +437,42 @@ const Logic = (() => {
   }
   const clock = s => { const t = Math.max(0, Math.ceil(s)); return Math.floor(t / 60) + ':' + pad(t % 60); };
 
-  return { WEAK, INTERVALS, BADGES, TYPE_NAMES, CAT_NAMES, CRITERIA, isoDay, fromIso, addDays, addIso, daysBetween, fmtBand, rawToBand, roundHalf, isBand, overallBand, writingBand, norm, gapRight, textEms, planText, itemKey, itemSize, itemLabel, markItem, scoreGroups, findItem, countWords, buildPlan, newCard, reviewCard, dueCards, startLevel, nextLevel, shuffle, pickSet, levelFromXp, liveStreak, bumpStreak, earnedBadges, bandGain, keyName, weakest, paraText, readingContext, listeningContext, chunks, voiceGender, castVoices, speakSeconds, chartText, cleanResult, clampBand, highlight, addRange, cutRange, paint, gapWidth, splitGaps, gapText, SKILLS, SPEAKING, examTable, speakingBand, calibrate, adjustBands, niceScale, clock };
+  /* ---------- online backup: the name, and the rows kept in the sheet ---------- */
+  const CHUNK = 28000;
+  const nameClean = v => String(v === undefined || v === null ? '' : v).replace(/\s+/g, ' ').trim();
+  /* the same name must give the same key on every keyboard: phones type curly apostrophes and long dashes */
+  const nameKey = v => nameClean(String(v === undefined || v === null ? '' : v).normalize('NFKC').replace(/[\u2018\u2019\u02BC\u2032\u00B4`]/g, "'").replace(/[\u2010-\u2015\u2212]/g, '-')).toLowerCase();
+  const nameValid = v => { const k = nameKey(v), n = [...nameClean(v)].length; return n >= 2 && n <= 40 && /^[\p{L}\p{M}\p{Nd} '.\-]+$/u.test(k) && /[\p{L}\p{Nd}]/u.test(k); };
+  const chunkText = (text, size) => { const out = [], step = size || CHUNK; for (let i = 0; i < text.length; i += step) out.push(text.slice(i, i + step)); return out; };
+  const saveStamp = ms => ms.toString(36).padStart(9, '0');
+  const backupRows = (id, saveId, payload, size) => chunkText(payload, size).map((x, i, all) => [id, saveId, i, all.length, x].join('|'));
+  function parseRow(text) {
+    const m = /^([0-9a-f]{24})\|([0-9a-z]{9,})\|(\d{1,3})\|(\d{1,3})\|([A-Za-z0-9_-]+)$/.exec(String(text));
+    if (!m) return null;
+    const i = Number(m[3]), n = Number(m[4]);
+    return n > 0 && i < n ? { id: m[1], saveId: m[2], i, n, chunk: m[5] } : null;
+  }
+  /* rows in any order -> the saves whose chunks are all there, newest first */
+  function completeSets(values, id) {
+    const sets = new Map();
+    values.map(parseRow).forEach(r => {
+      if (!r || r.id !== id) return;
+      const s = sets.get(r.saveId) || { saveId: r.saveId, n: r.n, parts: new Map() };
+      if (r.n === s.n) s.parts.set(r.i, r.chunk);
+      sets.set(r.saveId, s);
+    });
+    return [...sets.values()].filter(s => s.parts.size === s.n).sort((a, b) => b.saveId.length - a.saveId.length || (a.saveId < b.saveId ? 1 : -1))
+      .map(s => ({ saveId: s.saveId, payload: Array.from({ length: s.n }, (_, i) => s.parts.get(i)).join('') }));
+  }
+  /* the sheet answers with a line of script around the data; anything else (a sign-in page, an error) throws */
+  function sheetValues(text) {
+    const at = text.indexOf('setResponse(');
+    if (at < 0) throw new Error('not sheet data');
+    const d = JSON.parse(text.slice(at + 12, text.lastIndexOf(')')));
+    if (d.status === 'error' || !d.table || !Array.isArray(d.table.rows)) throw new Error('sheet error');
+    return d.table.rows.map(r => r.c && r.c[1] && r.c[1].v).filter(v => typeof v === 'string');
+  }
+
+  return { nameClean, nameKey, nameValid, chunkText, saveStamp, backupRows, parseRow, completeSets, sheetValues, WEAK, INTERVALS, BADGES, TYPE_NAMES, CAT_NAMES, CRITERIA, isoDay, fromIso, addDays, addIso, daysBetween, fmtBand, rawToBand, roundHalf, isBand, overallBand, writingBand, norm, gapRight, textEms, planText, itemKey, itemSize, itemLabel, markItem, scoreGroups, findItem, countWords, buildPlan, newCard, reviewCard, dueCards, startLevel, nextLevel, shuffle, pickSet, levelFromXp, liveStreak, bumpStreak, earnedBadges, bandGain, keyName, weakest, paraText, readingContext, listeningContext, chunks, voiceGender, castVoices, speakSeconds, chartText, cleanResult, clampBand, highlight, addRange, cutRange, paint, gapWidth, splitGaps, gapText, SKILLS, SPEAKING, examTable, speakingBand, calibrate, adjustBands, niceScale, clock };
 })();
 if (typeof module !== 'undefined') module.exports = Logic;

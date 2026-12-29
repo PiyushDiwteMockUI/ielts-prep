@@ -175,4 +175,48 @@ t('calibration', () => {
   assert.ok(!L.calibrate([{ date: '2026-01-20', listening: 7 }], h.slice(0, 1)).ready); assert.equal(L.calibrate([{ date: '2026-01-20', listening: 7 }], h.slice(0, 1)).skills.listening.fix, 0); assert.ok(!L.calibrate([], h).ready);
   assert.equal(L.calibrate([{ date: '2026-01-20', listening: 6.3 }], h).skills.listening.fix, 0, 'under a quarter band is ignored'); assert.equal(L.calibrate([{ date: '2026-01-20', listening: 6.25 }], h).skills.listening.fix, -.5);
 });
-console.log('PASS ' + n + ' logic tests');
+t('backup names', () => {
+  assert.equal(L.nameClean('  Asha   Rao '), 'Asha Rao'); assert.equal(L.nameKey('  ASHA   Rao '), 'asha rao'); assert.equal(L.nameKey(null), '');
+  assert.equal(L.nameKey('O\u2019Brien'), L.nameKey("o'brien")); assert.equal(L.nameKey('Anne\u2013Marie'), 'anne-marie'); assert.equal(L.nameKey('Jose\u0301'), L.nameKey('Jos\u00e9'));
+  ['Al', 'Asha Rao', "O'Brien", 'Anne-Marie', 'J. R. Patil', 'पीयूष', '李雷', 'Sam 2', 'O\u2019Brien', 'x'.repeat(40)].forEach(v => assert.ok(L.nameValid(v), v));
+  ['', ' ', 'A', 'x'.repeat(41), 'a|b', 'me@x.com', '<b>', '..', "' -", 'Sam!', null].forEach(v => assert.ok(!L.nameValid(v), String(v)));
+});
+const ID = 'a'.repeat(24), OTHER = 'b'.repeat(24);
+t('backup rows', () => {
+  eq(L.chunkText('abcdefg', 3), ['abc', 'def', 'g']); eq(L.chunkText('', 3), []); assert.equal(L.chunkText('x'.repeat(28001)).length, 2);
+  assert.equal(L.saveStamp(5), '000000005'); assert.equal(parseInt(L.saveStamp(1798700000000), 36), 1798700000000);
+  const rows = L.backupRows(ID, '000000001', 'abcdefg', 3); eq(rows, [ID + '|000000001|0|3|abc', ID + '|000000001|1|3|def', ID + '|000000001|2|3|g']);
+  eq(L.parseRow(rows[1]), { id: ID, saveId: '000000001', i: 1, n: 3, chunk: 'def' });
+  ['zztest', ID + '|000000001|3|3|a', ID + '|000000001|0|0|a', ID + '|1|0|1|a', ID + '|000000001|0|1|a b', null].forEach(v => assert.equal(L.parseRow(v), null, String(v)));
+});
+t('newest complete save', () => {
+  const old = L.backupRows(ID, '000000001', 'oldold', 3), mid = L.backupRows(ID, '000000002', 'middle', 3), half = L.backupRows(ID, '000000003', 'newnew', 3).slice(1), other = L.backupRows(OTHER, '000000009', 'zzz');
+  const sets = L.completeSets(['zztest row', ...half, mid[1], other[0], old[1], mid[0], old[0], mid[0]], ID);
+  eq(sets, [{ saveId: '000000002', payload: 'middle' }, { saveId: '000000001', payload: 'oldold' }]);
+  eq(L.completeSets([], ID), []); eq(L.completeSets(half, ID), []);
+});
+t('sheet answers', () => {
+  const wrap = d => '/*O_o*/\ngoogle.visualization.Query.setResponse(' + JSON.stringify(d) + ');';
+  eq(L.sheetValues(wrap({ status: 'ok', table: { rows: [{ c: [{ v: 'Date(2026,0,1)' }, { v: 'row (1);' }] }, { c: [null, null] }] } })), ['row (1);']);
+  eq(L.sheetValues(wrap({ status: 'ok', table: { rows: [] } })), []);
+  ['<html>Sign in</html>', '', wrap({ status: 'error' }), wrap({ status: 'ok' })].forEach(x => assert.throws(() => L.sheetValues(x)));
+});
+
+/* ---------- the code in js/cloud.js itself: name -> key, state -> rows -> state ---------- */
+(async () => {
+  const fs = require('fs'), vm = require('vm'), path = require('path'), { webcrypto } = require('crypto');
+  const ctx = { Logic: L, App: { ui: {}, store: { clean: x => x } }, crypto: webcrypto, TextEncoder, TextDecoder, btoa, atob, CompressionStream, DecompressionStream };
+  vm.createContext(ctx); vm.runInContext(fs.readFileSync(path.join(__dirname, '../js/cloud.js'), 'utf8'), ctx);
+  const C = ctx.App.cloud, k = await C.derive('Test Learner');
+  /* worked out separately with Python's hashlib.pbkdf2_hmac: if this changes, every existing backup is lost */
+  assert.equal(k.id, '92b99fb6aa428311e86e4482'); assert.equal((await C.derive('  test   LEARNER ')).id, k.id); assert.equal((await C.derive('O\u2019Brien')).id, '3d952f962a194e5b679beef2');
+  const state = { profile: { name: 'Test Learner' }, savedAt: 123, submissions: Array.from({ length: 30 }, (_, i) => ({ id: 's' + i, text: 'The chart shows ünïcode \u2014 “quotes” 李 ' + webcrypto.randomUUID() })) };
+  const packed = await C.pack(state, k.key); assert.match(packed, /^[A-Za-z0-9_-]+$/); assert.ok(packed.length < JSON.stringify(state).length, 'compressed');
+  const rows = L.backupRows(k.id, L.saveStamp(Date.now()), packed, 500); assert.ok(rows.length > 2);
+  const back = await C.unpack(L.completeSets(rows.slice().reverse(), k.id)[0].payload, k.key); assert.deepEqual(JSON.parse(JSON.stringify(back)), state);
+  await assert.rejects(async () => C.unpack(packed, (await C.derive('Somebody Else')).key));
+  await assert.rejects(C.unpack(packed.slice(0, -4), k.key));
+  delete ctx.CompressionStream;
+  const plain = await C.pack(state, k.key); assert.ok(plain.length > packed.length); assert.deepEqual(JSON.parse(JSON.stringify(await C.unpack(plain, k.key))), state);
+  console.log('PASS ' + n + ' logic tests, and the backup round trip (compressed and not)');
+})().catch(e => { console.error('FAIL', e); process.exit(1); });

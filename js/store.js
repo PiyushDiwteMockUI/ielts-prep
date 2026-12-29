@@ -4,11 +4,11 @@ window.App = window.App || {};
 (() => {
   const L = Logic, KEY = 'ielts-trainer-v1';
   const today = () => L.isoDay(new Date());
-  const profileDefaults = () => ({ test: 'academic', level: 'unknown', target: 7, minBand: 6.5, date: L.addIso(today(), 56), minutes: 45, weak: [] });
+  const profileDefaults = () => ({ name: '', test: 'academic', level: 'unknown', target: 7, minBand: 6.5, date: L.addIso(today(), 56), minutes: 45, weak: [] });
   const fresh = () => ({
     profile: profileDefaults(), setupDone: false, xp: 0, streak: 0, lastActive: '',
     attempts: [], run: null, review: [], lessons: {}, drills: { levels: {}, seen: {}, answered: 0, timer: false },
-    stats: {}, submissions: [], mission: null, badges: {}, learned: 0, official: [], prefs: { size: 0, volume: 1, split: 50, adjust: true }
+    stats: {}, submissions: [], savedAt: 0, mission: null, badges: {}, learned: 0, official: [], prefs: { size: 0, volume: 1, split: 50, adjust: true }
   });
   const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
   const arr = x => Array.isArray(x) ? x : [];
@@ -17,6 +17,8 @@ window.App = window.App || {};
   function clean(s) {
     s = obj(s); const base = fresh(), p = obj(s.profile), d = obj(s.drills);
     const out = { ...base, ...s, profile: { ...base.profile, ...p } };
+    out.profile.name = typeof p.name === 'string' ? [...L.nameClean(p.name)].slice(0, 40).join('') : '';
+    out.savedAt = num(s.savedAt, 0);
     if (!/^\d{4}-\d\d-\d\d$/.test(out.profile.date)) out.profile.date = base.profile.date;
     out.profile.weak = arr(p.weak).filter(w => L.WEAK.includes(w));
     out.profile.target = num(Number(out.profile.target), 7); out.profile.minBand = num(Number(out.profile.minBand), 0); out.profile.minutes = num(Number(out.profile.minutes), 45);
@@ -45,13 +47,20 @@ window.App = window.App || {};
       try { store.state = clean(JSON.parse(raw)); }
       catch (e) { try { localStorage.setItem(KEY + '-damaged', raw); } catch (x) { /* nothing more can be done */ } }
     },
+    /* a change the learner made: it is newer than the online copy */
     save() {
+      store.state.savedAt = Date.now();
+      store.persist();
+      if (App.cloud) App.cloud.saved();
+    },
+    /* writes to this device without counting as progress: the app's own housekeeping, or a copy just loaded */
+    persist() {
       try { localStorage.setItem(KEY, JSON.stringify(store.state)); store.canSave = true; } catch (e) { store.canSave = false; }
       store.showStatus();
     },
     showStatus() {
       const s = document.getElementById('saveState'), b = document.getElementById('saveWarn');
-      if (s) s.textContent = store.canSave ? (store.state.setupDone ? 'Saved on this device' : '') : 'This browser is not saving progress';
+      if (s) s.textContent = store.canSave ? (store.state.setupDone ? (App.cloud ? App.cloud.statusText() : 'Saved on this device') : '') : 'This browser is not saving progress';
       if (b) b.hidden = store.canSave;
     },
     replace(s) { store.state = clean(s); store.save(); },
@@ -154,6 +163,7 @@ window.App = window.App || {};
     }
   };
   const slotNo = id => Number((/(\d+)$/.exec(id) || [0, 0])[1]);
+  store.clean = clean;
   App.store = store; App.data = data; App.slotNo = slotNo;
   App.examName = id => 'Exam ' + slotNo(id);
 })();

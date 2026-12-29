@@ -49,11 +49,11 @@
       set(on); host.pick = set; return host;
     },
     /* confirm box built in the page; returns {close} so a timeout can dismiss it */
-    ask({ title, text, yes, no, danger }, onYes) {
+    ask({ title, text, yes, no, danger, onNo }, onYes) {
       const d = h('dialog', { 'aria-label': title });
       const close = () => { if (d.open) d.close(); d.remove(); };
       fill(d, [h('div', { class: 'stack' }, h('h2', {}, title), h('p', { class: 'sub' }, text), h('div', { class: 'btns' },
-        ui.btn(yes, () => { close(); onYes(); }, danger ? 'danger' : ''), ui.btn(no || 'Cancel', close, 'plain')))]);
+        ui.btn(yes, () => { close(); onYes(); }, danger ? 'danger' : ''), ui.btn(no || 'Cancel', () => { close(); if (onNo) onNo(); }, 'plain')))]);
       d.addEventListener('close', () => d.remove());
       if (danger) d.querySelectorAll('button')[1].setAttribute('autofocus', ''); // Enter never deletes by accident
       document.body.append(d); d.showModal();

@@ -8,7 +8,7 @@
   const mission = App.mission = {
     today() {
       const s = st.state;
-      if (!s.mission || s.mission.date !== st.today()) { s.mission = { date: st.today(), target: Math.min(10, st.due().length), reviewed: 0, drill: false, lesson: false, paid: false }; st.save(); }
+      if (!s.mission || s.mission.date !== st.today()) { s.mission = { date: st.today(), target: Math.min(10, st.due().length), reviewed: 0, drill: false, lesson: false, paid: false }; st.persist(); } // not progress, so it must not look newer than the online copy
       return s.mission;
     },
     steps() { const m = mission.today(); return { review: m.reviewed >= m.target || !st.due().length, drill: m.drill, lesson: m.lesson }; },
@@ -69,6 +69,7 @@
   App.views.home = async (host, inner) => {
     if (inner.settings) { App.settings(host); return; }
     if (inner.calibrate) { App.calibrate(host); return; }
+    if (!st.state.setupDone && !st.state.profile.name && !inner.edit) { App.cloud.nameScreen(host); return; }
     if (!st.state.setupDone || inner.edit) { App.setup(host); return; }
     if (inner.review) { await App.review(host); return; }
     const s = st.state, p = s.profile, days = L.buildPlan(p, L.fromIso(st.today())).days, xp = L.levelFromXp(s.xp), streak = st.streakNow(), due = st.due().length;
@@ -81,6 +82,7 @@
 
     put(host,
       ui.title('Your plan to band ' + f(p.target), 'IELTS Academic, test on ' + App.niceDate(p.date) + ', ' + p.minutes + ' minutes a day', h('button', { type: 'button', class: 'icon', 'aria-label': 'Settings', onclick: () => App.go('home', { settings: true }) }, ui.icon.gear())),
+      p.name ? null : App.cloud.addNameCard(),
       ui.sec('Your progress', h('div', { class: 'widgets' }, widget('Level ' + xp.level, xp.into + ' of ' + xp.need + ' XP', '', ui.meter(xp.into / xp.need, 'Progress to the next level')), widget(streak + (streak === 1 ? ' day' : ' days'), 'streak', ' streak'), widget(days, 'days to test'))),
       days === 0 ? ui.empty('Your test date has passed or is today. Change it in Settings to refresh the plan.') : null,
       h('div', { class: 'two' },

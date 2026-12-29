@@ -27,6 +27,7 @@
     if (location.hash === '#' + route) { render(route, inner); return; }
     pending = { route, inner }; location.hash = route;
   };
+  App.rerender = () => render(routeNow());
   window.addEventListener('hashchange', () => { const r = routeNow(), p = pending; pending = null; render(r, p && p.route === r ? p.inner : null); });
 
   function start(restored) {
@@ -34,9 +35,11 @@
     if (restored && restored.profile) App.store.state = { ...App.store.state, ...restored };
     document.querySelectorAll('.tab').forEach(t => t.addEventListener('click', () => App.go(t.dataset.route)));
     window.addEventListener('storage', e => { if (e.key === 'ielts-trainer-v1' && e.newValue && !document.body.classList.contains('exam')) App.store.load(); });
+    // the backup reads the saved time before the first screen draws; writing is synced only once the newest copy is in
+    const pulled = App.cloud.start();
     render(routeNow());
-    App.writing.sync();
-    window.addEventListener('online', () => App.writing.sync());
+    pulled.then(() => App.writing.sync());
+    window.addEventListener('online', () => App.cloud.online().then(() => App.writing.sync()));
     if (window.claude && window.claude.hot && window.claude.hot.snapshot) window.claude.hot.snapshot(() => App.store.state);
   }
   if (window.claude && window.claude.hot && window.claude.hot.ready) window.claude.hot.ready(start); else start({});

@@ -45,11 +45,18 @@ App.views = {};
         h('p', { class: 'foot' + (x.tight ? ' warn' : '') }, x.verdict));
     }
     const cell = (id, label, input) => h('div', { class: 'cell' }, h('label', { for: id }, label), input);
+    const name = editing ? App.cloud.nameInput(s.profile.name) : null, nameMsg = h('div', { class: 'stack snug', role: 'status' });
     const form = h('form', { class: 'stack', id: 'setup', novalidate: true, oninput: read, onsubmit: e => {
       e.preventDefault(); read();
       if (L.buildPlan(p, today()).days === 0) { date.focus(); return; }
-      st.state.profile = p; st.state.setupDone = true; st.save(); App.go('home');
+      const was = st.state.profile.name, typed = name ? L.nameClean(name.value) : '';
+      if (typed && typed !== was && !L.nameValid(typed)) { put(nameMsg, h('p', { class: 'foot warn' }, App.cloud.RULE)); name.focus(); return; }
+      p.name = was;
+      st.state.profile = p; st.state.setupDone = true; st.save();
+      if (typed && typed !== was) App.cloud.connect(typed, { messages: nameMsg, done: () => App.go('home') });
+      else App.go('home');
     } },
+    name ? h('div', { class: 'sec namebox' }, h('h2', { class: 'head' }, 'Your name'), name, nameMsg, h('p', { class: 'foot' }, 'Your name is your backup code.')) : null,
     h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Your bands'), h('div', { class: 'group' }, cell('level', 'Current level', level), cell('target', 'Target overall', target), cell('minBand', 'Minimum per section', minBand))),
     h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Test day'), h('div', { class: 'group' }, cell('date', 'Date', date)),
       h('div', { class: 'links', 'aria-label': 'Quick choices', role: 'group' }, [4, 8, 12].map(w => h('button', { type: 'button', class: 'link', onclick: () => { date.value = L.addIso(st.today(), w * 7); read(); } }, 'In ' + w + ' weeks')))),

@@ -59,9 +59,15 @@ const synth = { getVoices: () => [{ name: 'Daniel', lang: 'en-GB' }, { name: 'Ka
   speak(u) { synthCalls++; if (mute) { cur = setT(() => u.onerror && u.onerror(), 10); return; } if (u.volume !== 0) spoken.push(u.text); if (u.onstart) u.onstart(); cur = setT(() => { if (u.onend) u.onend(); }, u.text.split(' ').length * 380); } };
 const disk = new Map(); const net = { posts: [], gets: [], results: {}, down: true };
 const warnings = [];
+/* the online backup: an in-memory form and sheet, so nothing leaves this machine */
+const cloud = { rows: [], down: false, broken: false, keepalive: 0, urls: [] };
+/* real time, for the key derivation and encryption, which the virtual clock cannot drive */
+async function waitFor(cond, what) { for (let i = 0; i < 600; i++) { if (cond()) { await flush(); return; } await new Promise(r => setTimeout(r, 5)); await flush(); } assert.fail('timed out: ' + what); }
+const rest = () => new Promise(r => setTimeout(r, 400)).then(flush);
 let ctx, winOn;
 const read = f => { const p = path.join(ROOT, f); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : null; };
 async function boot(o = {}) {
+  await rest(); // the page before this one finishes what it started, as it shares the fake disk and document here
   timers.clear(); cur = null; doc.body.textContent = ''; doc.body.className = ''; doc.on = {}; winOn = {};
   const html = read('index.html');
   ['saveState', 'saveWarn', 'view'].forEach(id => { assert.ok(html.includes('id="' + id + '"')); const n = new Node_('div'); n.attrs.id = id; doc.body.append(n); });
@@ -74,6 +80,21 @@ async function boot(o = {}) {
     addEventListener: (t, f) => (winOn[t] = winOn[t] || []).push(f), removeEventListener: (t, f) => { winOn[t] = (winOn[t] || []).filter(x => x !== f); },
     location: { search: '?' + [FIX ? 'fixture=1' : '', o.mute ? 'mute=1' : ''].filter(Boolean).join('&'), get hash() { return hash; }, set hash(v) { hash = '#' + String(v).replace(/^#/, ''); setImmediate(() => (winOn.hashchange || []).forEach(f => f(new Ev('hashchange')))); } },
     fetch: async (url, q) => {
+      if (url.startsWith('https://docs.google.com/spreadsheets/')) {
+        const u = new URL(url); cloud.urls.push(url); assert.equal(q.cache, 'no-store'); assert.deepEqual([...u.searchParams.keys()], ['tqx', 'tq']);
+        const m = /^select A,B where B starts with '([0-9a-f]{24})\|' order by A desc limit 40$/.exec(u.searchParams.get('tq')); assert.ok(m, 'query');
+        if (cloud.down) throw new Error('offline');
+        const rows = cloud.rows.filter(v => v.startsWith(m[1] + '|')).reverse().slice(0, 40).map(v => ({ c: [{ v: 'date' }, { v }] }));
+        const body = cloud.broken ? { status: 'error' } : { status: 'ok', table: { rows } };
+        return { ok: true, status: 200, text: async () => '/*O_o*/\ngoogle.visualization.Query.setResponse(' + JSON.stringify(body) + ');' };
+      }
+      if (url === vm.runInContext('CONFIG.backup.url', ctx)) {
+        if (cloud.down) throw new Error('offline');
+        assert.equal(q.method, 'POST'); assert.equal(q.mode, 'no-cors'); assert.ok(!q.headers); assert.deepEqual([...q.body.keys()], ['entry.939768266']);
+        const v = q.body.get('entry.939768266'); assert.match(v, /^[0-9a-f]{24}\|[0-9a-z]{9}\|\d+\|\d+\|[A-Za-z0-9_-]+$/); assert.ok(v.length < 32000);
+        if (q.keepalive) cloud.keepalive++;
+        cloud.rows.push(v); return { ok: false, status: 0, type: 'opaque' };
+      }
       if (/^https:/.test(url)) {
         assert.equal(url, vm.runInContext('CONFIG.markForm.url', ctx)); if (net.down) throw new Error('offline');
         assert.equal(q.method, 'POST'); assert.equal(q.mode, 'no-cors'); assert.ok(!q.headers); assert.ok(q.body instanceof URLSearchParams); assert.deepEqual([...q.body.keys()], ['entry.475625740']);
@@ -96,6 +117,13 @@ const btn = (label, from) => { const b = (from || doc.body).all().filter(n => n.
 const press = async (label, from) => { btn(label, from).dispatchEvent(new Ev('click')); await flush(); };
 const tab = async r => { doc.querySelectorAll('.tab').find(t => t.dataset.route === r).dispatchEvent(new Ev('click')); await flush(); };
 const go = async (r, inner) => { ctx.App.go(r, inner); await flush(); };
+const submit = async n => { n.dispatchEvent(new Ev('submit')); await flush(); };
+/* types a name into whichever name field is showing and sends it */
+async function typeName(v) { const i = doc.getElementById('name'); assert.ok(i, 'name field on: ' + text().slice(0, 200)); i.value = v; await submit(i.closest('form')); }
+const setUp = async () => { await submit(doc.getElementById('setup')); };
+const status = () => doc.getElementById('saveState').textContent;
+/* lets a push go out and be read back */
+async function backUp() { await advance(61); await rest(); await advance(20); await waitFor(() => status() === 'Backed up online', 'backed up, status: ' + status()); }
 const field = id => { const n = doc.getElementById(id); assert.ok(n, 'field ' + id); return n; };
 const click = async n => { n.dispatchEvent(new Ev('click')); await flush(); };
 const navBtn = k => view().querySelector('.examnav').querySelectorAll('.nq').find(b => new RegExp('^Question ' + k + '( and \\d+)?,').test(b.getAttribute('aria-label')));
@@ -113,12 +141,15 @@ function answerAll(groups, wrongOnes) {
 
 (async () => {
   /* setup */
-  await boot(); assert.match(text(), /Set up your study plan/); clean('setup');
+  await boot(); assert.match(text(), /What is your name\?/); clean('name');
+  await typeName('x'); assert.match(text(), /Use 2 to 40 letters or numbers/);
+  await typeName('Smoke Learner'); await waitFor(() => /Set up your study plan/.test(text()), 'new name goes to setup'); clean('setup'); assert.equal(S().profile.name, 'Smoke Learner'); assert.equal(cloud.rows.length, 0, 'nothing goes up before setup');
   const lv = doc.getElementById('level'); lv.value = '6'; lv.dispatchEvent(new Ev('input'));
   assert.match(text(), /study hours to move up 1.0 bands/);
   doc.getElementById('setup').dispatchEvent(new Ev('submit')); await flush();
   assert.match(text(), /Your plan to band 7.0/); clean('home'); assert.equal(S().profile.level, 6);
   assert.match(text(), /Start exam 1/);
+  assert.ok(!/Add your name/.test(text())); await backUp(); assert.ok(cloud.rows.length >= 1);
 
   /* all charts */
   const charts = JSON.parse(read('data/_fixture/charts.json')); charts.push({ ...charts[0], type: 'bar', categories: ['A very long category name', 'Supercalifragilistic', '-'], series: [{ name: 'X', values: [-5, 0, 1200] }] });
@@ -248,14 +279,14 @@ function answerAll(groups, wrongOnes) {
   assert.equal(ctx.App.store.due().length, 0); assert.match(text(), new RegExp('of ' + due + ' right'));
 
   /* backup, reset, restore */
-  const code = ctx.App.store.exportCode(), before = JSON.stringify(S()); await go('home', { settings: true }); clean('settings'); await press('Reset everything'); await press('Delete everything', doc.querySelector('dialog')); assert.match(text(), /Set up your study plan/); assert.equal(S().attempts.length, 0);
+  const code = ctx.App.store.exportCode(), before = JSON.stringify({ ...S(), savedAt: 0 }); await go('home', { settings: true }); clean('settings'); assert.match(text(), /Online backup/); assert.match(text(), /Smoke Learner/); await press('Reset everything'); await press('Delete everything', doc.querySelector('dialog')); assert.match(text(), /What is your name/); assert.equal(disk.get('ielts-trainer-v1-cloud'), undefined); assert.equal(S().attempts.length, 0);
   await press('I have a backup code'); view().querySelectorAll('textarea').slice(-1)[0].value = 'rubbish'; await press('Restore'); assert.match(text(), /could not be read/);
-  view().querySelectorAll('textarea').slice(-1)[0].value = code; await press('Restore'); await press('Restore', doc.querySelector('dialog')); assert.equal(JSON.stringify(S()), before);
+  view().querySelectorAll('textarea').slice(-1)[0].value = code; await press('Restore'); await press('Restore', doc.querySelector('dialog')); assert.equal(JSON.stringify({ ...S(), savedAt: 0 }), before);
 
   /* marking: offline, then sent, then marked with hostile text */
-  net.down = true; await boot(); const wait = S().submissions.filter(x => !x.result).length;
+  await rest(); net.down = true; await boot(); await rest(); const wait = S().submissions.filter(x => !x.result).length;
   if (!wait) { S().submissions[0].result = null; }
-  await advance(1); assert.equal(net.posts.length, 0); net.down = false; (winOn.online || []).forEach(f => f()); await flush();
+  await advance(1); assert.equal(net.posts.length, 0); net.down = false; (winOn.online || []).forEach(f => f()); await waitFor(() => net.posts.length >= S().submissions.filter(x => !x.result).length, 'essays sent');
   const n = S().submissions.filter(x => !x.result).length; assert.equal(net.posts.length, n); assert.ok(S().submissions.filter(x => !x.result).every(x => x.sent)); assert.deepEqual(Object.keys(net.posts[0]).sort(), ['chart', 'date', 'exam', 'id', 'prompt', 'target', 'task', 'text', 'words'].filter(k => k !== 'chart' || net.posts[0].task === 1)); net.posts.forEach(p => assert.match(p.id, /^[a-z0-9]{16,}$/));
   const pend = S().submissions.find(x => !x.result), att = S().attempts.find(a => a.writing['t' + pend.task] === pend.id);
   await go('exams', { result: att.id }); assert.match(text(), /Sent for marking\. Results usually arrive within a day\. \d+ words/); await press('Check for marking'); assert.match(text(), /Nothing new yet/); assert.equal(net.posts.length, n);
@@ -268,11 +299,62 @@ function answerAll(groups, wrongOnes) {
   await go('exams', { start: listed[0] }); await press('Continue to test rules'); await press('Start'); mute = true; await advance(75); assert.match(text(), /The recording stopped/); const held = S().run.left; await advance(60); assert.equal(S().run.left, held); await press('Read the transcript instead'); assert.match(text(), /From the transcript/); mute = false; clean('transcript'); await press('Leave'); await press('Save and leave', doc.querySelector('dialog')); assert.ok(S().run.silent);
   await boot({ noSpeech: true, width: 375 }); assert.match(text(), /This browser has no speech/); await go('exams', { start: listed[0] }); assert.match(text(), /read the transcripts instead/); await press('Start with transcripts'); await press('Start this one', doc.querySelector('dialog')); assert.match(text(), /there is no recording/); await press('Start'); assert.match(text(), /From the transcript/); clean('no speech');
   await advance(32 * 60 + 2); assert.equal(S().run.section, 'reading');
-  const good = disk.get('ielts-trainer-v1'); await boot({ noStorage: true }); assert.equal(doc.getElementById('saveWarn').hidden, false); assert.match(text(), /Set up/); clean('no storage');
-  disk.set('ielts-trainer-v1', '{broken'); await boot(); assert.match(text(), /Set up/); assert.equal(disk.get('ielts-trainer-v1-damaged'), '{broken');
-  disk.set('ielts-trainer-v1', JSON.stringify({ profile: { test: 'academic', level: 6, target: 7, minBand: 6.5, date: '2027-03-01', minutes: 45, weak: ['Spelling'] }, setupDone: true, xp: 0, streak: 0 })); await boot(); assert.match(text(), /Your plan to band 7.0/); clean('first version data');
+  const good = disk.get('ielts-trainer-v1'); await boot({ noStorage: true }); assert.equal(doc.getElementById('saveWarn').hidden, false); assert.match(text(), /What is your name/); clean('no storage');
+  disk.set('ielts-trainer-v1', '{broken'); await boot(); assert.match(text(), /What is your name/); assert.equal(disk.get('ielts-trainer-v1-damaged'), '{broken');
+  disk.set('ielts-trainer-v1', JSON.stringify({ profile: { test: 'academic', level: 6, target: 7, minBand: 6.5, date: '2027-03-01', minutes: 45, weak: ['Spelling'] }, setupDone: true, xp: 0, streak: 0 })); await boot(); assert.match(text(), /Your plan to band 7.0/); clean('first version data'); assert.match(text(), /Add your name to back up online/); assert.equal(status(), 'Saved on this device');
   /* ?mute=1: a whole part runs, buttons work, and the synthesiser is never called */
   disk.clear(); synthCalls = 0; await boot({ mute: true }); assert.match(doc.body.textContent, /Sound off \(test mode\)/); let ended = false; ctx.App.speech.say('hello', { done: () => { ended = true; } }); await advance(1); assert.ok(ended);
   await go('exams', { start: listed[0] }); await press('Continue to test rules'); await press('Start'); assert.match(text(), /Sound off \(test mode\)/); assert.ok(await advance(62, () => /Recording playing, part 1/.test(text())), "muted part starts"); assert.ok(await advance(200, () => S().run.listen.part === 1), 'muted part ends'); assert.equal(synthCalls, 0); clean('muted');
+
+  /* ---------- the online backup, as two devices ---------- */
+  const snap = () => new Map(disk), use = m => { disk.clear(); m.forEach((v, k) => disk.set(k, v)); };
+  const newest = async name => { const k = await ctx.App.cloud.derive(name); const sets = vm.runInContext('Logic', ctx).completeSets(cloud.rows, k.id); return sets.length ? ctx.App.cloud.unpack(sets[0].payload, k.key) : null; };
+  cloud.rows.length = 0; disk.clear(); net.down = true;
+  await boot(); await typeName('Test Learner'); await waitFor(() => /Set up your study plan/.test(text()), 'A setup'); await setUp(); S().xp = 50; ctx.App.store.save(); await backUp(); assert.equal((await newest('test learner')).xp, 50); const oldA = snap(); clean('device A');
+
+  disk.clear(); await boot(); await typeName("  test   LEARNER "); await waitFor(() => /Welcome back, test LEARNER/.test(text()), 'welcome back'); assert.match(text(), /0 exam results, last saved \d+ \w+ 20\d\d/);
+  let sent = cloud.rows.length; await press('Load my progress'); assert.equal(S().xp, 50); assert.match(text(), /Your plan to band/); await advance(300); await rest(); assert.equal(cloud.rows.length, sent, 'loading a copy does not send it back'); assert.equal(status(), 'Backed up online'); clean('device B');
+  now += 1000; S().xp = 80; ctx.App.store.save(); assert.equal(status(), 'Saved on this device, online backup pending'); await backUp(); const goodB = snap();
+
+  /* A was left behind, and opening it on a new day must not put its old copy over B's */
+  now += 86400000; use(oldA); sent = cloud.rows.length; await boot(); await waitFor(() => S().xp === 80, 'A takes the newer copy'); assert.match(doc.body.textContent, /Progress loaded from your online backup/); await advance(300); await rest(); assert.equal(cloud.rows.length, sent); assert.equal((await newest('test learner')).xp, 80); clean('stale device');
+  /* the same while offline: nothing goes up until a read has worked */
+  use(oldA); cloud.down = true; await boot(); await rest(); now += 1000; S().xp = 55; ctx.App.store.save(); await advance(120); await rest(); assert.equal(status(), 'Saved on this device, online backup pending');
+  cloud.down = false; assert.equal(cloud.rows.length, sent); clean('offline is quiet');
+
+  /* first run with no connection, then carried on */
+  disk.clear(); cloud.down = true; await boot(); await typeName('Test Learner'); await waitFor(() => /Could not check online/.test(text()), 'offline lookup'); await press('Try again'); await waitFor(() => /Could not check online/.test(text()), 'offline again');
+  await press('Continue without checking'); await waitFor(() => /Set up your study plan/.test(text()), 'unchecked setup'); await setUp(); await advance(300); await rest(); assert.equal(cloud.rows.length, sent);
+  cloud.down = false; (winOn.online || []).forEach(f => f()); await waitFor(() => S().xp === 80, 'empty device takes the copy'); assert.equal(cloud.rows.length, sent); clean('later pull');
+
+  /* a sheet that answers with an error is a failed check, never "no backup" */
+  disk.clear(); cloud.broken = true; await boot(); await typeName('Test Learner'); await waitFor(() => /Could not check online/.test(text()), 'sheet error'); cloud.broken = false; await press('Try again'); await waitFor(() => /Welcome back/.test(text()), 'retry works');
+  await press('Start fresh with this name'); await press('Cancel', doc.querySelector('dialog')); assert.match(text(), /Welcome back/); await press('Start fresh with this name'); await press('Start fresh', doc.querySelector('dialog')); await waitFor(() => /Set up your study plan/.test(text()), 'fresh'); assert.equal(cloud.rows.length, sent, 'not replaced until the plan is saved');
+  await setUp(); await backUp(); assert.equal((await newest('test learner')).xp, 0); await advance(61); await rest(); await boot(); await rest(); assert.equal(S().xp, 0, 'start fresh stays'); clean('start fresh');
+
+  /* an install from before names: keep this device, or load the copy */
+  const bare = JSON.stringify({ profile: { test: 'academic', level: 6, target: 7, minBand: 6.5, date: '2027-03-01', minutes: 45, weak: [] }, setupDone: true, xp: 7, streak: 0 });
+  disk.clear(); disk.set('ielts-trainer-v1', bare); await boot(); await typeName('Test Learner'); await waitFor(() => doc.querySelector('dialog'), 'asks which copy'); await press('Keep this device', doc.querySelector('dialog')); await rest(); await advance(20); await waitFor(() => status() === 'Backed up online', 'kept'); assert.equal((await newest('test learner')).xp, 7); clean('keep this device');
+  disk.clear(); disk.set('ielts-trainer-v1', bare.replace('"xp":7', '"xp":3')); await boot(); await typeName('Test Learner'); await waitFor(() => doc.querySelector('dialog'), 'asks again'); await press('Load online backup', doc.querySelector('dialog')); assert.equal(S().xp, 7); assert.ok(!/Add your name/.test(text())); clean('load copy');
+
+  /* settings: back up now, change name */
+  await go('home', { settings: true }); assert.match(text(), /Last confirmed online backup/); sent = cloud.rows.length; await press('Back up now'); await rest(); await advance(20); await waitFor(() => /Backed up and checked/.test(text()), 'back up now'); assert.ok(cloud.rows.length > sent);
+  await press('Change name'); await typeName('Second Name'); await waitFor(() => S().profile.name === 'Second Name', 'renamed'); await rest(); await advance(20); await waitFor(() => status() === 'Backed up online', 'second name up'); assert.equal((await newest('second name')).xp, 7); assert.equal((await newest('test learner')).xp, 7, 'old copy stays'); clean('change name');
+  /* the name in "Change my details" */
+  await go('home', { edit: true }); doc.getElementById('name').value = 'Third Name'; await setUp(); await waitFor(() => S().profile.name === 'Third Name' && /Your plan to band/.test(text()), 'renamed from details'); await rest(); await advance(20); await rest();
+
+  /* leaving the page sends what is unsent */
+  now += 1000; S().xp = 9; ctx.App.store.save(); const ka = cloud.keepalive; doc.visibilityState = 'hidden'; doc.dispatchEvent(new Ev('visibilitychange')); await waitFor(() => cloud.keepalive > ka, 'keepalive'); assert.equal((await newest('third name')).xp, 9); doc.visibilityState = 'visible';
+
+  /* during an exam: at most one upload in three minutes, and a newer copy never replaces a running exam */
+  await go('exams', { start: listed[0] }); await press('Continue to test rules'); await press('Start'); await advance(3600, () => S().run.section === 'reading'); await press('Start Reading'); assert.ok(doc.body.classList.contains('exam')); await rest();
+  const before2 = cloud.rows.length; for (let i = 0; i < 12; i++) { await advance(60); await rest(); } const up = cloud.rows.length - before2; assert.ok(up >= 1 && up <= 5, 'uploads in 12 exam minutes: ' + up);
+  const running = S().run; doc.visibilityState = 'visible'; now += 120000; doc.dispatchEvent(new Ev('visibilitychange')); (winOn.online || []).forEach(f => f()); await rest(); assert.equal(S().run, running, 'exam state is not swapped'); clean('exam pushes');
+  /* a finished exam goes up at once */
+  await press('Leave'); await press('Save and leave', doc.querySelector('dialog')); await advance(70); await rest(); await advance(20); await rest(); sent = cloud.rows.length;
+  now += 1000; S().attempts.push({ id: 'x1', exam: 'exam-01', date: '2026-12-28T10:00:00Z', writing: {}, listening: { band: 6, answers: {} }, reading: { band: 6, answers: {} } }); ctx.App.store.save(); await advance(1); await rest(); assert.ok(cloud.rows.length > sent, 'attempt goes up at once');
+  assert.ok(cloud.urls.every(u => !/learner|name|smoke/i.test(u.split('tq=')[1].replace(/%20/g, ' ').split('starts')[1] || '')), 'only the id is in the address');
+  assert.ok(cloud.rows.every(r => !/learner/i.test(r)), 'no readable name in the sheet');
+
   assert.ok(good.length < 1500000, 'state size ' + good.length); console.log('PASS smoke (' + (FIX ? 'fixture' : 'real content, ' + listed.join(', ')) + '), saved state ' + Math.round(good.length / 1024) + ' KB');
 })().catch(e => { console.error('FAIL', e); process.exit(1); });

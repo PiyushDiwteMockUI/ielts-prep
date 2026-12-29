@@ -256,6 +256,10 @@ th:first-child,td:first-child{text-align:left}
 .seg button{flex:1 1 0;border:0;background:none;padding:7px 6px;min-height:44px;border-radius:7px;font-size:15px;white-space:nowrap;cursor:pointer}
 .seg button[aria-pressed=true]{background:var(--thumb);font-weight:600;box-shadow:0 3px 8px rgba(0,0,0,.12)}
 
+/* name for the online backup */
+.namebox input[type=text]{width:100%;min-height:50px;font-size:17px}
+form.namebox{display:grid;gap:12px}
+
 /* marking */
 mark{background:color-mix(in srgb,var(--orange) 24%,transparent);color:inherit;border-radius:3px;padding:1px 0}
 mark sup,.cnum{font-size:12px;font-weight:700}
