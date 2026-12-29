@@ -12,7 +12,7 @@
     if (one) { lesson(host, one, lessons); return; }
     const done = st.state.lessons, n = lessons.filter(l => done[l.id]).length;
     put(host, ui.title('Learn', 'One strategy at a time, with a worked example, tips and practice.'),
-      h('div', { class: 'card tight' }, h('b', {}, n + ' of ' + lessons.length + ' lessons done'), ui.meter(n / (lessons.length || 1))),
+      ui.sec('Your progress', h('div', { class: 'card tight' }, h('b', {}, n + ' of ' + lessons.length + ' lessons done'), ui.meter(n / (lessons.length || 1)))),
       SKILLS.map(([k, name]) => { const mine = lessons.filter(l => l.skill === k); return mine.length ? ui.sec(name, ui.group(mine.map(l => ui.go(l.title, l.summary, () => App.go('learn', { lesson: l.id }), { lead: ui.dot(!!done[l.id]), pill: l.minutes + ' min' })))) : null; }));
   };
 
@@ -21,17 +21,17 @@
     const score = h('p', { class: 'sub', role: 'status' });
     const show = () => { score.textContent = total ? 'Practice: ' + right + ' right out of ' + answered + ' answered, ' + total + ' in this lesson.' : ''; };
     const block = (b, bi) => {
-      if (b.type === 'p') return ui.paras(b.text).map(p => { p.style.setProperty('max-width', '68ch'); p.style.setProperty('line-height', '1.5'); return p; });
+      if (b.type === 'p') return h('div', { class: 'stack snug' }, ui.paras(b.text).map(p => { p.classList.add('prose'); return p; }));
       if (b.type === 'h') return h('h2', {}, b.text);
-      if (b.type === 'tips') return h('div', { class: 'card' }, h('h3', {}, b.title || 'Tips'), h('ul', { class: 'list' }, (b.items || []).map(t => h('li', {}, t))));
-      if (b.type === 'example') return h('div', { class: 'card' }, h('h3', {}, b.title || 'Worked example'), b.passage ? h('div', { class: 'cue' }, ui.paras(b.passage)) : null, h('ol', { class: 'list' }, (b.steps || []).map(t => h('li', {}, t))));
-      if (b.type === 'infographic') return App.charts.info(b);
+      if (b.type === 'tips') return ui.sec(b.title || 'Tips', h('div', { class: 'card' }, h('ul', { class: 'list' }, (b.items || []).map(t => h('li', {}, t)))));
+      if (b.type === 'example') return ui.sec(b.title || 'Worked example', h('div', { class: 'card' }, b.passage ? h('div', { class: 'cue' }, ui.paras(b.passage)) : null, h('ol', { class: 'list' }, (b.steps || []).map(t => h('li', {}, t)))));
+      if (b.type === 'infographic') return ui.sec(b.title, App.charts.info({ ...b, title: '' }));
       if (b.type !== 'practice') return null;
       const size = b.groups.reduce((a, g) => a + g.items.reduce((x, it) => x + L.itemSize(it), 0), 0); total += size;
       const lines = String(b.script || '').split(/\n+/).filter(Boolean).map(t => ({ s: 'x', t }));
       return h('section', { class: 'qs' }, h('h2', {}, 'Practice'),
         b.passage ? h('div', { class: 'passage' }, ui.paras(b.passage)) : null,
-        b.script ? h('div', { class: 'stack', style: { gap: '10px' } }, App.speech.button('Play recording', () => ({ lines, speakers: [{ id: 'x', gender: '' }], accent: b.accent || 'en-GB' })), h('p', { class: 'foot' }, 'You can replay this one. In an exam you hear it once.'), ui.details('Show the transcript', ui.paras(b.script))) : null,
+        b.script ? h('div', { class: 'stack snug' }, App.speech.button('Play recording', () => ({ lines, speakers: [{ id: 'x', gender: '' }], accent: b.accent || 'en-GB' })), h('p', { class: 'foot' }, 'You can replay this one. In an exam you hear it once.'), ui.details('Show the transcript', ui.paras(b.script))) : null,
         b.groups.map(g => App.q.group(g, { mode: 'practice', onChecked: (gr, it, got) => {
           const sz = L.itemSize(it), ref = 'lesson|' + l.id + '|' + bi + '|' + L.itemKey(it), key = l.skill + '|' + gr.type;
           right += got; answered += sz; st.record(key, true, got); st.record(key, false, sz - got);
@@ -51,6 +51,6 @@
     };
     const end = h('div', { class: 'stack' }, score, ui.btns(ui.btn('Finish lesson', finish)));
     show();
-    put(host, ui.back('All lessons', () => App.go('learn')), ui.title(l.title, l.summary), h('p', { class: 'sub' }, l.minutes + ' minutes' + (was ? ', done before' : '')), h('div', { class: 'stack', style: { 'max-width': '760px' } }, body, end));
+    put(host, ui.back('All lessons', () => App.go('learn')), ui.title(l.title, l.summary), h('p', { class: 'sub meta' }, l.minutes + ' minutes' + (was ? ', done before' : '')), h('div', { class: 'stack wide' }, body, end));
   }
 })();

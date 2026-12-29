@@ -42,7 +42,7 @@
       open = !open; show.textContent = open ? 'Hide sample' : 'Show band 7 sample';
       put(box, open ? h('div', { class: 'cue' }, h('p', { class: 'pre', style: { 'line-height': 1.5 } }, text), notes && notes.length ? [h('h3', {}, 'What makes it strong'), h('ul', { class: 'list' }, notes.map(n => h('li', {}, n)))] : null) : null);
     }, 'plain small');
-    return h('div', { class: 'stack', style: { gap: '10px' } }, h('div', { class: 'btns' }, show, App.speech.button('Listen', () => ({ lines: [{ s: 'x', t: text }], speakers: [{ id: 'x' }], accent: 'en-GB' }))), box);
+    return h('div', { class: 'stack snug' }, h('div', { class: 'btns' }, show, App.speech.button('Listen', () => ({ lines: [{ s: 'x', t: text }], speakers: [{ id: 'x' }], accent: 'en-GB' }))), box);
   }
 
   function countdown(label, secs) {
@@ -54,7 +54,7 @@
       const until = Date.now() + secs * 1000; say.textContent = ''; b.textContent = 'Stop timer';
       id = setInterval(() => { const left = (until - Date.now()) / 1000; t.textContent = L.clock(left); if (left <= 0) { stop(); say.textContent = 'Time is up.'; } }, 250);
     }, 'plain small');
-    return { node: h('div', { class: 'btns', style: { 'align-items': 'center' } }, t, b, say), stop: () => clearInterval(id) };
+    return { node: h('div', { class: 'btns' }, t, b, say), stop: () => clearInterval(id) };
   }
 
   App.speaking = (e, onDone, doneLabel) => {

@@ -53,8 +53,8 @@ App.views = {};
     h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Your bands'), h('div', { class: 'group' }, cell('level', 'Current level', level), cell('target', 'Target overall', target), cell('minBand', 'Minimum per section', minBand))),
     h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Test day'), h('div', { class: 'group' }, cell('date', 'Date', date)),
       h('div', { class: 'links', 'aria-label': 'Quick choices', role: 'group' }, [4, 8, 12].map(w => h('button', { type: 'button', class: 'link', onclick: () => { date.value = L.addIso(st.today(), w * 7); read(); } }, 'In ' + w + ' weeks')))),
-    h('fieldset', { class: 'sec' }, h('legend', {}, 'Study time each day, in minutes'), mins),
-    h('fieldset', { class: 'sec' }, h('legend', {}, 'What feels hardest right now?'), weak, h('p', { class: 'foot' }, 'Pick any that apply. These get extra sessions each week.')),
+    h('fieldset', { class: 'sec' }, h('legend', {}, h('h2', {}, 'Study time each day')), mins),
+    h('fieldset', { class: 'sec' }, h('legend', {}, h('h2', {}, 'What feels hardest right now?')), h('p', { class: 'lead' }, 'Pick any that apply. These get extra sessions each week.'), weak),
     h('div', { class: 'btns' }, h('button', { class: 'btn', type: 'submit' }, editing ? 'Save changes' : 'Save plan and continue'), editing ? App.ui.btn('Cancel', () => App.go('home'), 'plain') : null));
     draw();
     put(host, App.ui.title(editing ? 'Change your details' : 'Set up your study plan', 'Tell the app about your IELTS Academic test. It builds a plan that fits the days you have left, then your first full exam sets your starting band.'),

@@ -32,7 +32,7 @@
       speaking: 'Not timed. Answer out loud, record yourself if you like, and compare with a band 7 sample. You can rate yourself at the end.'
     }[run.section];
     put(host, ui.back('All exams', () => App.go('exams')), ui.title(App.examName(run.exam), fresh && i ? App.sectionName[ORDER[i - 1]] + ' submitted. Results appear when the exam is finished.' : ''),
-      h('div', { class: 'card', style: { 'max-width': '640px' } }, h('h2', {}, (fresh ? 'Next: ' : 'Continue: ') + name), h('p', { class: 'sub' }, about),
+      h('div', { class: 'card' }, h('h2', {}, (fresh ? 'Next: ' : 'Continue: ') + name), h('p', { class: 'sub' }, about),
         fresh ? null : h('p', {}, 'Time left: ' + L.clock(run.left) + '. The clock starts again as soon as you continue.'),
         ui.btns(ui.btn((fresh ? 'Start ' : 'Continue ') + name, start), run.section === 'speaking' ? ui.btn('Skip and see results', () => finish(run, e), 'plain') : null)),
       run.section !== 'speaking' && fresh && i ? h('p', { class: 'foot' }, 'You can stop here and come back another day. This exam stays open until you finish it.') : null);
@@ -64,7 +64,7 @@
   function speaking(host, run, e) {
     run.ready = true; st.save();
     put(host, ui.back('Leave for now', () => App.go('exams')), ui.title(App.examName(run.exam) + ', Speaking practice', 'Not timed, except the Part 2 timers. Listen back to each recording before you move on, then rate yourself at the end if you like.'),
-      ui.btns(ui.btn('Skip and see results', () => finish(run, e), 'plain small')), h('div', { style: { 'max-width': '760px' } }, App.speaking(e, () => finish(run, e, true), 'Finish exam')));
+      ui.btns(ui.btn('Skip and see results', () => finish(run, e), 'plain small')), App.speaking(e, () => finish(run, e, true), 'Finish exam'));
   }
 
   /* ---------- test rules, once per exam, before the first section ---------- */
@@ -81,7 +81,7 @@
     ];
     const key = (cls, n, text) => h('li', {}, h('span', { class: 'nq ' + cls, 'aria-hidden': 'true' }, n), text);
     put(host, h('div', { class: 'examhost rules' }, h('p', { class: 'sub' }, App.examName(run.exam)), h('h1', { tabindex: '-1' }, 'Test rules'),
-      h('dl', {}, list.map(([a, b]) => h('div', {}, h('dt', {}, a), h('dd', {}, b)))),
+      h('h2', {}, 'How each section works'), h('dl', {}, list.map(([a, b]) => h('div', {}, h('dt', {}, a), h('dd', {}, b)))),
       h('h2', {}, 'Question numbers'), h('ul', { class: 'navkey' }, key('', '1', 'Not answered'), key('has', '2', 'Answered'), key('flagged', '3', 'Flagged for review'), key('cur', '4', 'The question you are on')),
       h('p', { class: 'note' }, 'This is practice. The layout follows common computer-test conventions, so the real screen should feel familiar, but it will not look exactly the same.'),
       ui.btns(ui.btn('Start', start), ui.btn('Back to exams', () => App.go('exams'), 'plain')), h('p', { class: 'sub' }, 'The Listening clock starts when you press Start.')));
@@ -267,7 +267,7 @@
       pages.push(twoPanes([h('div', { class: 'passage' }, h('h2', {}, 'Writing Task ' + t), prompt), t === 1 ? App.charts.task1(task.chart) : null], [text, h('div', { class: 'words' }, words, flagBox(key, 'Task ' + t))]));
     });
     else e.listening.parts.forEach((p, i) => {
-      const context = h('p', { class: 'cue' }, h('b', {}, 'Part ' + p.part + '. '), marks.block('c' + i, p.context));
+      const context = h('div', { class: 'cue' }, h('h2', {}, 'Part ' + p.part), h('p', {}, marks.block('c' + i, p.context)));
       if (talk) pages.push({ node: h('div', { class: 'panebody' }, context, questions(p.groups, i)), panes: [] });
       else pages.push(twoPanes([context, h('div', { class: 'passage' }, App.q.script(p, p.script))], questions(p.groups, i)));
     });

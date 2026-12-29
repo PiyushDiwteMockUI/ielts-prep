@@ -36,13 +36,13 @@
     const e = await App.data.exam(a.exam); if (!host.isConnected) return;
     const tell = () => { const b = L.speakingBand(pick), left = L.SPEAKING.filter(c => !L.isBand(pick[c[0]])).length; live.textContent = b === null ? left + ' of 4 still to choose.' : 'Speaking band ' + L.fmtBand(b) + ', self-assessed. This is the average of the four, rounded down to a half band.'; save.disabled = b === null; };
     const save = ui.btn('Save my rating', () => { a.speaking = pick; const b = st.newBadges(); st.save(); ui.toast(['Speaking rating saved', ...b].join('. ')); leave(); });
-    const sets = L.SPEAKING.map(([k, name]) => h('fieldset', { class: 'sec' }, h('legend', {}, name), h('div', { class: 'group checks says' }, [5, 6, 7, 8].map(n => {
+    const sets = L.SPEAKING.map(([k, name]) => h('fieldset', { class: 'sec' }, h('legend', {}, h('h2', {}, name)), h('div', { class: 'group checks says' }, [5, 6, 7, 8].map(n => {
       const i = h('input', { type: 'radio', name: 'rate-' + k, value: String(n), checked: pick[k] === n, onchange: () => { pick[k] = n; tell(); } });
       return h('label', {}, i, h('span', {}, h('b', { class: 'num' }, n), h('span', {}, SAYS[k][n])));
     }))));
     const p2 = e && e.speaking.part2;
     put(host, ui.back('Back to results', leave), ui.title('Rate your speaking', App.examName(a.exam) + '. Optional. Think about your recordings beside the band 7 samples, then choose the statement that fits you best in each group. If you are between two, choose the lower one.'),
-      h('div', { class: 'stack', style: { 'max-width': '760px' } }, p2 && p2.sample ? ui.details('Read the Part 2 band 7 sample again', h('p', { class: 'pre' }, p2.sample)) : null, sets, live,
+      h('div', { class: 'stack wide' }, p2 && p2.sample ? ui.details('Read the Part 2 band 7 sample again', h('p', { class: 'pre' }, p2.sample)) : null, sets, live,
         ui.btns(save, ui.btn(a.speaking ? 'Cancel' : 'Skip and see results', leave, 'plain')), a.speaking ? ui.btns(ui.btn('Remove my rating', () => { delete a.speaking; st.save(); leave(); }, 'danger small')) : null));
     tell();
   };

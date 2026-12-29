@@ -30,7 +30,8 @@
     btns: (...kids) => h('div', { class: 'btns' }, kids),
     back: (label, onclick) => h('button', { type: 'button', class: 'link back', onclick }, label),
     title: (text, sub, extra) => h('div', { class: 'title' }, h('div', { class: 'row' }, h('h1', { tabindex: '-1' }, text), extra), sub ? h('p', {}, sub) : null),
-    sec: (head, body, foot) => h('div', { class: 'sec' }, head ? h('h2', { class: 'head' }, head) : null, body, foot ? h('p', { class: 'foot' }, foot) : null),
+    /* a section: heading, an optional plain line under it, the content, an optional note below */
+    sec: (head, body, foot, lead) => h('div', { class: 'sec' }, head ? h('h2', { class: 'head' }, head) : null, lead ? h('p', { class: 'lead' }, lead) : null, body, foot ? h('p', { class: 'foot' }, foot) : null),
     group: (...kids) => h('div', { class: 'group' }, kids),
     /* tappable row */
     go: (title, sub, onclick, o) => h('button', { type: 'button', class: 'go', onclick, disabled: !!(o && o.disabled) }, o && o.lead, h('span', { class: 'txt' }, h('b', {}, title), sub ? h('span', { class: 'sub' }, sub) : null), o && o.pill ? h('span', { class: 'pill' + (o.on ? ' on' : '') }, o.pill) : null),

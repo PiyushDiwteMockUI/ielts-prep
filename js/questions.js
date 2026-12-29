@@ -32,8 +32,11 @@
       const exam = o.mode === 'exam', name = 'q' + (++uid) + '-', ans = o.answers || {}, at = (o.at || '') + 'g';
       const T = (id, text) => !text ? '' : o.mark ? o.mark(at + id, String(text)) : text, flag = (k, label, cls) => o.flag ? o.flag(k, label, cls) : null;
       const box = h('div', { class: 'qgroup' }), first = L.itemKey(g.items[0]);
-      if (g.title) box.append(h('h3', {}, T(first + 't', g.title)));
+      const nums = g.items.flatMap(it => it.n), last = nums[nums.length - 1];
+      if (exam) box.append(h('h3', {}, nums.length > 1 ? 'Questions ' + nums[0] + ' to ' + last : 'Question ' + nums[0]));
+      else if (g.title) box.append(h('h3', {}, T(first + 't', g.title)));
       box.append(h('p', { class: 'instr' }, T(first + 'i', g.instructions), PICK[g.type] ? h('span', { class: 'pick' }, PICK[g.type]) : null, g.type === 'gap' && g.wordLimit && !String(g.instructions).toUpperCase().includes(g.wordLimit.toUpperCase()) ? h('strong', {}, 'Write ' + g.wordLimit + ' for each answer.') : null));
+      if (exam && g.title) box.append(h('h4', {}, T(first + 't', g.title)));
       if (g.figure) box.append(App.charts.plan(g.figure) || '');
       if (g.type === 'match' && (!g.figure || g.options.some(x => x.text && x.text !== x.key))) box.append(h('div', { class: 'bank' }, g.options.map(x => h('div', {}, h('b', {}, x.key), x.text && x.text !== x.key ? T(first + 'o' + x.key, x.text) : ''))));
       const running = g.type === 'gap' && g.layout === 'summary' && g.items.length > 1;

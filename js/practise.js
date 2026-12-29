@@ -26,7 +26,7 @@
     const btns = [];
     const lock = i => btns.forEach(([b, k]) => { b.disabled = true; if (k === d.answer) b.classList.add('right'); else if (k === i) b.classList.add('wrong'); });
     const host = h('div', { class: 'group' }, L.shuffle(d.options.map((t, i) => [t, i])).map(([t, i]) => { const b = h('button', { type: 'button', class: 'go opt', onclick: () => { if (over) return; lock(i); finish(i === d.answer); } }, h('span', { class: 'txt' }, t)); btns.push([b, i]); return b; }));
-    return { node: h('div', { class: 'stack', style: { gap: '12px' } }, h('h2', { class: 'pre' }, d.q), host, fb), late: () => { lock(-1); finish(false, 'Time is up'); } };
+    return { node: h('div', { class: 'stack snug' }, h('h2', { class: 'pre' }, d.q), host, fb), late: () => { lock(-1); finish(false, 'Time is up'); } };
   };
 
   App.views.practise = async (host, inner) => {
@@ -36,9 +36,8 @@
     if (inner.cat && drills.some(d => d.cat === inner.cat)) { set(host, drills, inner.cat); return; }
     const box = h('input', { type: 'checkbox', checked: st.state.drills.timer, onchange: () => { st.state.drills.timer = box.checked; st.save(); } });
     put(host, ui.title('Practise', 'Sets of 10. The level moves up when you score 8 or more, and down at 4 or fewer.'),
-      ui.group(Object.keys(L.CAT_NAMES).map(c => { const mine = drills.filter(d => d.cat === c), seen = mine.filter(d => st.state.drills.seen[d.id] !== undefined).length; return ui.go(L.CAT_NAMES[c], ABOUT[c] + '. ' + seen + ' of ' + mine.length + ' seen', () => App.go('practise', { cat: c }), { pill: 'Level ' + levelOf(c), disabled: !mine.length }); })),
-      h('div', { class: 'group checks' }, h('label', {}, box, h('span', {}, 'Timer, ' + SECONDS + ' seconds a question'))),
-      h('p', { class: 'foot' }, st.state.drills.answered + ' drill answers so far. Wrong answers come back in your review queue.'));
+      ui.sec('Drill sets', ui.group(Object.keys(L.CAT_NAMES).map(c => { const mine = drills.filter(d => d.cat === c), seen = mine.filter(d => st.state.drills.seen[d.id] !== undefined).length; return ui.go(L.CAT_NAMES[c], ABOUT[c] + '. ' + seen + ' of ' + mine.length + ' seen', () => App.go('practise', { cat: c }), { pill: 'Level ' + levelOf(c), disabled: !mine.length }); })), st.state.drills.answered + ' drill answers so far. Wrong answers come back in your review queue.'),
+      ui.sec('Timer', h('div', { class: 'group checks' }, h('label', {}, box, h('span', {}, 'Timer, ' + SECONDS + ' seconds a question')))));
   };
 
   function set(host, drills, cat) {
@@ -46,8 +45,8 @@
     let n = 0, right = 0, streak = 0, best = 0, xp = 0, tick = 0;
     const stopTimer = () => { clearInterval(tick); tick = 0; };
     App.onLeave(stopTimer);
-    const head = h('div', { class: 'stack', style: { gap: '8px' } }), stage = h('div', { class: 'stack' });
-    const drawHead = () => put(head, h('div', { class: 'btns', style: { 'justify-content': 'space-between' } }, h('span', { class: 'sub num' }, 'Question ' + Math.min(n + 1, items.length) + ' of ' + items.length), h('span', { class: 'sub num' }, streak > 1 ? streak + ' in a row' : ''), h('span', { class: 'sub num' }, xp + ' XP')), ui.meter(n / items.length, n + ' of ' + items.length + ' answered'));
+    const head = h('div', { class: 'stack snug' }), stage = h('div', { class: 'stack' });
+    const drawHead = () => put(head, h('div', { class: 'btns apart' }, h('span', { class: 'sub num' }, 'Question ' + Math.min(n + 1, items.length) + ' of ' + items.length), h('span', { class: 'sub num' }, streak > 1 ? streak + ' in a row' : ''), h('span', { class: 'sub num' }, xp + ' XP')), ui.meter(n / items.length, n + ' of ' + items.length + ' answered'));
     const show = () => {
       if (n >= items.length) { end(); return; }
       const d = items[n], bar = h('div', {}), next = h('div', {});
@@ -72,7 +71,7 @@
       put(stage, h('div', { class: 'card' }, h('h2', {}, right + ' of ' + items.length + ' right'), h('p', { class: 'sub' }, 'Longest run: ' + best + '. ' + (to > level ? 'Moving up to level ' + to + ', ' + LEVELS[to] + '.' : to < level ? 'Moving to level ' + to + ' to build it up again.' : 'Staying at level ' + to + ', ' + LEVELS[to] + '.')), right < items.length ? h('p', { class: 'sub' }, (items.length - right) + ' added to your review queue for tomorrow.') : null,
         ui.btns(ui.btn('Another set', () => App.go('practise', { cat })), ui.btn('All drills', () => App.go('practise'), 'plain'))));
     };
-    put(host, ui.back('All drills', () => App.go('practise')), ui.title(L.CAT_NAMES[cat], 'Level ' + level + ', ' + LEVELS[level]), h('div', { class: 'stack', style: { 'max-width': '640px' } }, head, stage));
+    put(host, ui.back('All drills', () => App.go('practise')), ui.title(L.CAT_NAMES[cat], 'Level ' + level + ', ' + LEVELS[level]), h('div', { class: 'stack' }, head, stage));
     show();
   }
 })();

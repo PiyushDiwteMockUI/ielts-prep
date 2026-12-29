@@ -56,15 +56,15 @@
       window.speechSynthesis.addEventListener('voiceschanged', draw);
       App.onLeave(() => window.speechSynthesis.removeEventListener('voiceschanged', draw));
     }
-    return h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Listening sound check'), box, h('p', { class: 'foot' }, 'The real test uses several accents. Tap each one to hear what this device can speak. Recordings in mock tests play once only.'), note);
+    return h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Listening sound check'), h('p', { class: 'lead' }, 'The real test uses several accents. Tap each one to hear what this device can speak. Recordings in mock tests play once only.'), box, note);
   };
 
-  App.formatInfo = () => App.charts.split('What the exam looks like, in minutes', [
+  App.formatInfo = () => ui.sec('Exam format', App.charts.split('', [
     { label: 'Listening', value: 30, show: '30 min', note: '4 parts, 40 questions, each recording played once' },
     { label: 'Reading', value: 60, show: '60 min', note: '3 passages, 40 questions' },
     { label: 'Writing', value: 60, show: '60 min', note: 'Task 1 report of 150 words or more, Task 2 essay of 250 words or more. Task 2 counts double' },
     { label: 'Speaking', value: 14, show: '11 to 14 min', note: '3 parts with an examiner. Practice and self-rating only in this app' }
-  ]);
+  ]), null, 'The four parts and how long each one takes.');
 
   App.views.home = async (host, inner) => {
     if (inner.settings) { App.settings(host); return; }
@@ -81,34 +81,34 @@
 
     put(host,
       ui.title('Your plan to band ' + f(p.target), 'IELTS Academic, test on ' + App.niceDate(p.date) + ', ' + p.minutes + ' minutes a day', h('button', { type: 'button', class: 'icon', 'aria-label': 'Settings', onclick: () => App.go('home', { settings: true }) }, ui.icon.gear())),
-      h('div', { class: 'widgets' }, widget('Level ' + xp.level, xp.into + ' of ' + xp.need + ' XP', '', ui.meter(xp.into / xp.need, 'Progress to the next level')), widget(streak + (streak === 1 ? ' day' : ' days'), 'streak', ' streak'), widget(days, 'days to test')),
+      ui.sec('Your progress', h('div', { class: 'widgets' }, widget('Level ' + xp.level, xp.into + ' of ' + xp.need + ' XP', '', ui.meter(xp.into / xp.need, 'Progress to the next level')), widget(streak + (streak === 1 ? ' day' : ' days'), 'streak', ' streak'), widget(days, 'days to test'))),
       days === 0 ? ui.empty('Your test date has passed or is today. Change it in Settings to refresh the plan.') : null,
       h('div', { class: 'two' },
         h('div', { class: 'stack' },
-          ui.sec("Today's mission, 15 to 20 minutes", h('div', { class: 'stack', style: { gap: '10px' } }, ui.meter(nDone / 3, nDone + ' of 3 steps done'), ui.group(
+          ui.sec("Today's mission", h('div', { class: 'stack snug' }, ui.meter(nDone / 3, nDone + ' of 3 steps done'), ui.group(
             ui.go('Review mistakes', due ? due + ' due now' : m.reviewed ? 'All done for today' : 'Nothing due today', () => App.go('home', { review: true }), { lead: ui.dot(step.review), disabled: !due }),
             ui.go('One drill set', step.drill ? 'Done' : '10 quick questions', () => App.go('practise'), { lead: ui.dot(step.drill) }),
-            ui.go('One lesson', step.lesson ? 'Done' : 'Chosen from your weakest areas', lessonGo, { lead: ui.dot(step.lesson) }))), nDone === 3 ? 'Mission complete. The next one starts tomorrow.' : 'Finish all three for 50 extra XP.'),
-          ui.group(ui.go('Review due: ' + due, s.review.length ? s.review.length + ' in the queue. Mistakes come back after 1, 3, 7, 14 and 30 days' : 'Every wrong answer lands here and comes back until it sticks', () => App.go('home', { review: true }), { disabled: !due })),
+            ui.go('One lesson', step.lesson ? 'Done' : 'Chosen from your weakest areas', lessonGo, { lead: ui.dot(step.lesson) }))), null, nDone === 3 ? 'Mission complete. The next one starts tomorrow.' : '15 to 20 minutes. Finish all three for 50 extra XP.'),
+          ui.sec('Review queue', ui.group(ui.go('Review due: ' + due, s.review.length ? s.review.length + ' in the queue. Mistakes come back after 1, 3, 7, 14 and 30 days' : 'Every wrong answer lands here and comes back until it sticks', () => App.go('home', { review: true }), { disabled: !due }))),
           workBox),
         h('div', { class: 'stack' }, examBox,
-          ui.sec('Estimated bands' + (shown.on ? ', adjusted to your official practice results' : ''), ui.group(['listening', 'reading', 'writing', 'speaking', 'overall'].map(k => h('div', { class: 'bandrow' }, h('span', {}, cap(k)), h('b', { class: 'num' }, last(k) === null ? '–' : f(last(k))), App.charts.trend(hist.map(x => x[k]), p.target, cap(k)))), ui.go('Calibrate', st.state.official.length ? 'Your official practice results, and the correction' : 'Match these bands to official practice tests', () => App.go('home', { calibrate: true }))),
-            hist.length ? 'Each dot is one exam, oldest on the left. The dashed line is your target. Speaking is your own rating.' : 'Your first exam fills this in. The dashed line is your target.'))),
-      ui.sec('The exam', App.formatInfo()),
+          ui.sec('Estimated bands', ui.group(['listening', 'reading', 'writing', 'speaking', 'overall'].map(k => h('div', { class: 'bandrow' }, h('span', {}, cap(k)), h('b', { class: 'num' }, last(k) === null ? '–' : f(last(k))), App.charts.trend(hist.map(x => x[k]), p.target, cap(k)))), ui.go('Calibrate', st.state.official.length ? 'Your official practice results, and the correction' : 'Match these bands to official practice tests', () => App.go('home', { calibrate: true }))),
+            (shown.on ? 'These are adjusted to your official practice results. ' : '') + (hist.length ? 'Each dot is one exam, oldest on the left. The dashed line is your target. Speaking is your own rating.' : 'Your first exam fills this in. The dashed line is your target.')))),
+      App.formatInfo(),
       ui.sec('Badges', h('div', { class: 'card' }, h('div', { class: 'badges' }, L.BADGES.map(b => { const got = !!s.badges[b.id], now = facts[b.fact] || 0; return h('div', { class: 'badge' }, App.charts.badge(got), h('b', {}, b.title), h('small', {}, got ? 'Earned ' + App.niceDate(s.badges[b.id]) : b.goal > 1 ? Math.min(now, b.goal) + ' of ' + b.goal : 'Not yet')); })))),
       App.soundCheck());
 
     const [exams, lessons] = await Promise.all([App.data.available(), App.data.lessons()]);
     const list = exams || [], next = list.find(e => !st.attemptsFor(e.id).length) || list[0];
-    if (s.run) put(examBox, ui.sec('Exam in progress', h('div', { class: 'card' }, h('h2', {}, App.examName(s.run.exam)), h('p', { class: 'sub' }, App.runNote(s.run)), ui.btns(ui.btn('Resume exam', () => App.go('exams', { resume: true }))))));
+    if (s.run) put(examBox, ui.sec('Exam in progress', h('div', { class: 'card' }, h('h3', {}, App.examName(s.run.exam)), h('p', { class: 'sub' }, App.runNote(s.run)), ui.btns(ui.btn('Resume exam', () => App.go('exams', { resume: true }))))));
     else if (next) {
       const first = !s.attempts.length, again = st.attemptsFor(next.id).length;
-      put(examBox, ui.sec(first ? 'Next: exam 1 of 20, your baseline' : 'Next exam', h('div', { class: 'card' }, h('h2', {}, App.examName(next.id)), h('p', { class: 'sub' }, again ? 'You have done every exam that is ready. Take this one again, or wait for new ones.' : 'Listening, Reading and Writing take about 2 hours 30 minutes. Every score is saved.'), ui.btns(ui.btn(again ? 'Retake exam' : 'Start ' + App.examName(next.id).toLowerCase(), () => App.go('exams', { start: next.id }))))));
+      put(examBox, ui.sec('Next exam', h('div', { class: 'card' }, h('h3', {}, App.examName(next.id)), h('p', { class: 'sub' }, again ? 'You have done every exam that is ready. Take this one again, or wait for new ones.' : 'Listening, Reading and Writing take about 2 hours 30 minutes. Every score is saved.'), ui.btns(ui.btn(again ? 'Retake exam' : 'Start ' + App.examName(next.id).toLowerCase(), () => App.go('exams', { start: next.id })))), null, first ? 'Exam 1 of 20, your baseline.' : null));
     } else put(examBox, ui.sec('Next exam', ui.empty(exams ? 'The exams are still being added. Lessons and drills are ready to use.' : 'The exams could not be loaded. Check the connection and open this page again.')));
     const top = L.weakest(s.stats, p.weak, 3);
-    put(workBox, ui.sec('Top three things to work on next', top.length ? ui.group(top.map(w => {
+    put(workBox, ui.sec('Work on next', top.length ? ui.group(top.map(w => {
       const drill = w.key.startsWith('drill|'), l = drill ? null : lessonFor(w.key, lessons);
       return ui.go(w.name, w.said ? 'You said this feels hard' : w.wrong + ' of your last ' + w.total + ' answers were wrong', () => drill ? App.go('practise', { cat: w.key.split('|')[1] }) : App.go('learn', l ? { lesson: l.id } : null), { pill: drill ? 'Drill' : 'Lesson' });
-    })) : ui.empty('Finish an exam, a lesson or a drill set and this list fills in from your wrong answers.')));
+    })) : ui.empty('Finish an exam, a lesson or a drill set and this list fills in from your wrong answers.'), null, top.length ? 'Your weakest areas, from your answers and your setup.' : null));
   };
 })();
