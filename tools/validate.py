@@ -19,7 +19,15 @@ def check_groups(groups, where, source=None):
         if t=="gap":
             lim=limit(g.get("wordLimit"))
             if not lim: err(f"{w}: wordLimit missing or not recognised")
-            if g.get("layout") not in ("notes","sentences","summary","short"): err(f"{w}: bad layout")
+            if g.get("layout") not in ("notes","sentences","summary","short","table","flow"): err(f"{w}: bad layout")
+            ns_=[it.get("n") for it in g.get("items",[])]
+            if g.get("layout")=="table":
+                tb=g.get("table") or {}; cells=" ".join(c for r in tb.get("rows",[]) for c in r)
+                if not tb.get("headers") or any(len(r)!=len(tb["headers"]) for r in tb.get("rows",[])): err(f"{w}: table needs headers and rows of equal width")
+                if sorted(int(x) for x in re.findall(r"\{(\d+)\}",cells))!=sorted(ns_): err(f"{w}: table cells must contain each question once as {{n}}")
+            if g.get("layout")=="flow":
+                steps=" ".join(g.get("steps") or [])
+                if sorted(int(x) for x in re.findall(r"\{(\d+)\}",steps))!=sorted(ns_): err(f"{w}: flow steps must contain each question once as {{n}}")
         if t=="match":
             keys=[o.get("key") for o in g.get("options",[])]
             if len(keys)<2: err(f"{w}: options missing")
@@ -42,7 +50,7 @@ def check_groups(groups, where, source=None):
             elif t=="gap":
                 ans=it.get("answers") or []
                 if not ans: err(f"{w} q{n}: no answers")
-                if "before" not in it or "after" not in it: err(f"{w} q{n}: needs before and after")
+                if g.get("layout") not in ("table","flow") and ("before" not in it or "after" not in it): err(f"{w} q{n}: needs before and after")
                 for a in ans:
                     words=[x for x in norm(a).split() if not x.isdigit()]; numsN=[x for x in norm(a).split() if x.isdigit()]
                     if lim and (len(words)>lim[0] or len(numsN)>lim[1]) and not (lim[0]==0 and not numsN and len(words)<=3):

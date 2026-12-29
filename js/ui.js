@@ -54,6 +54,7 @@
       fill(d, [h('div', { class: 'stack' }, h('h2', {}, title), h('p', { class: 'sub' }, text), h('div', { class: 'btns' },
         ui.btn(yes, () => { close(); onYes(); }, danger ? 'danger' : ''), ui.btn(no || 'Cancel', close, 'plain')))]);
       d.addEventListener('close', () => d.remove());
+      if (danger) d.querySelectorAll('button')[1].setAttribute('autofocus', ''); // Enter never deletes by accident
       document.body.append(d); d.showModal();
       return { close };
     },

@@ -144,4 +144,35 @@ t('scale and clock', () => {
   eq(L.niceScale(0, 93).ticks, [0, 20, 40, 60, 80, 100]); eq(L.niceScale(0, 0).min, 0); assert.ok(L.niceScale(-5, 10).min <= -5);
   assert.equal(L.clock(3600), '60:00'); assert.equal(L.clock(59.2), '1:00'); assert.equal(L.clock(-3), '0:00');
 });
+t('highlight ranges', () => {
+  eq(L.addRange([], 5, 2), [[2, 5]]); eq(L.addRange([[0, 3], [10, 12]], 2, 10), [[0, 12]]); eq(L.addRange([[8, 9]], 1, 2), [[1, 2], [8, 9]]); eq(L.addRange([[1, 2]], 4, 4), [[1, 2]]);
+  eq(L.cutRange([[0, 10]], 3, 5), [[0, 3], [5, 10]]); eq(L.cutRange([[0, 4], [6, 8]], 0, 7), [[7, 8]]); eq(L.cutRange(undefined, 0, 1), []);
+  const runs = L.paint('abcdef', [[1, 3], [5, 99]]); eq(runs.map(r => r.text), ['a', 'bc', 'de', 'f']); eq(runs.map(r => r.on), [false, true, false, true]); eq(L.paint('', [[0, 4]]), []);
+});
+t('gap widths and table or flow gaps', () => {
+  assert.ok(L.gapWidth('ONE WORD ONLY') < L.gapWidth('NO MORE THAN TWO WORDS')); assert.equal(L.gapWidth(''), L.gapWidth('NO MORE THAN TWO WORDS'));
+  eq(L.splitGaps('In {12}, or {3}'), ['In ', 12, ', or ', 3]); eq(L.splitGaps('plain'), ['plain']);
+  const g = { type: 'gap', layout: 'table', table: { headers: ['Year', 'Event'], rows: [['1900', 'a {1} opened'], ['{2}', 'closed by {3}']] } };
+  assert.equal(L.gapText(g, { n: 3 }), 'Year: (2); Event: closed by ______'); assert.equal(L.gapText({ layout: 'flow', steps: ['Mix {4}', 'Heat {5}'] }, { n: 5 }), 'Heat ______');
+  assert.equal(L.gapText({ layout: 'notes' }, { n: 1, before: 'in the', after: '' }), 'in the ______');
+});
+t('band tables carried by an exam', () => {
+  const e = { bands: { listening: [[30, 8], [10, 5]], reading: [[10, 5], [30, 8]] } };
+  assert.equal(L.rawToBand('listening', 30, L.examTable(e, 'listening')), 8); assert.equal(L.rawToBand('listening', 29, L.examTable(e, 'listening')), 5); assert.equal(L.rawToBand('listening', 2, L.examTable(e, 'listening')), 0);
+  assert.equal(L.examTable(e, 'reading'), null, 'wrong order is not used'); assert.equal(L.examTable({}, 'reading'), null); assert.equal(L.rawToBand('reading', 30, null), 7);
+});
+t('speaking and the four-skill overall', () => {
+  assert.equal(L.speakingBand({ fc: 6, lr: 6, gra: 6, p: 7 }), 6); assert.equal(L.speakingBand({ fc: 7, lr: 6, gra: 7, p: 7 }), 6.5); assert.equal(L.speakingBand({ fc: 7, lr: 7, gra: 7, p: 7 }), 7);
+  assert.equal(L.speakingBand({ fc: 7 }), null); assert.equal(L.speakingBand(null), null);
+  assert.equal(L.overallBand([6, 6, 6, 7]), 6.5); assert.equal(L.overallBand([6, 7, 7, 7]), 7); assert.equal(L.overallBand([6, 6, 6, 6.5]), 6);
+});
+t('calibration', () => {
+  const h = [{ date: '2026-01-01T10:00:00Z', listening: 6, reading: 6, writing: null, overall: 6 }, { date: '2026-02-01T10:00:00Z', listening: 7, reading: 6, writing: 6, overall: 6.5 }, { date: '2026-06-01T10:00:00Z', listening: 9, reading: 9, writing: 6, overall: 8 }];
+  const c = L.calibrate([{ date: '2026-01-20', listening: 7, reading: 3, writing: 5.5 }], h);
+  assert.ok(c.ready); assert.equal(c.skills.listening.gap, .5); assert.equal(c.skills.listening.fix, .5); assert.equal(c.skills.reading.gap, -3); assert.equal(c.skills.reading.fix, -1, 'capped');
+  assert.equal(c.skills.writing.fix, -.5); assert.equal(c.skills.speaking.gap, null); assert.equal(c.skills.speaking.fix, 0);
+  const a = L.adjustBands(h[2], c); assert.equal(a.listening, 9, 'never over 9'); assert.equal(a.reading, 8); assert.equal(a.overall, 7.5);
+  assert.ok(!L.calibrate([{ date: '2026-01-20', listening: 7 }], h.slice(0, 1)).ready); assert.equal(L.calibrate([{ date: '2026-01-20', listening: 7 }], h.slice(0, 1)).skills.listening.fix, 0); assert.ok(!L.calibrate([], h).ready);
+  assert.equal(L.calibrate([{ date: '2026-01-20', listening: 6.3 }], h).skills.listening.fix, 0, 'under a quarter band is ignored'); assert.equal(L.calibrate([{ date: '2026-01-20', listening: 6.25 }], h).skills.listening.fix, -.5);
+});
 console.log('PASS ' + n + ' logic tests');

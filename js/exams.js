@@ -11,6 +11,7 @@
     if (inner.start) { await intro(host, inner.start); return; }
     if (inner.resume && st.state.run) { await App.runner(host, inner.begin); return; }
     if (inner.result) { await result(host, inner.result); return; }
+    if (inner.rate) { await App.rateSpeaking(host, inner.rate); return; }
     if (inner.speaking) { await speakingPage(host, inner.speaking); return; }
     put(host, ui.title('Exams'), h('p', { class: 'sub' }, 'Loading exams'));
     const list = await App.data.available(), run = st.state.run, slots = [];
@@ -34,15 +35,15 @@
     const begin = silent => {
       const go = () => {
         st.state.run = { exam: id, section: 'listening', ready: true, left: 0, answers: { listening: {}, reading: {} }, texts: { t1: '', t2: '' }, silent, listen: null, subs: null, date: new Date().toISOString() };
-        st.save(); App.speech.unlock(); App.go('exams', { resume: true, begin: true });
+        st.save(); App.go('exams', { resume: true, begin: true });
       };
       if (st.state.run) ui.ask({ title: 'Replace the exam in progress?', text: App.examName(st.state.run.exam) + ' is not finished. Starting this one deletes its answers.', yes: 'Start this one', danger: true }, go); else go();
     };
     const silentStart = kind => ui.btns(ui.btn('Start with transcripts', () => begin(true), kind));
     put(host, back, ui.title(App.examName(id), 'Allow about 2 hours 30 minutes in a quiet place. The clock cannot be paused inside a section. You can stop between sections and come back later.'),
       h('div', { class: 'two' }, App.formatInfo(), h('div', { class: 'stack' },
-        h('div', { class: 'card' }, h('h3', {}, 'Before you begin'), h('ul', { class: 'list' }, ['Use headphones and test the sound below. Each recording plays once, with no replay.', 'Answers and explanations stay hidden until the whole exam is finished.', 'A blank answer scores nothing, so always write something.', 'If the page closes by accident, your answers and the time left are kept.'].map(t => h('li', {}, t)))),
-        App.speech.ok ? [ui.btns(ui.btn('Start Listening', () => begin(false))), ui.details('No sound on this device?', h('p', { class: 'sub' }, 'You can read the transcripts instead of listening. The Listening result will be marked as read, not heard.'), silentStart('plain small'))]
+        h('div', { class: 'card' }, h('h2', {}, 'Before you begin'), h('ul', { class: 'list' }, ['Use headphones and test the sound below.', 'The test rules come next. The clock starts after them.', 'Answers and explanations stay hidden until the whole exam is finished.', 'A blank answer scores nothing, so always write something.', 'If the page closes by accident, your answers and the time left are kept.'].map(t => h('li', {}, t)))),
+        App.speech.ok ? [ui.btns(ui.btn('Continue to test rules', () => begin(false))), ui.details('No sound on this device?', h('p', { class: 'sub' }, 'You can read the transcripts instead of listening. The Listening result will be marked as read, not heard.'), silentStart('plain small'))]
           : [ui.empty('This browser has no speech, so the recordings cannot play. Use Chrome, Safari or Edge, or read the transcripts instead. A Listening result from transcripts is marked as such.'), silentStart()])),
       App.soundCheck());
   }
@@ -54,28 +55,35 @@
     const e = await App.data.exam(a.exam), tries = st.attemptsFor(a.exam), w = a.writing || {}, day = x => App.niceDate(L.isoDay(new Date(x.date)));
     if (!host.isConnected) return;
     const top = h('div', { class: 'stack' });
-    const big = (v, t, s) => h('div', { class: 'widget' }, h('span', {}, t), h('b', { class: 'num' }, v), h('span', {}, s));
     const drawTop = () => {
-      const b = st.bands(a), have = ['listening', 'reading', 'writing'].filter(k => L.isBand(b[k])).map(k => SECTION[k]);
-      put(top, h('div', { class: 'widgets' }, big(bandText(b.listening), 'Listening, estimated band', a.listening.raw + ' of ' + (a.listening.total || 40) + ' right' + (a.listening.silent ? ', from the transcript' : '')), big(bandText(b.reading), 'Reading, estimated band', a.reading.raw + ' of ' + (a.reading.total || 40) + ' right'),
-        big(bandText(b.writing), 'Writing, estimated band', L.isBand(b.writing) ? 'Task 2 counts double' : !(w.t1 || w.t2) ? 'Nothing written' : !(w.t1 && w.t2) ? 'Needs both tasks for a band' : 'Waiting for marking')),
-      h('div', { class: 'card tight' }, h('h2', {}, 'Overall estimated band ' + bandText(b.overall)), h('p', { class: 'sub' }, 'The average of ' + have.join(', ') + '. Speaking is not included.' + (a.listening.silent ? ' Listening was answered from the transcript, so treat that band as practice.' : ''))));
+      const b = st.bands(a), have = L.SKILLS.filter(k => L.isBand(b[k])), none = L.SKILLS.filter(k => !L.isBand(b[k])), word = k => k === 'speaking' ? 'Speaking' : SECTION[k];
+      const say = l => l.length > 1 ? l.slice(0, -1).join(', ') + ' and ' + l[l.length - 1] : l[0];
+      const row = (name, raw, band, ...notes) => h('tr', {}, h('th', { scope: 'row' }, name, notes.filter(Boolean).map(n => h('span', { class: 'sub' }, n))), h('td', { class: 'num' }, raw), h('td', { class: 'num band' }, band));
+      const marked = k => row(SECTION[k], a[k].raw + ' of ' + (a[k].total || 40), bandText(b[k]), a[k].ownTable ? 'Band table adjusted to the difficulty of this exam' : 'Standard band table', a[k].silent ? 'Answered from the transcript, so treat this band as practice' : '');
+      put(top, h('div', { class: 'card' }, h('div', { class: 'scroll' }, h('table', { class: 'report' }, h('thead', {}, h('tr', {}, h('th', { scope: 'col' }, 'Section'), h('th', { scope: 'col' }, 'Raw score'), h('th', { scope: 'col' }, 'Estimated band'))),
+        h('tbody', {}, marked('listening'), marked('reading'),
+          row('Writing', '–', bandText(b.writing), L.isBand(b.writing) ? 'Task 2 counts double' : !(w.t1 || w.t2) ? 'Nothing written' : !(w.t1 && w.t2) ? 'Needs both tasks for a band' : 'Waiting for marking'),
+          row('Speaking', '–', bandText(b.speaking), L.isBand(b.speaking) ? 'Self-assessed' : 'Not rated yet')),
+        h('tfoot', {}, h('tr', {}, h('th', { scope: 'row', colspan: '2' }, 'Overall estimated band'), h('td', { class: 'num band' }, bandText(b.overall)))))),
+        h('p', { class: 'sub' }, none.length ? 'The average of ' + say(have.map(word)) + '. Still missing: ' + say(none.map(word)) + '.' : 'The average of all four skills, rounded the IELTS way. Speaking is self-assessed.')),
+        ui.btns(ui.btn(a.speaking ? 'Change your speaking rating' : 'Rate your speaking', () => App.go('exams', { rate: a.id }), 'plain small')));
     };
     drawTop(); document.addEventListener('ielts-marked', drawTop); App.onLeave(() => document.removeEventListener('ielts-marked', drawTop));
-    const parts = [back, ui.title(App.examName(a.exam) + ' result', 'Taken ' + day(a)), top];
+    const parts = [back, ui.title(App.examName(a.exam) + ' score report', 'IELTS Academic practice. Taken ' + day(a) + ' ' + new Date(a.date).getFullYear() + ', attempt ' + (tries.indexOf(a) + 1) + ' of ' + tries.length + '.'), top];
     if (tries.length > 1) parts.push(ui.sec('Attempts', ui.group(tries.map((t, i) => ui.go('Attempt ' + (i + 1) + (t.id === a.id ? ', shown here' : ''), day(t), () => App.go('exams', { result: t.id }), { pill: 'Estimated ' + bandText(st.bands(t).overall), on: t.id === a.id })))));
     if (e) parts.push(ui.btns(ui.btn('Retake this exam', () => App.go('exams', { start: a.exam })), ui.btn('Speaking practice', () => App.go('exams', { speaking: a.exam }), 'plain')));
     parts.push(ui.sec('Writing', h('div', { class: 'stack' }, [1, 2].map(t => h('div', { class: 'stack', style: { gap: '12px' } }, h('h3', {}, 'Task ' + t), w['t' + t] && st.sub(w['t' + t]) ? App.writing.panel(w['t' + t], e) : [h('p', { class: 'sub' }, 'Not written in this attempt.'), e ? App.writing.model(e.writing['task' + t]) : null])), App.writing.checkButton())));
+    const notesOf = k => (a.notes || {})[k] ? ui.details('Your notes', h('p', { class: 'pre' }, a.notes[k])) : null;
     if (!e) parts.push(ui.empty('The questions could not be loaded just now, so the answer review is not shown. Your scores are safe.'));
     else {
-      parts.push(section('Reading', a.reading.answers, e.reading.passages.map((p, i) => ({ name: 'Passage ' + (i + 1) + ': ' + p.title, groups: p.groups, more: ui.details('Show the passage', App.q.passage('', p.paragraphs)) }))),
-        section('Listening', a.listening.answers, e.listening.parts.map(p => ({ name: 'Part ' + p.part, groups: p.groups, more: ui.details('Show the transcript', App.q.script(p, p.script)) }))));
+      parts.push(section('Reading', a.reading.answers, e.reading.passages.map((p, i) => ({ name: 'Passage ' + (i + 1) + ': ' + p.title, groups: p.groups, more: ui.details('Show the passage', App.q.passage('', p.paragraphs, ((t) => (id, text) => t(i + id, text))(App.markedText((a.marks || {}).reading)))) })), notesOf('reading')),
+        section('Listening', a.listening.answers, e.listening.parts.map(p => ({ name: 'Part ' + p.part, groups: p.groups, more: ui.details('Show the transcript', App.q.script(p, p.script)) })), notesOf('listening')));
     }
     put(host, parts);
   }
 
   /* every question with his answer, the right one and the reason */
-  function section(name, answers, parts) {
+  function section(name, answers, parts, notes) {
     const host = h('div', { class: 'stack' });
     const row = r => h('div', { class: 'q' }, h('p', {}, h('span', { class: 'qn' }, L.itemLabel(r.it)), App.q.text(r.g, r.it)),
       h('div', { class: 'fb ' + (r.ok ? 'ok' : 'no') }, h('span', {}, 'Your answer: ', h('b', { class: r.ok ? 'right' : 'wrong' }, App.q.given(r.g, r.it, r.v))), r.ok ? null : h('span', {}, 'Right answer: ', h('b', {}, App.q.correct(r.g, r.it))), h('span', { class: 'sub' }, r.it.why)));
@@ -85,7 +93,7 @@
       return h('div', { class: 'stack', style: { gap: '10px' } }, h('h3', {}, p.name + ', ' + rows.reduce((n, r) => n + r.got, 0) + ' of ' + rows.reduce((n, r) => n + L.itemSize(r.it), 0)), p.more, list.length ? list.map(row) : h('p', { class: 'sub' }, 'Everything right here.'));
     }));
     draw(false);
-    return ui.sec(name + ' answers', h('div', { class: 'stack' }, ui.seg('Which answers to show', [['wrong', 'Wrong answers'], ['all', 'All answers']], 'wrong', v => draw(v === 'all')), host), 'Every wrong answer is already in your review queue.');
+    return ui.sec(name + ' answers', h('div', { class: 'stack' }, ui.seg('Which answers to show', [['wrong', 'Wrong answers'], ['all', 'All answers']], 'wrong', v => draw(v === 'all')), notes, host), 'Every wrong answer is already in your review queue.');
   }
 
   async function speakingPage(host, id) {

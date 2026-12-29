@@ -8,7 +8,7 @@ window.App = window.App || {};
   const fresh = () => ({
     profile: profileDefaults(), setupDone: false, xp: 0, streak: 0, lastActive: '',
     attempts: [], run: null, review: [], lessons: {}, drills: { levels: {}, seen: {}, answered: 0, timer: false },
-    stats: {}, submissions: [], mission: null, badges: {}, learned: 0
+    stats: {}, submissions: [], mission: null, badges: {}, learned: 0, official: [], prefs: { size: 0, volume: 1, split: 50, adjust: true }
   });
   const obj = x => x && typeof x === 'object' && !Array.isArray(x) ? x : {};
   const arr = x => Array.isArray(x) ? x : [];
@@ -28,6 +28,9 @@ window.App = window.App || {};
     out.review = arr(s.review).filter(c => c && typeof c.ref === 'string' && typeof c.due === 'string');
     out.lessons = obj(s.lessons); out.stats = obj(s.stats); out.badges = obj(s.badges);
     out.drills = { ...base.drills, ...d, levels: obj(d.levels), seen: obj(d.seen), answered: num(d.answered, 0) };
+    const pr = obj(s.prefs), within = (x, d, lo, hi) => Math.min(hi, Math.max(lo, num(x, d)));
+    out.prefs = { size: Math.round(within(pr.size, 0, 0, 2)), volume: within(pr.volume, 1, 0, 1), split: within(pr.split, 50, 25, 75), adjust: pr.adjust !== false };
+    out.official = arr(s.official).filter(o => o && o.id && /^\d{4}-\d\d-\d\d$/.test(o.date)).map(o => ({ ...o, source: String(o.source || '') }));
     out.run = s.run && s.run.exam && s.run.answers && s.run.section ? s.run : null;
     out.mission = s.mission && s.mission.date ? s.mission : null;
     return out;
@@ -102,11 +105,14 @@ window.App = window.App || {};
       return L.writingBand(b[0], b[1]);
     },
     bands(att) {
-      const b = { listening: att.listening.band, reading: att.reading.band, writing: store.writingBandOf(att) };
-      b.overall = L.overallBand([b.listening, b.reading, b.writing]);
+      const b = { listening: att.listening.band, reading: att.reading.band, writing: store.writingBandOf(att), speaking: L.speakingBand(att.speaking) };
+      b.overall = L.overallBand(L.SKILLS.map(k => b[k]));
       return b;
     },
     history() { return store.state.attempts.map(a => ({ exam: a.exam, date: a.date, ...store.bands(a) })); },
+    /* gap between official results and this app, and the history with that gap applied when it is switched on */
+    calibration() { return L.calibrate(store.state.official, store.history()); },
+    shownHistory() { const c = store.calibration(), on = c.ready && store.state.prefs.adjust && L.SKILLS.some(k => c.skills[k].fix); return { on, list: on ? store.history().map(x => L.adjustBands(x, c)) : store.history() }; },
     attemptsFor(exam) { return store.state.attempts.filter(a => a.exam === exam); },
     currentBand() {
       const h = store.history(); if (h.length) return h[h.length - 1].overall;

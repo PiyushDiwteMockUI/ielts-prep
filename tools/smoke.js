@@ -54,9 +54,9 @@ async function advance(secs, until) {
 }
 
 /* ---------- fake browser services ---------- */
-const spoken = []; let mute = false, cur = null;
+const spoken = []; let mute = false, cur = null, synthCalls = 0;
 const synth = { getVoices: () => [{ name: 'Daniel', lang: 'en-GB' }, { name: 'Karen', lang: 'en-AU' }, { name: 'Samantha', lang: 'en-US' }], cancel() { if (cur) { clr(cur); cur = null; } }, resume() {}, addEventListener() {}, removeEventListener() {},
-  speak(u) { if (mute) { cur = setT(() => u.onerror && u.onerror(), 10); return; } if (u.volume !== 0) spoken.push(u.text); if (u.onstart) u.onstart(); cur = setT(() => { if (u.onend) u.onend(); }, u.text.split(' ').length * 380); } };
+  speak(u) { synthCalls++; if (mute) { cur = setT(() => u.onerror && u.onerror(), 10); return; } if (u.volume !== 0) spoken.push(u.text); if (u.onstart) u.onstart(); cur = setT(() => { if (u.onend) u.onend(); }, u.text.split(' ').length * 380); } };
 const disk = new Map(); const net = { posts: [], gets: [], results: {}, down: true };
 const warnings = [];
 let ctx, winOn;
@@ -72,7 +72,7 @@ async function boot(o = {}) {
     localStorage: o.noStorage ? { getItem() { throw new Error('blocked'); }, setItem() { throw new Error('blocked'); }, removeItem() {} } : { getItem: k => disk.has(k) ? disk.get(k) : null, setItem: (k, v) => disk.set(k, String(v)), removeItem: k => disk.delete(k) },
     speechSynthesis: o.noSpeech ? undefined : synth, SpeechSynthesisUtterance: class { constructor(t) { this.text = t; } }, innerWidth: o.width || 1200, scrollY: 0, scrollTo() {}, navigator: {}, crypto: globalThis.crypto, TextEncoder, TextDecoder, btoa, atob, AbortController, Event: Ev, URL, URLSearchParams, Blob,
     addEventListener: (t, f) => (winOn[t] = winOn[t] || []).push(f), removeEventListener: (t, f) => { winOn[t] = (winOn[t] || []).filter(x => x !== f); },
-    location: { search: FIX ? '?fixture=1' : '', get hash() { return hash; }, set hash(v) { hash = '#' + String(v).replace(/^#/, ''); setImmediate(() => (winOn.hashchange || []).forEach(f => f(new Ev('hashchange')))); } },
+    location: { search: '?' + [FIX ? 'fixture=1' : '', o.mute ? 'mute=1' : ''].filter(Boolean).join('&'), get hash() { return hash; }, set hash(v) { hash = '#' + String(v).replace(/^#/, ''); setImmediate(() => (winOn.hashchange || []).forEach(f => f(new Ev('hashchange')))); } },
     fetch: async (url, q) => {
       if (/^https:/.test(url)) {
         assert.equal(url, vm.runInContext('CONFIG.markForm.url', ctx)); if (net.down) throw new Error('offline');
@@ -96,6 +96,9 @@ const btn = (label, from) => { const b = (from || doc.body).all().filter(n => n.
 const press = async (label, from) => { btn(label, from).dispatchEvent(new Ev('click')); await flush(); };
 const tab = async r => { doc.querySelectorAll('.tab').find(t => t.dataset.route === r).dispatchEvent(new Ev('click')); await flush(); };
 const go = async (r, inner) => { ctx.App.go(r, inner); await flush(); };
+const field = id => { const n = doc.getElementById(id); assert.ok(n, 'field ' + id); return n; };
+const click = async n => { n.dispatchEvent(new Ev('click')); await flush(); };
+const navBtn = k => view().querySelector('.examnav').querySelectorAll('.nq').find(b => new RegExp('^Question ' + k + '( and \\d+)?,').test(b.getAttribute('aria-label')));
 const clean = where => { assert.deepEqual(warnings.map(String), [], where); assert.ok(!/undefined|NaN|\[object/.test(text()), where + ': ' + (/.{30}(undefined|NaN|\[object).{30}/.exec(text()) || [''])[0]); };
 /* answers the visible inputs of one question the way a person would */
 function fill(input, item, type, right) {
@@ -158,16 +161,23 @@ function answerAll(groups, wrongOnes) {
   for (const id of listed) {
     const e = JSON.parse(read((FIX ? 'data/_fixture/' : 'data/') + 'exams/' + id + '.json')); count++;
     await go('exams', { start: id }); clean('intro ' + id); spoken.length = 0;
-    await press('Start Listening'); assert.ok(doc.body.classList.contains('exam')); clean('listening ' + id);
+    await press('Continue to test rules'); assert.match(text(), /Test rules/); assert.match(text(), /common computer-test conventions/); assert.equal(S().run.ready, true, 'the clock waits for Start'); clean('rules ' + id);
+    await press('Start'); assert.ok(doc.body.classList.contains('exam')); assert.ok(!/Test rules/.test(text())); clean('listening ' + id);
     assert.match(text(), /read the questions/); assert.ok(!/why|"answer"/.test(JSON.stringify(view().attrs)));
     const t0 = now, startLeft = S().run.left; let last = Infinity;
     await advance(63); assert.equal(S().run.listen.stage, 'play'); assert.ok(spoken.length > 0);
     const why = e.listening.parts[0].groups[0].items[0].why; assert.ok(!text().includes(why), 'explanation hidden');
     answerAll(e.listening.parts[0].groups, []);
-    if (count === 1) { // reload mid recording
+    if (count === 1) { // flags, highlights, notes, text size and volume, then a reload mid recording
+      const flag = field('review-1'); flag.checked = true; flag.dispatchEvent(new Ev('change')); assert.match(navBtn(1).getAttribute('aria-label'), /answered, flagged for review/); assert.ok(navBtn(1).classList.contains('flagged'));
+      await press('Notes'); field('examnotes').value = 'blue door'; field('examnotes').dispatchEvent(new Ev('input')); await press('Close notes');
+      const big = view().all().find(n => n.getAttribute('aria-label') === 'Text size, extra large'); await click(big); assert.equal(big.getAttribute('aria-pressed'), 'true'); assert.equal(view().querySelector('.examhost').getAttribute('data-size'), '2');
+      const vol = view().all().find(n => n.type === 'range'); vol.value = '40'; vol.dispatchEvent(new Ev('input')); await advance(1); assert.equal(S().prefs.volume, .4);
+      await press('Hide time'); assert.ok(view().querySelector('.time').hidden); assert.match(text(), /Time hidden|Under 1?[05]+ minutes/);
       (winOn.pagehide || []).forEach(f => f()); const left = S().run.left, line = S().run.listen.line; await boot({ hash: '#home' });
       assert.match(text(), /Exam in progress/); await press('Resume exam'); assert.match(text(), /Time left/); await press('Continue Listening');
       assert.ok(Math.abs(S().run.left - left) < 30, 'time kept ' + S().run.left + ' vs ' + left); assert.equal(S().run.listen.line, line);
+      assert.ok(field('review-1').checked); assert.equal(field('examnotes').value, 'blue door'); assert.equal(view().querySelector('.examhost').getAttribute('data-size'), '2'); assert.ok(view().querySelector('.time').hidden); await press('Show time');
     }
     answerAll(e.listening.parts.flatMap(p => p.groups), [1]);
     await advance(3600, () => { const r = S().run; assert.ok(r.left <= last + .01, 'clock never goes back up: ' + last + ' to ' + r.left); last = r.left; return r.listen && r.listen.stage === 'check'; });
@@ -176,17 +186,26 @@ function answerAll(groups, wrongOnes) {
     if (count > 1) assert.equal(said, all, 'whole script spoken once');
     if (!FIX) console.log(id, 'listening', Math.round((now - t0) / 60000) + 2, 'min, first shown', Math.round(startLeft / 60));
     await advance(125); assert.equal(S().run.section, 'reading'); assert.ok(!doc.body.classList.contains('exam')); assert.match(text(), /Listening submitted/); assert.ok(!/band \d/.test(text()));
-    await press('Start Reading'); clean('reading'); assert.match(text(), /60:00/);
+    await press('Start Reading'); clean('reading'); assert.match(text(), /60:00/); assert.match(text(), /Passage 1 of/);
+    { const g = e.reading.passages.flatMap(p => p.groups).find(x => x.type === 'tfng'); if (g) assert.match(text(), /On screen, select TRUE, FALSE or NOT GIVEN/); }
     answerAll(e.reading.passages.flatMap(p => p.groups), [1, 2]); await advance(100); assert.ok(Math.abs(S().run.left - 3500) < 1.5);
-    await press('Submit'); assert.match(doc.querySelector('dialog').textContent, /cannot come back/); await press('Submit', doc.querySelector('dialog')); assert.equal(S().run.section, 'writing');
+    if (count === 1) { // highlight through the same call a selection makes, then clear part of it
+      const mk = S().run.marks.reading, block = view().querySelectorAll('.hlb').find(b => b.getAttribute('data-mark').startsWith('0p')), id0 = block.getAttribute('data-mark'), was = block.textContent;
+      const m = ctx.App.marks(mk, () => {}); m.block(id0, was); m.set(id0, 0, 8, true); m.set(id0, 2, 4, false); assert.equal(JSON.stringify(mk[id0]), '[[0,2],[4,8]]'); assert.equal(m.block(id0, was).textContent, was); assert.equal(m.block(id0, was).querySelectorAll('mark').length, 2);
+      const f2 = field('review-2'); f2.checked = true; f2.dispatchEvent(new Ev('change'));
+    }
+    const lastKey = S().run.answers.reading; const kept = Object.keys(lastKey).slice(-1)[0], val = lastKey[kept]; lastKey[kept] = '';
+    await press('Submit'); assert.match(text(), /Are you sure you want to submit\?/); assert.match(text(), /cannot come back/); assert.match(text(), /Unanswered \(1\)/); assert.match(text(), count === 1 ? /Flagged for review \(1\)/ : /Flagged for review \(0\)/); assert.equal(S().run.section, 'reading');
+    await press('Return to test'); assert.ok(!/Are you sure/.test(text())); lastKey[kept] = val; await press('Submit'); assert.match(text(), /Unanswered \(0\)/); await click(view().querySelector('.examnav').querySelectorAll('.nq')[0]); assert.ok(!/Are you sure/.test(text()), 'a number goes back to the test');
+    await press('Submit'); await press('Submit Reading'); assert.equal(S().run.section, 'writing');
     await press('Start Writing'); clean('writing'); const ta = view().querySelectorAll('textarea');
-    ta[0].value = 'The chart shows three things. It is clear.'; ta[0].dispatchEvent(new Ev('input')); ta[1].value = 'I agree with this view. There is many reasons.'; ta[1].dispatchEvent(new Ev('input')); assert.match(text(), /8 words, 142 to the minimum of 150/);
+    ta[0].value = 'The chart shows three things. It is clear.'; ta[0].dispatchEvent(new Ev('input')); ta[1].value = 'I agree with this view. There is many reasons.'; ta[1].dispatchEvent(new Ev('input')); assert.match(text(), /Words: 8/); assert.ok(!/Spend about/.test(text()), 'the time and word line comes from the prompt only'); ['spellcheck', 'autocorrect', 'autocapitalize'].forEach(k => assert.ok(['false', 'off'].includes(ta[0].getAttribute(k)), k));
     await advance(3601); assert.equal(S().run.section, 'speaking'); assert.equal(S().submissions.length, count * 2);
     await press('Start Speaking practice'); clean('speaking'); await press('Show band 7 sample'); assert.ok(text().includes(e.speaking.part1[0].sample)); await press('Record my answer'); assert.match(text(), /Recording is not available/);
     await press('Part 2'); await press('Start 1 minute preparation'); await advance(61); assert.match(text(), /Time is up/);
     await press('Skip and see results'); assert.equal(S().run, null); clean('results ' + id);
-    const a = S().attempts[count - 1]; const LT = FIX ? 6 : 40; assert.equal(a.listening.total, LT); assert.equal(a.listening.raw, LT - 1); assert.equal(a.reading.raw, a.reading.total - 2);
-    assert.match(text(), /Overall estimated band/); assert.match(text(), /Speaking is not included/); assert.match(text(), /Not sent yet\. It will send when you are back online\./); assert.ok(text().includes(why)); await press('All answers'); clean('all answers');
+    const a = S().attempts[count - 1]; const LT = e.listening.parts.flatMap(p => p.groups).flatMap(g => g.items).reduce((n, it) => n + (Array.isArray(it.n) ? it.n.length : 1), 0); if (!FIX) assert.equal(LT, 40); assert.equal(a.listening.total, LT); assert.equal(a.listening.raw, LT - 1); assert.equal(a.reading.raw, a.reading.total - 2);
+    assert.match(text(), /Overall estimated band/); assert.match(text(), /Still missing: Writing and Speaking/); assert.match(text(), new RegExp('attempt 1 of 1')); assert.match(text(), e.bands && e.bands.listening ? /Band table set for this exam by examiner panel/ : /Standard band table/); if (count === 1) { assert.equal(a.flags.listening[1], true); assert.equal(a.notes.listening, 'blue door'); assert.ok(Object.keys(a.marks.reading).length); assert.match(text(), /blue door/); assert.ok(view().querySelector('mark.hl')); } assert.match(text(), /Not sent yet\. It will send when you are back online\./); assert.ok(text().includes(why)); await press('All answers'); clean('all answers');
     assert.ok(S().review.some(c => c.ref === 'exam|' + id + '|reading|2'));
   }
   await tab('exams'); assert.match(text(), /waiting for marking/); clean('exam list'); await tab('home'); clean('home with results'); assert.ok(S().badges['first-exam']); assert.match(text(), /answers were wrong/);
@@ -195,6 +214,27 @@ function answerAll(groups, wrongOnes) {
   await go('exams', { result: S().attempts[0].id });
   for (let t = 0; t < 2; t++) { const form = view().querySelectorAll('.form')[t]; form.querySelectorAll('select').forEach(s => { s.value = '6'; }); view().all().filter(n => n.tagName === 'button' && n.textContent === 'Save bands')[t].dispatchEvent(new Ev('click')); await flush(); }
   assert.equal(ctx.App.store.bands(S().attempts[0]).writing, 6); clean('hand marked'); assert.match(text(), /Task 2 counts double/);
+
+  /* the learner rates his speaking, then the overall uses all four skills */
+  { const a0 = S().attempts[0]; await press('Rate your speaking'); clean('rate'); assert.ok(!view().all().some(n => n.tagName === 'button' && !n.disabled && n.textContent === 'Save my rating'));
+    [['fc', 7], ['lr', 6], ['gra', 7], ['p', 7]].forEach(([k, n]) => { const i = view().all().find(x => x.name === 'rate-' + k && x.value === String(n)); i.checked = true; i.dispatchEvent(new Ev('change')); });
+    assert.match(text(), /Speaking band 6.5, self-assessed/); await press('Save my rating'); assert.match(text(), /Self-assessed/); assert.match(text(), /average of all four skills/); clean('rated');
+    const b = ctx.App.store.bands(a0); assert.equal(b.speaking, 6.5); assert.equal(b.overall, Math.floor((b.listening + b.reading + b.writing + b.speaking) / 4 * 2 + .5) / 2); }
+
+  /* calibration: nothing until there is an official result and two exams, then Home changes and can change back */
+  { const store = ctx.App.store, extra = S().attempts.length < 2; if (extra) S().attempts.push({ ...JSON.parse(JSON.stringify(S().attempts[0])), id: 'copy' });
+    await tab('home'); assert.ok(!/adjusted to your official/.test(text())); await press('Calibrate'); assert.match(text(), /at least one official result and two finished exams/); clean('calibrate');
+    await press('Save result'); assert.match(text(), /Enter at least one score or band/); field('cal-reading-raw').value = '44'; await press('Save result'); assert.match(text(), /whole number from 0 to 40/);
+    field('cal-reading-raw').value = '15'; field('cal-source').value = 'Library test'; await press('Save result'); assert.equal(S().official[0].reading, 5); assert.match(text(), /Library test/); assert.equal(store.calibration().skills.reading.fix, -1); clean('calibrated');
+    await tab('home'); assert.match(text(), /adjusted to your official practice results/); assert.equal(store.shownHistory().list[0].reading, store.history()[0].reading - 1);
+    await press('Calibrate'); const sw = view().all().find(n => n.type === 'checkbox'); sw.checked = false; sw.dispatchEvent(new Ev('change')); await tab('home'); assert.ok(!/adjusted to your official/.test(text()));
+    await press('Calibrate'); await press('Remove'); await press('Remove', doc.querySelector('dialog')); assert.equal(S().official.length, 0); S().prefs.adjust = true; if (extra) S().attempts.pop(); }
+
+  /* table and flow-chart gaps in practice mode, with real content or without */
+  { const g = { type: 'gap', layout: 'table', instructions: 'Complete the table.', wordLimit: 'ONE WORD ONLY', table: { headers: ['A', 'B'], rows: [['x {1}', 'y {2}']] }, items: [{ n: 1, answers: ['one'], why: 'w' }, { n: 2, answers: ['two'], why: 'w' }] };
+    const node = ctx.App.q.group(g, { mode: 'practice' }), boxes = node.querySelectorAll('input'); assert.equal(boxes.length, 2); assert.ok(boxes[0].closest('td')); boxes[1].value = 'zzz'; boxes[1].dispatchEvent(new Ev('change')); assert.match(node.textContent, /2: Not right/);
+    const one = ctx.App.q.group({ ...g, items: [g.items[1]] }, { mode: 'practice' }); assert.equal(one.querySelectorAll('input').length, 1); assert.match(one.textContent, /\(1\) ______/);
+    const fl = ctx.App.q.group({ type: 'gap', layout: 'flow', instructions: 'i', wordLimit: '', steps: ['a {3}', 'b'], items: [{ n: 3, answers: ['q'], why: 'w' }] }, { mode: 'practice' }); assert.equal(fl.querySelectorAll('li').length, 2); assert.ok(fl.querySelector('input').closest('li')); }
 
   /* review two days on: every card resolves and moves */
   now += 2 * 86400000; await tab('home'); const due = ctx.App.store.due().length; assert.ok(due); await press('Review due');
@@ -225,11 +265,14 @@ function answerAll(groups, wrongOnes) {
   assert.match(net.gets[0], /^marking\/results\/[a-z0-9]{16,}\.json$/);
 
   /* speech that fails, no speech at all, blocked storage, damaged storage, phone width */
-  await go('exams', { start: listed[0] }); await press('Start Listening'); mute = true; await advance(75); assert.match(text(), /The recording stopped/); const held = S().run.left; await advance(60); assert.equal(S().run.left, held); await press('Read the transcript instead'); assert.match(text(), /From the transcript/); mute = false; clean('transcript'); await press('Leave'); await press('Save and leave', doc.querySelector('dialog')); assert.ok(S().run.silent);
-  await boot({ noSpeech: true, width: 375 }); assert.match(text(), /This browser has no speech/); await go('exams', { start: listed[0] }); assert.match(text(), /read the transcripts instead/); await press('Start with transcripts'); await press('Start this one', doc.querySelector('dialog')); assert.match(text(), /From the transcript/); clean('no speech');
+  await go('exams', { start: listed[0] }); await press('Continue to test rules'); await press('Start'); mute = true; await advance(75); assert.match(text(), /The recording stopped/); const held = S().run.left; await advance(60); assert.equal(S().run.left, held); await press('Read the transcript instead'); assert.match(text(), /From the transcript/); mute = false; clean('transcript'); await press('Leave'); await press('Save and leave', doc.querySelector('dialog')); assert.ok(S().run.silent);
+  await boot({ noSpeech: true, width: 375 }); assert.match(text(), /This browser has no speech/); await go('exams', { start: listed[0] }); assert.match(text(), /read the transcripts instead/); await press('Start with transcripts'); await press('Start this one', doc.querySelector('dialog')); assert.match(text(), /there is no recording/); await press('Start'); assert.match(text(), /From the transcript/); clean('no speech');
   await advance(32 * 60 + 2); assert.equal(S().run.section, 'reading');
   const good = disk.get('ielts-trainer-v1'); await boot({ noStorage: true }); assert.equal(doc.getElementById('saveWarn').hidden, false); assert.match(text(), /Set up/); clean('no storage');
   disk.set('ielts-trainer-v1', '{broken'); await boot(); assert.match(text(), /Set up/); assert.equal(disk.get('ielts-trainer-v1-damaged'), '{broken');
   disk.set('ielts-trainer-v1', JSON.stringify({ profile: { test: 'academic', level: 6, target: 7, minBand: 6.5, date: '2027-03-01', minutes: 45, weak: ['Spelling'] }, setupDone: true, xp: 0, streak: 0 })); await boot(); assert.match(text(), /Your plan to band 7.0/); clean('first version data');
+  /* ?mute=1: a whole part runs, buttons work, and the synthesiser is never called */
+  disk.clear(); synthCalls = 0; await boot({ mute: true }); assert.match(doc.body.textContent, /Sound off \(test mode\)/); let ended = false; ctx.App.speech.say('hello', { done: () => { ended = true; } }); await advance(1); assert.ok(ended);
+  await go('exams', { start: listed[0] }); await press('Continue to test rules'); await press('Start'); assert.match(text(), /Sound off \(test mode\)/); assert.ok(await advance(62, () => /Recording playing, part 1/.test(text())), "muted part starts"); assert.ok(await advance(200, () => S().run.listen.part === 1), 'muted part ends'); assert.equal(synthCalls, 0); clean('muted');
   assert.ok(good.length < 1500000, 'state size ' + good.length); console.log('PASS smoke (' + (FIX ? 'fixture' : 'real content, ' + listed.join(', ')) + '), saved state ' + Math.round(good.length / 1024) + ' KB');
 })().catch(e => { console.error('FAIL', e); process.exit(1); });

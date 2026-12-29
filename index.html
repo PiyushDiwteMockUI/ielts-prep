@@ -5,9 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IELTS band trainer</title>
 <meta name="claude:search" content="An IELTS exam preparation app for one learner. This first screen sets up the learner's test type, target band, test date and daily study time, shows a study plan that fits the time left, and checks which English accents the device can speak for listening practice. Styled like a system settings app with grouped lists, a sidebar on desktop and a tab bar on phones. Also called an IELTS prep or band score trainer.">
+<meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/exam.css">
 </head>
 <body>
+<button class="skip" type="button" onclick="document.getElementById('main').focus()">Skip to content</button>
 <div class="shell">
 <aside class="side">
   <div class="app">IELTS band trainer</div>
@@ -21,7 +25,7 @@
   <div class="status" id="saveState" role="status"></div>
 </aside>
 
-<main id="main">
+<main id="main" tabindex="-1">
   <p class="warnbar" id="saveWarn" role="alert" hidden>This browser is not saving progress, so anything you do now is lost when the page closes. Turn off private browsing, or use Settings, Back up progress before you leave.</p>
   <div id="view" class="stack"><p class="sub">Loading</p></div>
 </main>
@@ -34,6 +38,7 @@
 <script src="js/speech.js"></script>
 <script src="js/questions.js"></script>
 <script src="js/charts.js"></script>
+<script src="js/marks.js"></script>
 <script src="js/setup.js"></script>
 <script src="js/home.js"></script>
 <script src="js/writing.js"></script>
@@ -43,6 +48,8 @@
 <script src="js/videos.js"></script>
 <script src="js/settings.js"></script>
 <script src="js/speaking.js"></script>
+<script src="js/rate.js"></script>
+<script src="js/calibrate.js"></script>
 <script src="js/exams.js"></script>
 <script src="js/runner.js"></script>
 <script src="js/app.js"></script>

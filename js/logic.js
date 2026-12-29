@@ -17,9 +17,16 @@ const Logic = (() => {
   /* ---------- bands ---------- */
   const LISTENING = [[39, 9], [37, 8.5], [35, 8], [32, 7.5], [30, 7], [26, 6.5], [23, 6], [18, 5.5], [16, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [1, 2], [0, 0]];
   const READING = [[39, 9], [37, 8.5], [35, 8], [33, 7.5], [30, 7], [27, 6.5], [23, 6], [19, 5.5], [15, 5], [13, 4.5], [10, 4], [8, 3.5], [6, 3], [4, 2.5], [1, 2], [0, 0]];
-  function rawToBand(skill, raw) {
-    const table = skill === 'listening' ? LISTENING : READING;
-    return table.find(r => raw >= r[0])[1];
+  const SKILLS = ['listening', 'reading', 'writing', 'speaking'];
+  /* own: the exam's own table, if it has one */
+  function rawToBand(skill, raw, own) {
+    const table = own || (skill === 'listening' ? LISTENING : READING), row = table.find(r => raw >= r[0]);
+    return row ? row[1] : 0;
+  }
+  /* an exam's own [[minRaw, band], ...] table, or null when it has none or it is not usable */
+  function examTable(exam, skill) {
+    const t = exam && exam.bands && exam.bands[skill], ok = Array.isArray(t) && t.length && t.every((r, i) => Array.isArray(r) && isBand(r[0]) && isBand(r[1]) && r[1] >= 0 && r[1] <= 9 && (!i || (r[0] < t[i - 1][0] && r[1] <= t[i - 1][1])));
+    return ok ? t : null;
   }
   const roundHalf = x => Math.floor(x * 2 + 0.5 + EPS) / 2;
   const isBand = b => typeof b === 'number' && isFinite(b);
@@ -28,6 +35,39 @@ const Logic = (() => {
     return have.length ? roundHalf(have.reduce((a, b) => a + b, 0) / have.length) : null;
   }
   const writingBand = (t1, t2) => isBand(t1) && isBand(t2) ? roundHalf((t1 + 2 * t2) / 3) : null;
+
+  /* ---------- speaking, rated by the learner: four bands, mean rounded down to a half ---------- */
+  const SPEAKING = [['fc', 'Fluency and Coherence'], ['lr', 'Lexical Resource'], ['gra', 'Grammatical Range and Accuracy'], ['p', 'Pronunciation']];
+  function speakingBand(r) {
+    const v = r ? SPEAKING.map(c => r[c[0]]) : [];
+    return v.length && v.every(isBand) ? Math.floor(v.reduce((a, b) => a + b, 0) / 4 * 2 + EPS) / 2 : null;
+  }
+
+  /* ---------- calibration against official practice tests ---------- */
+  const halfAway = x => Math.sign(x) * roundHalf(Math.abs(x)) || 0;
+  /* official: [{date, listening, ...}], history: app results [{date, listening, ...}], both as bands.
+     Each official result is compared with the two app results nearest to it in time. */
+  function calibrate(official, history) {
+    const out = { official: (official || []).filter(o => SKILLS.some(k => isBand(o[k]))).length, exams: (history || []).length, skills: {} };
+    out.ready = out.official >= 1 && out.exams >= 2;
+    const day = d => isoDay(new Date(/^\d{4}-\d\d-\d\d$/.test(d) ? fromIso(d) : d));
+    SKILLS.forEach(k => {
+      const mine = (history || []).filter(x => isBand(x[k])), gaps = [];
+      (official || []).filter(o => isBand(o[k])).forEach(o => {
+        const near = mine.map(x => ({ b: x[k], d: Math.abs(daysBetween(day(x.date), o.date)) })).sort((a, b) => a.d - b.d).slice(0, 2);
+        if (near.length) gaps.push(o[k] - near.reduce((a, x) => a + x.b, 0) / near.length);
+      });
+      const gap = gaps.length ? gaps.reduce((a, b) => a + b, 0) / gaps.length : null;
+      out.skills[k] = { gap, count: gaps.length, fix: out.ready && gap !== null ? Math.max(-1, Math.min(1, halfAway(gap))) : 0 };
+    });
+    return out;
+  }
+  function adjustBands(row, cal) {
+    const out = { ...row };
+    SKILLS.forEach(k => { if (isBand(row[k])) out[k] = Math.max(0, Math.min(9, row[k] + cal.skills[k].fix)); });
+    out.overall = overallBand(SKILLS.map(k => out[k]));
+    return out;
+  }
 
   /* ---------- answers ---------- */
   function norm(text) {
@@ -76,6 +116,15 @@ const Logic = (() => {
     const g = forms(given == null ? '' : given);
     if (!g[0]) return false;
     return (accepted || []).some(a => forms(a).some(x => x && g.some(y => y === x || (!ARTICLE.test(x) && y.replace(ARTICLE, '') === x))));
+  }
+  /* 'text with {12} in it' -> ['text with ', 12, ' in it'] */
+  const splitGaps = text => String(text).split(/(\{\d+\})/).filter(Boolean).map(p => /^\{\d+\}$/.test(p) ? Number(p.slice(1, -1)) : p);
+  /* the question in words, for lists of answers */
+  function gapText(g, it) {
+    const show = t => splitGaps(t).map(p => typeof p !== 'number' ? p : p === itemKey(it) ? '______' : '(' + p + ')').join(''), has = t => splitGaps(t).includes(itemKey(it));
+    if (g.layout === 'table' && g.table) { const row = g.table.rows.find(r => r.some(has)) || []; return row.map((c, i) => (g.table.headers || [])[i] ? g.table.headers[i] + ': ' + show(c) : show(c)).join('; '); }
+    if (g.layout === 'flow' && g.steps) return show(g.steps.find(has) || '');
+    return [it.before, '______', it.after].filter(Boolean).join(' ');
   }
   const itemKey = it => Array.isArray(it.n) ? it.n[0] : it.n;
   const itemSize = it => Array.isArray(it.n) ? it.n.length : 1;
@@ -357,6 +406,26 @@ const Logic = (() => {
     return out;
   }
 
+  /* ---------- highlights in exam text: sorted, separate [start, end] ranges ---------- */
+  function addRange(list, s, e) {
+    let a = Math.min(s, e), b = Math.max(s, e); if (a === b) return (list || []).slice();
+    const rest = (list || []).filter(r => { if (r[1] < a || r[0] > b) return true; a = Math.min(a, r[0]); b = Math.max(b, r[1]); return false; });
+    return [...rest, [a, b]].sort((x, y) => x[0] - y[0]);
+  }
+  const cutRange = (list, s, e) => (list || []).flatMap(r => r[1] <= s || r[0] >= e ? [r] : [[r[0], s], [e, r[1]]].filter(x => x[1] > x[0]));
+  /* text + ranges -> runs of plain and highlighted text. Ranges past the end (the content changed) are trimmed. */
+  function paint(text, list) {
+    const out = []; let at = 0;
+    (list || []).forEach(r => { const s = Math.max(at, r[0]), e = Math.min(text.length, r[1]); if (e <= s) return; if (s > at) out.push({ text: text.slice(at, s), on: false }); out.push({ text: text.slice(s, e), on: true, s, e }); at = e; });
+    if (at < text.length) out.push({ text: text.slice(at), on: false });
+    return out;
+  }
+  /* gap boxes are sized from the word limit, the same for a whole group, so the width never hints at one answer */
+  function gapWidth(limit) {
+    const m = /\b(ONE|TWO|THREE|FOUR)\b/i.exec(limit || ''), n = m ? ['ONE', 'TWO', 'THREE', 'FOUR'].indexOf(m[1].toUpperCase()) + 1 : 2;
+    return 8 + n * 6;
+  }
+
   /* ---------- chart scale ---------- */
   function niceScale(min, max, count) {
     const lo = Math.min(0, min), hi = max > lo ? max : lo + 1, rough = (hi - lo) / (count || 5);
@@ -368,6 +437,6 @@ const Logic = (() => {
   }
   const clock = s => { const t = Math.max(0, Math.ceil(s)); return Math.floor(t / 60) + ':' + pad(t % 60); };
 
-  return { WEAK, INTERVALS, BADGES, TYPE_NAMES, CAT_NAMES, CRITERIA, isoDay, fromIso, addDays, addIso, daysBetween, fmtBand, rawToBand, roundHalf, isBand, overallBand, writingBand, norm, gapRight, textEms, planText, itemKey, itemSize, itemLabel, markItem, scoreGroups, findItem, countWords, buildPlan, newCard, reviewCard, dueCards, startLevel, nextLevel, shuffle, pickSet, levelFromXp, liveStreak, bumpStreak, earnedBadges, bandGain, keyName, weakest, paraText, readingContext, listeningContext, chunks, voiceGender, castVoices, speakSeconds, chartText, cleanResult, clampBand, highlight, niceScale, clock };
+  return { WEAK, INTERVALS, BADGES, TYPE_NAMES, CAT_NAMES, CRITERIA, isoDay, fromIso, addDays, addIso, daysBetween, fmtBand, rawToBand, roundHalf, isBand, overallBand, writingBand, norm, gapRight, textEms, planText, itemKey, itemSize, itemLabel, markItem, scoreGroups, findItem, countWords, buildPlan, newCard, reviewCard, dueCards, startLevel, nextLevel, shuffle, pickSet, levelFromXp, liveStreak, bumpStreak, earnedBadges, bandGain, keyName, weakest, paraText, readingContext, listeningContext, chunks, voiceGender, castVoices, speakSeconds, chartText, cleanResult, clampBand, highlight, addRange, cutRange, paint, gapWidth, splitGaps, gapText, SKILLS, SPEAKING, examTable, speakingBand, calibrate, adjustBands, niceScale, clock };
 })();
 if (typeof module !== 'undefined') module.exports = Logic;

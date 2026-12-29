@@ -50,8 +50,8 @@ App.views = {};
       if (L.buildPlan(p, today()).days === 0) { date.focus(); return; }
       st.state.profile = p; st.state.setupDone = true; st.save(); App.go('home');
     } },
-    h('div', { class: 'sec' }, h('div', { class: 'head' }, 'Your bands'), h('div', { class: 'group' }, cell('level', 'Current level', level), cell('target', 'Target overall', target), cell('minBand', 'Minimum per section', minBand))),
-    h('div', { class: 'sec' }, h('div', { class: 'head' }, 'Test day'), h('div', { class: 'group' }, cell('date', 'Date', date)),
+    h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Your bands'), h('div', { class: 'group' }, cell('level', 'Current level', level), cell('target', 'Target overall', target), cell('minBand', 'Minimum per section', minBand))),
+    h('div', { class: 'sec' }, h('h2', { class: 'head' }, 'Test day'), h('div', { class: 'group' }, cell('date', 'Date', date)),
       h('div', { class: 'links', 'aria-label': 'Quick choices', role: 'group' }, [4, 8, 12].map(w => h('button', { type: 'button', class: 'link', onclick: () => { date.value = L.addIso(st.today(), w * 7); read(); } }, 'In ' + w + ' weeks')))),
     h('fieldset', { class: 'sec' }, h('legend', {}, 'Study time each day, in minutes'), mins),
     h('fieldset', { class: 'sec' }, h('legend', {}, 'What feels hardest right now?'), weak, h('p', { class: 'foot' }, 'Pick any that apply. These get extra sessions each week.')),

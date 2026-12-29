@@ -47,7 +47,7 @@
       put(box, ACCENTS.map(([label, lang, line]) => {
         const v = L.castVoices([{ id: 'x' }], voices, lang).x.voice, exact = v && v.lang.replace('_', '-') === lang;
         return h('button', { type: 'button', class: 'cell tap', disabled: !App.speech.ok, onclick: () => { note.textContent = ''; App.speech.say(line, { accent: lang, fail: () => { note.textContent = 'This browser blocked speech. Listening can show the transcript instead.'; } }); } },
-          h('h3', {}, label), h('span', { class: exact ? 'ok' : 'no' }, exact ? 'Available · tap to hear' : 'Not on this device'), h('span', { class: 'sub' }, exact ? v.name : 'A similar English voice will be used instead.'));
+          h('b', {}, label), h('span', { class: exact ? 'ok' : 'no' }, exact ? 'Available, tap to hear' : 'Not on this device'), h('span', { class: 'sub' }, exact ? v.name : 'A similar English voice will be used instead.'));
       }));
       note.textContent = App.speech.ok ? (voices.length ? '' : 'Looking for voices on this device') : 'This browser has no speech. Listening practice will not work here; try Chrome, Safari or Edge.';
     };
@@ -63,11 +63,12 @@
     { label: 'Listening', value: 30, show: '30 min', note: '4 parts, 40 questions, each recording played once' },
     { label: 'Reading', value: 60, show: '60 min', note: '3 passages, 40 questions' },
     { label: 'Writing', value: 60, show: '60 min', note: 'Task 1 report of 150 words or more, Task 2 essay of 250 words or more. Task 2 counts double' },
-    { label: 'Speaking', value: 14, show: '11 to 14 min', note: '3 parts with an examiner. Practice only in this app' }
+    { label: 'Speaking', value: 14, show: '11 to 14 min', note: '3 parts with an examiner. Practice and self-rating only in this app' }
   ]);
 
   App.views.home = async (host, inner) => {
     if (inner.settings) { App.settings(host); return; }
+    if (inner.calibrate) { App.calibrate(host); return; }
     if (!st.state.setupDone || inner.edit) { App.setup(host); return; }
     if (inner.review) { await App.review(host); return; }
     const s = st.state, p = s.profile, days = L.buildPlan(p, L.fromIso(st.today())).days, xp = L.levelFromXp(s.xp), streak = st.streakNow(), due = st.due().length;
@@ -75,7 +76,7 @@
     const widget = (big, small, cls, extra) => h('div', { class: 'widget' }, h('b', { class: 'num' + (cls || '') }, big), h('span', {}, small), extra);
     const examBox = h('div', {}), workBox = h('div', {});
     const lessonGo = async () => { const l = App.nextLesson(await App.data.lessons()); App.go('learn', l ? { lesson: l.id } : null); };
-    const hist = st.history(), last = k => { const v = hist.map(x => x[k]).filter(L.isBand); return v.length ? v[v.length - 1] : null; };
+    const shown = st.shownHistory(), hist = shown.list, last = k => { const v = hist.map(x => x[k]).filter(L.isBand); return v.length ? v[v.length - 1] : null; };
     const facts = st.facts();
 
     put(host,
@@ -91,8 +92,8 @@
           ui.group(ui.go('Review due: ' + due, s.review.length ? s.review.length + ' in the queue. Mistakes come back after 1, 3, 7, 14 and 30 days' : 'Every wrong answer lands here and comes back until it sticks', () => App.go('home', { review: true }), { disabled: !due })),
           workBox),
         h('div', { class: 'stack' }, examBox,
-          ui.sec('Estimated bands', ui.group(['listening', 'reading', 'writing', 'overall'].map(k => h('div', { class: 'bandrow' }, h('span', {}, cap(k)), h('b', { class: 'num' }, last(k) === null ? '–' : f(last(k))), App.charts.trend(hist.map(x => x[k]), p.target, cap(k))))),
-            hist.length ? 'Each dot is one exam, oldest on the left. The dashed line is your target. Speaking is not included.' : 'Your first exam fills this in. The dashed line is your target.'))),
+          ui.sec('Estimated bands' + (shown.on ? ', adjusted to your official practice results' : ''), ui.group(['listening', 'reading', 'writing', 'speaking', 'overall'].map(k => h('div', { class: 'bandrow' }, h('span', {}, cap(k)), h('b', { class: 'num' }, last(k) === null ? '–' : f(last(k))), App.charts.trend(hist.map(x => x[k]), p.target, cap(k)))), ui.go('Calibrate', st.state.official.length ? 'Your official practice results, and the correction' : 'Match these bands to official practice tests', () => App.go('home', { calibrate: true }))),
+            hist.length ? 'Each dot is one exam, oldest on the left. The dashed line is your target. Speaking is your own rating.' : 'Your first exam fills this in. The dashed line is your target.'))),
       ui.sec('The exam', App.formatInfo()),
       ui.sec('Badges', h('div', { class: 'card' }, h('div', { class: 'badges' }, L.BADGES.map(b => { const got = !!s.badges[b.id], now = facts[b.fact] || 0; return h('div', { class: 'badge' }, App.charts.badge(got), h('b', {}, b.title), h('small', {}, got ? 'Earned ' + App.niceDate(s.badges[b.id]) : b.goal > 1 ? Math.min(now, b.goal) + ' of ' + b.goal : 'Not yet')); })))),
       App.soundCheck());

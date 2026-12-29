@@ -1,0 +1,252 @@
+/* Exam mode: plain test software. White paper, black text, greys, one blue for "selected". No rounded cards, no blur, no shadows.
+   Everything is scoped to body.exam, which is set only on the test rules screen and while a section is timed. */
+body.exam{
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#000000; --muted:#505050; --line:#C4C4C4; --edge:#767676; --fill:#EDEDED; --thumb:#FFFFFF;
+  --tint:#1A5FB4; --btn:#1A5FB4; --btn-ink:#FFFFFF; --tint-2:#7FA9DC; --tint-3:#DCE8F7; --has:#D9D9D9; --hl:#FFE270; --hl-ink:#000000; --warn-bg:#FFF1D6; --warn-ink:#7A4300; --low-bg:#FDE8E6; --low-ink:#A3120B;
+  --font:Arial,Helvetica,"Liberation Sans",sans-serif; letter-spacing:0;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]) body.exam{
+    --bg:#0E0E0E; --surface:#0E0E0E; --ink:#FFFFFF; --muted:#BDBDBD; --line:#444444; --edge:#8C8C8C; --fill:#262626; --thumb:#4A4A4A;
+    --tint:#8AB8FF; --btn:#8AB8FF; --btn-ink:#000000; --tint-2:#4A77B8; --tint-3:#1D3557; --has:#474747; --hl:#6B5900; --hl-ink:#FFFFFF; --warn-bg:#3A2A00; --warn-ink:#FFD48A; --low-bg:#4A1512; --low-ink:#FFB4AE;
+  }
+}
+:root[data-theme="dark"] body.exam{
+  --bg:#0E0E0E; --surface:#0E0E0E; --ink:#FFFFFF; --muted:#BDBDBD; --line:#444444; --edge:#8C8C8C; --fill:#262626; --thumb:#4A4A4A;
+  --tint:#8AB8FF; --btn:#8AB8FF; --btn-ink:#000000; --tint-2:#4A77B8; --tint-3:#1D3557; --has:#474747; --hl:#6B5900; --hl-ink:#FFFFFF; --warn-bg:#3A2A00; --warn-ink:#FFD48A; --low-bg:#4A1512; --low-ink:#FFB4AE;
+}
+html:has(body.exam){scroll-padding:calc(var(--barh,0px) + 12px) 0 calc(var(--navh,0px) + 12px)}
+body.exam .side,body.exam .skip{display:none}
+body.exam .shell{display:block}
+body.exam main{max-width:none;padding:0;gap:0;display:block}
+body.exam main:has(.runbar)>.mutenote{display:none}
+body.exam #view,body.exam #view>.stack{gap:0;display:block}
+.examhost{--ex:16px;animation:enter .22s cubic-bezier(.23,1,.32,1)}
+@keyframes enter{from{opacity:0}}
+.examhost[data-size="1"]{--ex:19px}.examhost[data-size="2"]{--ex:23px}
+
+/* flat controls */
+body.exam .btn{border-radius:2px;min-height:44px;padding:9px 20px;font-size:16px}
+body.exam .btn.plain{background:var(--surface);color:var(--ink);box-shadow:inset 0 0 0 1px var(--edge)}
+body.exam dialog{border-radius:2px;border:1px solid var(--edge)}
+body.exam .card,body.exam .warnbar,body.exam .bank,body.exam .q,body.exam .passage{border-radius:0;padding:0;background:none}
+body.exam input[type=text],body.exam textarea,body.exam .q select{border-radius:0;border:1px solid var(--edge);background:var(--surface);color:var(--ink)}
+body.exam :focus-visible{outline:3px solid var(--tint);outline-offset:1px}
+
+/* ---------- top bar ---------- */
+.runbar{position:sticky;top:0;z-index:6;background:var(--fill);border-bottom:1px solid var(--edge);padding:env(safe-area-inset-top) 0 0;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center}
+.what{padding:6px 16px;min-width:0;display:grid}
+.what h1{font-size:16px;font-weight:700;letter-spacing:0;line-height:1.3}
+.what h1,.what span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.what span{font-size:14px;color:var(--muted)}
+.timebox{min-width:132px;min-height:48px;display:grid;place-items:center;padding:4px 14px;border-left:3px solid transparent;border-right:3px solid transparent}
+.examhost .time{font-size:28px;font-weight:700;letter-spacing:0;line-height:1.1}
+.away{font-size:15px;font-weight:700}
+.soon .timebox{background:var(--warn-bg);color:var(--warn-ink);border-color:currentColor}
+.low .timebox{background:var(--low-bg);color:var(--low-ink);border-color:currentColor}
+.acts{display:flex;justify-content:flex-end;align-items:center;gap:8px;padding:4px 16px 4px 8px}
+.tools{display:flex;align-items:center;gap:2px}
+.tool{border:0;background:none;min-height:44px;min-width:40px;padding:0 10px;font-size:15px;cursor:pointer;white-space:nowrap}
+.tool[aria-expanded=true]{box-shadow:inset 0 -3px var(--tint)}
+.sizes{display:flex;align-items:center}
+.sizes .tool{padding:0;font-weight:700}
+.sizes .s0{font-size:14px}.sizes .s1{font-size:18px}.sizes .s2{font-size:23px}
+.sizes [aria-pressed=true]{box-shadow:inset 0 -3px var(--tint)}
+.send{min-width:92px}
+.more{display:none}
+.under{grid-column:1/-1;display:flex;align-items:center;background:var(--surface)}
+.strip{flex:1;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px;border-top:1px solid var(--line);font-size:15px;min-width:0}
+.strip .stage{flex:1;min-width:0}
+.lamp{width:12px;height:12px;border:2px solid var(--edge);border-radius:50%;flex:none}
+.lamp.on{background:var(--tint);border-color:var(--tint)}
+@media (prefers-reduced-motion:no-preference){.lamp.on{animation:lamp 1.6s ease-in-out infinite alternate}@keyframes lamp{to{opacity:.35}}}
+.vol{display:flex;align-items:center;gap:10px;min-height:44px}
+.vol input{width:130px;height:44px;accent-color:var(--tint);margin:0}
+
+/* ---------- pages ---------- */
+.slot:empty{display:none}
+.work,.check,.stopped{font-size:var(--ex);line-height:1.5}
+.work h2{font-size:1.25em;letter-spacing:0}.work h3{font-size:1.06em}
+.work .sub,.work .instr,.work .bank,.work .legend,.work .chart figcaption,.work table{font-size:inherit}
+.work .legend{font-size:.9em}
+.work button,.work input,.work select,.work textarea{font-size:1em}
+.panebody{padding:20px 24px;width:100%;max-width:900px;margin:0 auto;display:grid;gap:22px}
+body.exam .panebody{padding-bottom:calc(var(--navh,0px) + 32px)}
+body.exam .stopped{padding-bottom:20px}
+.cue{border:1px solid var(--line);border-radius:12px;padding:16px;display:grid;gap:8px}
+body.exam .cue{border:0;border-bottom:1px solid var(--line);border-radius:0;padding:0 0 14px;display:block}
+.beside{display:grid;grid-template-columns:minmax(0,var(--split,50%)) 13px minmax(0,1fr);height:calc(100vh - var(--barh,120px) - var(--navh,70px));height:calc(100dvh - var(--barh,120px) - var(--navh,70px))}
+.beside>.pa,.beside>.pb{overflow:auto;overscroll-behavior:contain;padding:20px 24px 40px;display:grid;gap:22px;align-content:start;min-width:0;scroll-padding:16px}
+.divider{background:var(--fill);border:solid var(--line);border-width:0 1px;cursor:col-resize;touch-action:none;display:grid;place-items:center}
+.divider::before{content:"";width:3px;height:36px;border:solid var(--edge);border-width:0 1px}
+.divider:hover,.divider.held{background:var(--tint-3)}
+body.exam .passage{display:grid;gap:1em;line-height:1.6;max-width:72ch}
+.passage p b{margin-right:8px}
+.work .qs{gap:32px}.work .qgroup{gap:8px}
+.work .gapline{line-height:2.2}
+.pick{display:block;margin-top:.4em;color:var(--muted)}
+.work .instr strong{margin-top:.4em}
+body.exam .q{position:relative;padding:8px 108px 8px 12px;border-left:3px solid transparent;scroll-margin:16px 0}
+body.exam .q.now{border-left-color:var(--tint)}
+.qn{min-width:1.4em;display:inline-block}
+body.exam .q .qn{font-weight:700}
+.gap{width:var(--w,20ch)}
+.work .gap{padding:4px 8px;min-height:38px;line-height:1.3}
+body.exam .gapchip.now .gap{box-shadow:0 0 0 1px var(--tint);border-color:var(--tint)}
+.work .opts label{border-radius:0;padding:8px 6px}
+.work .opts input:checked+span{font-weight:700}
+.work .seg{border-radius:0;background:none;padding:0;gap:8px;flex-wrap:wrap}
+.work .seg label{flex:0 1 auto;min-width:0}
+.work .seg span{border:1px solid var(--edge);border-radius:0;padding:0 16px;min-height:44px;display:grid;place-items:center;font-size:1em;overflow:visible}
+.work .seg input:checked+span{background:var(--btn);color:var(--btn-ink);border-color:var(--btn);box-shadow:none}
+body.exam .bank{display:grid;gap:6px;border:1px solid var(--edge);padding:12px 16px}
+.flag{position:absolute;right:0;top:4px;display:flex;align-items:center;gap:8px;min-height:44px;padding:0 10px;font-size:15px;color:var(--muted);cursor:pointer}
+.flag input{width:18px;height:18px;margin:0;accent-color:var(--tint)}
+.flag:has(input:checked){color:var(--ink);font-weight:700}
+.flagrow{display:flex;flex-wrap:wrap;align-items:center;gap:0 6px;color:var(--muted);font-size:15px}
+.flagrow::before{content:"Review"}
+.flagrow .flag{position:static}
+body.exam .running,body.exam .qtable,body.exam .qflow{padding-right:0}
+.essay{min-height:340px}
+.beside .pb:has(.essay){grid-template-rows:minmax(0,1fr) auto;align-content:stretch;gap:0;padding-bottom:8px}
+.beside .essay{min-height:0;height:100%;resize:none;line-height:1.6}
+.words{display:flex;align-items:center;justify-content:space-between;min-height:48px;font-size:16px}
+.words .flag{position:static}
+body.exam .chart{gap:12px}
+.script{display:grid;gap:8px;line-height:1.5}
+.script.box{max-height:320px;overflow:auto}
+
+/* table and flow-chart completion, also used in lessons and review */
+.qtable{overflow-x:auto;display:block!important}
+.qtable table{min-width:480px;border:1px solid var(--edge)}
+.qtable th,.qtable td{border:1px solid var(--edge);text-align:left;vertical-align:top;padding:8px 10px;line-height:1.5}
+.qtable th{background:var(--fill)}
+.qtable .gapchip{white-space:normal;display:inline-flex;align-items:center;max-width:100%}
+.qtable .gap,.qflow .gap{min-width:0;flex:0 1 auto}
+.gapgone{color:var(--muted);white-space:nowrap}
+.qflow{list-style:none;display:grid;gap:30px;justify-items:center}
+.qflow li{border:1px solid var(--edge);padding:8px 14px;width:100%;max-width:560px;position:relative;line-height:1.9;text-align:center;background:var(--surface)}
+.qflow li+li::before{content:"";position:absolute;left:50%;top:-30px;height:24px;border-left:2px solid var(--edge)}
+.qflow li+li::after{content:"";position:absolute;left:50%;top:-12px;width:9px;height:9px;border:solid var(--edge);border-width:0 2px 2px 0;transform:translate(-3.5px,-1px) rotate(45deg)}
+
+/* highlights and notes */
+mark.hl{background:var(--hl,#FFE270);color:var(--hl-ink,#000);border-radius:0;padding:0;cursor:pointer}
+.hlpop{position:fixed;z-index:15;background:var(--surface);border:1px solid var(--edge);display:flex;box-shadow:0 2px 6px rgba(0,0,0,.25)}
+.hlpop button{border:0;background:none;min-height:44px;padding:0 16px;font-size:15px;cursor:pointer}
+.hlpop button+button{border-left:1px solid var(--line)}
+.notes{position:fixed;z-index:5;right:0;top:var(--barh,60px);bottom:var(--navh,70px);width:320px;background:var(--surface);border-left:1px solid var(--edge);display:grid;grid-template-rows:auto minmax(0,1fr);padding:4px 16px 16px}
+.noteshead{display:flex;align-items:center;justify-content:space-between}
+.noteshead h2{font-size:16px;letter-spacing:0}
+.noteshead .tool{margin-right:-10px}
+.notes textarea{resize:none;height:100%;font-size:16px}
+
+/* ---------- bottom bar ---------- */
+.examnav{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--fill);border-top:1px solid var(--edge);display:flex;align-items:stretch;gap:8px;padding:0 8px env(safe-area-inset-bottom)}
+.nps{flex:1;min-width:0;display:flex;gap:4px}
+.np{flex:0 1 auto;min-width:0;display:flex;align-items:center;border-top:3px solid transparent;padding:4px}
+.np.on{border-top-color:var(--tint);flex:1 1 0}
+.npb{border:0;background:none;min-height:48px;padding:0 12px;cursor:pointer;display:flex;gap:8px;align-items:center;white-space:nowrap;font-size:15px}
+.npc{color:var(--muted);font-size:14px}
+.npn{display:none;gap:4px;overflow-x:auto;padding:4px 2px;position:relative;scrollbar-width:none}
+.np.on .npn{display:flex}
+.nq{flex:none;width:32px;height:40px;border:1px solid var(--edge);background:var(--surface);color:var(--ink);font-size:14px;font-variant-numeric:tabular-nums;padding:0;cursor:pointer;position:relative;display:inline-grid;place-items:center}
+.nq.wide{width:56px}
+.nq.has{background:var(--has);box-shadow:inset 0 -4px var(--ink)}
+.nq.cur{background:var(--btn);color:var(--btn-ink);border-color:var(--btn);font-weight:700}
+.nq.cur.has{box-shadow:inset 0 -4px var(--btn-ink)}
+.nq.flagged::after{content:"";position:absolute;top:0;right:0;border:solid transparent;border-width:0 13px 13px 0;border-right-color:currentColor}
+.arrows{display:flex;align-items:center;gap:4px}
+.arrow{width:44px;height:44px;border:1px solid var(--edge);background:var(--surface);cursor:pointer;display:grid;place-items:center}
+.arrow::before{content:"";width:10px;height:10px;border:solid var(--ink);border-width:2.5px 0 0 2.5px;transform:translateX(2px) rotate(-45deg)}
+.arrow.next::before{transform:translateX(-2px) rotate(135deg)}
+.arrow:disabled{opacity:.4;cursor:default}
+
+/* ---------- rules and the last look ---------- */
+.check{max-width:760px;margin:0 auto;padding:28px 24px calc(var(--navh,0px) + 40px);display:grid;gap:20px}
+.check h2,.check h3{letter-spacing:0}.check h2:focus{outline:none}
+.check h3{font-size:1em;margin-bottom:8px}
+.picks{display:flex;flex-wrap:wrap;gap:6px}
+.picks .nq{width:44px;height:44px;font-size:16px}.picks .nq.wide{width:64px}
+.check th,.check td{padding:12px 0;font-size:inherit}
+.check .btns{margin-top:4px}
+.rules{max-width:760px;margin:0 auto;padding:20px 24px 32px;display:grid;gap:14px;font-size:16px;line-height:1.45}
+.rules h1{font-size:28px;letter-spacing:0;margin-top:-10px}.rules h2{font-size:17px;letter-spacing:0}
+.rules dl{margin:0;border-top:1px solid var(--line)}
+.rules dl>div{display:grid;grid-template-columns:180px minmax(0,1fr);gap:2px 20px;padding:8px 0;border-bottom:1px solid var(--line)}
+.rules dt{font-weight:700}.rules dd{margin:0}
+.navkey{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 22px}
+.navkey li{display:flex;align-items:center;gap:10px}
+.navkey .nq{cursor:default}
+.rules .note{border-left:3px solid var(--edge);padding-left:14px;color:var(--muted)}
+
+/* room for every question number at once */
+@media (min-width:1240px) and (pointer:fine){
+  .nps{justify-content:center;gap:0}
+  .np,.np.on{flex:0 1 auto;flex-direction:column;align-items:stretch;padding:0 5px 6px;border-left:1px solid var(--line)}
+  .np:first-child{border-left:0}
+  .npb{min-height:32px;padding:0 2px;justify-content:space-between}
+  .npn,.np.on .npn{display:flex;gap:1px;padding:0;overflow:visible}
+  .npn .nq{width:27px;height:36px;font-size:13px}.npn .nq.wide{width:55px}
+}
+@media (min-width:861px){
+  .panetabs{display:none!important}
+  .noting .work,.noting .check{margin-right:320px}
+}
+@media (max-width:1120px){
+  .runbar{grid-template-columns:minmax(0,1fr) auto auto}
+  .acts{display:contents}
+  .send{margin:4px 12px 4px 4px;min-width:0}
+  .tools{display:none;grid-column:1/-1;grid-row:3;background:var(--surface);border-top:1px solid var(--line);padding:0 6px;justify-content:space-between}
+  .open .tools{display:flex}
+  .under{border-top:1px solid var(--line);justify-content:flex-end}
+  .strip{border-top:0}
+  .more{display:block;flex:none;border-left:1px solid var(--line)}
+}
+@media (max-width:860px){
+  .beside{display:block;height:auto}
+  .beside>.pa,.beside>.pb{overflow:visible;padding:16px 16px calc(var(--navh,0px) + 28px)}
+  .beside>.pb:has(.essay){padding-bottom:calc(var(--navh,0px) + 8px)}
+  .divider{display:none}
+  .beside[data-pane="a"]>.pb,.beside[data-pane="b"]>.pa{display:none}
+  .beside .essay{height:calc(100dvh - var(--barh,120px) - var(--navh,100px) - 80px);min-height:220px}
+  .panebody{padding:16px}
+  .what{padding:6px 12px}
+  .timebox{min-width:92px;padding:4px 8px}
+  .examhost .time{font-size:22px}
+  .away{font-size:13px;text-align:center}
+  .send,body.exam .send{padding:0 14px}
+  .panetabs{flex:1;border-radius:0;background:none;padding:0}
+  .panetabs button{min-height:44px;border-radius:0}
+  body.exam .panetabs button[aria-pressed=true]{background:none;box-shadow:inset 0 -3px var(--tint)}
+  .strip{padding:0 12px;font-size:14px;gap:8px}
+  .vol{gap:6px}.vol input{width:76px}
+  body.exam .q{padding-right:0;padding-left:10px}
+  .flag{position:static;justify-self:end;margin:-6px 0}
+  .flagrow .flag{margin:0;padding:0 8px}
+  .work .seg span{padding:0 12px}
+  .examnav{flex-wrap:wrap;gap:0;padding-left:0;padding-right:0}
+  .nps{flex:1 1 100%;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:0;padding-top:50px;position:relative}
+  .np,.np.on{display:block;padding:0;border-top:1px solid var(--line)}
+  .npb{width:100%;flex-direction:column;gap:0;justify-content:center;padding:0 2px;min-height:44px;font-size:13px;line-height:1.25}
+  .npc{font-size:12px}
+  .np.on .npb{box-shadow:inset 0 3px var(--tint)}
+  .np.on .npn{position:absolute;top:0;left:52px;right:52px;padding:3px 0}
+  .npn .nq{width:44px;height:44px;font-size:16px}.npn .nq.wide{width:64px}
+  .arrows{position:absolute;top:0;left:0;right:0;justify-content:space-between;padding:3px 4px;pointer-events:none}
+  .arrow{pointer-events:auto}
+  .nps:not(:has(.npn)){padding-top:0}
+  .examnav:not(:has(.npn)) .arrows{display:none}
+  .work .gap{min-height:44px}
+  .work .gapline{line-height:1.9}
+  .work .gapline .gap{margin-top:4px;margin-bottom:4px}
+  .notes{left:0;width:auto;top:auto;height:44dvh;border-left:0;border-top:1px solid var(--edge)}
+  body.exam .toast{top:calc(var(--barh,0px) + 12px);bottom:auto}
+  .rules{padding:20px 16px 48px}
+  .rules dl>div{grid-template-columns:minmax(0,1fr)}
+  .check{padding:20px 16px calc(var(--navh,0px) + 28px)}
+}
+@media (forced-colors:active){.nq.cur{outline:3px solid Highlight}.nq.has{border-bottom-width:5px}}
+body.exam .mutenote{background:none}
+@media (min-width:861px) and (max-width:1120px){.runbar{grid-template-columns:minmax(0,1fr) auto minmax(0,1fr)}.send{justify-self:end}}
+@media (min-width:861px) and (max-width:1239px) and (pointer:fine){.np.on .npn{flex:1;min-width:0}.npn .nq{flex:1 0 28px;width:auto;max-width:40px}.npn .nq.wide{flex-basis:56px;max-width:64px}}
+@media (min-width:861px) and (pointer:coarse){.np.on .npn{flex:1;min-width:0}.npn .nq{width:44px;height:44px}.npn .nq.wide{width:64px}.work .gap{min-height:44px}}
