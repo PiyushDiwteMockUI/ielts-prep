@@ -1,0 +1,66 @@
+{
+ "status": "done",
+ "bands": {
+  "ta": 5,
+  "cc": 6,
+  "lr": 6,
+  "gra": 5,
+  "overall": 5.5
+ },
+ "summary": "This essay is at band 5.5 overall. Its main strength is a clear position, partial agreement, that is stated in the introduction and still there in the conclusion, with one tidy paragraph for each side. The change that would raise the band most is length: at 194 words it is well under the 250 minimum, which holds Task Response at 5 however good the ideas are, so add a third body paragraph that explains your own solution (free places for low-income and high-achieving students) and extend each reason with a result or a specific example. The second change is subject-verb agreement, which goes wrong four times (there is some problems, their family do, the government pay, students who has); checking every verb against its subject in the last two minutes would lift Grammar from 5 towards 6, and to reach your target of 7 you then need more precise topic vocabulary such as higher education, tuition fees and low-income families.",
+ "comments": [
+  {
+   "quote": "I partly agree with this idea",
+   "comment": "Good. Your position is clear in the first paragraph and you keep to it in the conclusion, which is what Task Response rewards. Keep doing this."
+  },
+  {
+   "quote": "but there is also some problems",
+   "comment": "Agreement error: 'problems' is plural, so write 'there are also some problems'. It is also vague. Name the problem here, for example 'but the cost to taxpayers is a serious problem', so the reader knows what paragraph 3 will argue."
+  },
+  {
+   "quote": "their family do not have enough money",
+   "comment": "'Many young people' is plural, so write 'their families do not have enough money'. A more precise phrase is 'they come from low-income families'."
+  },
+  {
+   "quote": "they lose the chance for a better job",
+   "comment": "Good development: you give the result of the problem, not just the problem. The natural collocation is 'the chance of a better job' or 'they miss the chance to get a better job'."
+  },
+  {
+   "quote": "If the government pay the fees",
+   "comment": "Agreement error: 'the government' is singular here, so 'If the government pays the fees'. The conditional sentence itself is built correctly, which is a good sign for Grammar."
+  },
+  {
+   "quote": "more people will get high education",
+   "comment": "Wrong word form and a weak verb. The term is 'higher education', and 'gain access to' or 'enter' is more precise than 'get': 'more people will enter higher education'."
+  },
+  {
+   "quote": "in some European countries the university is free and many students are graduating every year",
+   "comment": "The example is too general to prove your point. Name a country (Germany and Norway charge no tuition fees at public universities) and say what it shows. Also write 'university is free' with no article, and 'many students graduate every year' in the present simple for a regular fact."
+  },
+  {
+   "quote": "On the other hand, free education is very expensive for the government.",
+   "comment": "A clear topic sentence that tells the reader this paragraph is the other side. Firstly / On the other hand / In addition / In conclusion all work, but they are the most common linkers. For band 7 mix in others such as 'The main argument for', 'However', 'A further concern is'."
+  },
+  {
+   "quote": "people who never go to university also have to pay",
+   "comment": "Good idea and an accurate relative clause. Extend it by one more sentence to say why this matters, for example that many of these taxpayers earn less than graduates will."
+  },
+  {
+   "quote": "some students do not take it serious and they waste their time",
+   "comment": "'Serious' is an adjective. After a verb you need the adverb: 'do not take it seriously'. The idea also needs support. Say what happens as a result, for example that they drop out and the public money spent on them is lost."
+  },
+  {
+   "quote": "I think this is not fair for the taxpayers.",
+   "comment": "This sentence is in the wrong place. 'This' seems to point at lazy students, but the fairness point belongs with the tax sentence two lines earlier. Move it there, and write 'unfair to taxpayers' (fair to, not fair for)."
+  },
+  {
+   "quote": "students who has low income or very good marks",
+   "comment": "Agreement error: 'students who have'. More natural: 'students from low-income families or with excellent grades'. The idea itself is good and follows from your position."
+  },
+  {
+   "quote": "In this way the government can save money and the talented students can still study.",
+   "comment": "This is your own solution and the strongest idea in the essay, but it only appears in the last line. Give it a body paragraph of its own before the conclusion, with a reason and an example. That would also take you past 250 words: you wrote 194, and an essay this short cannot score above 5 for Task Response."
+  }
+ ],
+ "improved": "Nowadays many people think that university education should be free for everyone. I partly agree with this idea, because education is important for society, but I believe the cost to taxpayers is a serious problem.\n\nThe main argument for free university is that it helps poor students. Many young people are clever, but their families do not have enough money, so they cannot go to university and they miss the chance of a better job. If the government pays the fees, more people will enter higher education and the country will have more doctors and engineers. For example, in Germany public universities charge no tuition fees, and this allows students from every background to study.\n\nOn the other hand, free education is very expensive for the government. The money must come from taxes, so people who never go to university also have to pay, which is unfair to taxpayers who may earn less than graduates. In addition, when something is free, some students do not take it seriously. They may waste their time or leave before the end of the course, and the public money that was spent on them is lost.\n\nIn my opinion, a better solution is to make university free only for certain groups. Students from low-income families should not pay, because without help they cannot study at all. Students with excellent grades should also receive free places, since this rewards hard work. Other students could pay part of the fees, which would reduce the cost for the government.\n\nIn conclusion, I believe that university should be free only for students who have a low income or very good marks. In this way the government can save money and talented students can still study."
+}
