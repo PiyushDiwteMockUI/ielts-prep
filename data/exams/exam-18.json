@@ -74,7 +74,7 @@
      },
      {
       "s": "B",
-      "t": "Meet and Greet sounds nice, but I think we'll take the Long Stay and save the money."
+      "t": "Meet and Greet sounds nice. My wife would love that. But no, we'll go for the cheapest one and save the money."
      },
      {
       "s": "A",
@@ -86,11 +86,11 @@
      },
      {
       "s": "A",
-      "t": "Before six it's every twenty minutes, so allow a bit of extra time."
+      "t": "Ah, it's less often before six. It used to be every half hour. We've got that down to twenty minutes, but allow a bit of extra time."
      },
      {
       "s": "B",
-      "t": "Every twenty minutes. Fine."
+      "t": "Twenty minutes. Fine."
      },
      {
       "s": "A",
@@ -114,11 +114,11 @@
      },
      {
       "s": "B",
-      "t": "There'll be four of us. No, five, because my mother-in-law has decided to come after all."
+      "t": "My wife and me and the two children, so four. Oh, and my mother-in-law has decided to come after all."
      },
      {
       "s": "A",
-      "t": "Five passengers. Any large items? Golf clubs, skis, that sort of thing?"
+      "t": "Five, then. Any large items? Golf clubs, skis, that sort of thing?"
      },
      {
       "s": "B",
@@ -166,7 +166,7 @@
      },
      {
       "s": "A",
-      "t": "No, keep your keys with you. That's only for Meet and Greet. The one thing you must do is take a photograph of the sign in your row, because people often forget where they've parked. Each row is named after a bird."
+      "t": "No, keep your keys with you. That's only for Meet and Greet. The one thing you must do is take a photograph of the sign in your row, because people often forget where they've parked. The rows used to have letters, and nobody could remember those. We even tried colours. Now each one has a different bird on it."
      },
      {
       "s": "B",
@@ -176,7 +176,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Skyway Airport Parking: booking",
@@ -218,7 +218,7 @@
         "answers": [
          "long"
         ],
-        "why": "'I think we'll take the Long Stay and save the money.'"
+        "why": "He chooses 'the cheapest one', and 'Long Stay comes to seventy-two pounds' against one hundred and thirty for Meet and Greet; Short Stay is 'very expensive'."
        },
        {
         "n": 5,
@@ -228,7 +228,7 @@
          "20",
          "twenty"
         ],
-        "why": "'Before six it's every twenty minutes'; twelve minutes is the daytime figure."
+        "why": "Before six the wait was half an hour but 'we've got that down to twenty minutes'; twelve minutes is the daytime figure."
        },
        {
         "n": 6,
@@ -248,7 +248,7 @@
          "5",
          "five"
         ],
-        "why": "'There'll be four of us. No, five.'"
+        "why": "He says four, then adds his mother-in-law; the agent confirms 'Five, then.'"
        },
        {
         "n": 8,
@@ -270,12 +270,12 @@
        },
        {
         "n": 10,
-        "before": "Rows in the car park are each named after a",
+        "before": "Each row can now be recognised by a type of",
         "after": "",
         "answers": [
          "bird"
         ],
-        "why": "'Each row is named after a bird.'"
+        "why": "Letters and colours were given up: 'Now each one has a different bird on it.'"
        }
       ]
      }
@@ -299,7 +299,7 @@
      },
      {
       "s": "A",
-      "t": "First, booking. Plenty of teachers assume the busiest time for us is the last week of the year, but in fact it's Term three, when National Science Week falls. If you want a date then, please book at least a whole term ahead."
+      "t": "First, booking. Plenty of teachers assume the busiest time for us is the last week of the year, and others say it must be Term one, when everyone's full of energy. In fact it's Term three, because that's when National Science Week falls. If you want a date then, please book at least a whole term ahead."
      },
      {
       "s": "A",
@@ -315,7 +315,7 @@
      },
      {
       "s": "A",
-      "t": "There are also free worksheets on our website, but my honest advice is not to hand them out during the visit. Students end up staring at paper instead of the exhibits. Use them back in class."
+      "t": "There are also free worksheets on our website, and you can print as many as you like, but my honest advice is not to hand them out during the visit. Students end up staring at paper instead of the exhibits. Use them back in class."
      },
      {
       "s": "A",
@@ -327,27 +327,27 @@
      },
      {
       "s": "A",
-      "t": "Let's start with the planetarium, because it's the hardest to miss. It's the round room in the top left-hand corner. Sessions start on the hour, and nobody can go in late, so keep an eye on the clock."
+      "t": "Let's start with the planetarium. Walk past the front desk and keep going until you reach the back wall, and it's the round room in the corner on your left. People sometimes head for the corner on the right, but that's something else, which I'll come to. Sessions start on the hour, and nobody can go in late, so keep an eye on the clock."
      },
      {
       "s": "A",
-      "t": "Next, the bag store. You might expect it to be next to the front desk, and it was until last month. It's now in the small room immediately to the left of the main entrance, in the bottom left corner. Please get students to drop their backpacks there before they touch anything."
+      "t": "Next, the bag store. You might expect it to be next to the front desk, and it was until last month. It's now in the room on your left as soon as you come through the main door. Please get students to drop their backpacks there before they touch anything."
      },
      {
       "s": "A",
-      "t": "The water play area, which the younger ones adore, is on the right-hand side of the building, halfway up, between the shop and the room in the top right corner. Bring spare socks. I'm serious."
+      "t": "The water play area, which the younger ones adore, was going to be right in the middle, but the floor there couldn't take the weight of the water. So find the shop on your plan, and it's the next room up on that side. Bring spare socks. I'm serious."
      },
      {
       "s": "A",
-      "t": "Speaking of the top right corner, that's our workshop, where the hands-on building sessions happen, and it's also the wet weather lunch room."
+      "t": "Carry on past the water and the last room you come to, in the corner, is our workshop, where the hands-on building sessions happen, and it's also the wet weather lunch room."
      },
      {
       "s": "A",
-      "t": "The first aid room is in the middle of the left-hand wall, between the planetarium and the bag store. A trained person is there all day."
+      "t": "The first aid room is back on the other side, and you'd go past it on your way from the bag store to the planetarium. A trained person is there all day."
      },
      {
       "s": "A",
-      "t": "Finally, the quiet room. We added this for children who find the noise too much. It's the small space right in the centre of the top wall, between the planetarium and the workshop. Anyone can use it, but please send an adult along too."
+      "t": "Finally, the quiet room. We added this for children who find the noise too much. It's the small space on the back wall, with the planetarium on one side of it and the workshop on the other. Anyone can use it, but please send an adult along too."
      },
      {
       "s": "A",
@@ -367,12 +367,12 @@
         "n": 11,
         "q": "When is the centre busiest with school groups?",
         "options": [
-         "A at the end of the school year",
-         "B in the first weeks of Term one",
-         "C during Term three"
+         "A when the school year is ending",
+         "B when the school year is starting",
+         "C when a national event takes place"
         ],
         "answer": "C",
-        "why": "'In fact it's Term three, when National Science Week falls.'"
+        "why": "'In fact it's Term three, because that's when National Science Week falls.'"
        },
        {
         "n": 12,
@@ -389,9 +389,9 @@
         "n": 13,
         "q": "In fine weather, where do booked school groups eat lunch?",
         "options": [
-         "A in the picnic shelter",
+         "A in a covered place outdoors",
          "B in the cafe",
-         "C in the foyer"
+         "C in the entrance hall"
         ],
         "answer": "A",
         "why": "'Every booked school gets a time slot in the picnic shelter in the garden.'"
@@ -400,9 +400,9 @@
         "n": 14,
         "q": "What does Darren advise teachers about the worksheets?",
         "options": [
-         "A use them after the visit",
+         "A keep them for a later lesson",
          "B give them out on arrival",
-         "C ask parents to complete them"
+         "C print only a few copies"
         ],
         "answer": "A",
         "why": "'My honest advice is not to hand them out during the visit ... Use them back in class.'"
@@ -411,7 +411,7 @@
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Write the correct letter, A to H, next to questions 15 to 20.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -537,37 +537,37 @@
         "n": 15,
         "q": "planetarium",
         "answer": "A",
-        "why": "'It's the round room in the top left-hand corner.'"
+        "why": "At the back wall it is 'in the corner on your left'; the corner on the right is something else."
        },
        {
         "n": 16,
         "q": "bag store",
         "answer": "F",
-        "why": "'The small room immediately to the left of the main entrance, in the bottom left corner.'"
+        "why": "It is no longer next to the front desk but 'on your left as soon as you come through the main door'."
        },
        {
         "n": 17,
         "q": "water play area",
         "answer": "D",
-        "why": "'On the right-hand side of the building, halfway up.'"
+        "why": "The middle was rejected; 'find the shop on your plan, and it's the next room up on that side'."
        },
        {
         "n": 18,
         "q": "workshop",
         "answer": "C",
-        "why": "'The top right corner, that's our workshop.'"
+        "why": "'Carry on past the water and the last room you come to, in the corner, is our workshop.'"
        },
        {
         "n": 19,
         "q": "first aid room",
         "answer": "E",
-        "why": "'In the middle of the left-hand wall.'"
+        "why": "It is on the left side, passed 'on your way from the bag store to the planetarium'."
        },
        {
         "n": 20,
         "q": "quiet room",
         "answer": "B",
-        "why": "'Right in the centre of the top wall, between the planetarium and the workshop.'"
+        "why": "It is 'on the back wall, with the planetarium on one side of it and the workshop on the other'."
        }
       ]
      }
@@ -689,11 +689,11 @@
      },
      {
       "s": "B",
-      "t": "I'll do the introduction. I've already read the background."
+      "t": "Owen was going to do the introduction."
      },
      {
       "s": "C",
-      "t": "And I'll do the method comparison, since I made the table."
+      "t": "I was, but Nadia's already read all the background, so it makes sense for her to start. I'll do the method comparison, since I made the table."
      },
      {
       "s": "A",
@@ -713,7 +713,7 @@
      },
      {
       "s": "B",
-      "t": "Owen should take that. He's the one who spotted the matching problem."
+      "t": "I've made a few notes for that already, but Owen should take it. He's the one who spotted the matching problem."
      },
      {
       "s": "C",
@@ -749,7 +749,7 @@
      },
      {
       "s": "A",
-      "t": "Both sensible, but for your level I wouldn't propose anything requiring years. In your final slide, suggest two things a student project could realistically do. One would be to use a short questionnaire about language use. The other would be to record reaction times as well as errors."
+      "t": "Both sensible, but for your level I wouldn't propose anything requiring years, or hours of interviews. In your final slide, suggest two things a student project could realistically do. One would be to use a short questionnaire about language use. The other would be to record reaction times as well as errors."
      },
      {
       "s": "B",
@@ -825,7 +825,7 @@
      },
      {
       "type": "match",
-      "instructions": "Who will be responsible for each part of the presentation? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "instructions": "Who will be responsible for each part of the presentation? Write the correct letter, A, B or C, next to Questions 25-29. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -846,7 +846,7 @@
         "n": 25,
         "q": "introduction",
         "answer": "A",
-        "why": "Nadia: 'I'll do the introduction.'"
+        "why": "Owen was going to do it, but 'it makes sense for her to start'."
        },
        {
         "n": 26,
@@ -864,7 +864,7 @@
         "n": 28,
         "q": "limitations",
         "answer": "B",
-        "why": "Nadia: 'Owen should take that.' Owen agrees."
+        "why": "Nadia has notes, but says 'Owen should take it', and Owen agrees."
        },
        {
         "n": 29,
@@ -882,12 +882,12 @@
         "n": 30,
         "q": "Which does the tutor recommend suggesting for a future student project?",
         "options": [
-         "A following people for several years",
-         "B interviewing families",
-         "C using a questionnaire on language use"
+         "A tracking the same people over time",
+         "B holding interviews about daily life",
+         "C giving participants some written questions"
         ],
         "answer": "C",
-        "why": "'One would be to use a short questionnaire about language use.'"
+        "why": "'One would be to use a short questionnaire about language use.' Following people and interviews were the students' own ideas."
        }
       ]
      }
@@ -945,15 +945,72 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "table",
       "title": "The invention and spread of printing",
+      "table": {
+       "headers": [
+        "Place",
+        "Topic",
+        "Details"
+       ],
+       "rows": [
+        [
+         "East Asia",
+         "Block printing",
+         "a page was stuck to a piece of {31}, then the background was cut away"
+        ],
+        [
+         "China",
+         "Early movable type",
+         "made of baked {32}"
+        ],
+        [
+         "Korea",
+         "Movable type",
+         "oldest surviving book of this kind was printed from pieces of {33}"
+        ],
+        [
+         "Mainz",
+         "Gutenberg's type",
+         "a hand-held {34} was used to cast identical letters"
+        ],
+        [
+         "Mainz",
+         "New ink",
+         "unlike earlier ink, contained {35}"
+        ],
+        [
+         "Mainz",
+         "The press",
+         "based on equipment used in producing {36}"
+        ],
+        [
+         "Venice",
+         "Leading centre",
+         "led partly because it was a major {37}"
+        ],
+        [
+         "Europe",
+         "Printers' income",
+         "some earned money from short jobs such as {38}"
+        ],
+        [
+         "Europe",
+         "Language",
+         "publishers' choice of one variety helped to fix {39}"
+        ],
+        [
+         "Europe",
+         "Control",
+         "forbidden books were often {40} across borders"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "East Asia: pages were carved into blocks of",
-        "after": "",
         "answers": [
          "wood"
         ],
@@ -961,8 +1018,6 @@
        },
        {
         "n": 32,
-        "before": "Early movable type in China was made of baked",
-        "after": "",
         "answers": [
          "clay"
         ],
@@ -970,8 +1025,6 @@
        },
        {
         "n": 33,
-        "before": "Korea: type was cast in",
-        "after": "",
         "answers": [
          "metal"
         ],
@@ -979,8 +1032,6 @@
        },
        {
         "n": 34,
-        "before": "Gutenberg used a hand-held",
-        "after": "to cast identical letters",
         "answers": [
          "mould",
          "mold"
@@ -989,8 +1040,6 @@
        },
        {
         "n": 35,
-        "before": "A new ink was made using",
-        "after": "",
         "answers": [
          "oil"
         ],
@@ -998,8 +1047,6 @@
        },
        {
         "n": 36,
-        "before": "The press was adapted from those used to make",
-        "after": "",
         "answers": [
          "wine"
         ],
@@ -1007,8 +1054,6 @@
        },
        {
         "n": 37,
-        "before": "Venice led partly because it was a major",
-        "after": "",
         "answers": [
          "port"
         ],
@@ -1016,8 +1061,6 @@
        },
        {
         "n": 38,
-        "before": "Some printers earned money from short jobs such as",
-        "after": "",
         "answers": [
          "calendars"
         ],
@@ -1025,8 +1068,6 @@
        },
        {
         "n": 39,
-        "before": "Publishers' choice of one variety of a language helped to fix",
-        "after": "",
         "answers": [
          "spelling"
         ],
@@ -1034,8 +1075,6 @@
        },
        {
         "n": 40,
-        "before": "Forbidden books were often",
-        "after": "across borders",
         "answers": [
          "smuggled"
         ],
@@ -1080,7 +1119,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1108,15 +1147,15 @@
        },
        {
         "n": 5,
-        "q": "Spaniards enjoyed the Aztec version of the drink as soon as they tasted it.",
+        "q": "The Spanish liked cacao even before they began to add sugar to it.",
         "answer": "FALSE",
-        "why": "Paragraph C: 'At first they found the drink unpleasant'."
+        "why": "Paragraph C: 'At first they found the drink unpleasant', and it became fashionable once it was sweetened."
        },
        {
         "n": 6,
-        "q": "London chocolate houses were more numerous than its coffee houses.",
+        "q": "Taxes on imported cacao were higher in London than in Paris.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph C mentions chocolate houses but makes no comparison with coffee houses."
+        "why": "Paragraph C mentions heavy taxes on the beans but does not compare the two cities."
        }
       ]
      },
@@ -1129,8 +1168,8 @@
       "items": [
        {
         "n": 7,
-        "before": "1828: a",
-        "after": "removed much of the cocoa butter",
+        "before": "1828: a newly invented",
+        "after": "took out much of the fat",
         "answers": [
          "press"
         ],
@@ -1138,60 +1177,59 @@
        },
        {
         "n": 8,
-        "before": "Alkaline salts gave the powder a milder taste and a darker",
+        "before": "Treating the powder with salts altered both its taste and its",
         "after": "",
         "answers": [
          "colour",
          "color"
         ],
-        "why": "Paragraph D: 'gave it a darker colour'."
+        "why": "Paragraph D: the salts 'gave it a darker colour and a milder taste'."
        },
        {
         "n": 9,
-        "before": "1840s: a paste was made that set hard in a",
-        "after": "",
+        "before": "1840s: chocolate could be shaped in a",
+        "after": "and sold as a solid food",
         "answers": [
          "mould",
          "mold"
         ],
-        "why": "Paragraph E: 'could be poured into a mould'."
+        "why": "Paragraph E: a paste 'that could be poured into a mould and would set hard'."
        },
        {
         "n": 10,
-        "before": "1870s: milk chocolate was made with milk in",
-        "after": "form",
+        "before": "1870s: Swiss makers had to use milk that was",
+        "after": ", as water spoiled the texture",
         "answers": [
-         "powdered",
-         "powder"
+         "powdered"
         ],
-        "why": "Paragraph E: 'the makers used powdered milk'."
+        "why": "Paragraph E: fresh milk could not be used, 'so the makers used powdered milk'."
        },
        {
         "n": 11,
-        "before": "Conching removed",
-        "after": "flavours",
+        "before": "Long stirring and grinding got rid of",
+        "after": "tastes and made the result smoother",
         "answers": [
          "sour"
         ],
-        "why": "Paragraph E: 'drove off sour flavours'."
+        "why": "Paragraph E: the process called conching 'drove off sour flavours'."
        },
        {
         "n": 12,
-        "before": "Today beans must",
-        "after": "to develop their flavour",
+        "before": "Today: without several days to",
+        "after": ", the beans would lack flavour",
         "answers": [
          "ferment"
         ],
-        "why": "Paragraph F: 'left to ferment for several days'."
+        "why": "Paragraph F: 'left to ferment for several days, a stage essential to the development of flavour'."
        },
        {
         "n": 13,
-        "before": "The beans are then dried in the",
-        "after": "",
+        "before": "The",
+        "after": "then removes moisture before the beans are exported",
         "answers": [
          "sun"
         ],
-        "why": "Paragraph F: 'dried in the sun'."
+        "why": "Paragraph F: the beans are 'dried in the sun before being shipped'."
        }
       ]
      }
@@ -1202,7 +1240,7 @@
     "paragraphs": [
      {
       "label": "A",
-      "text": "In the 1790s an Italian scientist noticed that a blinded bat could still fly around a room without striking obstacles, and a Swiss colleague then found that a bat with its ears blocked could not. The conclusion, that bats somehow navigate by hearing, was so strange that it was widely ridiculed, not least because the animals appeared to be silent. The puzzle was not solved until the late 1930s, when a student at an American university took some bats to a physicist who had built a detector for very high sounds. The apparatus revealed that the creatures were producing a stream of cries far above the upper limit of human hearing."
+      "text": "In the 1790s an Italian scientist noticed that a blinded bat could still fly around a room without striking obstacles, and a Swiss colleague then found that a bat with its ears blocked could not. The conclusion, that bats somehow navigate by hearing, was so strange that it was widely ridiculed, not least because the animals appeared to be silent, and for well over a century it attracted little serious attention. The puzzle was not solved until the late 1930s, when a student at an American university took some bats to a physicist who had built a detector for very high sounds. The apparatus revealed that the creatures were producing a stream of cries far above the upper limit of human hearing."
      },
      {
       "label": "B",
@@ -1232,7 +1270,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list of headings.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-viii.",
       "options": [
        {
         "key": "i",
@@ -1244,7 +1282,7 @@
        },
        {
         "key": "iii",
-        "text": "Why some bats have lost the ability"
+        "text": "How bats avoid being deafened"
        },
        {
         "key": "iv",
@@ -1252,7 +1290,7 @@
        },
        {
         "key": "v",
-        "text": "The social meaning of bat calls"
+        "text": "An idea that was slow to be accepted"
        },
        {
         "key": "vi",
@@ -1278,7 +1316,7 @@
         "n": 15,
         "q": "Paragraph C",
         "answer": "vii",
-        "why": "Paragraph C explains why high pitch is needed and the problems it brings."
+        "why": "Paragraph C explains why high pitch is needed and the problems it brings; protection of the ear (iii) is only a detail at the end."
        },
        {
         "n": 16,
@@ -1314,22 +1352,22 @@
         "n": 20,
         "q": "Why was the idea that bats navigate by hearing at first mocked?",
         "options": [
-         "A The experiments had been badly designed.",
-         "B Bats did not seem to be making any sound.",
-         "C Bats were believed to have very good eyesight.",
-         "D The two scientists disagreed with each other."
+         "A The first experiments had been poorly designed.",
+         "B Nobody had noticed the animals making a noise.",
+         "C Blinded bats had been unable to avoid obstacles.",
+         "D A second scientist had failed to support the idea."
         ],
         "answer": "B",
-        "why": "Paragraph A: ridiculed 'not least because the animals appeared to be silent'."
+        "why": "Paragraph A: it was ridiculed 'not least because the animals appeared to be silent'."
        },
        {
         "n": 21,
         "q": "How does a bat protect its hearing while calling?",
         "options": [
-         "A by folding its ears flat",
-         "B by calling more quietly near prey",
-         "C by tightening a muscle in its ear",
-         "D by sending the sound through its nose"
+         "A by leaving longer gaps between calls",
+         "B by calling less loudly at close range",
+         "C by briefly altering part of its ear",
+         "D by directing the sound through its nose"
         ],
         "answer": "C",
         "why": "Paragraph C: it 'contracts a tiny muscle in its middle ear each time it calls'."
@@ -1338,13 +1376,13 @@
         "n": 22,
         "q": "Why is calling in time with the wingbeats useful?",
         "options": [
-         "A It requires little additional energy.",
-         "B It hides the sound from moths.",
-         "C It improves the estimate of distance.",
-         "D It keeps the bat flying level."
+         "A The same effort serves two purposes.",
+         "B The calls become harder for insects to hear.",
+         "C The distance to the prey can be judged better.",
+         "D The calls can be repeated more rapidly."
         ],
         "answer": "A",
-        "why": "Paragraph D: 'so the call costs little extra energy'."
+        "why": "Paragraph D: the wing muscles 'also help to push air from the lungs, and so the call costs little extra energy'."
        }
       ]
      },
@@ -1357,8 +1395,8 @@
       "items": [
        {
         "n": 23,
-        "before": "Bats using a single tone can easily detect",
-        "after": "because the echo's pitch changes.",
+        "before": "Bats that hold one note judge distance badly but are well equipped to pick up",
+        "after": ", such as the beating of an insect's wings.",
         "answers": [
          "movement"
         ],
@@ -1375,17 +1413,17 @@
        },
        {
         "n": 25,
-        "before": "Some tiger moths make",
-        "after": "that seem to confuse bats about distance.",
+        "before": "The",
+        "after": "of certain tiger moths seem to make a bat misjudge how far away it is.",
         "answers": [
          "clicks"
         ],
-        "why": "Paragraph F: they 'produce clicks of their own'."
+        "why": "Paragraph F: they 'produce clicks of their own, which appear to interfere with the bat's judgement of distance'."
        },
        {
         "n": 26,
-        "before": "Experimental canes turn echoes into",
-        "after": "that users can feel.",
+        "before": "In an experimental aid for people who see poorly, returning sound is changed into",
+        "after": ".",
         "answers": [
          "vibrations"
         ],
@@ -1470,10 +1508,10 @@
         "options": [
          "A It is a myth invented by opponents.",
          "B It is more common than blank papers.",
-         "C It can be largely countered by changing the order of names.",
-         "D It has no effect on results."
+         "C It has no effect on results.",
+         "D It can be largely countered by changing the order of names."
         ],
-        "answer": "C",
+        "answer": "D",
         "why": "Paragraph D: rotating names 'deals with much of the difficulty'."
        },
        {
@@ -1508,15 +1546,15 @@
        },
        {
         "n": 34,
-        "q": "Fines for not voting should increase for repeat offenders.",
-        "answer": "NOT GIVEN",
-        "why": "Paragraph F discusses small fines but says nothing about repeat offences."
-       },
-       {
-        "n": 35,
         "q": "Supporters should not rely on the idea that compulsion will make people interested in politics.",
         "answer": "YES",
         "why": "Paragraph D: that hope 'should not be the basis of the case'."
+       },
+       {
+        "n": 35,
+        "q": "Fines for not voting should increase for repeat offenders.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F discusses small fines but says nothing about repeat offences."
        },
        {
         "n": 36,
@@ -1535,8 +1573,8 @@
       "items": [
        {
         "n": 37,
-        "before": "The writer says compulsion works best with wide public",
-        "after": "and modest penalties.",
+        "before": "The writer believes compulsion is most effective where most citizens give the law their",
+        "after": ".",
         "answers": [
          "support"
         ],
@@ -1544,8 +1582,8 @@
        },
        {
         "n": 38,
-        "before": "A fine should be waived when there is a reasonable",
-        "after": ", and the law must be applied neither too weakly nor too severely.",
+        "before": "Penalties should be modest, and a person with a good",
+        "after": "for staying away should not have to pay.",
         "answers": [
          "excuse"
         ],
@@ -1553,8 +1591,8 @@
        },
        {
         "n": 39,
-        "before": "Where",
-        "after": "in institutions is very low, forcing people to vote could increase anger,",
+        "before": "Where people have very little",
+        "after": "in institutions, compulsion may only make them angrier,",
         "answers": [
          "trust"
         ],
@@ -1562,8 +1600,8 @@
        },
        {
         "n": 40,
-        "before": "so reformers should first remove practical",
-        "after": "to voting.",
+        "before": "so reformers there should begin by clearing away the practical",
+        "after": "that discourage voters.",
         "answers": [
          "obstacles"
         ],
@@ -1577,7 +1615,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The graph below shows average annual carbon dioxide emissions per person in four countries between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe graph below shows average annual carbon dioxide emissions per person in four countries between 1990 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "line",
     "title": "Carbon dioxide emissions per person, 1990 to 2020",
@@ -1639,7 +1677,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many countries, traditional skills such as weaving, woodcarving and building with local materials are disappearing. What problems does this cause, and what could be done to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, traditional skills such as weaving, woodcarving and building with local materials are disappearing. What problems does this cause, and what could be done to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Across the world, crafts that were once passed from parents to children, such as weaving or building with local stone, are now practised by only a few elderly people. This trend creates several difficulties, but there are realistic ways of addressing them.\n\nThe most obvious problem is the loss of knowledge that cannot easily be recovered. Much craft technique is learnt by watching and repeating, not by reading, so when the last skilled person dies, the method often dies too. This has practical consequences. Old buildings, for instance, may be repaired with modern cement, which traps moisture and damages them, simply because nobody nearby knows how to use traditional lime. There is also an economic and social cost: rural communities lose a source of income and part of their identity, and young people have one more reason to leave for the city.\n\nTo reverse this decline, governments could fund paid apprenticeships in which young people train alongside experienced craftworkers. Payment matters, because few can afford to spend three years learning for nothing. Schools and colleges could also invite local makers to run workshops, so that children see these skills as something living rather than as museum exhibits. Finally, craftspeople need customers. Public bodies could require traditional methods in the restoration of historic sites, and online marketplaces could help weavers or carvers sell directly to buyers abroad who are willing to pay a fair price.\n\nIn conclusion, the disappearance of traditional skills damages both cultural heritage and local livelihoods. Preserving them by recording techniques alone is unlikely to succeed; what is needed is a new generation who can earn a reasonable living from this work.",
    "modelNotes": [
     "Task Response: both parts, problems and solutions, are answered fully with developed examples.",
@@ -1703,20 +1741,20 @@
   },
   "part3": [
    {
-    "q": "Why is art often displayed in public places?",
-    "sample": "I think it's partly to make ordinary spaces more pleasant, and partly to say something about the identity of a town. A statue or a mural gives people a landmark. It also reaches people who'd never set foot in a gallery."
+    "q": "Why do some people need quiet more than others?",
+    "sample": "I think it partly comes down to personality. Some people get their energy from being in a crowd, while others feel worn out by it. Work matters as well. If you spend all day dealing with customers, you probably want silence in the evening, whereas someone who works alone at home might go looking for a bit of noise."
    },
    {
-    "q": "Should governments spend money on public art?",
-    "sample": "Within reason, yes. Roads and hospitals obviously come first, but a city with nothing to look at is a rather dull place to live. I'd just like residents to have some say in what gets chosen."
+    "q": "Are cities noisier now than they were in the past?",
+    "sample": "In some ways, yes. There's far more traffic, and you hear phones and music almost everywhere. On the other hand, cities a hundred years ago had factories right in the centre, so they can't have been peaceful. I suspect the real difference is that the noise now carries on late into the night."
    },
    {
-    "q": "Why do some public artworks cause arguments?",
-    "sample": "Usually because people didn't ask for them and have to walk past them every day. If it's in a museum you can avoid it, but a huge sculpture in the main square is hard to ignore. Cost is another common complaint."
+    "q": "Should there be rules about noise in public places?",
+    "sample": "Up to a point. Quiet carriages on trains work well, because people can choose where to sit. I wouldn't want strict rules in parks or squares, though, since children need to be able to play. Most of the time, a polite sign and a bit of common sense ought to be enough."
    },
    {
-    "q": "Is street art a genuine form of art?",
-    "sample": "Some of it certainly is. There are murals that take real skill and planning, and they can transform a grim wall. Scribbled names on a shop shutter are a different matter, though, especially if the owner didn't agree."
+    "q": "Is it important for children to spend time in quiet places?",
+    "sample": "I'd say so. Children are surrounded by screens and activities these days, and they rarely get the chance to be bored or just think. Reading in a calm room or walking in a forest helps them learn to concentrate. It shouldn't be forced on them, however, or they'll see it as a punishment."
    },
    {
     "q": "Do quiet public spaces matter in cities?",
@@ -1726,6 +1764,132 @@
     "q": "How might public spaces change in the future?",
     "sample": "I imagine there'll be more greenery, because cities are getting hotter. I also hope planners will deliberately include places with no screens or advertising, although I'm not sure that's likely."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

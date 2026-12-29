@@ -114,11 +114,11 @@
      },
      {
       "s": "B",
-      "t": "Okay, we'll stick with the separate tickets."
+      "t": "Okay, we'll stick with the separate tickets. Our hotel gave us a voucher, though. It's the Bayview."
      },
      {
       "s": "A",
-      "t": "Can I take a name for the booking?"
+      "t": "Oh, that takes ten dollars off the total, so it comes down to 72. Can I take a name for the booking?"
      },
      {
       "s": "B",
@@ -134,7 +134,7 @@
      },
      {
       "s": "A",
-      "t": "Got it. Now, a few things to bring. It's a lot colder out on the water than in town, so I'd pack a warm jacket, whatever the weather looks like."
+      "t": "Got it. Now, a few things to bring. It's a lot colder out on the water than in town, so I'd pack a warm jacket, whatever the weather looks like. People ask about waterproof boots, but the deck stays dry."
      },
      {
       "s": "B",
@@ -170,7 +170,7 @@
      },
      {
       "s": "A",
-      "t": "I'm afraid not. It used to, but the island is now a protected area, so we stay about thirty metres off. The captain stops the engine so that you can watch and listen."
+      "t": "I'm afraid not. We used to tie up there, and when we stopped, everybody thought it was because of the rocks, or because the landing stage was falling to bits. That's been repaired, actually. It's a protected area now, so we have to stay about thirty metres off. The captain stops the engine so that you can watch and listen."
      },
      {
       "s": "B",
@@ -194,7 +194,7 @@
      },
      {
       "s": "A",
-      "t": "We'd phone you by ten o'clock that morning. You can choose another day or have your money back."
+      "t": "We look at the forecast the evening before, but it changes so fast here that we don't decide then. We'd phone you by ten o'clock on the day, so you won't have a wasted walk to the harbour. You can choose another day or have your money back."
      },
      {
       "s": "B",
@@ -210,11 +210,19 @@
      },
      {
       "s": "A",
-      "t": "You can pay when you collect the tickets. Just go to the green kiosk at least twenty minutes before we sail."
+      "t": "You can pay when you collect the tickets. We used to hand them out on the boat, but it held everybody up. There's a green kiosk now, so go there at least twenty minutes before we sail."
      },
      {
       "s": "B",
-      "t": "Green kiosk, twenty minutes early. Thank you very much, Kelly."
+      "t": "Twenty minutes early. And is that beside the fish market as well?"
+     },
+     {
+      "s": "A",
+      "t": "No, it's a bit further along, just outside the ferry terminal."
+     },
+     {
+      "s": "B",
+      "t": "Got it. Thank you very much, Kelly."
      },
      {
       "s": "A",
@@ -258,12 +266,12 @@
        },
        {
         "n": 4,
-        "before": "Total price: $",
+        "before": "Price of tickets after reduction: $",
         "after": "",
         "answers": [
-         "82"
+         "72"
         ],
-        "why": "Two adults and one child come to '82 dollars altogether'; the family ticket is rejected."
+        "why": "The tickets come to 82 dollars, but the hotel voucher 'takes ten dollars off the total, so it comes down to 72'. The family ticket is rejected."
        },
        {
         "n": 5,
@@ -276,12 +284,12 @@
        },
        {
         "n": 6,
-        "before": "Bring a warm",
+        "before": "Clothing needed on board: a",
         "after": "",
         "answers": [
          "jacket"
         ],
-        "why": "'I'd pack a warm jacket.'"
+        "why": "'I'd pack a warm jacket.' Boots are not necessary because 'the deck stays dry'."
        },
        {
         "n": 7,
@@ -300,36 +308,36 @@
       "items": [
        {
         "n": 8,
-        "q": "Why does the boat not land on the island?",
+        "q": "Why do passengers no longer go onto the island?",
         "options": [
-         "A The jetty there is damaged.",
-         "B The island is now protected.",
-         "C The boat is too large."
+         "A Access to it has been restricted.",
+         "B The landing stage is in poor condition.",
+         "C There are dangerous rocks nearby."
         ],
-        "answer": "B",
-        "why": "'The island is now a protected area.'"
+        "answer": "A",
+        "why": "'It's a protected area now.' The landing stage has been repaired and the rocks were only what people assumed."
        },
        {
         "n": 9,
-        "q": "In bad weather, the company will telephone",
+        "q": "If the sea is too rough, customers will be told",
         "options": [
-         "A the evening before.",
-         "B by ten o'clock on the day.",
-         "C twenty minutes before sailing."
+         "A the evening before the trip.",
+         "B during the morning of the trip.",
+         "C on arrival at the harbour."
         ],
         "answer": "B",
-        "why": "'We'd phone you by ten o'clock that morning.'"
+        "why": "The forecast is checked the evening before, but 'We'd phone you by ten o'clock on the day'."
        },
        {
         "n": 10,
-        "q": "Where should the caller collect the tickets?",
+        "q": "Where will the caller pick up the tickets?",
         "options": [
-         "A on the boat",
-         "B at the fish market",
-         "C at a green kiosk"
+         "A as he boards the boat",
+         "B beside the fish market",
+         "C close to the ferry terminal"
         ],
         "answer": "C",
-        "why": "'Just go to the green kiosk.'"
+        "why": "They used to be given out on the boat. The kiosk is not by the fish market but 'just outside the ferry terminal'."
        }
       ]
      }
@@ -389,7 +397,7 @@
      },
      {
       "s": "A",
-      "t": "The thing we get most complaints about is parking. Prices hardly ever come up, and nor does the weather, since there's not much I can do about that. But people drive round and round looking for a space, so do tell them about the free car park behind the station."
+      "t": "Now, complaints. There used to be plenty about the queues for coffee, until we brought in a second van. You might expect people to grumble about prices, but they hardly ever do. What really annoys them these days is driving round and round looking for a space, so do tell them about the free car park behind the station."
      },
      {
       "s": "A",
@@ -401,15 +409,15 @@
      },
      {
       "s": "A",
-      "t": "Hot food is popular, and the smoke used to drift into everyone's faces when those stalls were near the entrance. So this year we've put hot food at the top right, where the wind carries it away."
+      "t": "Hot food is popular, and the smoke used to drift into everyone's faces when those stalls were near the entrance. So this year we've moved hot food. I didn't want people eating next to the toilets, so it's along the same top edge of the plan, but at the other end, where the wind carries the smoke away."
      },
      {
       "s": "A",
-      "t": "The cheese stall needs to stay cool, so it's on the left hand side, level with the information desk, under the big tree."
+      "t": "The cheese stall needs to stay cool, so it's under the big tree on the left hand side. That's not the space you pass first as you come in, but the next one up, level with the information desk."
      },
      {
       "s": "A",
-      "t": "Fresh bread is always the first thing to sell out. The bread stall is right by the entrance, on your right as you come in."
+      "t": "Fresh bread is always the first thing to sell out. Last year we had the bread stall just to the left of the entrance, but the queue blocked the path, so we've swapped it over to the other side."
      },
      {
       "s": "A",
@@ -431,36 +439,36 @@
       "items": [
        {
         "n": 11,
-        "q": "Who started the market?",
+        "q": "Who was responsible for setting up the market?",
         "options": [
-         "A the local council",
-         "B a group of growers",
-         "C a supermarket"
+         "A the town council",
+         "B some local producers",
+         "C a supermarket company"
         ],
         "answer": "B",
-        "why": "'It was actually started by a group of growers.'"
+        "why": "'It was actually started by a group of growers.' The council became involved later."
        },
        {
         "n": 12,
-        "q": "What is required of all goods sold at the market?",
+        "q": "What is the most important rule about goods sold at the market?",
         "options": [
-         "A They must be organic.",
-         "B They must be produced locally by the seller.",
-         "C They must be cheaper than in shops."
+         "A They must be the seller's own produce.",
+         "B They must be organic.",
+         "C They must be bought from local wholesalers."
         ],
-        "answer": "B",
-        "why": "Goods must be grown or made 'by the person selling it, within fifty miles'."
+        "answer": "A",
+        "why": "Everything 'must have been grown or made by the person selling it'. It need not be organic, and buying from a wholesaler is not allowed."
        },
        {
         "n": 13,
-        "q": "What has increased most in the past year?",
+        "q": "According to George, how has the market changed most in the past year?",
         "options": [
-         "A the number of stalls",
-         "B the number of visitors",
-         "C the size of the site"
+         "A It has many more stalls.",
+         "B It occupies a larger site.",
+         "C It attracts more people."
         ],
-        "answer": "B",
-        "why": "'What has really increased is the number of visitors.'"
+        "answer": "C",
+        "why": "'What has really increased is the number of visitors.' Stalls are up only slightly and they are short of space."
        },
        {
         "n": 14,
@@ -475,20 +483,20 @@
        },
        {
         "n": 15,
-        "q": "What do visitors complain about most?",
+        "q": "What do visitors complain about most at present?",
         "options": [
-         "A parking",
-         "B prices",
-         "C the weather"
+         "A finding somewhere to park",
+         "B the prices that are charged",
+         "C waiting too long to be served"
         ],
         "answer": "A",
-        "why": "'The thing we get most complaints about is parking.'"
+        "why": "Queues were a problem in the past. 'What really annoys them these days is driving round and round looking for a space'."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Write the correct letter, A to G, next to Questions 16 to 20.",
+      "instructions": "Label the plan below. Write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
@@ -596,19 +604,19 @@
         "n": 16,
         "q": "hot food",
         "answer": "C",
-        "why": "'We've put hot food at the top right.'"
+        "why": "The toilets are at the top left, and hot food is 'along the same top edge of the plan, but at the other end', which is the top right."
        },
        {
         "n": 17,
         "q": "cheese stall",
         "answer": "D",
-        "why": "It is 'on the left hand side, level with the information desk'."
+        "why": "It is on the left, 'not the space you pass first as you come in, but the next one up, level with the information desk'."
        },
        {
         "n": 18,
         "q": "bread stall",
         "answer": "G",
-        "why": "It is 'right by the entrance, on your right as you come in'."
+        "why": "It was 'just to the left of the entrance' last year, but 'we've swapped it over to the other side', so it is by the entrance on the right."
        },
        {
         "n": 19,
@@ -758,7 +766,7 @@
      },
      {
       "s": "B",
-      "t": "And they were quite honest in the discussion. They admit they can't show cause and effect. It's the newspaper article that claimed breakfast makes you cleverer."
+      "t": "And they were quite honest in the discussion. They admit they can't show cause and effect. The school's website just gave the figures. It's the newspaper article that claimed breakfast makes you cleverer."
      },
      {
       "s": "A",
@@ -818,7 +826,7 @@
      },
      {
       "s": "A",
-      "t": "It was. Because of the holiday, it's now the twenty seventh. Send me an outline before then if you want comments."
+      "t": "It was. I moved it to the twenty fourth, and then somebody pointed out that that's a holiday, so you've got until the twenty seventh. Send me an outline before then if you want comments."
      }
     ],
     "groups": [
@@ -828,24 +836,24 @@
       "items": [
        {
         "n": 21,
-        "q": "What was Sam's reaction to the paper?",
+        "q": "How did Sam respond to the paper?",
         "options": [
-         "A He was persuaded immediately.",
-         "B He became more doubtful as he read.",
-         "C He thought it was irrelevant to him."
+         "A His confidence in its conclusions decreased.",
+         "B He was suspicious of its simple style.",
+         "C He was pleased that it agreed with him."
         ],
-        "answer": "B",
-        "why": "'The more I read, the less convinced I was.'"
+        "answer": "A",
+        "why": "'The more I read, the less convinced I was.' It was Chloe who was suspicious of the style."
        },
        {
         "n": 22,
         "q": "Which factor did the researchers fail to record?",
         "options": [
          "A family income",
-         "B hours of sleep",
-         "C age"
+         "B age",
+         "C hours of sleep"
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "Income was adjusted for; 'what they didn't record was how long the pupils had slept'."
        },
        {
@@ -863,7 +871,7 @@
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -872,14 +880,14 @@
         ],
         "q": "Which TWO strengths of the study do the students identify?",
         "options": [
-         "A the large number of schools",
-         "B a well established concentration test",
+         "A a well established concentration test",
+         "B the large number of schools",
          "C accurate records of what was eaten",
          "D an honest discussion of its limits",
          "E a long period of testing"
         ],
         "answers": [
-         "B",
+         "A",
          "D"
         ],
         "why": "Sam praises the standard test and Chloe says the authors were honest in the discussion."
@@ -892,58 +900,58 @@
       "items": [
        {
         "n": 26,
-        "q": "According to Chloe, the claim that breakfast makes you cleverer came from",
+        "q": "According to Chloe, who exaggerated the meaning of the results?",
         "options": [
-         "A the researchers.",
-         "B the school.",
-         "C a newspaper."
+         "A the researchers",
+         "B the school",
+         "C the press"
         ],
         "answer": "C",
-        "why": "'It's the newspaper article that claimed breakfast makes you cleverer.'"
+        "why": "'It's the newspaper article that claimed breakfast makes you cleverer.' The school only gave the figures."
        },
        {
         "n": 27,
-        "q": "Which improvement does the tutor approve of?",
+        "q": "Which idea for improving the study does the tutor support?",
         "options": [
-         "A preventing half the pupils from eating breakfast",
-         "B offering free breakfast to some classes",
-         "C testing pupils in the afternoon"
+         "A providing a meal at school for certain classes",
+         "B asking half of the pupils to go without food",
+         "C testing all the pupils on a single occasion"
         ],
-        "answer": "B",
-        "why": "She says of the free breakfast idea, 'That's much better.'"
+        "answer": "A",
+        "why": "She says of offering 'a free breakfast at school to half the classes' that it is 'much better'. Making children go hungry might not get ethical approval."
        },
        {
         "n": 28,
-        "q": "What will the students probably leave out of their critique?",
+        "q": "What do the students decide not to discuss in their critique?",
         "options": [
-         "A the statistical methods",
-         "B the summary",
-         "C the weaknesses"
+         "A how the results were calculated",
+         "B what the paper says overall",
+         "C what other researchers have done"
         ],
         "answer": "A",
-        "why": "'Probably the statistics. Their methods seemed fine.'"
+        "why": "They will leave out 'Probably the statistics. Their methods seemed fine.' A summary and one or two other studies will be included."
        },
        {
         "n": 29,
-        "q": "The tutor advises them to present the weaknesses",
+        "q": "What does the tutor advise about the organisation of the critique?",
         "options": [
-         "A in the order they appear in the paper.",
-         "B in order of importance.",
-         "C before the summary."
+         "A It should follow the sequence of the paper.",
+         "B It should deal with serious problems first.",
+         "C It should end with a brief summary."
         ],
         "answer": "B",
-        "why": "'Take the weaknesses in order of importance.'"
+        "why": "'Take the weaknesses in order of importance, not in the order they appear in the paper.' The summary comes at the start."
        },
        {
         "n": 30,
-        "q": "When is the critique now due?",
+        "q": "By what date must the critique be handed in?",
         "options": [
-         "A the seventeenth",
-         "B the twentieth",
+         "A the twentieth",
+         "B the twenty fourth",
          "C the twenty seventh"
         ],
         "answer": "C",
-        "why": "'Because of the holiday, it's now the twenty seventh.'"
+        "why": "The first two dates were changed, 'so you've got until the twenty seventh'."
        }
       ]
      }
@@ -1011,7 +1019,7 @@
      },
      {
       "s": "A",
-      "t": "In the early twentieth century, ideas shifted again. Instead of places for quiet strolling, many people now wanted places to be active. Playgrounds, sports pitches and swimming pools appeared. This was often called the reform movement, and it particularly aimed to get children off the streets."
+      "t": "In the early twentieth century, ideas shifted again. Instead of places for quiet strolling, many people now wanted places to be active. Playgrounds, sports pitches and swimming pools appeared. This was often called the reform movement. Factory workers certainly made use of the new facilities, but the people it particularly aimed to help were children, who had been playing in the streets."
      },
      {
       "s": "A",
@@ -1019,7 +1027,7 @@
      },
      {
       "s": "A",
-      "t": "Since the nineteen eighties there has been a revival. Some of the most admired new parks have been created on abandoned industrial land, such as old gasworks, docks and even a disused elevated railway. We also value parks for new reasons. Their trees lower summer temperatures, their soil absorbs rainwater, and they provide a habitat for wildlife. The difficulty that remains is money. A park is relatively cheap to open and expensive to maintain, and that's why many cities now depend on volunteers."
+      "t": "Since the nineteen eighties there has been a revival. Some of the most admired new parks have been created on abandoned industrial land, such as old gasworks, docks and even a disused elevated railway. We also value parks for new reasons. Their trees lower summer temperatures, their soil absorbs rainwater, and they provide a habitat for wildlife. The difficulty that remains is money. A park is relatively cheap to open and expensive to maintain, and although some cities have asked local businesses to pay, the results have been disappointing. In many places the work is now done by volunteers."
      },
      {
       "s": "A",
@@ -1029,15 +1037,67 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "table",
       "title": "The history of public parks",
+      "table": {
+       "headers": [
+        "Period",
+        "Subject",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Originally",
+         "Meaning of the word park",
+         "an enclosure for keeping {31}"
+        ],
+        [
+         "From the 17th century",
+         "Royal parks",
+         "rules about {32} often excluded the poor"
+        ],
+        [
+         "19th century",
+         "Reformers",
+         "described open spaces as the {33} of the city"
+        ],
+        [
+         "19th century",
+         "Other motives",
+         "some hoped that different {34} would learn mutual respect"
+        ],
+        [
+         "1847",
+         "Birkenhead",
+         "costs partly met by selling building {35}"
+        ],
+        [
+         "After Birkenhead",
+         "Central Park",
+         "roads placed in {36} to hide traffic"
+        ],
+        [
+         "Early 1900s",
+         "New facilities",
+         "the group they were mainly intended for: {37}"
+        ],
+        [
+         "Mid-century",
+         "Decline",
+         "some parks were divided by a new {38}"
+        ],
+        [
+         "Since the 1980s",
+         "Revival",
+         "recent benefit: trees reduce summer {39}; much of the upkeep is carried out by {40}"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Originally a park was an enclosure for keeping",
-        "after": "",
         "answers": [
          "deer"
         ],
@@ -1045,8 +1105,6 @@
        },
        {
         "n": 32,
-        "before": "Royal parks: rules about",
-        "after": "often excluded the poor",
         "answers": [
          "dress"
         ],
@@ -1054,8 +1112,6 @@
        },
        {
         "n": 33,
-        "before": "Reformers described open spaces as the",
-        "after": "of the city",
         "answers": [
          "lungs"
         ],
@@ -1063,8 +1119,6 @@
        },
        {
         "n": 34,
-        "before": "Some hoped that different",
-        "after": "would learn mutual respect",
         "answers": [
          "classes"
         ],
@@ -1072,8 +1126,6 @@
        },
        {
         "n": 35,
-        "before": "Birkenhead: costs partly met by selling building",
-        "after": "",
         "answers": [
          "plots"
         ],
@@ -1081,8 +1133,6 @@
        },
        {
         "n": 36,
-        "before": "Central Park: roads placed in",
-        "after": "to hide traffic",
         "answers": [
          "trenches"
         ],
@@ -1090,17 +1140,13 @@
        },
        {
         "n": 37,
-        "before": "Early 1900s: new facilities aimed especially at",
-        "after": "",
         "answers": [
          "children"
         ],
-        "why": "'It particularly aimed to get children off the streets.'"
+        "why": "Factory workers used the facilities, 'but the people it particularly aimed to help were children'."
        },
        {
         "n": 38,
-        "before": "Mid-century: some parks were divided by a new",
-        "after": "",
         "answers": [
          "highway"
         ],
@@ -1108,21 +1154,18 @@
        },
        {
         "n": 39,
-        "before": "Recent benefit: trees reduce summer",
-        "after": "",
         "answers": [
-         "temperatures"
+         "temperatures",
+         "temperature"
         ],
         "why": "'Their trees lower summer temperatures.'"
        },
        {
         "n": 40,
-        "before": "Many cities now rely on",
-        "after": "for upkeep",
         "answers": [
          "volunteers"
         ],
-        "why": "'Many cities now depend on volunteers.'"
+        "why": "Asking businesses to pay was disappointing. 'In many places the work is now done by volunteers.'"
        }
       ]
      }
@@ -1167,7 +1210,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1195,9 +1238,9 @@
        },
        {
         "n": 5,
-        "q": "Dutch windmills were used only for draining land.",
+        "q": "Dutch drainage mills generally worked independently of one another.",
         "answer": "FALSE",
-        "why": "Paragraph D: they also sawed timber, pressed oil and ground pigments."
+        "why": "Paragraph D: they were often arranged in rows, each passing the water up to the next, and boards decided when they pumped."
        },
        {
         "n": 6,
@@ -1216,17 +1259,17 @@
       "items": [
        {
         "n": 7,
-        "before": "Post mill: the miller used a long",
-        "after": "to turn the body",
+        "before": "Post mill: the miller moved the whole building by pushing a",
+        "after": "",
         "answers": [
          "pole"
         ],
-        "why": "Paragraph B: by means of a long pole."
+        "why": "Paragraph B: the miller pushed it round by means of a long pole. The post is what the mill was balanced on."
        },
        {
         "n": 8,
-        "before": "Tower mill: only the",
-        "after": "had to rotate",
+        "before": "Tower mill: the walls stayed still while the",
+        "after": "was turned to suit the wind",
         "answers": [
          "cap"
         ],
@@ -1234,48 +1277,48 @@
        },
        {
         "n": 9,
-        "before": "Sails later fitted with hinged",
-        "after": "that opened in gusts",
+        "before": "Later sails: cloth gave way to",
+        "after": ", which reacted automatically to strong winds",
         "answers": [
          "shutters"
         ],
-        "why": "Paragraph E: rows of hinged shutters."
+        "why": "Paragraph E: rows of hinged shutters that could open by themselves in a strong gust."
        },
        {
         "n": 10,
-        "before": "Decline in Europe was caused by the",
-        "after": "engine",
+        "before": "Decline in Europe: mills could not compete with",
+        "after": "power, which was available in calm weather",
         "answers": [
          "steam"
         ],
-        "why": "Paragraph F: the steam engine made windmills uneconomic."
+        "why": "Paragraph F: the steam engine, which could work on a still day, made windmills uneconomic."
        },
        {
         "n": 11,
-        "before": "American mills raised water from",
+        "before": "American West: farms and railways received water brought up from",
         "after": "",
         "answers": [
          "wells"
         ],
-        "why": "Paragraph F: pumped water from deep wells."
+        "why": "Paragraph F: the new type pumped water from deep wells for cattle, homesteads and railway locomotives."
        },
        {
         "n": 12,
-        "before": "1888: an American built a large machine to",
-        "after": "his house",
+        "before": "1888: an inventor generated electricity to",
+        "after": "his own home",
         "answers": [
          "light"
         ],
-        "why": "Paragraph G: an enormous machine built to light his house."
+        "why": "Paragraph G: an enormous machine in his garden to light his house."
        },
        {
         "n": 13,
-        "before": "Danish experiments: a few fast",
-        "after": "work better than many slow ones",
+        "before": "Danish experiments: greater efficiency came from having fewer, faster",
+        "after": "",
         "answers": [
          "blades"
         ],
-        "why": "Paragraph G: a few fast-moving blades were far more efficient."
+        "why": "Paragraph G: a few fast-moving blades were far more efficient than many slow ones."
        }
       ]
      }
@@ -1302,7 +1345,7 @@
      },
      {
       "label": "E",
-      "text": "Is there anything different about these people? A team of neuroscientists in London scanned the brains of leading competitors and compared them with those of volunteers matched for age and measured ability. They found no structural differences and no sign of superior intelligence. What did differ was activity: when memorising, the champions made greater use of areas associated with finding one's way through space, which is just what one would expect of people taking imaginary walks. The champions did not all use exactly the same system, but nearly all reported placing images along routes, including some who had never heard of the Greek or Roman origins of what they were doing."
+      "text": "Is there anything different about these people? A team of neuroscientists in London scanned the brains of leading competitors and compared them with those of volunteers of similar age and background. They found no structural differences and no sign of superior intelligence. What did differ was activity: when memorising, the champions made greater use of areas associated with finding one's way through space, which is just what one would expect of people taking imaginary walks. The champions did not all use exactly the same system, but nearly all reported placing images along routes, including some who had never heard of the Greek or Roman origins of what they were doing."
      },
      {
       "label": "F",
@@ -1320,7 +1363,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Which paragraph, A to H, contains the following information?",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.",
       "options": [
        {
         "key": "A",
@@ -1358,9 +1401,9 @@
       "items": [
        {
         "n": 14,
-        "q": "the kind of images that are easiest to remember",
+        "q": "the qualities that make a mental picture effective",
         "answer": "C",
-        "why": "Paragraph C: vivid, absurd or emotional images."
+        "why": "Paragraph C: images work best when they are vivid, absurd or emotional."
        },
        {
         "n": 15,
@@ -1370,9 +1413,9 @@
        },
        {
         "n": 16,
-        "q": "a distinction between remembering something and understanding it",
+        "q": "an example showing that recall is possible without deeper knowledge",
         "answer": "G",
-        "why": "Paragraph G: knowing the bone names is not knowing how the joint moves."
+        "why": "Paragraph G: a medical student may know the names of the bones without knowing how the joint moves."
        },
        {
         "n": 17,
@@ -1397,30 +1440,30 @@
       "items": [
        {
         "n": 19,
-        "before": "The method is said to date from a Greek",
-        "after": "who remembered where the guests at a meal had sat.",
+        "before": "The method is said to have been invented by a Greek",
+        "after": "who was able to identify the victims after a building collapsed.",
         "answers": [
          "poet"
         ],
-        "why": "Paragraph B: credited to a Greek poet."
+        "why": "Paragraph B: credited to a Greek poet, who named the victims by recalling where each had been sitting."
        },
        {
         "n": 20,
-        "before": "Romans later used it to remember long",
-        "after": ".",
+        "before": "In Rome it was taught to people who needed to deliver",
+        "after": "from memory.",
         "answers": [
          "speeches"
         ],
-        "why": "Paragraph B: for remembering long speeches."
+        "why": "Paragraph B: Roman teachers developed it into a method for remembering long speeches. Religious texts came later, in medieval times."
        },
        {
         "n": 21,
-        "before": "Brain scans of champions showed no sign of superior",
+        "before": "When London scientists studied champions, they found nothing unusual in the structure of their brains or in their level of",
         "after": ".",
         "answers": [
          "intelligence"
         ],
-        "why": "Paragraph E: no sign of superior intelligence."
+        "why": "Paragraph E: no structural differences and no sign of superior intelligence."
        },
        {
         "n": 22,
@@ -1441,21 +1484,21 @@
       "items": [
        {
         "n": 23,
-        "before": "Beginners in one study trained for six weeks and were tested on recalling lists of",
-        "after": ".",
+        "before": "The progress of beginners in one study was measured by how many",
+        "after": "they could remember from a list.",
         "answers": [
          "words"
         ],
-        "why": "Paragraph F: recalling lists of words."
+        "why": "Paragraph F: a test of recalling lists of words."
        },
        {
         "n": 24,
-        "before": "Champions may still be unable to remember where their",
-        "after": "are.",
+        "before": "Even champions may mislay everyday objects such as their",
+        "after": ".",
         "answers": [
          "keys"
         ],
-        "why": "Paragraph G: they forget where they have left their keys."
+        "why": "Paragraph G: they still forget where they have left their keys."
        },
        {
         "n": 25,
@@ -1468,8 +1511,8 @@
        },
        {
         "n": 26,
-        "before": "Testing yourself at growing",
-        "after": "is more helpful than rereading.",
+        "before": "Checking what you have learned works best if the",
+        "after": "between tests become longer.",
         "answers": [
          "intervals"
         ],
@@ -1514,31 +1557,31 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "instructions": "Reading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
-        "text": "Testing one approach against another"
+        "text": "Learning from controlled comparisons"
        },
        {
         "key": "ii",
-        "text": "Too many different things under one name"
+        "text": "The trouble with a single label"
        },
        {
         "key": "iii",
-        "text": "Ways in which help can do damage"
+        "text": "Harm that was never intended"
        },
        {
         "key": "iv",
-        "text": "Why public support for aid is falling"
+        "text": "Governments that hide their spending"
        },
        {
         "key": "v",
-        "text": "Success where goals are clearly defined"
+        "text": "Evidence in favour of limited targets"
        },
        {
         "key": "vi",
-        "text": "Handing over money directly"
+        "text": "Letting recipients choose for themselves"
        },
        {
         "key": "vii",
@@ -1546,11 +1589,11 @@
        },
        {
         "key": "viii",
-        "text": "The role of charities in disasters"
+        "text": "Trade as a replacement for aid"
        },
        {
         "key": "ix",
-        "text": "Repaying loans"
+        "text": "The need for better schools"
        }
       ],
       "items": [
@@ -1558,31 +1601,31 @@
         "n": 27,
         "q": "Paragraph B",
         "answer": "ii",
-        "why": "Paragraph B lists very different activities all called aid."
+        "why": "Paragraph B: very different activities are all called aid, so adding them together makes little sense. The figures are only a detail."
        },
        {
         "n": 28,
         "q": "Paragraph C",
         "answer": "v",
-        "why": "Paragraph C: an impressive record where the aim is narrow and measurable."
+        "why": "Paragraph C: the record is impressive where the aim is narrow and measurable. Schooling is only one example."
        },
        {
         "n": 29,
         "q": "Paragraph D",
         "answer": "iii",
-        "why": "Paragraph D describes harmful effects."
+        "why": "Paragraph D: aid can weaken tax collection and ruin local traders, and good intentions do not guarantee good effects."
        },
        {
         "n": 30,
         "q": "Paragraph E",
         "answer": "i",
-        "why": "Paragraph E describes randomised trials comparing ways of spending."
+        "why": "Paragraph E describes randomised trials that compare two ways of spending a sum."
        },
        {
         "n": 31,
         "q": "Paragraph F",
         "answer": "vi",
-        "why": "Paragraph F concerns unconditional cash."
+        "why": "Paragraph F: households receive money without conditions and decide what they need."
        },
        {
         "n": 32,
@@ -1601,11 +1644,11 @@
         "q": "Why does the writer say the usual question about aid cannot be answered?",
         "options": [
          "A Reliable figures do not exist.",
-         "B Aid consists of many unlike activities.",
+         "B Recipients do not report honestly.",
          "C Both sides refuse to give examples.",
-         "D Recipients do not report honestly."
+         "D Aid consists of many unlike activities."
         ],
-        "answer": "B",
+        "answer": "D",
         "why": "Paragraph A: aid is not one thing."
        },
        {
@@ -1636,19 +1679,19 @@
         "n": 36,
         "q": "According to paragraph F, cash transfers provide a way of",
         "options": [
-         "A replacing public services.",
-         "B judging whether other projects give good value.",
+         "A judging whether other projects give good value.",
+         "B replacing public services.",
          "C persuading people to start work.",
          "D reducing the number of donors."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph F: a project should show it is worth more than the money it costs."
        }
       ]
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 37,
@@ -1682,7 +1725,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The graph below shows the percentage of all retail sales that were made online in four countries between 2011 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe graph below shows the percentage of all retail sales that were made online in four countries between 2011 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "line",
     "title": "Online share of retail sales",
@@ -1749,7 +1792,7 @@
    ]
   },
   "task2": {
-   "prompt": "In some countries, many young people take a year off between finishing school and starting university, in order to work or travel. What are the advantages and disadvantages of doing this? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn some countries, many young people take a year off between finishing school and starting university, in order to work or travel. What are the advantages and disadvantages of doing this?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "It has become common in some countries for school leavers to spend a year working or travelling before they begin a degree. Although this break carries certain risks, it can bring considerable benefits if it is used well.\n\nThe main advantage is that young people gain maturity. A job in a shop, a factory or a care home teaches them to arrive on time, deal with difficult customers and manage a wage. Those who travel or volunteer abroad often learn to solve problems without their parents' help. A further benefit is that they have time to reflect. A student who has worked for some months in a hospital, for instance, will have a much clearer idea of whether nursing really suits them, and is therefore less likely to abandon the course later. Earnings can also reduce the need to borrow.\n\nOn the other hand, a year away from study has drawbacks. Some people find it hard to return to reading and examinations after a long interval, particularly in subjects such as mathematics, where skills fade without practice. There is also the danger that the time will be wasted; a young person with no plan may simply drift between casual jobs. Cost matters too, since extended travel is expensive and is realistic mainly for those whose families can support them. Finally, students who delay will graduate and start their careers a year later than their friends.\n\nIn conclusion, a gap year can produce more confident and better motivated students, but it can equally become a costly pause. Its value depends largely on whether the individual sets clear goals before it begins.",
    "modelNotes": [
     "Task Response: advantages and disadvantages are both developed with reasons and examples.",
@@ -1831,6 +1874,132 @@
     "q": "How might the internet change in the future?",
     "sample": "I expect we'll talk to it more and type less. It'll probably be built into all sorts of objects around the house. What I'm less sure about is privacy. People might start pushing back and demanding more control over their data."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    23,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    13,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

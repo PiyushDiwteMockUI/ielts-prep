@@ -110,7 +110,15 @@
      },
      {
       "s": "B",
-      "t": "So 48 a day. That's good."
+      "t": "My neighbour told me she only paid 45."
+     },
+     {
+      "s": "A",
+      "t": "That's what you get for a full week, so I can't offer you that for three days, I'm afraid."
+     },
+     {
+      "s": "B",
+      "t": "No, that's fair enough. It's still a good price."
      },
      {
       "s": "A",
@@ -118,11 +126,11 @@
      },
      {
       "s": "B",
-      "t": "He's not allergic to any foods, as far as we know. He used to have a bit of trouble with dairy, but he's grown out of that. But he does react badly to bee stings."
+      "t": "He's not allergic to any foods, as far as we know. He used to have a bit of trouble with dairy, but he's grown out of that. But he does react badly if he's stung. Wasps don't seem to bother him, strangely enough. It's bees."
      },
      {
       "s": "A",
-      "t": "Bee stings. Does he carry any medication?"
+      "t": "So, bee stings. Does he carry any medication?"
      },
      {
       "s": "B",
@@ -134,7 +142,7 @@
      },
      {
       "s": "B",
-      "t": "His grandmother. Her name's Joan, J-O-A-N."
+      "t": "I'd normally say my sister Helen, but she's away that week. It had better be his grandmother. Her name's Joan, J-O-A-N."
      },
      {
       "s": "A",
@@ -154,11 +162,11 @@
      },
      {
       "s": "A",
-      "t": "We give them fruit in the morning, so no need. But he will need a hat, even in winter. The sun can be quite strong when we're outside."
+      "t": "We give them fruit in the morning, so no need. We've got plenty of sun cream here as well. But he'll have to have his own hat, even in winter, because we're outside a lot."
      },
      {
       "s": "B",
-      "t": "A hat. Okay. Anything else?"
+      "t": "Okay, I'll find one. Anything else?"
      },
      {
       "s": "A",
@@ -170,7 +178,7 @@
      },
      {
       "s": "A",
-      "t": "On the Monday we've got a science show, and on Tuesday there's a cooking session, where they make their own pizzas. Some parents ask whether it costs extra, but it's all included."
+      "t": "On the Monday we've got a science show, and on Tuesday there's a cooking session. Last time they made biscuits, but it got rather messy, so we've switched to pizzas. Some parents ask whether it costs extra, but it's all included."
      },
      {
       "s": "B",
@@ -186,19 +194,27 @@
      },
      {
       "s": "A",
-      "t": "I'll send you an invoice by email, and you can pay by bank transfer. We need the money by Friday to hold the place."
+      "t": "I'll send you an invoice by email, and you can pay by bank transfer."
      },
      {
       "s": "B",
-      "t": "By Friday. No problem. Where do I drop him off, the main gate?"
+      "t": "Could I do that on Monday? That's when I get paid."
      },
      {
       "s": "A",
-      "t": "The main gate's locked during the holidays. Come round to the side entrance, next to the library, and ring the bell."
+      "t": "I'm sorry, but I can only hold the place until Friday."
      },
      {
       "s": "B",
-      "t": "The side entrance, by the library. Perfect. Thanks so much."
+      "t": "All right, I'll manage that. And where do I drop him off, the main gate?"
+     },
+     {
+      "s": "A",
+      "t": "The main gate's locked during the holidays. There's a side entrance by the gym, but the builders are using that. Go a little further along, to the door next to the library, and ring the bell."
+     },
+     {
+      "s": "B",
+      "t": "I'll find it. Thanks so much."
      },
      {
       "s": "A",
@@ -242,30 +258,31 @@
        },
        {
         "n": 4,
-        "before": "Cost per day with discount:",
+        "before": "Daily rate, not including early drop off:",
         "after": "dollars",
         "answers": [
          "48"
         ],
-        "why": "Booking three days brings the rate \"down to 48 dollars\"."
+        "why": "Booking three days brings the rate 'down to 48 dollars'. The normal rate is 55, and 45 is only for a full week."
        },
        {
         "n": 5,
-        "before": "Medical: reacts badly to",
-        "after": "stings",
+        "before": "Medical: swells up after a",
+        "after": "sting",
         "answers": [
          "bee"
         ],
-        "why": "\"He does react badly to bee stings\"; the dairy problem has gone."
+        "why": "Dairy and wasps are not a problem, but 'It's bees', and the employee notes 'bee stings'."
        },
        {
         "n": 6,
-        "before": "Emergency contact: his grandmother,",
+        "before": "Person to ring in an emergency:",
         "after": "",
         "answers": [
-         "joan"
+         "joan",
+         "grandmother"
         ],
-        "why": "\"His grandmother. Her name's Joan.\""
+        "why": "Helen is away, so 'It had better be his grandmother. Her name's Joan'."
        }
       ],
       "title": "Holiday club enrolment"
@@ -278,39 +295,40 @@
       "items": [
        {
         "n": 7,
-        "before": "Even in winter, Toby will need to bring a",
+        "before": "To protect him from the sun, Toby must bring a",
         "after": "",
         "answers": [
          "hat"
         ],
-        "why": "\"He will need a hat, even in winter.\""
+        "why": "Sun cream is provided, 'But he'll have to have his own hat, even in winter'."
        },
        {
         "n": 8,
-        "before": "On Tuesday the children will make their own",
+        "before": "In this year's cooking session, the children will be making",
         "after": "",
         "answers": [
-         "pizzas"
+         "pizzas",
+         "pizza"
         ],
-        "why": "There is a cooking session \"where they make their own pizzas\"."
+        "why": "Biscuits were made last time, but 'we've switched to pizzas'."
        },
        {
         "n": 9,
-        "before": "An invoice will be sent and can be paid by bank",
+        "before": "The club must receive the money no later than",
         "after": "",
         "answers": [
-         "transfer"
+         "friday"
         ],
-        "why": "\"You can pay by bank transfer.\""
+        "why": "She asks to pay on Monday, but 'I can only hold the place until Friday'."
        },
        {
         "n": 10,
-        "before": "The side entrance is next to the",
+        "before": "Toby should be taken to the entrance beside the",
         "after": "",
         "answers": [
          "library"
         ],
-        "why": "\"Come round to the side entrance, next to the library.\""
+        "why": "The main gate is locked and builders are using the entrance by the gym, so she should go 'to the door next to the library'."
        }
       ]
      }
@@ -350,7 +368,7 @@
      },
      {
       "s": "A",
-      "t": "Now, about the walk itself. We'll finish not back here but at the old railway station, which has a very good tea room. The route is mostly flat, but the cobbles can be slippery, so do watch your step. You're welcome to take photographs everywhere except inside the chapel."
+      "t": "Now, about the walk itself. In summer we make a loop and come back to this square. At this time of year I like to end somewhere warmer, so we'll say goodbye at the old railway station, which has a very good tea room. The route is mostly flat, but the cobbles can be slippery, so do watch your step. You're welcome to take photographs everywhere except inside the chapel."
      },
      {
       "s": "A",
@@ -370,19 +388,19 @@
      },
      {
       "s": "A",
-      "t": "First, the Corn Hall, that large building with the columns. Farmers once sold grain there. It was a cinema for a few decades, but since the cinema closed it has been used as an indoor market, and on Saturdays it's packed."
+      "t": "First, the Corn Hall, that large building with the columns. Farmers once sold grain there. It was a cinema for a few decades, but since the cinema closed it's been filled with stalls selling everything from cheese to second hand clothes, and on Saturdays it's packed."
      },
      {
       "s": "A",
-      "t": "Next we'll walk down to the Old Prison. It did house prisoners until about 1880. People expect it to be a museum now, but in fact it's been turned into a small hotel, and you can sleep in one of the cells if you fancy it."
+      "t": "Next we'll walk down to the Old Prison. It did house prisoners until about 1880. People expect it to be a museum now, but in fact you can book one of the cells for the night if you fancy it, with breakfast included."
      },
      {
       "s": "A",
-      "t": "From there we go to Fuller's Mill, beside the river. There was talk of making it into flats, but local people objected, and today it's an arts centre with studios where painters and potters work."
+      "t": "From there we go to Fuller's Mill, beside the river. There was talk of making it into flats, but local people objected, and today it's divided into studios, which painters and potters can rent quite cheaply."
      },
      {
       "s": "A",
-      "t": "Then up the hill to the Merchant's House, the oldest building that survived the fire. It was a private home until quite recently. It's now where the town council has its offices, so we can only see the entrance hall."
+      "t": "Then up the hill to the Merchant's House, the oldest building that survived the fire. It was a private home until quite recently. These days the mayor and the council staff have their desks there, so we can only see the entrance hall."
      },
      {
       "s": "A",
@@ -390,7 +408,7 @@
      },
      {
       "s": "A",
-      "t": "And finally, before the station, the Chapel of Saint Anne. Services stopped there many years ago. It has excellent acoustics, which explains its present use as a concert venue. If you're here on Friday evening, there's a string quartet playing."
+      "t": "And finally, before the station, the Chapel of Saint Anne. Services stopped there many years ago. It has excellent acoustics, though, so it would have been a shame to leave it empty. If you're here on Friday evening, there's a string quartet playing."
      },
      {
       "s": "A",
@@ -407,10 +425,10 @@
         "q": "Why did a settlement first develop at Ashcombe?",
         "options": [
          "A A castle offered protection.",
-         "B The river could be crossed there.",
-         "C There was a trade in wool."
+         "B There was a trade in wool.",
+         "C The river could be crossed there."
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "\"The reason there was a settlement here at all, though, was the river.\""
        },
        {
@@ -426,24 +444,24 @@
        },
        {
         "n": 13,
-        "q": "Where will the walk end?",
+        "q": "Where will today's walk end?",
         "options": [
-         "A at the starting point",
-         "B at the old railway station",
-         "C inside the chapel"
+         "A at the point where it started",
+         "B at a former transport building",
+         "C inside a religious building"
         ],
         "answer": "B",
-        "why": "\"We'll finish not back here but at the old railway station.\""
+        "why": "The loop back to the square is only for summer. 'We'll say goodbye at the old railway station.'"
        },
        {
         "n": 14,
         "q": "What can people on the walk get this week?",
         "options": [
-         "A free entry to the museum",
-         "B reduced entry to the museum",
+         "A reduced entry to the museum",
+         "B free entry to the museum",
          "C a free drink at the tea room"
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "The ticket \"gets you half price entry until the end of the week\"."
        },
        {
@@ -455,21 +473,21 @@
          "C training volunteers"
         ],
         "answer": "B",
-        "why": "Donations \"go towards repairing the clock tower\"; the museum used to benefit."
+        "why": "What is collected 'goes towards repairing the clock tower'; the museum used to benefit but now has its own funding."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What is each building used for today? Choose the correct letter, A to G.",
+      "instructions": "What is each building used for today? Choose your answers from the box and write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
-        "text": "a hotel"
+        "text": "accommodation for visitors"
        },
        {
         "key": "B",
-        "text": "a market"
+        "text": "a place to shop"
        },
        {
         "key": "C",
@@ -477,19 +495,19 @@
        },
        {
         "key": "D",
-        "text": "an arts centre"
+        "text": "workspace for artists"
        },
        {
         "key": "E",
-        "text": "council offices"
+        "text": "local government offices"
        },
        {
         "key": "F",
-        "text": "a concert venue"
+        "text": "musical performances"
        },
        {
         "key": "G",
-        "text": "flats"
+        "text": "private homes"
        }
       ],
       "items": [
@@ -497,31 +515,31 @@
         "n": 16,
         "q": "Corn Hall",
         "answer": "B",
-        "why": "It \"has been used as an indoor market\" since the cinema closed."
+        "why": "The cinema has closed and the hall has 'been filled with stalls selling everything from cheese to second hand clothes'."
        },
        {
         "n": 17,
         "q": "Old Prison",
         "answer": "A",
-        "why": "\"It's been turned into a small hotel.\""
+        "why": "It is not a museum: 'you can book one of the cells for the night'."
        },
        {
         "n": 18,
         "q": "Fuller's Mill",
         "answer": "D",
-        "why": "The plan for flats was rejected; \"today it's an arts centre\"."
+        "why": "The plan for flats was dropped, and 'today it's divided into studios, which painters and potters can rent'."
        },
        {
         "n": 19,
         "q": "Merchant's House",
         "answer": "E",
-        "why": "\"It's now where the town council has its offices.\""
+        "why": "It is no longer a private home: 'the mayor and the council staff have their desks there'."
        },
        {
         "n": 20,
         "q": "Chapel of Saint Anne",
         "answer": "F",
-        "why": "Its acoustics explain \"its present use as a concert venue\"."
+        "why": "Services have stopped. It has 'excellent acoustics' and 'there's a string quartet playing' on Friday."
        }
       ]
      }
@@ -551,7 +569,7 @@
     "script": [
      {
       "s": "A",
-      "t": "Come in, both of you. So, you've been out measuring the cliffs at Gull Point. How did it go?"
+      "t": "Come in, both of you. So, you've been out measuring the cliffs at Gull Point. How did it go, Leah?"
      },
      {
       "s": "B",
@@ -587,11 +605,11 @@
      },
      {
       "s": "B",
-      "t": "We'd planned to use a drone, but we couldn't get permission because of the nesting birds. So we fixed pegs at a set distance back from the cliff edge and measured from each peg to the edge with a tape."
+      "t": "We'd planned to use a drone. The department lent us one, and I'd worried it would be too windy to fly it, but in the end we couldn't get permission because of the nesting birds. So we fixed pegs at a set distance back from the cliff edge and measured from each peg to the edge with a tape."
      },
      {
       "s": "A",
-      "t": "How many pegs?"
+      "t": "How many pegs, Marcus?"
      },
      {
       "s": "C",
@@ -667,7 +685,7 @@
      },
      {
       "s": "C",
-      "t": "All right. So it needs shortening."
+      "t": "All right, I'll see what can go."
      },
      {
       "s": "A",
@@ -695,7 +713,7 @@
      },
      {
       "s": "C",
-      "t": "I did, but I've come round. Graphs would show the difference below the car park much more clearly. So the job there is to add graphs."
+      "t": "I did, but I've come round. Graphs would show the difference below the car park much more clearly. So that's the next job there."
      },
      {
       "s": "A",
@@ -741,25 +759,25 @@
       "items": [
        {
         "n": 21,
-        "q": "Why did the students choose Gull Point?",
+        "q": "What made the students choose Gull Point?",
         "options": [
-         "A It is eroding faster than other places.",
-         "B It is easy to reach.",
-         "C There are old photographs of it."
+         "A It is losing land faster than other places.",
+         "B It can be reached without difficulty.",
+         "C Its past appearance has been recorded."
         ],
         "answer": "C",
-        "why": "Marcus says photographs from the nineteen fifties decided it."
+        "why": "'What decided it was that there's a set of photographs of it going back to the nineteen fifties.' Sandby is eroding faster and Gull Point is harder to get to."
        },
        {
         "n": 22,
-        "q": "Why did they not use a drone?",
+        "q": "Why did the students decide against using a drone?",
         "options": [
-         "A They could not get permission.",
-         "B The weather was unsuitable.",
-         "C They could not afford one."
+         "A It was not allowed.",
+         "B There was too much wind.",
+         "C They were unable to borrow one."
         ],
         "answer": "A",
-        "why": "\"We couldn't get permission because of the nesting birds.\""
+        "why": "They had a drone and wind was only a worry, but 'we couldn't get permission because of the nesting birds'."
        },
        {
         "n": 23,
@@ -785,24 +803,24 @@
        },
        {
         "n": 25,
-        "q": "What do the students now think is causing the greatest loss?",
+        "q": "What do the students now believe is causing the greatest loss?",
         "options": [
-         "A wave action",
-         "B water draining from the car park",
-         "C damage by walkers"
+         "A the force of the sea",
+         "B water that soaks in from above",
+         "C the weight of parked vehicles"
         ],
         "answer": "B",
-        "why": "\"Rainwater running off the car park is soaking into the clay.\""
+        "why": "'Rainwater running off the car park is soaking into the clay and weakening it.' Waves were only their first idea."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What must be done with each section of the report? Choose the correct letter, A to F.",
+      "instructions": "What must be done with each section of the report? Choose your answers from the box and write the correct letter, A-F, next to Questions 26-30.",
       "options": [
        {
         "key": "A",
-        "text": "shorten it"
+        "text": "make it more concise"
        },
        {
         "key": "B",
@@ -810,11 +828,11 @@
        },
        {
         "key": "C",
-        "text": "rewrite it completely"
+        "text": "replace the existing version"
        },
        {
         "key": "D",
-        "text": "add graphs"
+        "text": "present the information visually"
        },
        {
         "key": "E",
@@ -822,7 +840,7 @@
        },
        {
         "key": "F",
-        "text": "nothing more, it is complete"
+        "text": "nothing more"
        }
       ],
       "items": [
@@ -830,7 +848,7 @@
         "n": 26,
         "q": "introduction",
         "answer": "A",
-        "why": "Marcus agrees: \"So it needs shortening.\""
+        "why": "It is written, but 'You need to cut about two hundred words.'"
        },
        {
         "n": 27,
@@ -842,13 +860,13 @@
         "n": 28,
         "q": "methodology",
         "answer": "C",
-        "why": "\"It has to be rewritten from scratch.\""
+        "why": "There is a draft, but 'It has to be rewritten from scratch.'"
        },
        {
         "n": 29,
         "q": "results",
         "answer": "D",
-        "why": "\"So the job there is to add graphs.\""
+        "why": "The figures exist, but they agree that 'Graphs would show the difference below the car park much more clearly.'"
        },
        {
         "n": 30,
@@ -932,14 +950,67 @@
     "groups": [
      {
       "type": "gap",
-      "layout": "notes",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
+      "layout": "table",
+      "title": "Glaciers as archives",
+      "table": {
+       "headers": [
+        "Source",
+        "Evidence",
+        "What we learn"
+       ],
+       "rows": [
+        [
+         "Ice layers",
+         "long cylinders of ice drilled out, called {31}",
+         "near the surface, years can be counted like the {32} of a tree"
+        ],
+        [
+         "Trapped air",
+         "small {33} inside the ice",
+         "ancient air is preserved in these"
+        ],
+        [
+         "Oxygen in the ice",
+         "proportion of heavy oxygen",
+         "varies with the {34} at the time the snow formed"
+        ],
+        [
+         "Impurities",
+         "{35}",
+         "volcanic eruptions can be identified from this"
+        ],
+        [
+         "Impurities",
+         "a large quantity of {36}",
+         "suggests that few plants were covering the soil"
+        ],
+        [
+         "Impurities",
+         "grains of {37}",
+         "show which plants were growing downwind"
+        ],
+        [
+         "Landscape",
+         "ridges called {38}",
+         "left by retreating ice"
+        ],
+        [
+         "Landscape",
+         "{39} left on the ground by rocks dragged beneath the ice",
+         "show the direction of flow"
+        ],
+        [
+         "Threatened glaciers",
+         "samples are being stored in a snow cave in {40}",
+         "can be studied by future scientists"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Long cylinders of ice drilled out are called",
-        "after": "",
         "answers": [
          "cores"
         ],
@@ -947,8 +1018,6 @@
        },
        {
         "n": 32,
-        "before": "Near the surface, years can be counted like the",
-        "after": "of a tree",
         "answers": [
          "rings"
         ],
@@ -956,8 +1025,6 @@
        },
        {
         "n": 33,
-        "before": "Ancient air is preserved in small",
-        "after": "inside the ice",
         "answers": [
          "bubbles",
          "pockets"
@@ -966,18 +1033,14 @@
        },
        {
         "n": 34,
-        "before": "The proportion of heavy oxygen indicates past",
-        "after": "",
         "answers": [
          "temperature",
          "temperatures"
         ],
-        "why": "\"The ice itself also tells us about temperature.\""
+        "why": "'The ice itself also tells us about temperature', because the proportion of heavy oxygen 'changes with how cold it is when it forms'."
        },
        {
         "n": 35,
-        "before": "Volcanic eruptions can be identified from",
-        "after": "",
         "answers": [
          "ash"
         ],
@@ -985,17 +1048,13 @@
        },
        {
         "n": 36,
-        "before": "Much",
-        "after": "suggests a dry, windy period",
         "answers": [
          "dust"
         ],
-        "why": "\"A great deal of dust suggests that conditions were dry and windy.\""
+        "why": "'A great deal of dust suggests that conditions were dry and windy, with less vegetation holding the soil down.'"
        },
        {
         "n": 37,
-        "before": "Grains of",
-        "after": "show which plants were growing downwind",
         "answers": [
          "pollen"
         ],
@@ -1003,8 +1062,6 @@
        },
        {
         "n": 38,
-        "before": "Ridges left by retreating ice are called",
-        "after": "",
         "answers": [
          "moraines"
         ],
@@ -1012,8 +1069,6 @@
        },
        {
         "n": 39,
-        "before": "Rocks dragged beneath the ice leave",
-        "after": "on the ground, showing the direction of flow",
         "answers": [
          "scratches"
         ],
@@ -1021,15 +1076,12 @@
        },
        {
         "n": 40,
-        "before": "Threatened cores are being stored in a snow cave in",
-        "after": "",
         "answers": [
          "antarctica"
         ],
         "why": "They are stored \"in a snow cave in Antarctica\"."
        }
-      ],
-      "title": "Glaciers as archives"
+      ]
      }
     ]
    }
@@ -1072,7 +1124,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1094,15 +1146,15 @@
        },
        {
         "n": 4,
-        "q": "Cork is removed in summer because it separates more easily then.",
+        "q": "The time of year affects how easily the bark can be removed.",
         "answer": "TRUE",
-        "why": "Paragraph B says it comes away most easily in summer."
+        "why": "Paragraph B: workers cut the bark in summer, when it comes away most easily."
        },
        {
         "n": 5,
-        "q": "Romans used cork to close jars.",
+        "q": "Containers were closed with cork long before strong glass bottles were made.",
         "answer": "TRUE",
-        "why": "Paragraph D lists lids for jars among ancient uses."
+        "why": "Paragraph D: Greeks and Romans used it for lids for jars, while strong glass bottles date from the seventeenth century."
        },
        {
         "n": 6,
@@ -1126,53 +1178,53 @@
       "items": [
        {
         "n": 8,
-        "before": "The cell walls of cork contain a",
-        "after": "substance which keeps water out.",
+        "before": "Cork keeps out water because there is something",
+        "after": "in the walls of its cells.",
         "answers": [
          "waxy"
         ],
-        "why": "Paragraph C: a waxy substance that resists water."
+        "why": "Paragraph C: the cell walls contain a waxy substance that resists water."
        },
        {
         "n": 9,
-        "before": "The air trapped in cork makes it good at absorbing",
-        "after": "",
+        "before": "The air held inside cork reduces the passage of heat and the effects of",
+        "after": ".",
         "answers": [
          "vibration"
         ],
-        "why": "Paragraph C: a good absorber of vibration."
+        "why": "Paragraph C: trapped air makes cork a poor conductor of heat and a good absorber of vibration."
        },
        {
         "n": 10,
-        "before": "Left over",
-        "after": "are pressed into floor tiles and wall panels.",
+        "before": "After stoppers have been cut, the remaining",
+        "after": "can be made into coverings for floors and walls.",
         "answers": [
          "granules"
         ],
-        "why": "Paragraph E: granules are pressed into floor tiles and panels."
+        "why": "Paragraph E: granules left over from cutting are pressed into floor tiles and wall panels."
        },
        {
         "n": 11,
-        "before": "Bags and shoes made of cork are sold as a substitute for",
-        "after": "",
+        "before": "Some fashion items are now made of cork instead of",
+        "after": ".",
         "answers": [
          "leather"
         ],
-        "why": "Paragraph E: bags and shoes sold as an alternative to leather."
+        "why": "Paragraph E: bags and shoes are sold as an alternative to leather."
        },
        {
         "n": 12,
-        "before": "Even the",
-        "after": "from cork can be burnt to give factories energy.",
+        "before": "Factories get some of their power from cork in the form of",
+        "after": ".",
         "answers": [
          "dust"
         ],
-        "why": "Paragraph E: even the dust can be burnt."
+        "why": "Paragraph E: even the dust can be burnt to supply energy to the factories."
        },
        {
         "n": 13,
-        "before": "Without an income from cork, the woods might be neglected and taken over by",
-        "after": "",
+        "before": "If cork became less profitable, some woods might fill with",
+        "after": "and be at greater risk from fire.",
         "answers": [
          "scrub"
         ],
@@ -1211,37 +1263,37 @@
      },
      {
       "label": "G",
-      "text": "Captive octopuses have acquired a reputation for mischief: blocking drains, squirting water at lamps, escaping from tanks. Keepers often interpret this as boredom or dislike of particular people. Some of these accounts may be accurate, but anecdotes are easily shaped by what the observer expects. Controlled experiments are difficult, partly because an octopus that is uninterested will simply not take part. What can be said with confidence is that intelligence has appeared at least twice along very separate branches of life, and that studying the second case may show which features of our own minds are necessary and which are merely one way of doing things. Such knowledge may also prove practical, since engineers designing soft robots have begun to study how an arm can act sensibly without waiting for instructions."
+      "text": "Captive octopuses have acquired a reputation for mischief: blocking drains, squirting water at lamps, escaping from tanks. Keepers often interpret this as boredom or dislike of particular people. Some of this may be accurate, but anecdotes are easily shaped by what the observer expects. Controlled experiments are difficult, partly because an octopus that is uninterested will simply not take part. What can be said with confidence is that intelligence has appeared at least twice along very separate branches of life, and that studying the second case may show which features of our own minds are necessary and which are merely one way of doing things. Such knowledge may also prove practical, since engineers designing soft robots have begun to study how an arm can act sensibly without waiting for instructions."
      }
     ],
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs A to F from the list below.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A-F from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
-        "text": "A nervous system spread through the body"
+        "text": "Control shared between the centre and the limbs"
        },
        {
         "key": "ii",
-        "text": "An animal far removed from other clever species"
+        "text": "Familiar abilities in an unfamiliar creature"
        },
        {
         "key": "iii",
-        "text": "The difficulty of training octopuses in the wild"
+        "text": "The advantages of a longer life"
        },
        {
         "key": "iv",
-        "text": "Evidence that the brain can direct an individual limb"
+        "text": "An experiment that casts doubt on a popular description"
        },
        {
         "key": "v",
-        "text": "Doubts about learning by observation"
+        "text": "Disagreement about a social skill"
        },
        {
         "key": "vi",
-        "text": "Carrying materials for future use"
+        "text": "Present inconvenience for later advantage"
        },
        {
         "key": "vii",
@@ -1249,7 +1301,7 @@
        },
        {
         "key": "viii",
-        "text": "How octopuses communicate with each other"
+        "text": "How a hard shell keeps enemies away"
        },
        {
         "key": "ix",
@@ -1261,31 +1313,31 @@
         "n": 14,
         "q": "Paragraph A",
         "answer": "ii",
-        "why": "It stresses how distant the octopus is from other problem solvers."
+        "why": "Paragraph A: the octopus solves problems well but is very unlike other problem solvers."
        },
        {
         "n": 15,
         "q": "Paragraph B",
         "answer": "i",
-        "why": "It describes neurons distributed through the arms."
+        "why": "Paragraph B: the brain issues general instructions while the neurons in the arms work out the details."
        },
        {
         "n": 16,
         "q": "Paragraph C",
         "answer": "iv",
-        "why": "The maze experiment shows central control of one arm."
+        "why": "Paragraph C: the maze results suggest that \"nine minds in one body\" is a misleading phrase."
        },
        {
         "n": 17,
         "q": "Paragraph D",
         "answer": "v",
-        "why": "It questions whether octopuses learn by watching."
+        "why": "Paragraph D: whether octopuses learn by watching one another is contentious."
        },
        {
         "n": 18,
         "q": "Paragraph E",
         "answer": "vi",
-        "why": "It describes carrying coconut shells for later shelter."
+        "why": "Paragraph E: carrying shells is slow and dangerous, but they provide a shelter later."
        },
        {
         "n": 19,
@@ -1297,7 +1349,7 @@
      },
      {
       "type": "match",
-      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
        {
         "key": "A",
@@ -1331,15 +1383,15 @@
       "items": [
        {
         "n": 20,
-        "q": "a comparison of the number of nerve cells in an octopus and in another animal",
+        "q": "a way in which an octopus is similar to a familiar mammal",
         "answer": "B",
-        "why": "Paragraph B: around five hundred million neurons, comparable to a dog."
+        "why": "Paragraph B: it has around five hundred million neurons, comparable to a dog."
        },
        {
         "n": 21,
-        "q": "an indication of how long ago octopuses and humans had a shared ancestor",
+        "q": "an estimate of when two very different lines of descent separated",
         "answer": "A",
-        "why": "Paragraph A: more than five hundred million years ago."
+        "why": "Paragraph A: the last common ancestor of octopuses and humans lived more than five hundred million years ago."
        },
        {
         "n": 22,
@@ -1435,24 +1487,24 @@
         "q": "In the first paragraph, the writer says that a tax on sugary drinks",
         "options": [
          "A is mainly a way of raising money",
-         "B is justified under certain conditions",
+         "B raises no reasonable objections",
          "C should be rejected as intrusive",
-         "D raises no reasonable objections"
+         "D is justified under certain conditions"
         ],
-        "answer": "B",
+        "answer": "D",
         "why": "Paragraph A: justified, but only if honestly presented and carefully designed."
        },
        {
         "n": 28,
         "q": "Why does the writer mention publicly funded health care?",
         "options": [
-         "A to show that the costs of illness affect other people",
-         "B to argue that treatment should be limited",
-         "C to explain why drinks are cheap",
-         "D to compare different countries"
+         "A to suggest that drinking habits are not a purely private matter",
+         "B to argue that treatment for some illnesses should be limited",
+         "C to explain why some countries consume more sugar than others",
+         "D to show that the tax would pay for hospital treatment"
         ],
         "answer": "A",
-        "why": "Paragraph B: the shared cost weakens the argument that it is private."
+        "why": "Paragraph B: the shared cost weakens the argument that what a person drinks is nobody else's business."
        },
        {
         "n": 29,
@@ -1470,19 +1522,19 @@
         "n": 30,
         "q": "What advantage does a banded tax have over a flat tax?",
         "options": [
-         "A It is easier to collect.",
-         "B It encourages firms to reduce sugar.",
-         "C It raises more money.",
-         "D It affects only imported drinks."
+         "A It is easier for shoppers to understand.",
+         "B It can work without any effort from consumers.",
+         "C It raises more money from large companies.",
+         "D It causes a greater fall in the number of drinks sold."
         ],
         "answer": "B",
-        "why": "Paragraph D: companies have a reason to change recipes."
+        "why": "Paragraph D: companies change their recipes, which reduces the sugar people consume without requiring them to make any decision."
        }
       ]
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 31,
@@ -1498,9 +1550,9 @@
        },
        {
         "n": 33,
-        "q": "Revenue from the tax should be used to benefit the communities that pay most.",
+        "q": "Money raised by the tax ought to be used in ways that help the people it was collected from.",
         "answer": "YES",
-        "why": "Paragraph E: spend it where it will be felt by those who paid."
+        "why": "Paragraph E: the government 'should spend the revenue where it will be felt by those who paid it'."
        },
        {
         "n": 34,
@@ -1524,11 +1576,11 @@
      },
      {
       "type": "match",
-      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
       "options": [
        {
         "key": "A",
-        "text": "because it supplies little apart from sugar."
+        "text": "because they supply little apart from sugar."
        },
        {
         "key": "B",
@@ -1566,15 +1618,15 @@
        },
        {
         "n": 39,
-        "q": "The writer would not yet extend the tax to foods, partly",
-        "answer": "C",
-        "why": "Paragraph G: a tax difficult to explain will not survive."
+        "q": "Soft drinks are treated as a special case",
+        "answer": "A",
+        "why": "Paragraph G: they are unusual in supplying much sugar and almost nothing else."
        },
        {
         "n": 40,
-        "q": "A soft drink is a suitable target",
-        "answer": "A",
-        "why": "Paragraph G: much sugar and almost nothing else."
+        "q": "The writer would not yet extend the tax to foods, partly",
+        "answer": "C",
+        "why": "Paragraph G: foods are more complicated, and a tax that is difficult to explain will not survive."
        }
       ]
      }
@@ -1584,7 +1636,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The table below shows how four public libraries in one city were used in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table below shows how four public libraries in one city were used in 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "table",
     "title": "Use of four city libraries in 2023",
@@ -1646,7 +1698,7 @@
    ]
   },
   "task2": {
-   "prompt": "Some people believe that children learn better in single-sex schools. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that children learn better in single-sex schools. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Whether boys and girls should be educated separately is a question that parents still argue about. Although single-sex schools can help some pupils, I largely disagree that children learn better in them.\n\nSupporters make two reasonable points. First, some teenagers are self-conscious around the opposite sex, and may contribute more freely to lessons without that audience. A girl who hesitates to ask a question in a physics class, for instance, might feel braver among other girls. Second, separate schools may weaken stereotypes about which subjects belong to whom, since somebody has to lead the chemistry club or sing in the choir regardless of gender.\n\nHowever, I am not convinced that these benefits come mainly from separation. Many single-sex schools are private or selective, so their strong examination results often reflect the backgrounds of their pupils and the money available to teachers. When schools with similar intakes are compared, the advantage tends to shrink considerably. Good teaching, manageable class sizes and a culture in which questions are welcomed seem to matter far more, and all of these can be provided in a mixed school.\n\nThere is also a social cost to consider. School is where young people learn to cooperate with others, and most will later work in teams that include both men and women. Those who have rarely worked alongside the other sex may find this unfamiliar, and they may hold simpler ideas about how different groups think and behave.\n\nIn conclusion, I accept that a minority of children may be more confident in a single-sex setting, and families should be free to choose one. As a general rule, though, I believe the quality of a school matters much more than who attends it.",
    "modelNotes": [
     "Task Response: a clear degree of disagreement is stated and kept throughout.",
@@ -1729,6 +1781,132 @@
     "q": "Is it important for workplaces to celebrate achievements?",
     "sample": "I'd say so, though it needn't be a big affair. A sincere thank you in front of colleagues goes a long way. What doesn't work is a compulsory party at the end of a long week, which can feel like more work."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

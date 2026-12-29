@@ -5,7 +5,7 @@
   "parts": [
    {
     "part": 1,
-    "context": "A woman telephones a shop to report a fault with her washing machine.",
+    "context": "You will hear a woman telephoning a shop to report a fault with her washing machine.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -42,11 +42,11 @@
      },
      {
       "s": "B",
-      "t": "Flat 3, Kingfisher Court, on Weaver Street."
+      "t": "Flat 3, Kingfisher Court, on Weaver Street. That's W, E, A, V, E, R."
      },
      {
       "s": "A",
-      "t": "Weaver Street. Do you have your receipt? The order number is printed at the top."
+      "t": "Thank you. Do you have your receipt? The order number is printed at the top."
      },
      {
       "s": "B",
@@ -54,15 +54,15 @@
      },
      {
       "s": "A",
-      "t": "KH 5296. Yes, I've found you. You bought the machine in, let me see, March of last year."
+      "t": "KH 5296. Yes, I've found you. When did you buy it, do you remember?"
      },
      {
       "s": "B",
-      "t": "Was it? I thought it was May."
+      "t": "It was May of last year, I think. It was just before my birthday."
      },
      {
       "s": "A",
-      "t": "The order was placed in March. It wasn't delivered until May, which may be why you remember that. The guarantee runs for two years from delivery, so you're well covered."
+      "t": "Ah, that's when we delivered it. The order went through in March. But the guarantee runs for two years from delivery, so you're well covered."
      },
      {
       "s": "B",
@@ -114,11 +114,11 @@
      },
      {
       "s": "B",
-      "t": "Friday would be best."
+      "t": "Thursday would be lovely. Oh, wait. That's when the electrician's coming, and he'll have the power off."
      },
      {
       "s": "A",
-      "t": "Friday it is. We offer a morning slot, from 8 till 1, or an afternoon one."
+      "t": "The other one, then. We offer a morning slot, from 8 till 1, or an afternoon one."
      },
      {
       "s": "B",
@@ -138,11 +138,11 @@
      },
      {
       "s": "B",
-      "t": "There is, but the buzzer's broken, so he should use the side door by the bins. I'll leave it unlocked."
+      "t": "There is, but the buzzer's broken, and the caretaker isn't allowed to open up for visitors. There's a way in at the side, by the bins, so I'll leave that unlocked."
      },
      {
       "s": "A",
-      "t": "Side door. I've noted that. One more thing. Parking. Is there anywhere for the van?"
+      "t": "I've noted that. One more thing. Parking. Is there anywhere for the van?"
      },
      {
       "s": "B",
@@ -162,7 +162,7 @@
      },
      {
       "s": "B",
-      "t": "Good. Should I do anything before Friday?"
+      "t": "Good. Should I do anything before he comes?"
      },
      {
       "s": "A",
@@ -174,11 +174,11 @@
      },
      {
       "s": "A",
-      "t": "I'll send you a text this afternoon with the job number."
+      "t": "You do. We used to post a letter, and you'll still get an email afterwards saying what was done. But the job number will come to your mobile this afternoon."
      },
      {
       "s": "B",
-      "t": "A text is fine. Will the engineer bring a new pump with him?"
+      "t": "A message is fine. Will the engineer bring a new pump with him?"
      },
      {
       "s": "A",
@@ -196,7 +196,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Repair request",
@@ -217,7 +217,7 @@
         "answers": [
          "weaver"
         ],
-        "why": "'Flat 3, Kingfisher Court, on Weaver Street.'"
+        "why": "She spells it: 'Weaver Street. That's W, E, A, V, E, R.'"
        },
        {
         "n": 3,
@@ -230,12 +230,12 @@
        },
        {
         "n": 4,
-        "before": "Month of purchase:",
+        "before": "Month order was placed:",
         "after": "",
         "answers": [
          "march"
         ],
-        "why": "'The order was placed in March'; May was the delivery."
+        "why": "'The order went through in March.' May was when the machine was delivered."
        },
        {
         "n": 5,
@@ -270,18 +270,18 @@
          "C Friday"
         ],
         "answer": "C",
-        "why": "'Friday would be best.' 'Friday it is.'"
+        "why": "Offered Thursday or Friday, she remembers the electrician is coming on Thursday, so they settle on 'the other one'."
        },
        {
         "n": 8,
         "q": "How should the engineer get into the building?",
         "options": [
          "A by ringing the buzzer",
-         "B through the side door",
+         "B by using a different door",
          "C by asking the caretaker to open up"
         ],
         "answer": "B",
-        "why": "'The buzzer's broken, so he should use the side door.'"
+        "why": "'There's a way in at the side, by the bins, so I'll leave that unlocked.' The buzzer is broken and the caretaker can't let visitors in."
        },
        {
         "n": 9,
@@ -299,11 +299,11 @@
         "q": "How will the job number be sent?",
         "options": [
          "A by email",
-         "B by text",
+         "B by text message",
          "C by post"
         ],
         "answer": "B",
-        "why": "'I'll send you a text this afternoon with the job number.'"
+        "why": "'The job number will come to your mobile this afternoon', and she says 'a message is fine'. The email comes after the repair and letters are no longer sent."
        }
       ]
      }
@@ -311,7 +311,7 @@
    },
    {
     "part": 2,
-    "context": "A student guide gives an orientation tour talk to new students on a university campus.",
+    "context": "You will hear a student guide giving an orientation talk to new students on a university campus.",
     "accent": "en-AU",
     "speakers": [
      {
@@ -327,15 +327,15 @@
      },
      {
       "s": "A",
-      "t": "First, the tour itself. It takes about an hour and a quarter. We'll finish at the sports hall, not back here, so if you've left a bag in this room, please take it with you now."
+      "t": "First, the tour itself. It takes about an hour and a quarter. We used to say goodbye at the library, but that's now our halfway stop, and we go on to the sports hall and leave you there. So if you've left a bag in this room, please take it with you now."
      },
      {
       "s": "A",
-      "t": "Your student card. You'll have collected it at registration, or you'll do so this afternoon. It gets you into the buildings and it's your library card. A lot of new students think they can also use it to pay for food, but that changed last year, and the cafes only take bank cards now. You can, however, use it to get the reduced fare on the number 16 bus, which is worth knowing."
+      "t": "Your student card. You'll have collected it at registration, or you'll do so this afternoon. It gets you into the buildings and it's your library card. A lot of new students think they can also use it to pay for food, but that changed last year, and the cafes only take bank cards now. Printing isn't on the card either; you need a separate account. You can, however, use it to get the reduced fare on the number 16 bus, which is worth knowing."
      },
      {
       "s": "A",
-      "t": "The library. It's open all night during exam periods. For the rest of the year it closes at midnight. The thing I'd really recommend is the training session on how to search for journal articles. It's not compulsory, but everyone I know who skipped it regretted it when their first essay was due."
+      "t": "The library. It's open all night during exam periods. For the rest of the year it closes at midnight. Don't rush out to buy the textbooks, because most of them are on the shelves. What I would do is go to the training session on how to search for journal articles. It's not compulsory, but everyone I know who skipped it regretted it when their first essay was due."
      },
      {
       "s": "A",
@@ -355,19 +355,19 @@
      },
      {
       "s": "A",
-      "t": "Next to it is the Octagon. You'd think, from the shape, that it was a lecture theatre. It's actually the health centre. You can see a nurse or a doctor there, and you should register in your first fortnight."
+      "t": "Next to it is the Octagon. You'd think, from the shape, that it was a lecture theatre, and every year somebody turns up there with a notebook. It's actually where you go with a bad chest or a twisted ankle, and you should register in your first fortnight."
      },
      {
       "s": "A",
-      "t": "The Linden Rooms are the low building by the lake. There was a bar there once. It's now a quiet study space, with no phones and no talking, which is brilliant when your flatmates are noisy."
+      "t": "The Linden Rooms are the low building by the lake. There was a bar there once. These days nobody's allowed to say a word, let alone use a phone, which is brilliant when you've got an essay to write and your flatmates are noisy."
      },
      {
       "s": "A",
-      "t": "Then there's Ferris House. That's where the computer help desk is. If your password stops working or you can't connect to the wireless, that's your place."
+      "t": "Then there's Ferris House. It has nothing to lend you, whatever the old signs say. But if your password stops working or you can't connect to the wireless, that's your place."
      },
      {
       "s": "A",
-      "t": "And the Weston Centre, the glass one. You can borrow cameras, recorders and laptops there, free of charge, for up to a week. Very few students realise this."
+      "t": "And the Weston Centre, the glass one. If you need a camera, a recorder or a laptop for a project, they'll hand one over for up to a week, and it won't cost you anything. Very few students realise this."
      },
      {
       "s": "A",
@@ -404,29 +404,29 @@
          "C at the sports hall."
         ],
         "answer": "C",
-        "why": "'We'll finish at the sports hall, not back here.'"
+        "why": "'We go on to the sports hall and leave you there.' The library is only halfway, and the group does not return to this room."
        },
        {
         "n": 12,
         "q": "The student card can now be used to",
         "options": [
          "A pay for food on campus.",
-         "B get cheaper bus travel.",
-         "C collect parcels."
+         "B travel at a lower price.",
+         "C print documents."
         ],
         "answer": "B",
-        "why": "'You can, however, use it to get the reduced fare on the number 16 bus.'"
+        "why": "'You can, however, use it to get the reduced fare on the number 16 bus.' Food and printing are not on the card."
        },
        {
         "n": 13,
         "q": "What does Josh strongly recommend?",
         "options": [
-         "A a session on searching for articles",
-         "B studying in the library at night",
-         "C buying the course textbooks early"
+         "A learning how to find academic sources",
+         "B working in the library late at night",
+         "C getting the textbooks early"
         ],
         "answer": "A",
-        "why": "'The thing I'd really recommend is the training session.'"
+        "why": "'What I would do is go to the training session on how to search for journal articles.' He advises against rushing to buy textbooks."
        },
        {
         "n": 14,
@@ -443,9 +443,9 @@
         "n": 15,
         "q": "What is Josh's advice about clubs?",
         "options": [
-         "A Join as many as possible on Saturday.",
-         "B Try meetings before paying.",
-         "C Wait until the second term."
+         "A Join a wide range at the fair.",
+         "B Go along before committing yourself.",
+         "C Choose the ones with low fees."
         ],
         "answer": "B",
         "why": "'Go to the free first meetings before you pay any membership fees.'"
@@ -454,7 +454,7 @@
      },
      {
       "type": "match",
-      "instructions": "What can students now do in each building? Choose five answers from A to G.",
+      "instructions": "What can students now do in each building? Choose your answers from the box and write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
@@ -496,25 +496,25 @@
         "n": 17,
         "q": "The Octagon",
         "answer": "F",
-        "why": "'It's actually the health centre.'"
+        "why": "'It's actually where you go with a bad chest or a twisted ankle.' It only looks like a lecture theatre."
        },
        {
         "n": 18,
         "q": "Linden Rooms",
         "answer": "G",
-        "why": "'Now a quiet study space, with no phones and no talking.'"
+        "why": "'These days nobody's allowed to say a word... which is brilliant when you've got an essay to write.' The bar has gone."
        },
        {
         "n": 19,
         "q": "Ferris House",
         "answer": "A",
-        "why": "'That's where the computer help desk is.'"
+        "why": "'If your password stops working or you can't connect to the wireless, that's your place.' It has nothing to lend."
        },
        {
         "n": 20,
         "q": "Weston Centre",
         "answer": "B",
-        "why": "'You can borrow cameras, recorders and laptops there.'"
+        "why": "'If you need a camera, a recorder or a laptop for a project, they'll hand one over for up to a week.'"
        }
       ]
      }
@@ -522,7 +522,7 @@
    },
    {
     "part": 3,
-    "context": "Two psychology students, Nadia and Ben, give each other and their tutor feedback on an experiment.",
+    "context": "You will hear two psychology students, Nadia and Ben, discussing feedback on an experiment with their tutor.",
     "accent": "en-US",
     "speakers": [
      {
@@ -620,7 +620,7 @@
      },
      {
       "s": "T",
-      "t": "You don't need the lab. A quiet seminar room is enough, as long as you use the same headphones."
+      "t": "You don't need the lab. I wouldn't do it over the internet, because you can't control what people hear, but any room we teach in will do if it's quiet, as long as you use the same headphones."
      },
      {
       "s": "B",
@@ -640,7 +640,7 @@
      },
      {
       "s": "T",
-      "t": "Shorter and focused is better than long. What about the statistics?"
+      "t": "It won't. Keep what leads up to your question and let the rest go. What about the statistics?"
      },
      {
       "s": "N",
@@ -652,7 +652,7 @@
      },
      {
       "s": "N",
-      "t": "He says the results prove that lyrics damage memory. I'd say prove is much too strong. The difference was small."
+      "t": "He says the results prove that lyrics damage memory. The difference was small, so I'd be a lot more careful than that."
      },
      {
       "s": "B",
@@ -688,7 +688,7 @@
      },
      {
       "s": "N",
-      "t": "Several are in the wrong format. I marked them in the margin. I can send him the department guide."
+      "t": "They're all there, but he's mixed two different styles. I marked them in the margin. I can send him the department guide."
      },
      {
       "s": "T",
@@ -718,7 +718,7 @@
     "groups": [
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -782,18 +782,18 @@
         "n": 26,
         "q": "Where will Ben collect the extra data?",
         "options": [
-         "A in the lab",
-         "B in a seminar room",
+         "A in a classroom",
+         "B in the lab",
          "C online"
         ],
-        "answer": "B",
-        "why": "'You don't need the lab. A quiet seminar room is enough.'"
+        "answer": "A",
+        "why": "'Any room we teach in will do if it's quiet.' The lab is not needed and the internet is ruled out."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What is said about each part of the report? Choose four answers from A to F.",
+      "instructions": "What is said about each part of the report? Choose your answers from the box and write the correct letter, A-F, next to Questions 27-30.",
       "options": [
        {
         "key": "A",
@@ -825,7 +825,7 @@
         "n": 27,
         "q": "Introduction",
         "answer": "A",
-        "why": "'It covers too much.'"
+        "why": "'It covers too much', and the tutor says, 'Keep what leads up to your question and let the rest go.'"
        },
        {
         "n": 28,
@@ -837,13 +837,13 @@
         "n": 29,
         "q": "Discussion",
         "answer": "B",
-        "why": "'Prove is much too strong.'"
+        "why": "He writes that the results 'prove' it, but 'the difference was small, so I'd be a lot more careful than that'."
        },
        {
         "n": 30,
         "q": "References",
         "answer": "D",
-        "why": "'Several are in the wrong format.'"
+        "why": "'They're all there, but he's mixed two different styles.'"
        }
       ]
      }
@@ -851,7 +851,7 @@
    },
    {
     "part": 4,
-    "context": "A lecture about how scientists monitor volcanoes.",
+    "context": "You will hear part of a lecture about how scientists monitor volcanoes.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -905,7 +905,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "notes",
       "title": "Monitoring volcanoes",
@@ -957,7 +957,7 @@
        },
        {
         "n": 36,
-        "before": "Heat: crater lakes may get hotter or change",
+        "before": "Heat: the water in a crater may warm up or turn a different",
         "after": "",
         "answers": [
          "colour",
@@ -994,12 +994,12 @@
        },
        {
         "n": 40,
-        "before": "Equipment may be stolen or buried under",
+        "before": "Instruments may be taken by thieves or end up beneath a layer of",
         "after": "",
         "answers": [
          "ash"
         ],
-        "why": "'Simply buried by ash.'"
+        "why": "They can be stolen 'or simply buried by ash'."
        }
       ]
      }
@@ -1044,7 +1044,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the sentences below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "sentences",
       "items": [
@@ -1077,82 +1077,82 @@
        },
        {
         "n": 4,
-        "before": "One horse could pull a boat carrying about",
+        "before": "On water, a single animal could move a load of some",
         "after": "tonnes.",
         "answers": [
          "30",
          "thirty"
         ],
-        "why": "Paragraph C: 'around thirty tonnes'."
+        "why": "Paragraph C: a horse on a towpath could pull 'around thirty tonnes'. A wagon and team managed only a couple of tonnes."
        },
        {
         "n": 5,
-        "before": "The bed of a canal was sealed with a mixture called",
-        "after": "",
+        "before": "A material known as",
+        "after": "kept water from escaping through the bottom of a canal.",
         "answers": [
          "puddle"
         ],
-        "why": "Paragraph D: 'lined with puddle'."
+        "why": "Paragraph D: 'the bed was lined with puddle' to prevent water from leaking away."
        },
        {
         "n": 6,
-        "before": "Boats are raised or lowered between levels by means of chambers called",
+        "before": "The enclosed chambers in which boats changed height were known as",
         "after": ".",
         "answers": [
          "locks"
         ],
-        "why": "Paragraph D: 'locks, chambers with gates at each end'."
+        "why": "Paragraph D: 'Changes in level were managed by locks, chambers with gates at each end'."
        },
        {
         "n": 7,
-        "before": "Boatmen used their",
-        "after": "to move boats through some tunnels.",
+        "before": "Where a tunnel lacked a towpath, boats were driven forward by pressure from the men's",
+        "after": ".",
         "answers": [
          "feet"
         ],
-        "why": "Paragraph D: they 'pushed against the walls or roof with their feet'."
+        "why": "Paragraph D: boatmen lay on their backs and 'pushed against the walls or roof with their feet'."
        }
       ]
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 8,
-        "q": "Britain was the first country to build canals.",
-        "answer": "FALSE",
-        "why": "Paragraph B: China and France had built canals earlier."
+        "q": "France had a canal linking two coasts before the canal age began in Britain.",
+        "answer": "TRUE",
+        "why": "Paragraph B: the French canal was completed in 1681; the event seen as the start of the British canal age came in 1761."
        },
        {
         "n": 9,
-        "q": "James Brindley had studied engineering at a university.",
+        "q": "James Brindley had spent many years in formal education.",
         "answer": "FALSE",
-        "why": "Paragraph B: he had little formal education."
+        "why": "Paragraph B: he 'had little formal education'."
        },
        {
         "n": 10,
-        "q": "Every canal company formed in the 1790s made money for its investors.",
+        "q": "Shareholders in the canals of the 1790s could depend on receiving some return.",
         "answer": "FALSE",
-        "why": "Paragraph C: some never paid their shareholders anything."
+        "why": "Paragraph C: some schemes 'never paid their shareholders anything'."
        },
        {
         "n": 11,
-        "q": "Navvies were paid more than farm labourers.",
+        "q": "Many navvies had previously worked as farm labourers.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph D describes their work but says nothing about wages."
+        "why": "Paragraph D describes the navvies' work but says nothing about their earlier jobs."
        },
        {
         "n": 12,
-        "q": "Pottery was less likely to be damaged when it was sent by canal than by road.",
+        "q": "Wedgwood's goods were at greater risk on the roads than on the water.",
         "answer": "TRUE",
-        "why": "Paragraph E: 'far fewer breakages than jolting carts'."
+        "why": "Paragraph E: canals carried fragile wares 'with far fewer breakages than jolting carts'."
        },
        {
         "n": 13,
-        "q": "Some canals are busier with boats now than in the industrial period.",
+        "q": "The number of boats on certain canals has now passed its industrial-age peak.",
         "answer": "TRUE",
-        "why": "Paragraph G: more boats use some canals than at the height of the industrial era."
+        "why": "Paragraph G: 'more boats use some British canals than did at the height of the industrial era'."
        }
       ]
      }
@@ -1193,39 +1193,39 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Choose the correct heading for each of paragraphs B to G from the list of headings.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-viii.",
       "options": [
        {
         "key": "i",
-        "text": "Learning to like new foods"
+        "text": "How dislikes can be overcome"
        },
        {
         "key": "ii",
-        "text": "A widespread error about the mouth"
+        "text": "A false idea that was slow to disappear"
        },
        {
         "key": "iii",
-        "text": "The high cost of fine flavours"
+        "text": "The effect of price on enjoyment"
        },
        {
         "key": "iv",
-        "text": "How a limited number of detectors identifies countless odours"
+        "text": "A huge range from a small set of parts"
        },
        {
         "key": "v",
-        "text": "Influences from the other senses and from expectations"
+        "text": "Outside signals that shape our judgement"
        },
        {
         "key": "vi",
-        "text": "Individual differences in perception"
+        "text": "Why one dish is not the same for everyone"
        },
        {
         "key": "vii",
-        "text": "Putting the research to work"
+        "text": "From research to everyday benefit"
        },
        {
         "key": "viii",
-        "text": "Why animals smell better than humans"
+        "text": "The link between scent and the past"
        }
       ],
       "items": [
@@ -1233,51 +1233,55 @@
         "n": 14,
         "q": "Paragraph B",
         "answer": "ii",
-        "why": "The tongue map is described as a long-lasting mistake."
+        "why": "Paragraph B: the tongue map is a mistake that 'survived in school textbooks for decades'."
        },
        {
         "n": 15,
         "q": "Paragraph C",
         "answer": "iv",
-        "why": "About four hundred receptor types combine in patterns."
+        "why": "Paragraph C: about four hundred receptor types combine in patterns to identify an enormous range of smells. Memory (viii) is only one detail."
        },
        {
         "n": 16,
         "q": "Paragraph D",
         "answer": "vi",
-        "why": "Inherited and age-related differences between people."
+        "why": "Paragraph D: inherited and age-related differences mean people may not be 'tasting the same thing'."
        },
        {
         "n": 17,
         "q": "Paragraph E",
         "answer": "i",
-        "why": "Repeated exposure teaches people to accept flavours."
+        "why": "Paragraph E: repeated exposure teaches people to accept flavours they first refused."
        },
        {
         "n": 18,
         "q": "Paragraph F",
         "answer": "v",
-        "why": "Colour, sound and price affect judgements."
+        "why": "Paragraph F: colour, sound, texture and price all affect judgements. Price alone (iii) is only one example."
        },
        {
         "n": 19,
         "q": "Paragraph G",
         "answer": "vii",
-        "why": "Uses in food manufacture and medicine."
+        "why": "Paragraph G: uses in food manufacture and medicine."
        }
       ]
      },
      {
       "type": "gap",
-      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "summary",
-      "title": "Taste and smell",
+      "layout": "flow",
+      "title": "How we perceive flavour",
+      "steps": [
+       "The tongue can detect only a few qualities, of which the one called {20} is typical of ripe tomatoes",
+       "Chewing sends aromas to the nose by a route that begins at the rear of the {21}",
+       "Receptors in the nose respond",
+       "The brain recognises a {22} in the activity of the receptors, making a great deal out of a few elements, as an {23} does"
+      ],
       "items": [
        {
         "n": 20,
-        "before": "The tongue can detect only a few qualities, including the savoury one known as",
-        "after": "",
         "answers": [
          "umami"
         ],
@@ -1285,8 +1289,6 @@
        },
        {
         "n": 21,
-        "before": ". Flavour depends largely on smell, as aromas rise from the back of the",
-        "after": "to the nose.",
         "answers": [
          "throat"
         ],
@@ -1294,8 +1296,6 @@
        },
        {
         "n": 22,
-        "before": "The brain interprets a",
-        "after": "of receptor activity,",
         "answers": [
          "pattern"
         ],
@@ -1303,8 +1303,6 @@
        },
        {
         "n": 23,
-        "before": "rather as words are built from an",
-        "after": "",
         "answers": [
          "alphabet"
         ],
@@ -1314,7 +1312,7 @@
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -1323,17 +1321,17 @@
         ],
         "q": "Which TWO of the following statements are made in the passage?",
         "options": [
-         "A Babies can meet some flavours before they are born.",
-         "B Older people have more taste buds than children.",
-         "C Making a crunch sound louder can change opinions about freshness.",
-         "D Cooking destroys most aromas.",
-         "E Smell training works for every patient."
+         "A Contact with certain flavours can begin before birth.",
+         "B Ageing reduces the number of taste buds.",
+         "C Hearing plays a part in how fresh a food seems.",
+         "D Trained tasters can identify a wine whatever its colour.",
+         "E Patients who practise smelling regain the sense completely."
         ],
         "answers": [
          "A",
          "C"
         ],
-        "why": "Paragraph E mentions flavours reaching the baby before birth; paragraph F the louder crunch."
+        "why": "Paragraph E says flavours from the mother's diet reach the baby before birth, and paragraph F that crisps are judged fresher when the crunch is louder."
        }
       ]
      },
@@ -1345,13 +1343,13 @@
         "n": 26,
         "q": "Why does the writer mention vanilla?",
         "options": [
-         "A to show that natural flavours are healthier",
-         "B to illustrate how smell can affect perceived sweetness",
-         "C to explain why children like desserts",
+         "A to show how manufacturers hide poor ingredients",
+         "B to show that smell can influence another sense",
+         "C to explain why sugar is so hard to replace",
          "D to describe a treatment for loss of smell"
         ],
         "answer": "B",
-        "why": "Paragraph G: aromas 'can make a product seem sweeter than it is'."
+        "why": "Paragraph G: adding an aroma such as vanilla 'can make a product seem sweeter than it is'."
        }
       ]
      }
@@ -1402,12 +1400,12 @@
         "n": 27,
         "q": "In the first paragraph, the writer says that the case for reducing handwriting is",
         "options": [
-         "A entirely mistaken.",
-         "B understandable but based on a limited view.",
+         "A understandable but based on a limited view.",
+         "B entirely mistaken.",
          "C supported by strong evidence.",
          "D mainly about saving money."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph A: 'though not foolish, rests on too narrow an idea'."
        },
        {
@@ -1462,25 +1460,25 @@
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 32,
-        "q": "Laptops should be banned from university lectures.",
+        "q": "Research on note-taking justifies keeping laptops out of lectures.",
         "answer": "NO",
-        "why": "Paragraph E: it would be 'unwise to ban laptops'."
+        "why": "Paragraph E: later studies found a weaker effect, so it would be 'unwise to ban laptops on the strength of it'."
        },
        {
         "n": 33,
-        "q": "Examiners can be affected by how readable writing is.",
+        "q": "Examiners may be swayed by the look of a script despite instructions to the contrary.",
         "answer": "YES",
-        "why": "Paragraph F: markers 'may be influenced by legibility'."
+        "why": "Paragraph F: markers 'may be influenced by legibility even when told not to be'."
        },
        {
         "n": 34,
-        "q": "Left-handed children need separate handwriting lessons.",
+        "q": "Handwritten examinations take longer to mark than typed ones.",
         "answer": "NOT GIVEN",
-        "why": "The passage does not discuss left-handed children."
+        "why": "Paragraph F says many examinations are written by hand and that legibility may influence markers, but nothing about how long marking takes."
        },
        {
         "n": 35,
@@ -1490,23 +1488,23 @@
        },
        {
         "n": 36,
-        "q": "Teachers today are less skilled at teaching handwriting than in the past.",
+        "q": "Most teachers would like to spend less time on handwriting.",
         "answer": "NOT GIVEN",
-        "why": "No comparison of teachers' skill is made."
+        "why": "The passage says some systems have reduced handwriting time, but not what teachers would like."
        }
       ]
      },
      {
       "type": "gap",
-      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "summary",
       "title": "The writer's proposal",
       "items": [
        {
         "n": 37,
-        "before": "In the early years, handwriting lessons should be short and",
-        "after": "",
+        "before": "Young children need lessons that are brief but",
+        "after": ",",
         "answers": [
          "frequent"
         ],
@@ -1514,30 +1512,30 @@
        },
        {
         "n": 38,
-        "before": "and continue until children can write",
-        "after": "without thought.",
+        "before": "and these should continue until they can write",
+        "after": "with no conscious effort.",
         "answers": [
          "legibly"
         ],
-        "why": "Paragraph G: 'write legibly without thinking about it'."
+        "why": "Paragraph G: until children can 'write legibly without thinking about it'."
        },
        {
         "n": 39,
-        "before": "After that,",
-        "after": "should be taught just as seriously,",
+        "before": "The next stage is",
+        "after": ", which deserves the same attention,",
         "answers": [
          "typing"
         ],
-        "why": "Paragraph G: 'Typing should then be introduced'."
+        "why": "Paragraph G: 'Typing should then be introduced and taught with equal seriousness'."
        },
        {
         "n": 40,
-        "before": "so that pupils have two dependable",
-        "after": "to choose between.",
+        "before": "since the goal is for pupils to have a pair of",
+        "after": "and to know when each is appropriate.",
         "answers": [
          "tools"
         ],
-        "why": "Paragraph G: 'two reliable tools'."
+        "why": "Paragraph G: 'to give children two reliable tools and the judgement to know which suits the task'."
        }
       ]
      }
@@ -1547,7 +1545,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The line graph shows the percentage of people in three age groups who owned a smartphone in one country between 2011 and 2021. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe line graph below shows the percentage of people in three age groups who owned a smartphone in one country between 2011 and 2021.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "line",
     "title": "Smartphone ownership by age group",
@@ -1608,7 +1606,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many places, a number of people who have served prison sentences go on to commit further crimes. Why does this happen? What can be done to reduce it? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many places, a number of people who have served prison sentences go on to commit further crimes. Why does this happen? What can be done to reduce it?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "It is a common and worrying fact that some people who leave prison soon find themselves back inside. In my view, this is mainly because release often returns them to the very problems that led to offending, and the solution lies in preparing them properly for life outside.\n\nOne major cause is the difficulty of finding work. Many employers are unwilling to hire someone with a criminal record, and a number of prisoners lack basic qualifications in the first place. Without a regular wage or a stable address, returning to theft or drug dealing may seem the only way to survive. A further cause is the influence of other people. During a sentence, an offender is surrounded by criminals and may lose contact with family members who could offer support. After release, he or she is likely to rejoin old friends and fall into familiar habits.\n\nTo address this, prisons should treat education and training as central rather than optional. If inmates learn a trade such as plumbing or cooking, and can read and write confidently, they have a realistic chance of earning an honest living. Governments could also offer tax reductions to companies that employ former prisoners. Equally important is support after release, including temporary housing, treatment for addiction and a mentor who can help with practical matters such as opening a bank account. Finally, for minor offences, community service may be preferable to a short sentence, since it keeps people close to their jobs and families.\n\nIn conclusion, repeat offending stems largely from unemployment, isolation and bad influences. Punishment alone does little to change these conditions, whereas training and practical help can reduce crime and benefit society as a whole.",
    "modelNotes": [
     "Task Response: both questions are answered fully, with causes linked to matching solutions.",
@@ -1626,6 +1624,22 @@
     "sample": "I share a flat on the edge of the city centre with two friends. It's small, but it's close to everything."
    },
    {
+    "q": "What do you like about living there?",
+    "sample": "The convenience, mainly. I can walk to work, and there's a good market two streets away. It does get noisy at weekends, though."
+   },
+   {
+    "q": "Do you cook for yourself?",
+    "sample": "Most evenings, yes. Nothing fancy, usually a quick pasta or a curry that lasts two days."
+   },
+   {
+    "q": "How often do you do laundry?",
+    "sample": "About twice a week. I do a big wash at the weekend and then a smaller one, mainly sports things, midweek."
+   },
+   {
+    "q": "Which household chore do you like least?",
+    "sample": "Ironing, without a doubt. I avoid buying anything that creases easily."
+   },
+   {
     "q": "Do you enjoy giving presents?",
     "sample": "I really do, especially when I've had a good idea in advance. What I don't like is rushing round the shops the day before."
    },
@@ -1638,24 +1652,8 @@
     "sample": "Usually an object, because it shows you've thought about the person. That said, students are often very grateful for money."
    },
    {
-    "q": "How often do you do laundry?",
-    "sample": "About twice a week. I do a big wash at the weekend and then a smaller one, mainly sports things, midweek."
-   },
-   {
-    "q": "Which household chore do you like least?",
-    "sample": "Ironing, without a doubt. I avoid buying anything that creases easily."
-   },
-   {
-    "q": "Do you cook for yourself?",
-    "sample": "Most evenings, yes. Nothing fancy, usually a quick pasta or a curry that lasts two days."
-   },
-   {
-    "q": "Is there a smell that reminds you of your childhood?",
-    "sample": "The smell of bread baking. My aunt used to bake on Sundays and you could smell it from the garden."
-   },
-   {
-    "q": "Do you write much by hand?",
-    "sample": "Not a lot, only shopping lists and the odd birthday card. My handwriting has definitely got worse."
+    "q": "Do you find it easy to choose presents for people?",
+    "sample": "It depends who it's for. My sister's easy because she tells me what she wants, but my father always says he doesn't need anything."
    }
   ],
   "part2": {
@@ -1695,6 +1693,132 @@
     "q": "Why do some wealthy people give away large sums?",
     "sample": "Some genuinely care about a cause, perhaps because of personal experience. Others may want to be remembered, or to improve their reputation. I don't think the motive matters enormously if the money does some good."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

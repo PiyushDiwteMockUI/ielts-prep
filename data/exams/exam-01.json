@@ -5,7 +5,7 @@
   "parts": [
    {
     "part": 1,
-    "context": "A man telephones a community sports centre to ask about becoming a member.",
+    "context": "You will hear a man telephoning a community sports centre to ask about becoming a member.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -86,11 +86,11 @@
      },
      {
       "s": "A",
-      "t": "There are two main options. Full membership covers everything, including the gym and all the classes, and that's 48 pounds a month. Or there's the off peak one at 33 pounds, but that only lets you in between nine and four."
+      "t": "There are two main options. Full membership covers everything, including the gym and all the classes, and that's gone up from 45 pounds a month to 48. Or there's the off peak one at 33, but that only lets you in between nine and four."
      },
      {
       "s": "B",
-      "t": "That's no good to me if I want to swim before work. I'll go for the full one, at 48."
+      "t": "That's no good to me if I want to swim before work. I'll have to go for the full one, then."
      },
      {
       "s": "A",
@@ -98,7 +98,7 @@
      },
      {
       "s": "B",
-      "t": "So just 10 pounds. That's good. Can I just check, is there a minimum contract? I was caught out by that at my last gym."
+      "t": "Oh, that's good news. Can I just check, is there a minimum contract? I was caught out by that at my last gym."
      },
      {
       "s": "A",
@@ -142,23 +142,23 @@
      },
      {
       "s": "B",
-      "t": "Would my passport do?"
+      "t": "Would my passport do? Or my bank card?"
      },
      {
       "s": "A",
-      "t": "I'm afraid a passport doesn't show where you live. A recent bank statement would be perfect."
+      "t": "I'm afraid neither of those shows where you live. A recent bank statement would be perfect."
      },
      {
       "s": "B",
-      "t": "Fine, I'll bring a bank statement. And what about parking? I might drive sometimes."
+      "t": "Fine, I can manage that. And what about parking? I might drive sometimes."
      },
      {
       "s": "A",
-      "t": "The car park at the front is quite small and it's pay and display. But members can park free behind the library, which is just next door."
+      "t": "The car park at the front is quite small and it's pay and display. Some people use the supermarket, but they'll fine you after an hour. What members can do is leave the car behind the library, and that doesn't cost anything."
      },
      {
       "s": "B",
-      "t": "Behind the library. That's useful to know."
+      "t": "That's useful to know."
      },
      {
       "s": "A",
@@ -178,19 +178,19 @@
      },
      {
       "s": "A",
-      "t": "I can book your induction now. We have Friday morning or Saturday afternoon."
+      "t": "I can book your induction now. There's one on Friday at ten."
      },
      {
       "s": "B",
-      "t": "I'm working on Friday, so Saturday, please."
+      "t": "I'm working on Friday. What about Sunday?"
      },
      {
       "s": "A",
-      "t": "Saturday at two o'clock. You'll be seeing one of our instructors, called Priya. That's P-R-I-Y-A. Just ask for her at reception."
+      "t": "There's nobody here to run it on a Sunday, I'm afraid. I could do Saturday, though, at two o'clock. It's usually Marcus who takes them, but he's away this month, so you'll be seeing Priya. That's P-R-I-Y-A. Just ask for her at reception."
      },
      {
       "s": "B",
-      "t": "Priya. Lovely. Oh, one last thing. How did you want me to pay?"
+      "t": "Two o'clock's fine. Oh, one last thing. How did you want me to pay?"
      },
      {
       "s": "A",
@@ -202,7 +202,7 @@
      },
      {
       "s": "A",
-      "t": "You're very welcome, Mr Okafor. We'll see you on Saturday."
+      "t": "You're very welcome, Mr Okafor. We'll see you at the weekend."
      }
     ],
     "groups": [
@@ -242,16 +242,16 @@
        },
        {
         "n": 4,
-        "before": "Full membership: £",
+        "before": "Cost of membership chosen: £",
         "after": "per month",
         "answers": [
          "48"
         ],
-        "why": "Full membership is \"48 pounds a month\"; 33 pounds is the off peak rate, which he rejects."
+        "why": "Full membership has \"gone up from 45 pounds a month to 48\"; 33 pounds is the off peak rate, which he rejects."
        },
        {
         "n": 5,
-        "before": "Joining fee today: £",
+        "before": "Joining fee for this caller: £",
         "after": "",
         "answers": [
          "10",
@@ -270,21 +270,21 @@
        },
        {
         "n": 7,
-        "before": "Bring a recent bank",
-        "after": "as proof of address",
+        "before": "Evidence of address: a bank",
+        "after": "",
         "answers": [
          "statement"
         ],
-        "why": "\"A recent bank statement would be perfect\"; a passport is not accepted."
+        "why": "\"A recent bank statement would be perfect\"; a passport or a bank card does not show where he lives."
        },
        {
         "n": 8,
-        "before": "Free parking: behind the",
+        "before": "No charge for parking: behind the",
         "after": "",
         "answers": [
          "library"
         ],
-        "why": "\"Members can park free behind the library.\""
+        "why": "Members can \"leave the car behind the library, and that doesn't cost anything\"; the supermarket fines people after an hour."
        },
        {
         "n": 9,
@@ -293,16 +293,16 @@
         "answers": [
          "saturday"
         ],
-        "why": "He is working on Friday, so he says \"Saturday, please\"."
+        "why": "He is working on Friday and nobody can run it on Sunday, so she offers \"Saturday, though, at two o'clock\" and he accepts."
        },
        {
         "n": 10,
-        "before": "Instructor's name:",
+        "before": "Name of instructor for the induction:",
         "after": "",
         "answers": [
          "priya"
         ],
-        "why": "\"One of our instructors, called Priya.\""
+        "why": "Marcus is away, \"so you'll be seeing Priya. That's P-R-I-Y-A.\""
        }
       ]
      }
@@ -310,7 +310,7 @@
    },
    {
     "part": 2,
-    "context": "A coordinator talks to a group of new volunteers at a city farm.",
+    "context": "You will hear a coordinator talking to a group of new volunteers at a city farm.",
     "accent": "en-AU",
     "speakers": [
      {
@@ -338,11 +338,11 @@
      },
      {
       "s": "A",
-      "t": "Now, your shifts. Each one lasts four hours. We used to ask people to commit to every week, but we found that put a lot of people off. What we ask now is that you come at least twice a month. If you can do more, wonderful."
+      "t": "Now, your shifts. Each one lasts four hours. We used to ask people to commit to every week, but we found that put a lot of people off. Somebody then suggested once a month, but people forgot what they'd learned in between. What we ask now is a minimum of two visits a month. If you can do more, wonderful."
      },
      {
       "s": "A",
-      "t": "On clothing, we'll lend you gloves and waterproofs, so don't go out and buy any. What we can't provide is footwear, so please come in strong boots. You'd be surprised how many people turn up in canvas shoes."
+      "t": "On clothing, don't rush out and buy a whole outfit. There are gloves and waterproofs here for everyone. We used to keep a stock of boots as well, but nobody could ever find a pair that fitted, so those are now down to you. You'd be surprised how many people turn up in canvas shoes."
      },
      {
       "s": "A",
@@ -362,11 +362,11 @@
      },
      {
       "s": "A",
-      "t": "Then there's the hen run. We moved the hens last spring because foxes were getting in from the railway side. They're now over on the left of the site, just beyond the pond, so between the pond and the barn."
+      "t": "Then there's the hen run. The hens used to be in the narrow strip between the pond and the railway, but foxes were getting in from the line. So last spring we moved them further up, and they're now between the pond and the barn."
      },
      {
       "s": "A",
-      "t": "Our goats are very popular and very good at escaping. You'll find them in the paddock in the top right hand corner, to the right of the barn. Please always shut both gates behind you."
+      "t": "Our goats are very popular and very good at escaping. For them you need to go right up to the far end, where they have a paddock beside the barn, on the side away from the railway. Please always shut both gates behind you."
      },
      {
       "s": "A",
@@ -374,7 +374,7 @@
      },
      {
       "s": "A",
-      "t": "And finally, the composting area. For obvious reasons we keep it well away from where people eat. It's in the top left hand corner, on the other side of the barn from the goats."
+      "t": "And finally, the composting area. For obvious reasons we keep it well away from where people eat. It's up at the far end as well, but on the opposite side of the barn from the goats."
      },
      {
       "s": "A",
@@ -390,23 +390,23 @@
         "n": 11,
         "q": "The farm was originally started because local people",
         "options": [
-         "A wanted children to learn about food.",
-         "B wanted to stop the land being used for dumping.",
-         "C wanted somewhere to keep animals."
+         "A hoped to teach children about food.",
+         "B objected to the state of the site.",
+         "C needed somewhere to keep animals."
         ],
         "answer": "B",
-        "why": "Residents were \"tired of people dumping rubbish on it\"; teaching children came later."
+        "why": "Residents were \"tired of people dumping rubbish on it\"; teaching children and keeping animals came later."
        },
        {
         "n": 12,
-        "q": "Most of the farm's income now comes from",
+        "q": "The farm's largest source of income is now",
         "options": [
-         "A a council grant.",
-         "B public donations.",
-         "C the cafe."
+         "A money from the council.",
+         "B gifts from visitors.",
+         "C sales of food and drink."
         ],
         "answer": "C",
-        "why": "\"The biggest share of our income comes from the cafe.\""
+        "why": "\"The biggest share of our income comes from the cafe, ahead of donations\"; the council grant is now very small."
        },
        {
         "n": 13,
@@ -417,7 +417,7 @@
          "C once a month."
         ],
         "answer": "B",
-        "why": "Weekly was the old rule; \"What we ask now is that you come at least twice a month.\""
+        "why": "Weekly was the old rule and once a month was only suggested; \"What we ask now is a minimum of two visits a month.\""
        },
        {
         "n": 14,
@@ -428,24 +428,24 @@
          "C waterproof clothing"
         ],
         "answer": "A",
-        "why": "Gloves and waterproofs are lent, but \"What we can't provide is footwear\"."
+        "why": "Gloves and waterproofs are \"here for everyone\", but the farm no longer keeps boots, \"so those are now down to you\"."
        },
        {
         "n": 15,
         "q": "New volunteers say the most difficult job is",
         "options": [
-         "A cleaning out the animal housing.",
-         "B preventing visitors from giving animals food.",
-         "C keeping the goats from escaping."
+         "A removing dirty bedding.",
+         "B stopping the goats from escaping.",
+         "C controlling what visitors do."
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "The hardest task is \"dealing with visitors who want to feed the animals\"."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
@@ -584,13 +584,13 @@
         "n": 17,
         "q": "Hen run",
         "answer": "C",
-        "why": "The hens are \"on the left of the site, just beyond the pond, so between the pond and the barn\"."
+        "why": "The strip between the pond and the railway is where they used to be; \"they're now between the pond and the barn\"."
        },
        {
         "n": 18,
         "q": "Goat paddock",
         "answer": "B",
-        "why": "The goats are \"in the top right hand corner, to the right of the barn\"."
+        "why": "The paddock is \"beside the barn, on the side away from the railway\", and the railway runs along the left of the plan."
        },
        {
         "n": 19,
@@ -602,7 +602,7 @@
         "n": 20,
         "q": "Composting area",
         "answer": "A",
-        "why": "It is \"in the top left hand corner, on the other side of the barn from the goats\"."
+        "why": "It is \"on the opposite side of the barn from the goats\", which is the top left corner."
        }
       ]
      }
@@ -610,7 +610,7 @@
    },
    {
     "part": 3,
-    "context": "Two students, Maya and Tom, discuss a field study of river water quality with their tutor.",
+    "context": "You will hear two students, Maya and Tom, discussing a field study of river water quality with their tutor.",
     "accent": "en-US",
     "speakers": [
      {
@@ -644,7 +644,7 @@
      },
      {
       "s": "B",
-      "t": "Not really. To be honest, it's two bus rides away. What attracted us is that it flows through farmland first and then through the town, so we can compare the two kinds of land use on a single river."
+      "t": "Not really. To be honest, it's two bus rides away, and plenty of people have studied it before us. What attracted us is that it flows through farmland first and then through the town, so we can compare the two kinds of land use on a single river."
      },
      {
       "s": "T",
@@ -744,11 +744,11 @@
      },
      {
       "s": "B",
-      "t": "Maya's family knows one of the farmers, so it makes sense for her to do all of that."
+      "t": "I did offer to write to them, but Maya's family knows one of the farmers."
      },
      {
       "s": "M",
-      "t": "Yes, that's mine."
+      "t": "So it'll sound better coming from me. I'll see to the whole lot."
      },
      {
       "s": "T",
@@ -808,20 +808,20 @@
         "n": 21,
         "q": "Why did the students choose the River Wend?",
         "options": [
-         "A It is close to the university.",
-         "B It allows them to compare two types of land use.",
-         "C It has been studied very little."
+         "A It is convenient to reach.",
+         "B It passes through contrasting areas.",
+         "C Little research has been done on it."
         ],
         "answer": "B",
-        "why": "Tom says it \"flows through farmland first and then through the town, so we can compare the two kinds of land use\"."
+        "why": "Tom says it \"flows through farmland first and then through the town\"; it is two bus rides away and has been studied often."
        },
        {
         "n": 22,
-        "q": "What is their research question now about?",
+        "q": "What will their research now focus on?",
         "options": [
-         "A whether the river is polluted",
-         "B how water quality changes over a year",
-         "C differences in nitrate levels between two stretches"
+         "A how clean the river is overall",
+         "B how conditions vary with the seasons",
+         "C how two parts of the river compare"
         ],
         "answer": "C",
         "why": "Maya says \"now it's whether nitrate levels differ between the rural stretch and the urban stretch\"."
@@ -830,18 +830,18 @@
         "n": 23,
         "q": "What concerns Maya about the handheld meter?",
         "options": [
-         "A Its accuracy changes unless it is calibrated.",
-         "B It is expensive to borrow.",
-         "C It is difficult to operate."
+         "A It may give unreliable results.",
+         "B It will be expensive to borrow.",
+         "C It is complicated to use."
         ],
         "answer": "A",
-        "why": "\"The trouble is that it drifts. If we don't calibrate it before every visit...\""
+        "why": "\"The trouble is that it drifts\", so without calibration \"the readings can't be trusted\"; it is free and easy to use."
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -866,7 +866,7 @@
      },
      {
       "type": "match",
-      "instructions": "Who will carry out each task? Choose A, B or C.",
+      "instructions": "Who will carry out each task? Write the correct letter, A, B or C, next to Questions 26-28. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -893,7 +893,7 @@
         "n": 27,
         "q": "contacting landowners",
         "answer": "A",
-        "why": "Tom says it makes sense \"for her to do all of that\", and Maya agrees: \"that's mine\"."
+        "why": "Tom had offered, but Maya's family knows a farmer, so she says \"I'll see to the whole lot\"."
        },
        {
         "n": 28,
@@ -911,22 +911,22 @@
         "n": 29,
         "q": "According to the tutor, what most often weakens students' reports?",
         "options": [
-         "A poor quality data",
-         "B claiming a cause without proof",
-         "C careless spelling"
+         "A unreliable data",
+         "B mistakes in the language",
+         "C conclusions that go too far"
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "\"They state a cause when all they've shown is a difference.\""
        },
        {
         "n": 30,
         "q": "What should the students do first?",
         "options": [
-         "A order sample bottles",
-         "B go to check the sampling sites",
+         "A look at the places they have chosen",
+         "B get hold of the containers they need",
          "C practise using the meter"
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "\"Visit all your sites first, without any equipment.\""
        }
       ]
@@ -959,7 +959,7 @@
      },
      {
       "s": "A",
-      "t": "Through the medieval period, many coastal lights in Europe were maintained not by governments but by monks, who regarded looking after sailors as a religious duty. The lights themselves were weak, usually wood or coal fires, or clusters of candles."
+      "t": "Through the medieval period, many coastal lights in Europe were maintained not by governments, nor by merchants, as you might expect, but by monks, who regarded looking after sailors as a religious duty. The lights themselves were weak, usually wood or coal fires, or clusters of candles."
      },
      {
       "s": "A",
@@ -967,7 +967,7 @@
      },
      {
       "s": "A",
-      "t": "The second tower was also largely of timber, and it lasted much longer, but it was eventually destroyed by fire. That is a recurring problem when your light source is an open flame."
+      "t": "The second tower was also largely of timber, and it lasted much longer and came through several severe storms, but it was eventually destroyed by fire. That is a recurring problem when your light source is an open flame."
      },
      {
       "s": "A",
@@ -975,7 +975,7 @@
      },
      {
       "s": "A",
-      "t": "So the towers got stronger. The next problem was the light itself. In the 1780s a new kind of oil lamp appeared, with a circular wick that allowed air to pass through the middle of the flame. It burned far more brightly than candles and produced much less smoke. Mirrors were placed behind the lamps to throw the light out to sea, but mirrors waste a lot of light and they tarnish quickly in salty air."
+      "t": "So the towers got stronger. The next problem was the light itself. In the 1780s a new kind of oil lamp appeared, with a circular wick that allowed air to pass through the middle of the flame. It burned far more brightly than candles and, although it used a good deal of oil, it produced much less smoke. Mirrors were placed behind the lamps to throw the light out to sea, but mirrors waste a lot of light and they tarnish quickly in salty air."
      },
      {
       "s": "A",
@@ -983,7 +983,7 @@
      },
      {
       "s": "A",
-      "t": "Once lights became powerful, a new difficulty arose. A sailor might see a light and not know which one it was. So each lighthouse was given its own pattern of flashes. In many towers the lens was made to rotate, and, to reduce friction, the whole apparatus floated on a bath of mercury, which allowed a very heavy lens to be turned by a simple clockwork mechanism. The keeper had to wind it up every few hours."
+      "t": "Once lights became powerful, a new difficulty arose. A sailor might see a light and not know which one it was. So each lighthouse was given its own pattern of flashes. In many towers the lens was made to rotate, and, to reduce friction, the whole apparatus floated, not on oil, as you might guess, but on a bath of mercury, which allowed a very heavy lens to be turned by a simple clockwork mechanism. The keeper had to wind it up every few hours."
      },
      {
       "s": "A",
@@ -997,15 +997,67 @@
     "groups": [
      {
       "type": "gap",
-      "layout": "notes",
-      "title": "The history of lighthouses",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
+      "layout": "table",
+      "title": "The history of lighthouses",
+      "table": {
+       "headers": [
+        "Subject",
+        "Example",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Early lights",
+         "Alexandria",
+         "tower's long life was ended by {31}"
+        ],
+        [
+         "Early lights",
+         "Medieval Europe",
+         "{32} took responsibility for many lights"
+        ],
+        [
+         "Towers at sea",
+         "Eddystone: second tower",
+         "survived bad weather but was lost because of {33}"
+        ],
+        [
+         "Towers at sea",
+         "Eddystone: Smeaton's tower",
+         "shape based on an {34} tree; Smeaton found a mortar able to set under {35}"
+        ],
+        [
+         "Lamps and lenses",
+         "New lamp of the 1780s",
+         "an improvement on candles: stronger light and a reduction in {36}"
+        ],
+        [
+         "Lamps and lenses",
+         "Fresnel's lens",
+         "made of separate {37} of glass"
+        ],
+        [
+         "Lamps and lenses",
+         "Rotating lenses",
+         "turned easily because they were supported by {38}"
+        ],
+        [
+         "Keepers",
+         "In the past",
+         "greatest cause of unhappiness was {39}"
+        ],
+        [
+         "Keepers",
+         "Today",
+         "former living quarters earn money as {40} for tourists"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Alexandria: tower was finally brought down by",
-        "after": "",
         "answers": [
          "earthquakes"
         ],
@@ -1013,17 +1065,13 @@
        },
        {
         "n": 32,
-        "before": "Medieval Europe: many lights were looked after by",
-        "after": "",
         "answers": [
          "monks"
         ],
-        "why": "Lights were maintained \"not by governments but by monks\"."
+        "why": "Lights were maintained \"not by governments, nor by merchants, as you might expect, but by monks\"."
        },
        {
         "n": 33,
-        "before": "Eddystone: the second tower was destroyed by",
-        "after": "",
         "answers": [
          "fire"
         ],
@@ -1031,8 +1079,6 @@
        },
        {
         "n": 34,
-        "before": "Smeaton's tower: shape based on an",
-        "after": "tree",
         "answers": [
          "oak"
         ],
@@ -1040,8 +1086,6 @@
        },
        {
         "n": 35,
-        "before": "Smeaton found a mortar able to set under",
-        "after": "",
         "answers": [
          "water"
         ],
@@ -1049,8 +1093,6 @@
        },
        {
         "n": 36,
-        "before": "New lamp of the 1780s: brighter and gave off less",
-        "after": "",
         "answers": [
          "smoke"
         ],
@@ -1058,8 +1100,6 @@
        },
        {
         "n": 37,
-        "before": "Fresnel's lens: made of separate",
-        "after": "of glass",
         "answers": [
          "rings"
         ],
@@ -1067,17 +1107,13 @@
        },
        {
         "n": 38,
-        "before": "Rotating lenses floated on",
-        "after": "to reduce friction",
         "answers": [
          "mercury"
         ],
-        "why": "The apparatus \"floated on a bath of mercury\"."
+        "why": "The apparatus floated \"not on oil, as you might guess, but on a bath of mercury\"."
        },
        {
         "n": 39,
-        "before": "Keepers complained most about",
-        "after": "",
         "answers": [
          "boredom"
         ],
@@ -1085,8 +1121,6 @@
        },
        {
         "n": 40,
-        "before": "Today some keepers' houses are used as holiday",
-        "after": "",
         "answers": [
          "accommodation"
         ],
@@ -1135,7 +1169,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1157,7 +1191,7 @@
        },
        {
         "n": 4,
-        "q": "Bees can find the position of the sun only when it is directly visible.",
+        "q": "Dancers are unable to judge where the sun is when clouds cover it.",
         "answer": "FALSE",
         "why": "Paragraph D: they can work it out from polarised light in blue sky."
        },
@@ -1192,8 +1226,8 @@
        },
        {
         "n": 8,
-        "before": "An internal",
-        "after": "helps a dancer to adjust for the movement of the sun.",
+        "before": "Dancers can correct for the passing of time because each has a",
+        "after": "inside her body.",
         "answers": [
          "clock"
         ],
@@ -1201,8 +1235,8 @@
        },
        {
         "n": 9,
-        "before": "Researchers followed the flights of recruits using small",
-        "after": "reflectors.",
+        "before": "To settle a disagreement about the dance, scientists followed departing bees by means of",
+        "after": "technology.",
         "answers": [
          "radar"
         ],
@@ -1210,8 +1244,8 @@
        },
        {
         "n": 10,
-        "before": "While a swarm rests in a cluster, a few hundred",
-        "after": "search for a suitable home.",
+        "before": "The job of examining places where a swarm might live falls to",
+        "after": ".",
         "answers": [
          "scouts"
         ],
@@ -1227,12 +1261,12 @@
         "n": 11,
         "q": "What point does the writer make about the smell of flowers on a dancer?",
         "options": [
-         "A It is more useful than the dance itself.",
-         "B It improves a recruit's chance of reaching the food.",
+         "A It improves a recruit's chance of reaching the food.",
+         "B It is more useful than the dance itself.",
          "C It tells followers how much nectar is available.",
          "D It is detected only by experienced foragers."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph C: a recruit with a bearing and a memory of the smell is far more likely to arrive."
        },
        {
@@ -1249,14 +1283,14 @@
        },
        {
         "n": 13,
-        "q": "The vibrating signal described in the last paragraph is used to",
+        "q": "The vibrating signal described in the last paragraph is intended to",
         "options": [
-         "A warn the colony that a spider has entered the hive.",
+         "A make a bee less likely to go on promoting a site.",
          "B ask a dancer to repeat her directions.",
-         "C discourage a bee from advertising a site.",
-         "D recruit more foragers to a rich source."
+         "C warn the colony that a spider has entered the hive.",
+         "D attract more foragers to a rich source."
         ],
-        "answer": "C",
+        "answer": "A",
         "why": "Paragraph G: the more often a dancer receives it, the sooner she is likely to stop."
        }
       ]
@@ -1302,7 +1336,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has eight paragraphs, A to H. Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
@@ -1310,7 +1344,7 @@
        },
        {
         "key": "ii",
-        "text": "Obstacles to wider adoption"
+        "text": "A slow start for several reasons"
        },
        {
         "key": "iii",
@@ -1318,7 +1352,7 @@
        },
        {
         "key": "iv",
-        "text": "The damage that containers suffer at sea"
+        "text": "Workers welcome a safer system"
        },
        {
         "key": "v",
@@ -1326,7 +1360,7 @@
        },
        {
         "key": "vi",
-        "text": "Winners and losers among ports"
+        "text": "A new map of the waterfront"
        },
        {
         "key": "vii",
@@ -1334,11 +1368,11 @@
        },
        {
         "key": "viii",
-        "text": "A return to older methods"
+        "text": "An invention nobody had thought of before"
        },
        {
         "key": "ix",
-        "text": "Government funding for new ships"
+        "text": "Rising prices for ordinary shoppers"
        }
       ],
       "items": [
@@ -1358,7 +1392,7 @@
         "n": 16,
         "q": "Paragraph D",
         "answer": "ii",
-        "why": "Paragraph D lists the problems with ports, ships, unions and owners."
+        "why": "Paragraph D says success was far from immediate and gives the reasons: ports, ships, unions and shipowners."
        },
        {
         "n": 17,
@@ -1370,7 +1404,7 @@
         "n": 18,
         "q": "Paragraph F",
         "answer": "vi",
-        "why": "Paragraph F contrasts declining city ports with harbours that grew."
+        "why": "Paragraph F shows old city ports declining while new terminals appeared on empty coastline."
        },
        {
         "n": 19,
@@ -1382,7 +1416,7 @@
      },
      {
       "type": "match",
-      "instructions": "Which paragraph, A to H, contains the following information? You may use any letter more than once.",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H. NB You may use any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -1421,7 +1455,7 @@
       "items": [
        {
         "n": 20,
-        "q": "a mention of goods being stolen",
+        "q": "a suggestion that certain losses were regarded as unavoidable",
         "answer": "A",
         "why": "Paragraph A says theft was accepted as a normal cost."
        },
@@ -1439,7 +1473,7 @@
        },
        {
         "n": 23,
-        "q": "a problem caused by uneven flows of trade",
+        "q": "an expense that arises because goods do not flow equally in both directions",
         "answer": "H",
         "why": "Paragraph H says empty boxes must be carried back at considerable expense."
        }
@@ -1453,7 +1487,7 @@
       "items": [
        {
         "n": 24,
-        "before": "The 1956 voyage from New Jersey was made by an adapted oil",
+        "before": "The ship used for the 1956 voyage had originally been built as a",
         "after": ".",
         "answers": [
          "tanker"
@@ -1462,17 +1496,17 @@
        },
        {
         "n": 25,
-        "before": "Container ports require very large",
-        "after": "as well as plenty of level land.",
+        "before": "Traditional city docks lacked both the level space and the",
+        "after": "that containers required.",
         "answers": [
          "cranes"
         ],
-        "why": "Paragraph D: ports needed huge cranes and wide areas of flat ground."
+        "why": "Paragraph D: ports needed huge cranes and wide areas of flat ground, 'neither of which the old city docks possessed'."
        },
        {
         "n": 26,
-        "before": "Agreement was reached on the design of the corner",
-        "after": "used for lifting containers.",
+        "before": "Besides dimensions, the negotiators approved a single design for the",
+        "after": "at the corners of each box.",
         "answers": [
          "fittings"
         ],
@@ -1517,7 +1551,7 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
@@ -1527,7 +1561,7 @@
        },
        {
         "n": 28,
-        "q": "Open-plan offices should never be used.",
+        "q": "It is wrong for a company to choose an open-plan layout under any circumstances.",
         "answer": "NO",
         "why": "Paragraph A: the writer does not believe it is always a mistake."
        },
@@ -1539,9 +1573,9 @@
        },
        {
         "n": 30,
-        "q": "Open offices are more harmful to women than to men.",
+        "q": "Checking a contract is harder to do in a noisy office than drafting a report.",
         "answer": "NOT GIVEN",
-        "why": "The writer never compares men and women."
+        "why": "Paragraph C names both as tasks that suffer most but does not say which of them suffers more."
        },
        {
         "n": 31,
@@ -1551,9 +1585,9 @@
        },
        {
         "n": 32,
-        "q": "Offices with a variety of settings are more expensive to heat than traditional ones.",
+        "q": "Meeting rooms generally cost more to provide than quiet booths.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph F discusses varied settings but says nothing about heating."
+        "why": "Paragraph F mentions both, and says booths are cut first when money is short, but never compares their cost."
        }
       ]
      },
@@ -1565,12 +1599,12 @@
         "n": 33,
         "q": "What did the study using electronic badges find?",
         "options": [
-         "A Staff spoke more but sent fewer emails.",
-         "B Both speech and email increased.",
-         "C Staff spoke face to face less and emailed more.",
-         "D Staff overheard less than they had expected."
+         "A Staff talked more but wrote fewer messages.",
+         "B Communication of every kind increased.",
+         "C Communication of every kind declined.",
+         "D Written contact grew as conversation declined."
         ],
-        "answer": "C",
+        "answer": "D",
         "why": "Paragraph B: face-to-face contact fell sharply while email rose."
        },
        {
@@ -1601,10 +1635,10 @@
         "n": 36,
         "q": "What is the writer's main point in the final paragraph?",
         "options": [
-         "A Firms should copy the most successful companies.",
-         "B Software is more important than office design.",
-         "C Designs should be based on real needs and checked afterwards.",
-         "D Employees should pay for their own quiet space."
+         "A Firms should learn from layouts that have worked elsewhere.",
+         "B Working from home is the best answer for most employees.",
+         "C A layout should suit the way staff work and be assessed once in use.",
+         "D Small changes are rarely enough to solve the problem."
         ],
         "answer": "C",
         "why": "Paragraph G: find out how staff spend their day and judge the design by what happens afterwards."
@@ -1620,8 +1654,8 @@
       "items": [
        {
         "n": 37,
-        "before": "One popular solution gives staff a choice of places, including meeting rooms and quiet",
-        "after": ", and lets them move between these as their work requires.",
+        "before": "One popular solution offers staff a range of places, including",
+        "after": "for silent work, and lets them move between these as their tasks require.",
         "answers": [
          "booths"
         ],
@@ -1629,8 +1663,8 @@
        },
        {
         "n": 38,
-        "before": "However, there are seldom enough silent areas, since these are usually given up first when the",
-        "after": "is reduced.",
+        "before": "However, there are seldom enough silent areas, since these are usually the first to go when the",
+        "after": "comes under pressure.",
         "answers": [
          "budget"
         ],
@@ -1638,7 +1672,7 @@
        },
        {
         "n": 39,
-        "before": "The approach is also often linked to removing assigned",
+        "before": "The approach also tends to go hand in hand with taking away employees' own",
         "after": ",",
         "answers": [
          "desks"
@@ -1662,7 +1696,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The chart below shows the percentage of household spending on five categories in three countries, Norland, Sudia and Estavia, in one year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe chart below shows the percentage of household spending on five categories in three countries, Norland, Sudia and Estavia, in one year.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "bar",
     "title": "Share of household spending by category",
@@ -1719,7 +1753,7 @@
    ]
   },
   "task2": {
-   "prompt": "Some people believe that university education should be free for all students. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people believe that university education should be free for all students. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Whether students should pay for university is a question that divides many societies. Although I understand why free tuition appeals to people, I only partly agree with it, because I believe the cost should be shared between the state and those who benefit.\n\nThe strongest argument for free education is fairness. A talented young person from a poor family may reject a degree simply because the thought of a large debt is frightening. Removing fees sends a clear message that ability, rather than income, should determine who studies. Society as a whole also gains from this, since it needs doctors, engineers and teachers, and these graduates later contribute through their work and their taxes.\n\nHowever, making every course free for everyone has serious drawbacks. Higher education is expensive, and the money must come from taxpayers, many of whom never attended university and may earn less than future graduates. If funding is limited, universities could be forced to admit fewer students or enlarge classes, which would harm quality. Primary schools, where inequality often begins, might also receive less support.\n\nIn my view, a better approach is for governments to pay a substantial part of the cost and to ask graduates to repay the remainder only once their salary passes a reasonable level. Full grants could be offered to students from low-income households and to those training for professions with severe shortages, such as nursing. This protects access without placing the whole burden on the public.\n\nIn conclusion, while free tuition is an attractive ideal, I think a shared system is more realistic and fairer, provided that nobody is prevented from studying by a lack of money.",
    "modelNotes": [
     "Task Response: the position (partial agreement) is stated in the introduction and kept to the end.",
@@ -1802,6 +1836,132 @@
     "q": "How might the skills people need change in the future?",
     "sample": "My guess is that routine tasks will increasingly be done by machines. So things like judgement, creativity and dealing with people will probably become more valuable. I also suspect people will have to retrain more than once in their lives, which means knowing how to learn will be a skill in itself."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    37,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    31,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

@@ -114,19 +114,19 @@
      },
      {
       "s": "A",
-      "t": "It's normally 38 pounds a month, but there's an offer for new customers at the moment, so it would be 32 pounds."
+      "t": "It's normally 38 pounds a month, but there's an offer for new customers at the moment, so it would be 32 pounds. Paying by direct debit takes off another two pounds, if you're happy to do that."
      },
      {
       "s": "B",
-      "t": "32. Is that fixed for the whole contract?"
+      "t": "That's how I'd pay anyway, so 30 altogether. Is that fixed for the whole contract?"
      },
      {
       "s": "A",
-      "t": "It is. The contract runs for 18 months. We used to offer 12, but that option was withdrawn earlier this year."
+      "t": "It is. You may still see 12 months mentioned on the website, but we stopped offering that earlier this year. It's two years if you add television, and 18 months for the internet by itself."
      },
      {
       "s": "B",
-      "t": "18 months is fine. Are there any costs at the start?"
+      "t": "We don't need television, so that's fine. Are there any costs at the start?"
      },
      {
       "s": "A",
@@ -214,19 +214,27 @@
      },
      {
       "s": "A",
-      "t": "Perfect. We'll send a reminder the day before. Would you like that by email or by text message?"
+      "t": "Perfect. We'll send a reminder the day before. Most people have that by email."
      },
      {
       "s": "B",
-      "t": "Text, please. I won't have my computer set up."
+      "t": "I won't have my computer set up by then, so a text would be better. Please don't ring, because I'll be in meetings."
      },
      {
       "s": "A",
-      "t": "That's fine. And one last thing. When the engineer arrives, he'll ask to see some identification, so please have your driving licence ready."
+      "t": "That's fine. And one last thing. When the engineer arrives, he'll ask to see some identification. Most people show a driving licence."
      },
      {
       "s": "B",
-      "t": "Will do. Thanks very much for your help."
+      "t": "Mine's still got my old address on it. Would my passport do?"
+     },
+     {
+      "s": "A",
+      "t": "That's fine, as long as it hasn't expired."
+     },
+     {
+      "s": "B",
+      "t": "It hasn't. Thanks very much for your help."
      },
      {
       "s": "A",
@@ -270,22 +278,22 @@
        },
        {
         "n": 4,
-        "before": "Monthly price: £",
+        "before": "Monthly amount he will pay: £",
         "after": "",
         "answers": [
-         "32"
+         "30"
         ],
-        "why": "With the new customer offer \"it would be 32 pounds\", not the normal 38."
+        "why": "The price falls from 38 to 32 with the offer, and direct debit 'takes off another two pounds', so he pays '30 altogether'."
        },
        {
         "n": 5,
-        "before": "Length of contract:",
+        "before": "Minimum contract:",
         "after": "months",
         "answers": [
          "18",
          "eighteen"
         ],
-        "why": "\"The contract runs for 18 months\"; the 12 month option was withdrawn."
+        "why": "Twelve months is no longer offered and two years is only for people adding television. It is '18 months for the internet by itself'."
        },
        {
         "n": 6,
@@ -298,12 +306,12 @@
        },
        {
         "n": 7,
-        "before": "Installation day:",
-        "after": "the 11th",
+        "before": "Installation: 11th, in the",
+        "after": "",
         "answers": [
-         "thursday"
+         "afternoon"
         ],
-        "why": "Tuesday is difficult, so they agree on \"Thursday the 11th\"."
+        "why": "He first says he could move his morning meeting, then 'No, actually, let's say afternoon'."
        },
        {
         "n": 8,
@@ -316,22 +324,21 @@
        },
        {
         "n": 9,
-        "before": "Reminder to be sent by",
+        "before": "Preferred type of reminder:",
         "after": "",
         "answers": [
          "text"
         ],
-        "why": "He says \"Text, please\"."
+        "why": "Email is no use without his computer and he does not want a call, 'so a text would be better'."
        },
        {
         "n": 10,
-        "before": "Identification to show: driving",
+        "before": "Identification he will show the engineer:",
         "after": "",
         "answers": [
-         "licence",
-         "license"
+         "passport"
         ],
-        "why": "\"Please have your driving licence ready.\""
+        "why": "His licence has the old address, so he asks 'Would my passport do?' and is told 'That's fine'."
        }
       ]
      }
@@ -375,11 +382,11 @@
      },
      {
       "s": "A",
-      "t": "The first thing many people look for is the café. As you come through the doors, it's the large room immediately on your left. It's open to the public, not just patients, and all the profits go back into the hospital."
+      "t": "The first thing many people look for is the café. As you come through the doors, don't turn towards the desk. The café is the large room straight across the corridor from it. It's open to the public, not just patients, and all the profits go back into the hospital."
      },
      {
       "s": "A",
-      "t": "Next, the pharmacy. An early drawing put it in the little room in the bottom right corner, but that was far too small, and it's now used for coats and wheelchairs. The pharmacy is on the right hand side of the corridor, just beyond the information desk, between the desk and the lifts."
+      "t": "Next, the pharmacy. An early drawing put it in the little room in the bottom right corner, but that was far too small, and it's now used for coats and wheelchairs. If you want the pharmacy, walk towards the lifts, but stop just before you get to them. It's the room on the same side, so if you're standing at the lifts, you've gone too far."
      },
      {
       "s": "A",
@@ -446,20 +453,20 @@
        },
        {
         "n": 14,
-        "q": "What is new about parking?",
+        "q": "What change to parking does the speaker describe?",
         "options": [
-         "A There is a free short-stay drop-off area.",
-         "B There is an additional car park.",
-         "C Parking charges have been reduced."
+         "A Drivers can stop briefly without charge.",
+         "B There are more spaces than before.",
+         "C Long stays now cost less."
         ],
         "answer": "A",
-        "why": "\"There's now a drop-off bay right outside the wing\" where you can stop without paying."
+        "why": "There is a new drop-off bay 'where you can stop for up to fifteen minutes without paying'. There is no new car park and charges have not gone down."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -499,13 +506,13 @@
         "n": 15,
         "q": "Café",
         "answer": "A",
-        "why": "It is \"immediately on your left\" as you come through the doors."
+        "why": "The desk is on the right of the entrance and the café is 'the large room straight across the corridor from it', so it is the first room on the left."
        },
        {
         "n": 16,
         "q": "Pharmacy",
         "answer": "E",
-        "why": "It is on the right, \"just beyond the information desk, between the desk and the lifts\"."
+        "why": "It is 'just before you get to' the lifts and 'on the same side', which is between the information desk and the lifts."
        },
        {
         "n": 17,
@@ -822,22 +829,22 @@
         "q": "Why did the students remain interested in the Sipwell bottle?",
         "options": [
          "A There was a large amount of material about it.",
-         "B The company had followed standard advice and still failed.",
-         "C The company had obviously been careless."
+         "B The company had obviously been careless.",
+         "C The company had followed standard advice and still failed."
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "Owen says the company \"had done almost everything a textbook tells you to\" and it still flopped."
        },
        {
         "n": 22,
-        "q": "What was missing from the company's survey?",
+        "q": "What did the company fail to find out from its survey?",
         "options": [
-         "A a question about drinking habits",
-         "B any mention of the price",
-         "C a question about whether people would buy it"
+         "A how much people were prepared to spend",
+         "B whether people wanted to drink more water",
+         "C whether people were interested in buying the bottle"
         ],
-        "answer": "B",
-        "why": "\"Nobody was asked what they'd pay\"; no price was mentioned."
+        "answer": "A",
+        "why": "'Nobody was asked what they'd pay.' The other two points were covered."
        },
        {
         "n": 23,
@@ -852,20 +859,20 @@
        },
        {
         "n": 24,
-        "q": "What does Owen criticise about the launch?",
+        "q": "What is Owen's criticism of the launch?",
         "options": [
-         "A the month chosen",
-         "B selling only online",
-         "C going into many large shops too soon"
+         "A It took place at the wrong time of year.",
+         "B It depended too much on online sales.",
+         "C It was on too large a scale to begin with."
         ],
         "answer": "C",
-        "why": "January was sensible; \"the problem was that they went straight into large department stores\"."
+        "why": "He thinks January was sensible, but 'they went straight into large department stores across the country, before they knew whether it would sell'."
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -875,14 +882,14 @@
         "q": "Which TWO reasons for the failure do the students agree on?",
         "options": [
          "A the short battery life",
-         "B the high price",
-         "C competition from phone apps",
-         "D the product soon stopped seeming useful",
-         "E poor advertising"
+         "B competition from phone apps",
+         "C the high price",
+         "D poor advertising",
+         "E the product soon stopped seeming useful"
         ],
         "answers": [
-         "B",
-         "D"
+         "C",
+         "E"
         ],
         "why": "They conclude \"we're saying price, and the fact that the usefulness wore off\"."
        }
@@ -890,11 +897,11 @@
      },
      {
       "type": "match",
-      "instructions": "What do the students decide to do with each source? Choose the correct letter, A to E.",
+      "instructions": "What do the students decide to do with each source? Choose your answers from the box and write the correct letter, A-E, next to Questions 27-30.",
       "options": [
        {
         "key": "A",
-        "text": "use it as the basis of the analysis"
+        "text": "give it more weight than the others"
        },
        {
         "key": "B",
@@ -906,7 +913,7 @@
        },
        {
         "key": "D",
-        "text": "wait for more information before deciding"
+        "text": "postpone a decision about it"
        },
        {
         "key": "E",
@@ -936,7 +943,7 @@
         "n": 30,
         "q": "the sales chart",
         "answer": "D",
-        "why": "\"Until they reply, we don't know whether we can use it.\""
+        "why": "'Until they reply, we don't know whether we can use it.'"
        }
       ]
      }
@@ -1014,15 +1021,72 @@
     "groups": [
      {
       "type": "gap",
-      "layout": "notes",
-      "title": "The trade in spices",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
+      "layout": "table",
+      "title": "The trade in spices",
+      "table": {
+       "headers": [
+        "People or place",
+        "Goods",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Wealthy Europeans",
+         "spices in general",
+         "main reason for wanting them: to show {31}"
+        ],
+        [
+         "Sailors",
+         "pepper",
+         "relied on a wind system called the {32} to cross the Indian Ocean"
+        ],
+        [
+         "Romans",
+         "goods bought from India",
+         "often had to pay in {33}"
+        ],
+        [
+         "Arab merchants",
+         "cinnamon",
+         "story told to buyers: it was gathered from the homes of giant {34}"
+        ],
+        [
+         "Medieval Europe",
+         "spices from Mediterranean ports",
+         "the city of {35} dominated distribution"
+        ],
+        [
+         "The Portuguese",
+         "spices shipped round Africa",
+         "built a chain of {36} along the coasts"
+        ],
+        [
+         "The Dutch",
+         "{37}",
+         "seized the Banda Islands to control this spice"
+        ],
+        [
+         "Mauritius",
+         "young plants, or {38}",
+         "were smuggled out and grown here"
+        ],
+        [
+         "French cooks",
+         "{39}",
+         "began to prefer these to heavy spicing"
+        ],
+        [
+         "World market today",
+         "{40}",
+         "the most expensive spice by weight"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Main reason for wanting spices: to show",
-        "after": "",
         "answers": [
          "status"
         ],
@@ -1030,8 +1094,6 @@
        },
        {
         "n": 32,
-        "before": "Sailors relied on a wind system called the",
-        "after": "to cross the Indian Ocean",
         "answers": [
          "monsoon"
         ],
@@ -1039,8 +1101,6 @@
        },
        {
         "n": 33,
-        "before": "Romans often had to pay in",
-        "after": "",
         "answers": [
          "silver"
         ],
@@ -1048,8 +1108,6 @@
        },
        {
         "n": 34,
-        "before": "Story: cinnamon came from the nests of huge",
-        "after": "",
         "answers": [
          "birds"
         ],
@@ -1057,8 +1115,6 @@
        },
        {
         "n": 35,
-        "before": "The city of",
-        "after": "dominated distribution in medieval Europe",
         "answers": [
          "venice"
         ],
@@ -1066,8 +1122,6 @@
        },
        {
         "n": 36,
-        "before": "The Portuguese built a chain of",
-        "after": "along the coasts",
         "answers": [
          "forts"
         ],
@@ -1075,8 +1129,6 @@
        },
        {
         "n": 37,
-        "before": "The Dutch seized the Banda Islands to control",
-        "after": "",
         "answers": [
          "nutmeg"
         ],
@@ -1084,8 +1136,6 @@
        },
        {
         "n": 38,
-        "before": "Young plants, or",
-        "after": ", were smuggled out and grown in Mauritius",
         "answers": [
          "seedlings"
         ],
@@ -1093,8 +1143,6 @@
        },
        {
         "n": 39,
-        "before": "French cooks began to prefer",
-        "after": "",
         "answers": [
          "herbs"
         ],
@@ -1102,8 +1150,6 @@
        },
        {
         "n": 40,
-        "before": "The most expensive spice by weight today:",
-        "after": "",
         "answers": [
          "saffron"
         ],
@@ -1142,7 +1188,7 @@
      },
      {
       "label": "F",
-      "text": "The twentieth century brought two further changes. In the 1920s a German engineer, Hans Haupt, designed a telescopic handle that allowed an umbrella to be shortened enough to fit into a bag. Later, synthetic fabrics such as nylon replaced silk and cotton. They dried quickly, resisted rot and were cheap to produce. Together these developments turned a valued possession, which people had repaired again and again, into an item frequently bought in a hurry and left behind on a train. Repair shops, once common in large towns, gradually closed. The change was not only practical. An object that had once displayed wealth was now something that almost anybody could own, and colour and pattern, rather than the mere fact of having one, became the way to express taste."
+      "text": "The twentieth century brought two further changes. In the 1920s a German engineer, Hans Haupt, designed a telescopic handle that allowed an umbrella to be shortened enough to fit into a bag, instead of being carried like a walking stick. Later, synthetic fabrics such as nylon replaced silk and cotton. They dried quickly, resisted rot and were cheap to produce. Together these developments turned a valued possession, which people had repaired again and again, into an item frequently bought in a hurry and left behind on a train. Repair shops, once common in large towns, gradually closed. The change was not only practical. An object that had once displayed wealth was now something that almost anybody could own, and colour and pattern, rather than the mere fact of having one, became the way to express taste."
      },
      {
       "label": "G",
@@ -1185,42 +1231,42 @@
        },
        {
         "n": 4,
-        "before": "Samuel Fox's frame used ribs made of",
-        "after": "",
+        "before": "In the nineteenth century, umbrellas became slimmer when",
+        "after": "replaced wood and cane in the frame",
         "answers": [
          "steel"
         ],
-        "why": "Paragraph E: \"ribs of steel\"."
+        "why": "Paragraph E: Fox's ribs of steel were stronger for their weight than solid wood or cane and allowed a slimmer umbrella."
        },
        {
         "n": 5,
-        "before": "Hans Haupt's handle meant an umbrella could be carried inside a",
+        "before": "Thanks to Hans Haupt, owners no longer had to hold a closed umbrella, as it could be put in a",
         "after": "",
         "answers": [
          "bag"
         ],
-        "why": "Paragraph F: shortened enough \"to fit into a bag\"."
+        "why": "Paragraph F: the telescopic handle meant it could be shortened enough \"to fit into a bag\"."
        },
        {
         "n": 6,
-        "before": "Some sharing schemes place umbrella stands at a",
+        "before": "Some sharing schemes lend umbrellas to travellers who are passing through a",
         "after": "",
         "answers": [
          "station"
         ],
-        "why": "Paragraph G: borrowed \"from a stand at a station\"."
+        "why": "Paragraph G: an umbrella is borrowed \"from a stand at a station\"."
        }
       ]
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 7,
-        "q": "In many ancient pictures, the person being sheltered is not the one holding the umbrella.",
+        "q": "The appearance of an ancient umbrella could indicate how important its user was.",
         "answer": "TRUE",
-        "why": "Paragraph A says a servant carries it."
+        "why": "Paragraph A: the size and decoration of the object announced the importance of the person being protected."
        },
        {
         "n": 8,
@@ -1236,9 +1282,9 @@
        },
        {
         "n": 10,
-        "q": "Carriage drivers objected to Hanway's umbrella because it threatened their income.",
+        "q": "Hanway faced opposition from people who profited from wet weather.",
         "answer": "TRUE",
-        "why": "Paragraph D: rain was good for their business and umbrellas offered a free alternative."
+        "why": "Paragraph D: the drivers of hired carriages were hostile, since rain was good for their business."
        },
        {
         "n": 11,
@@ -1254,9 +1300,9 @@
        },
        {
         "n": 13,
-        "q": "Haupt became wealthy from his telescopic design.",
+        "q": "Haupt designed his handle at the request of an umbrella manufacturer.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph F describes the design but not his earnings."
+        "why": "Paragraph F describes the telescopic handle but does not say that anyone asked him to design it."
        }
       ]
      }
@@ -1297,7 +1343,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list below.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
@@ -1305,15 +1351,15 @@
        },
        {
         "key": "ii",
-        "text": "How the movement is detected and located"
+        "text": "Turning tiny vibrations into useful information"
        },
        {
         "key": "iii",
-        "text": "The cost of rebuilding after a disaster"
+        "text": "Cheap improvements that any household can make"
        },
        {
         "key": "iv",
-        "text": "Why the nature of the soil changes the outcome"
+        "text": "Hazards arising from what lies beneath a building"
        },
        {
         "key": "v",
@@ -1321,7 +1367,7 @@
        },
        {
         "key": "vi",
-        "text": "Attempts to predict when the next shock will come"
+        "text": "Public help in gathering evidence"
        },
        {
         "key": "vii",
@@ -1329,11 +1375,11 @@
        },
        {
         "key": "viii",
-        "text": "Designing structures that bend without falling"
+        "text": "Accepting some harm in order to avoid something worse"
        },
        {
         "key": "ix",
-        "text": "Devices that reduce how much a building is shaken"
+        "text": "Keeping the shaking away from the floors above"
        }
       ],
       "items": [
@@ -1341,7 +1387,7 @@
         "n": 14,
         "q": "Paragraph B",
         "answer": "ii",
-        "why": "It explains the seismometer and how readings fix the location."
+        "why": "Paragraph B: instruments record very small movements, which are used to locate an earthquake and warn distant towns."
        },
        {
         "n": 15,
@@ -1353,31 +1399,31 @@
         "n": 16,
         "q": "Paragraph D",
         "answer": "i",
-        "why": "It explains intensity, which is assigned to each place by observed effects."
+        "why": "Paragraph D explains intensity, which is assigned to each place by observed effects. The public's online answers are only one source."
        },
        {
         "n": 17,
         "q": "Paragraph E",
         "answer": "iv",
-        "why": "It shows how soft or saturated ground changes what happens."
+        "why": "Paragraph E: soft or saturated ground amplifies shaking or behaves like a liquid, so buildings sink or tilt."
        },
        {
         "n": 18,
         "q": "Paragraph F",
         "answer": "viii",
-        "why": "It is about ductility and preventing collapse."
+        "why": "Paragraph F: the aim of building codes is not to avoid all damage but to prevent collapse."
        },
        {
         "n": 19,
         "q": "Paragraph G",
         "answer": "ix",
-        "why": "It describes base isolation and tuned dampers."
+        "why": "Paragraph G: base isolation and tuned dampers separate a building from the shaking. Fixing furniture is only a final detail."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G. You may use any letter more than once.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G. NB You may use any letter more than once.",
       "options": [
        {
         "key": "A",
@@ -1423,15 +1469,15 @@
        },
        {
         "n": 22,
-        "q": "a reference to ground that temporarily acts like a fluid",
+        "q": "a description of solid ground losing its firmness",
         "answer": "E",
         "why": "Paragraph E: the ground behaves briefly like a liquid."
        },
        {
         "n": 23,
-        "q": "a type of building that needs to stay in use after an earthquake",
+        "q": "a reason why certain buildings are often chosen for special protection",
         "answer": "G",
-        "why": "Paragraph G: hospitals must continue working after a disaster."
+        "why": "Paragraph G: hospitals are frequent candidates for base isolation because they must continue working after a disaster."
        }
       ],
       "reuse": true
@@ -1444,26 +1490,26 @@
       "items": [
        {
         "n": 24,
-        "before": "Modern seismometers can detect movements smaller than the width of an",
+        "before": "The latest seismometers respond to a movement so small that it would not extend across a single",
         "after": "",
         "answers": [
          "atom"
         ],
-        "why": "Paragraph B: movements smaller than the width of an atom."
+        "why": "Paragraph B: they detect movements smaller than the width of an atom."
        },
        {
         "n": 25,
-        "before": "Moment magnitude takes into account the",
-        "after": "of the rock.",
+        "before": "As well as two facts about the slip, scientists need to know the rock's",
+        "after": "to work out moment magnitude.",
         "answers": [
          "stiffness"
         ],
-        "why": "Paragraph C: the stiffness of the rock."
+        "why": "Paragraph C: it is calculated from the area of the fault that slipped, the distance it moved and the stiffness of the rock."
        },
        {
         "n": 26,
-        "before": "Most building codes aim above all to prevent",
-        "after": "rather than all damage.",
+        "before": "Under most building rules, some harm to a structure is acceptable as long as",
+        "after": "is avoided.",
         "answers": [
          "collapse"
         ],
@@ -1508,7 +1554,7 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
@@ -1593,11 +1639,11 @@
         "q": "In the final paragraph, the writer says the hardest part is",
         "options": [
          "A organising tournaments",
-         "B giving steady adult attention over a long period",
-         "C finding opponents of equal skill",
+         "B finding opponents of equal skill",
+         "C giving steady adult attention over a long period",
          "D keeping teams the same size"
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "Paragraph G: responding well takes patience every week for years."
        }
       ]
@@ -1611,12 +1657,12 @@
       "items": [
        {
         "n": 37,
-        "before": "In many towns, young players are divided into squads according to",
-        "after": "",
+        "before": "At an early age, young players in many towns are separated into so-called",
+        "after": "squads, based on differences between them.",
         "answers": [
          "ability"
         ],
-        "why": "Paragraph F: \"sorted into ability squads\"."
+        "why": "Paragraph F: children are \"sorted into ability squads\" at nine or ten."
        },
        {
         "n": 38,
@@ -1638,8 +1684,8 @@
        },
        {
         "n": 40,
-        "before": "while many of the others frequently stop",
-        "after": "altogether.",
+        "before": "while many of those who were not chosen do not carry on",
+        "after": ".",
         "answers": [
          "playing"
         ],
@@ -1653,7 +1699,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The pie charts below show the percentage of workers employed in six sectors in one region in 1980 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe pie charts below show the percentage of workers employed in six sectors in one region in 1980 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "pie",
     "title": "Employment by sector, 1980 and 2020",
@@ -1703,7 +1749,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many countries, people are now expected to continue working until a much older age than in the past. What are the reasons for this? Is it a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, people are now expected to continue working until a much older age than in the past. What are the reasons for this? Is it a positive or a negative development?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "In a growing number of countries, the age at which people can stop work and receive a pension is being pushed upwards. This is mainly a response to population change, and in my view it is a mixed development which is only positive if it is introduced flexibly.\n\nThe principal reason is financial. People are living considerably longer than they did when many pension systems were designed, so a retirement that was once expected to last ten years may now last twenty-five. At the same time, families are having fewer children, which means that there are fewer employees paying the taxes that support each retired person. Governments therefore face a choice between raising taxes, reducing payments or asking people to work longer, and the last of these is often the least unpopular. A second factor is that some employers, particularly in health care and engineering, cannot replace experienced staff quickly enough.\n\nThere are certainly benefits. Many people in their sixties are healthy and capable, and continuing to work can give them company, purpose and a higher income. Younger colleagues may also learn a great deal from them. However, these advantages are not shared equally. An office manager might happily carry on until seventy, whereas a bricklayer or a care assistant may be physically exhausted long before then. Forcing such people to continue is likely to damage their health and could simply move the cost from pensions to sickness benefits.\n\nIn conclusion, later retirement is driven chiefly by longer lives and shrinking workforces. I regard it as reasonable, but not wholly positive unless those in demanding jobs are allowed to retire earlier or move into lighter roles.",
    "modelNotes": [
     "Task Response: both questions are answered directly and the position is clear from the introduction.",
@@ -1786,6 +1832,132 @@
     "q": "Is it possible to rely too much on technology?",
     "sample": "Definitely. When a payment system goes down, some shops can't sell anything at all, which shows how fragile it can be. On a personal level, I can't remember a single phone number any more. It's convenient, but it's sensible to have a backup."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    23,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    13,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    8,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

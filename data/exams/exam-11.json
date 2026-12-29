@@ -5,7 +5,7 @@
   "parts": [
    {
     "part": 1,
-    "context": "A man telephones a business centre to book a conference room.",
+    "context": "You will hear a man telephoning a business centre to book a conference room.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -78,23 +78,23 @@
      },
      {
       "s": "A",
-      "t": "For 24, I'd suggest the Maple Room. The Oak Room is bigger, but it's really meant for sixty or more."
+      "t": "For that number, there's the Maple Room, which takes thirty, or the Oak Room, which takes sixty and has more space to move about."
      },
      {
       "s": "B",
-      "t": "Maple it is. How would the furniture be set out?"
+      "t": "I think we'd be a bit lost in the bigger one. Let's go for the other. How would the furniture be set out?"
      },
      {
       "s": "A",
-      "t": "We can arrange it however you like. Rows, a horseshoe, or small tables."
+      "t": "We can arrange it however you like. Rows, a horseshoe, or tables for four or five."
      },
      {
       "s": "B",
-      "t": "There'll be a lot of group work, so small tables, please."
+      "t": "We had rows last year and nobody spoke to each other. A horseshoe's better for discussion, but they'll be in small groups most of the day, so the last one, please."
      },
      {
       "s": "A",
-      "t": "Small tables. And the times?"
+      "t": "That's no trouble. And the times?"
      },
      {
       "s": "B",
@@ -114,19 +114,19 @@
      },
      {
       "s": "B",
-      "t": "A whiteboard would be useful. No, actually, we'll be practising presentations, so could we have two cameras instead?"
+      "t": "We'll be practising presentations, so I was going to ask for two microphones."
      },
      {
       "s": "A",
-      "t": "Two cameras, of course. A microphone?"
+      "t": "In a room that size you really won't need them. Everyone will be heard."
      },
      {
       "s": "B",
-      "t": "Not for 24 people, thank you."
+      "t": "That's true. We do want to film people, though, so a couple of cameras would be useful."
      },
      {
       "s": "A",
-      "t": "What about catering? We can do tea and coffee on arrival, and lunch."
+      "t": "I'll put those down. What about catering? We can do tea and coffee on arrival, and lunch."
      },
      {
       "s": "B",
@@ -158,7 +158,7 @@
      },
      {
       "s": "A",
-      "t": "Now, a few practical points. The building opens at eight, so your early start won't be a problem. There's a reception desk on the ground floor where your guests sign in, and the Maple Room is on the first floor, just to the left of the lift. It has large windows overlooking the river, and the blinds come down if the screen is hard to see."
+      "t": "Now, a few practical points. The building opens at eight, so your early start won't be a problem. There's a reception desk on the ground floor where your guests sign in, and your room is on the first floor, just to the left of the lift. It has large windows overlooking the river, and the blinds come down if the screen is hard to see."
      },
      {
       "s": "B",
@@ -198,7 +198,7 @@
      },
      {
       "s": "A",
-      "t": "I'll email you a form. We ask for a deposit of 100 pounds, and the balance is due after the event."
+      "t": "I'll email you a form. We ask for a deposit. It's normally 150 pounds, but for a single day we only take 100, and the balance is due after the event."
      },
      {
       "s": "B",
@@ -236,7 +236,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Room booking",
@@ -277,16 +277,16 @@
         "answers": [
          "maple"
         ],
-        "why": "'For 24, I'd suggest the Maple Room.'"
+        "why": "She offers the Maple Room for thirty or the Oak Room for sixty. He says they would be 'a bit lost in the bigger one', so it is the Maple Room."
        },
        {
         "n": 5,
-        "before": "Layout: small",
+        "before": "Furniture layout:",
         "after": "",
         "answers": [
          "tables"
         ],
-        "why": "'Small tables, please.'"
+        "why": "Rows and a horseshoe are rejected. He chooses 'the last one', which was 'tables for four or five'."
        },
        {
         "n": 6,
@@ -295,7 +295,7 @@
         "answers": [
          "cameras"
         ],
-        "why": "'Could we have two cameras instead?' He changes his mind about the whiteboard."
+        "why": "Microphones are not needed in a room that size, but 'a couple of cameras would be useful'."
        },
        {
         "n": 7,
@@ -322,7 +322,7 @@
         "answers": [
          "100"
         ],
-        "why": "'We ask for a deposit of 100 pounds.'"
+        "why": "'It's normally 150 pounds, but for a single day we only take 100.'"
        },
        {
         "n": 10,
@@ -339,7 +339,7 @@
    },
    {
     "part": 2,
-    "context": "The manager of a community theatre talks to new volunteers about the coming season and the building.",
+    "context": "You will hear the manager of a community theatre talking to new volunteers about the coming season and the building.",
     "accent": "en-AU",
     "speakers": [
      {
@@ -395,11 +395,11 @@
      },
      {
       "s": "A",
-      "t": "In December, as usual, there's a family show. This year we're doing it with live music for the first time. Previously we used recordings."
+      "t": "In December, as usual, there's a family show. It'll have a huge cast, as it always does, and we're keeping the early start for the little ones. What you won't have seen here before is a band beside the stage. Until now we've relied on recordings."
      },
      {
       "s": "A",
-      "t": "The spring production is a classic tragedy. I know some of you expected a musical, but the performing rights were simply too expensive."
+      "t": "The spring production is a classic tragedy. I know some of you expected a musical. We had the singers for it, and the director had even worked out how to fit the dancing onto our little stage. What beat us was the fee for the performing rights."
      },
      {
       "s": "A",
@@ -415,7 +415,7 @@
      },
      {
       "s": "A",
-      "t": "Volunteers can't be paid, of course, but once you've done three shifts you're entitled to two free tickets for any production. I'm afraid the discount at the cafe applies only to members."
+      "t": "Volunteers can't be paid, of course, though we do refund your bus fare from the very first evening. Once you've done three shifts, you can bring a friend to any production, and neither of you will pay a cent. I'm afraid the discount at the cafe applies only to members."
      },
      {
       "s": "A",
@@ -433,7 +433,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 11-16.",
       "options": [
        {
         "key": "A",
@@ -610,36 +610,36 @@
        },
        {
         "n": 18,
-        "q": "What will be new about the December show?",
+        "q": "What will be different about this year's December show?",
         "options": [
-         "A live music",
-         "B a larger cast",
-         "C a later start time"
+         "A how the music is provided",
+         "B how many performers there are",
+         "C how early it begins"
         ],
         "answer": "A",
-        "why": "'With live music for the first time.'"
+        "why": "'What you won't have seen here before is a band beside the stage. Until now we've relied on recordings.' The huge cast and early start are as usual."
        },
        {
         "n": 19,
         "q": "Why is there no musical this spring?",
         "options": [
-         "A There were not enough singers.",
-         "B The stage is too small.",
-         "C The rights cost too much."
+         "A There was a shortage of performers.",
+         "B There was not enough space.",
+         "C There was too much to pay."
         ],
         "answer": "C",
-        "why": "'The performing rights were simply too expensive.'"
+        "why": "'What beat us was the fee for the performing rights.' They had the singers and had solved the problem of the stage."
        },
        {
         "n": 20,
-        "q": "After three shifts, volunteers receive",
+        "q": "After completing three shifts, volunteers are given",
         "options": [
-         "A a discount in the cafe.",
-         "B free tickets.",
-         "C a small payment."
+         "A seats at a performance.",
+         "B cheaper refreshments.",
+         "C help with travel costs."
         ],
-        "answer": "B",
-        "why": "'You're entitled to two free tickets.'"
+        "answer": "A",
+        "why": "'You can bring a friend to any production, and neither of you will pay a cent.' Bus fares are refunded from the first evening, and the cafe discount is for members."
        }
       ]
      }
@@ -647,7 +647,7 @@
    },
    {
     "part": 3,
-    "context": "Two business students, Aisha and Tom, discuss their plan for a café with their tutor.",
+    "context": "You will hear two business students, Aisha and Tom, discussing their plan for a café with their tutor.",
     "accent": "en-US",
     "speakers": [
      {
@@ -761,7 +761,7 @@
      },
      {
       "s": "B",
-      "t": "I thought it'd be rent, but the agent gave us a figure. It was the number of customers. Everything else depends on it."
+      "t": "I thought it'd be rent, but the agent gave us a figure, and wages are more or less fixed by law. It was how many people would actually walk through the door. Everything else depends on that."
      },
      {
       "s": "T",
@@ -809,7 +809,7 @@
      },
      {
       "s": "A",
-      "t": "I'm taking that. I've done a module on it, so I'm quite confident."
+      "t": "I'm taking that. I did a whole module on it last year, so it doesn't scare me at all."
      },
      {
       "s": "T",
@@ -825,7 +825,7 @@
      },
      {
       "s": "A",
-      "t": "We've already spoken to a bakery and a coffee roaster, so that's more or less finished."
+      "t": "A bakery and a coffee roaster have both sent us their prices. There's just a paragraph to tidy up."
      },
      {
       "s": "T",
@@ -841,7 +841,7 @@
      },
      {
       "s": "A",
-      "t": "We haven't started it at all."
+      "t": "Ah. At the moment that's a heading on an empty page."
      },
      {
       "s": "T",
@@ -899,11 +899,11 @@
         "q": "What did Tom find hardest to estimate?",
         "options": [
          "A the rent",
-         "B the number of customers",
+         "B the level of demand",
          "C staff costs"
         ],
         "answer": "B",
-        "why": "'It was the number of customers.'"
+        "why": "'It was how many people would actually walk through the door.' The agent supplied the rent, and wages are more or less fixed."
        },
        {
         "n": 25,
@@ -920,7 +920,7 @@
      },
      {
       "type": "match",
-      "instructions": "What is the students' position on each section of the plan? Choose five answers from A to G.",
+      "instructions": "What is the students' position on each section of the plan? Choose your answers from the box and write the correct letter, A-G, next to Questions 26-30.",
       "options": [
        {
         "key": "A",
@@ -956,7 +956,7 @@
         "n": 26,
         "q": "Marketing",
         "answer": "A",
-        "why": "'I've done a module on it, so I'm quite confident.'"
+        "why": "'I did a whole module on it last year, so it doesn't scare me at all.'"
        },
        {
         "n": 27,
@@ -968,7 +968,7 @@
         "n": 28,
         "q": "Suppliers",
         "answer": "C",
-        "why": "'That's more or less finished.'"
+        "why": "The prices have arrived and 'there's just a paragraph to tidy up'."
        },
        {
         "n": 29,
@@ -980,7 +980,7 @@
         "n": 30,
         "q": "Risk section",
         "answer": "E",
-        "why": "'We haven't started it at all.'"
+        "why": "'At the moment that's a heading on an empty page.'"
        }
       ]
      }
@@ -988,7 +988,7 @@
    },
    {
     "part": 4,
-    "context": "A lecture on the psychology of colour.",
+    "context": "You will hear part of a lecture on the psychology of colour.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -1054,15 +1054,67 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "table",
       "title": "The psychology of colour",
+      "table": {
+       "headers": [
+        "Area",
+        "Example",
+        "Key point"
+       ],
+       "rows": [
+        [
+         "Perception",
+         "a grey patch against black or white",
+         "our perception of colour depends strongly on {31}"
+        ],
+        [
+         "Associations",
+         "white",
+         "linked with weddings in some cultures and with {32} in others"
+        ],
+        [
+         "Preferences",
+         "brownish greens",
+         "one theory: we dislike colours that suggest {33}"
+        ],
+        [
+         "Behaviour",
+         "pink paint used in cells to reduce {34}",
+         "later studies found no lasting effect"
+        ],
+        [
+         "Sport",
+         "wearing red",
+         "advantage may come partly from the way {35} award points"
+        ],
+        [
+         "Marketing",
+         "choice of colour",
+         "should suit the {36} and help people to recognise the {37}"
+        ],
+        [
+         "Time of day",
+         "blue-rich light",
+         "affects the hormone that prepares us for {38}"
+        ],
+        [
+         "Research",
+         "early studies",
+         "failed to separate hue from {39} and saturation"
+        ],
+        [
+         "Conclusion",
+         "claims of large effects on {40}",
+         "should be questioned"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Our perception of colour depends strongly on",
-        "after": "",
         "answers": [
          "context"
         ],
@@ -1070,8 +1122,6 @@
        },
        {
         "n": 32,
-        "before": "White is linked with weddings in some cultures and with",
-        "after": "in others",
         "answers": [
          "mourning"
         ],
@@ -1079,8 +1129,6 @@
        },
        {
         "n": 33,
-        "before": "One theory: we dislike colours that suggest",
-        "after": "",
         "answers": [
          "decay"
         ],
@@ -1088,8 +1136,6 @@
        },
        {
         "n": 34,
-        "before": "Pink paint was used in cells to reduce",
-        "after": "",
         "answers": [
          "aggression"
         ],
@@ -1097,8 +1143,6 @@
        },
        {
         "n": 35,
-        "before": "Sport: the advantage of wearing red may be caused partly by",
-        "after": "",
         "answers": [
          "referees",
          "officials"
@@ -1107,8 +1151,6 @@
        },
        {
         "n": 36,
-        "before": "Marketing: a colour should suit the",
-        "after": "",
         "answers": [
          "product"
         ],
@@ -1116,8 +1158,6 @@
        },
        {
         "n": 37,
-        "before": "It should also help people to recognise the",
-        "after": "",
         "answers": [
          "brand"
         ],
@@ -1125,8 +1165,6 @@
        },
        {
         "n": 38,
-        "before": "Blue-rich light affects the hormone that prepares us for",
-        "after": "",
         "answers": [
          "sleep"
         ],
@@ -1134,8 +1172,6 @@
        },
        {
         "n": 39,
-        "before": "Early studies failed to separate hue from",
-        "after": "and saturation",
         "answers": [
          "brightness"
         ],
@@ -1143,8 +1179,6 @@
        },
        {
         "n": 40,
-        "before": "Claims of large effects on",
-        "after": "should be questioned",
         "answers": [
          "productivity"
         ],
@@ -1193,7 +1227,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1215,9 +1249,9 @@
        },
        {
         "n": 4,
-        "q": "The first mechanical clocks all had faces with hands.",
+        "q": "The earliest mechanical clocks needed little attention once they had been set.",
         "answer": "FALSE",
-        "why": "Paragraph C: early examples often had no face or hands."
+        "why": "Paragraph C: they 'had to be reset frequently by reference to the sun'."
        },
        {
         "n": 5,
@@ -1227,9 +1261,9 @@
        },
        {
         "n": 6,
-        "q": "Harrison received no formal training as a clockmaker.",
+        "q": "Harrison had learned his trade without a teacher.",
         "answer": "TRUE",
-        "why": "Paragraph E: 'A self-taught clockmaker'."
+        "why": "Paragraph E: he was 'a self-taught clockmaker'."
        },
        {
         "n": 7,
@@ -1241,44 +1275,44 @@
      },
      {
       "type": "gap",
-      "instructions": "Answer the questions. Write NO MORE THAN TWO WORDS from the passage for each answer.",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
       "wordLimit": "NO MORE THAN TWO WORDS",
       "layout": "short",
       "items": [
        {
         "n": 8,
-        "before": "Which part of a mechanical clock controls the fall of the weight?",
+        "before": "Which component allows the weight in a mechanical clock to go down a little at a time?",
         "after": "",
         "answers": [
          "escapement",
          "the escapement"
         ],
-        "why": "Paragraph C: 'its crucial part was the escapement'."
+        "why": "Paragraph C: the escapement 'lets the weight drop in small, regular steps'."
        },
        {
         "n": 9,
-        "before": "What was the Dutch inventor's new clock regulated by?",
+        "before": "What did Galileo find to be regular in its movement, however far it travelled?",
         "after": "",
         "answers": [
+         "swinging weight",
          "pendulum",
-         "a pendulum",
-         "swinging weight"
+         "a pendulum"
         ],
-        "why": "Paragraph D: 'the first pendulum clock'."
+        "why": "Paragraph D: Galileo observed that 'a swinging weight takes almost the same time for each swing'."
        },
        {
         "n": 10,
-        "before": "What did sailors need clocks to help them calculate?",
+        "before": "Which part of a ship's position could not be worked out from the sky alone?",
         "after": "",
         "answers": [
          "longitude",
          "their longitude"
         ],
-        "why": "Paragraph E: to find longitude."
+        "why": "Paragraph E: latitude came from the sun or stars, but 'to find longitude they needed to know the time at a fixed reference point'."
        },
        {
         "n": 11,
-        "before": "Which form of transport made local times a problem?",
+        "before": "Which development turned differences between towns' clocks into a safety risk?",
         "after": "",
         "answers": [
          "trains",
@@ -1286,28 +1320,28 @@
          "railways",
          "railway"
         ],
-        "why": "Paragraph F: 'once trains ran between cities'."
+        "why": "Paragraph F: it caused 'confusion and even danger once trains ran between cities'."
        },
        {
         "n": 12,
-        "before": "What vibrates inside a quartz clock?",
+        "before": "What is set in motion by electricity in one modern type of clock?",
         "after": "",
         "answers": [
          "crystal",
          "a crystal",
          "tiny crystal"
         ],
-        "why": "Paragraph G: 'a tiny crystal vibrate'."
+        "why": "Paragraph G: in a quartz clock 'an electric current makes a tiny crystal vibrate'."
        },
        {
         "n": 13,
-        "before": "Atoms of which element are used in atomic clocks?",
+        "before": "Which element is used in the clocks that satellite navigation relies on?",
         "after": "",
         "answers": [
          "caesium",
          "cesium"
         ],
-        "why": "Paragraph G: 'atoms of caesium'."
+        "why": "Paragraph G: atomic clocks count oscillations of 'atoms of caesium', and satellite navigation 'depends on them entirely'."
        }
       ]
      }
@@ -1348,7 +1382,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Which method, stage or product is described by each statement? Choose A, B, C or D. You may use any letter more than once.",
+      "instructions": "Look at the following statements (Questions 14-18) and the list of methods and stages below. Match each statement with the correct method or stage, A, B, C or D. NB You may use any letter more than once.",
       "options": [
        {
         "key": "A",
@@ -1377,9 +1411,9 @@
        },
        {
         "n": 15,
-        "q": "It depends on pressure to push water through a barrier.",
+        "q": "It makes water travel the opposite way from the one it would naturally take.",
         "answer": "B",
-        "why": "Paragraph C: high pressure forces water through a membrane."
+        "why": "Paragraph C: engineers 'force water in the opposite direction' from ordinary osmosis."
        },
        {
         "n": 16,
@@ -1403,18 +1437,18 @@
      },
      {
       "type": "gap",
-      "instructions": "Complete the sentences. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "sentences",
       "items": [
        {
         "n": 19,
-        "before": "In the past, sailors collected steam from boiled seawater using cloths or",
+        "before": "Early crews obtained fresh water by trapping vapour in fabric or",
         "after": "",
         "answers": [
          "sponges"
         ],
-        "why": "Paragraph A: 'in sponges or cloths'."
+        "why": "Paragraph A: sailors 'caught the steam in sponges or cloths'."
        },
        {
         "n": 20,
@@ -1436,12 +1470,12 @@
        },
        {
         "n": 22,
-        "before": "Desalinated water may be run over",
-        "after": "to add minerals.",
+        "before": "What the water lacks can be restored by letting it flow across broken",
+        "after": ".",
         "answers": [
          "limestone"
         ],
-        "why": "Paragraph E: 'crushed limestone'."
+        "why": "Paragraph E: minerals are added 'by passing it over crushed limestone'."
        },
        {
         "n": 23,
@@ -1462,13 +1496,13 @@
         "n": 24,
         "q": "Why are intake pipes designed to take in water slowly?",
         "options": [
-         "A to save energy",
+         "A to stop a mineral crust from forming",
          "B to protect marine animals",
-         "C to allow chemicals to mix",
-         "D to reduce corrosion"
+         "C to allow chemicals to take effect",
+         "D to keep sand and algae out"
         ],
         "answer": "B",
-        "why": "Paragraph D: 'to avoid trapping fish'."
+        "why": "Paragraph D: 'to avoid trapping fish'. Crusts are prevented by chemicals, and sand and algae are removed by screening and filtering."
        },
        {
         "n": 25,
@@ -1537,7 +1571,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Choose the correct heading for each of paragraphs B to H from the list of headings.",
+      "instructions": "Reading Passage 3 has eight paragraphs, A-H. Choose the correct heading for paragraphs B-H from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
@@ -1569,11 +1603,11 @@
        },
        {
         "key": "viii",
-        "text": "The falling cost of restoration"
+        "text": "Who ought to pay for repairs"
        },
        {
         "key": "ix",
-        "text": "Lessons from other countries"
+        "text": "Finding experts in traditional building"
        }
       ],
       "items": [
@@ -1587,7 +1621,7 @@
         "n": 28,
         "q": "Paragraph C",
         "answer": "i",
-        "why": "An unused building decays; use pays for repairs."
+        "why": "Paragraph C: an unused building decays. Rent paying for repairs (viii) is only one supporting detail."
        },
        {
         "n": 29,
@@ -1599,7 +1633,7 @@
         "n": 30,
         "q": "Paragraph E",
         "answer": "iv",
-        "why": "Damage done in the name of improvement."
+        "why": "Paragraph E: damage done in the name of improvement. The trained surveyor (ix) appears only as the remedy at the end."
        },
        {
         "n": 31,
@@ -1623,7 +1657,7 @@
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 34,
@@ -1699,7 +1733,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The pie charts show the sources of tourism revenue in one region in 2005 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe pie charts below show the sources of tourism revenue in one region in 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "pie",
     "title": "Sources of tourism revenue",
@@ -1749,7 +1783,7 @@
    ]
   },
   "task2": {
-   "prompt": "Governments should spend money on sport for ordinary people rather than on training elite athletes. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nGovernments should spend money on sport for ordinary people rather than on training elite athletes. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Public money for sport is limited, and there is a lively debate about whether it should support champions or the general population. I largely agree that community sport deserves the larger share, although I do not think that elite athletes should be abandoned.\n\nThe main reason for favouring ordinary people is that the benefits are so much wider. When a town has an affordable swimming pool, safe football pitches and well-lit paths, thousands of residents can exercise regularly. This can reduce conditions such as heart disease and diabetes, which are extremely expensive for health services to treat. Local clubs also give young people a productive way to spend their evenings and help neighbours to know one another. By contrast, training a single Olympic competitor may cost a great deal while directly improving the life of only that person.\n\nSupporters of elite funding argue that successful athletes inspire the nation and encourage participation. There is some truth in this, as tennis courts often become busier after a famous tournament. However, such enthusiasm tends to fade quickly, particularly if people find that facilities are expensive, crowded or far away. Inspiration is of little use without somewhere to play.\n\nThat said, I would not remove support for top performers altogether. International success can create pride and unity, and talented children from poor families might never reach their potential without grants. A sensible approach would be to fund them modestly and encourage private sponsors, which many famous athletes are able to attract.\n\nIn conclusion, I believe governments should give priority to everyday sport because it improves health and community life for the greatest number, while keeping a smaller budget for exceptional talent.",
    "modelNotes": [
     "Task Response: a clear position of partial agreement is stated at the start and kept to the end.",
@@ -1767,6 +1801,22 @@
     "sample": "It's a medium-sized town near the coast, mostly known for its fish market. It's quiet in winter and packed in summer."
    },
    {
+    "q": "What do you like most about it?",
+    "sample": "Being so close to the sea, definitely. Whenever I go back, I take a walk along the harbour, and it always clears my head."
+   },
+   {
+    "q": "Has your hometown changed much in recent years?",
+    "sample": "Quite a bit, yes. A lot of the old warehouses near the harbour have been turned into flats and cafes, so it feels livelier than it did."
+   },
+   {
+    "q": "Is it a good place for young people?",
+    "sample": "In some ways. It's safe and there's plenty to do outdoors, but many people my age move away because there aren't enough jobs."
+   },
+   {
+    "q": "Would you like to live there again in the future?",
+    "sample": "I think I would, perhaps once I have a family. For now the city suits me better, because there's more choice of work."
+   },
+   {
     "q": "Are you usually on time?",
     "sample": "I'd like to say yes, and for work I am. With friends I'm often five minutes late, I'm afraid."
    },
@@ -1781,22 +1831,6 @@
    {
     "q": "Is there a time of day you particularly like?",
     "sample": "Early evening, I think. Work's finished, and there's still time to do something enjoyable."
-   },
-   {
-    "q": "Do you like going to the theatre?",
-    "sample": "Occasionally. I went to see a comedy last month and enjoyed it more than I'd expected."
-   },
-   {
-    "q": "Do you prefer coffee shops or eating at home?",
-    "sample": "Home most of the time, because it's cheaper. A cafe's nice when I want to meet someone without any fuss."
-   },
-   {
-    "q": "What colours do you like wearing?",
-    "sample": "Mostly dark blue and grey. They're easy to match, though my sister says I should be braver."
-   },
-   {
-    "q": "Is water expensive where you live?",
-    "sample": "Not very, as far as I know. We pay a monthly bill, and people only really think about it during dry summers."
    }
   ],
   "part2": {
@@ -1836,6 +1870,132 @@
     "q": "Should schools teach children to manage their time?",
     "sample": "I'd say yes, though mainly through practice. Giving pupils a project with several stages and letting them plan it is more useful than a lecture. They'll probably leave it late the first time, and that's a lesson in itself."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

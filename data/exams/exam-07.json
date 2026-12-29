@@ -86,7 +86,7 @@
      },
      {
       "s": "A",
-      "t": "Now, Dr Lindqvist isn't in on Fridays, I'm afraid. Would you mind seeing Dr Osei instead? That's O-S-E-I."
+      "t": "Now, Dr Lindqvist isn't in on Fridays, I'm afraid. Dr Hartley is, but she only treats children. Would you mind seeing Dr Osei? That's O-S-E-I."
      },
      {
       "s": "B",
@@ -98,11 +98,11 @@
      },
      {
       "s": "B",
-      "t": "Actually, yes. It wasn't a problem when I booked, but in the last few days one of my teeth has been really sensitive. Not so much to hot food, it's mainly when I drink something cold."
+      "t": "Actually, yes. It wasn't a problem when I booked, but in the last few days one of my teeth has been really sensitive. I thought it was hot tea that set it off, but I've been paying attention, and it's actually when I drink something cold."
      },
      {
       "s": "A",
-      "t": "I'll make a note that it's sensitive to cold. Which side is it?"
+      "t": "I'll make a note of that. Which side is it?"
      },
      {
       "s": "B",
@@ -110,7 +110,7 @@
      },
      {
       "s": "A",
-      "t": "Left side. In that case I'll make the appointment slightly longer, so there's time to take an X-ray. It'll be 30 minutes instead of 20."
+      "t": "Left side. In that case you'll need a bit longer than the usual 20 minutes, so there's time to take an X-ray. We'd allow 40 for a filling, but 30 should be enough."
      },
      {
       "s": "B",
@@ -158,15 +158,15 @@
      },
      {
       "s": "A",
-      "t": "The nearest place is behind the library on Cross Street. It's free for an hour."
+      "t": "People tend to use the supermarket on Cross Street, but they've started giving out fines. The nearest place you're allowed is behind the library, just opposite. It's free for an hour."
      },
      {
       "s": "B",
-      "t": "Behind the library. That's handy."
+      "t": "That's handy."
      },
      {
       "s": "A",
-      "t": "And one other thing. We now ask for at least 48 hours' notice if you need to cancel. It used to be 24, but too many appointments were being wasted."
+      "t": "And one other thing. If you need to cancel, a day's notice used to be enough, but too many appointments were being wasted, so we've gone from 24 hours to 48."
      },
      {
       "s": "B",
@@ -194,11 +194,11 @@
      },
      {
       "s": "B",
-      "t": "I can never answer the phone at work. A text message would be best."
+      "t": "I can never answer the phone at work, and I don't look at my email every day. A text message would be best."
      },
      {
       "s": "A",
-      "t": "I'll set up a text. So that's Friday the 21st at 2.40 with Dr Osei."
+      "t": "I'll set that up. So that's Friday the 21st at 2.40 with Dr Osei."
      },
      {
       "s": "B",
@@ -251,26 +251,26 @@
         "answers": [
          "osei"
         ],
-        "why": "Would you mind seeing Dr Osei instead?"
+        "why": "Dr Lindqvist isn't in on Fridays and Dr Hartley only treats children: 'Would you mind seeing Dr Osei?'"
        },
        {
         "n": 5,
-        "before": "Problem: a tooth is sensitive to",
+        "before": "Reason for concern: a tooth hurts when drinks are",
         "after": "",
         "answers": [
          "cold"
         ],
-        "why": "Mainly when I drink something cold, not hot."
+        "why": "She first suspected hot tea, but 'it's actually when I drink something cold'."
        },
        {
         "n": 6,
-        "before": "Length of appointment:",
+        "before": "Time to be allowed:",
         "after": "minutes",
         "answers": [
          "30",
          "thirty"
         ],
-        "why": "It'll be 30 minutes instead of 20."
+        "why": "The usual time is 20 minutes and a filling is given 40, 'but 30 should be enough'."
        },
        {
         "n": 7,
@@ -283,30 +283,30 @@
        },
        {
         "n": 8,
-        "before": "Park behind the",
-        "after": "on Cross Street",
+        "before": "Nearest permitted parking: behind the",
+        "after": "",
         "answers": [
          "library"
         ],
-        "why": "The nearest place is behind the library."
+        "why": "'The nearest place you're allowed is behind the library'; the supermarket gives out fines."
        },
        {
         "n": 9,
-        "before": "Notice needed to cancel:",
+        "before": "Minimum notice for cancelling:",
         "after": "hours",
         "answers": [
          "48"
         ],
-        "why": "At least 48 hours' notice; it used to be 24."
+        "why": "'We've gone from 24 hours to 48.'"
        },
        {
         "n": 10,
-        "before": "Reminder to be sent by",
+        "before": "Preferred type of reminder:",
         "after": "",
         "answers": [
          "text"
         ],
-        "why": "A text message would be best."
+        "why": "She rejects a phone call and email: 'A text message would be best.'"
        }
       ],
       "title": "Change of appointment"
@@ -339,7 +339,7 @@
      },
      {
       "s": "A",
-      "t": "Now, the waiting list. We used to have people waiting three years. Because we've just split several plots, the wait at the moment is around six months, though I can't promise it'll stay that way."
+      "t": "Now, the waiting list. We used to have people waiting three years, and even last spring it was more like twelve months. Because we've just split several plots, it's now around half that, though I can't promise it'll stay that way."
      },
      {
       "s": "A",
@@ -393,25 +393,25 @@
       "items": [
        {
         "n": 11,
-        "q": "When were the first plots on this land marked out?",
+        "q": "When were the first plots on this land created?",
         "options": [
-         "A during the war",
-         "B in the 1970s",
-         "C in 1992"
+         "A when food was short during the war",
+         "B when local people lost their jobs",
+         "C when the society obtained a lease"
         ],
         "answer": "B",
-        "why": "The first plots were marked out in the 1970s; 1992 is when the present society was formed."
+        "why": "They were marked out 'when a nearby factory closed and people who'd lost their jobs asked for somewhere to grow vegetables'. The lease dates from 1992."
        },
        {
         "n": 12,
         "q": "Why does Ray advise beginners to take a half plot?",
         "options": [
-         "A The rent is much lower.",
-         "B Full plots are not available.",
-         "C A full plot needs a lot of time."
+         "A It costs far less than a full plot.",
+         "B Full plots are in short supply.",
+         "C It is easier to keep under control."
         ],
         "answer": "C",
-        "why": "A full plot takes far more time than people imagine."
+        "why": "'A full plot takes far more time than people imagine', and people give up because 'the weeds get ahead of them'. The difference in rent is small."
        },
        {
         "n": 13,
@@ -422,55 +422,55 @@
          "C about three years"
         ],
         "answer": "A",
-        "why": "The wait at the moment is around six months."
+        "why": "It was 'more like twelve months' last spring and is 'now around half that', so about six months."
        },
        {
         "n": 14,
         "q": "The annual rent includes",
         "options": [
-         "A tools.",
-         "B water.",
-         "C seeds."
+         "A the loan of tools.",
+         "B protection against certain claims.",
+         "C seeds at a reduced price."
         ],
         "answer": "B",
-        "why": "It covers your water and your insurance."
+        "why": "It covers 'your insurance against injury to visitors'. Tools and seeds are not covered; the seed discount comes from a separate group order."
        },
        {
         "n": 15,
         "q": "What must members do with their plots?",
         "options": [
-         "A grow only vegetables",
-         "B use most of the space within a year",
+         "A use most of the space within a year",
+         "B grow only vegetables",
          "C remove any lawn or seating"
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "At least three quarters of your plot in use within a year."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What does Ray say about each of the following? Choose your answers from the box and write the correct letter, A to G, for each.",
+      "instructions": "What does Ray say about each of the following? Choose your answers from the box and write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
-        "text": "must be reserved in advance"
+        "text": "has to be arranged with Ray"
        },
        {
         "key": "B",
-        "text": "is available only at certain times of year"
+        "text": "can be used for only part of the year"
        },
        {
         "key": "C",
-        "text": "is a place to meet and relax"
+        "text": "now has a different purpose"
        },
        {
         "key": "D",
-        "text": "should not be connected to a hose"
+        "text": "reduces the water pressure for others"
        },
        {
         "key": "E",
-        "text": "must contain nothing that has been cooked"
+        "text": "has attracted unwanted animals"
        },
        {
         "key": "F",
@@ -478,7 +478,7 @@
        },
        {
         "key": "G",
-        "text": "is used to announce dates"
+        "text": "shows when members' help is needed"
        }
       ],
       "items": [
@@ -486,31 +486,31 @@
         "n": 16,
         "q": "mower",
         "answer": "A",
-        "why": "You can borrow a mower, but you have to book it with me first."
+        "why": "'You can borrow a mower, but you have to book it with me first.'"
        },
        {
         "n": 17,
         "q": "shed",
         "answer": "C",
-        "why": "The shed now has the kettle and tables, where people have tea."
+        "why": "The shed 'used to be where we kept the mowers'; it 'now has the kettle and the tables'."
        },
        {
         "n": 18,
         "q": "greenhouse",
         "answer": "B",
-        "why": "It's for raising seedlings, between February and May."
+        "why": "It's for raising seedlings, 'between February and May'."
        },
        {
         "n": 19,
         "q": "compost bays",
         "answer": "E",
-        "why": "Only for plant material. No cooked food."
+        "why": "No cooked food may be added, 'as we've had trouble with rats'."
        },
        {
         "n": 20,
         "q": "noticeboard",
         "answer": "G",
-        "why": "It's where we put up the dates of work days."
+        "why": "'It's where we put up the dates of work days', when members repair paths and clear the ditch."
        }
       ]
      }
@@ -750,7 +750,7 @@
     "groups": [
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -759,17 +759,17 @@
         ],
         "q": "Which TWO problems affected the experiment?",
         "options": [
-         "A uneven drying of the soil",
-         "B seeds failing to germinate",
-         "C differences in temperature",
-         "D lack of space",
-         "E a faulty timer"
+         "A unequal loss of moisture",
+         "B seeds that did not grow",
+         "C variations in warmth",
+         "D a shortage of room",
+         "E unreliable timing equipment"
         ],
         "answers": [
          "A",
          "C"
         ],
-        "why": "Pots near the window dried faster, and the red lamp made its shelf warmer."
+        "why": "'The pots near the window dried out faster', and the red lamp made its shelf 'noticeably warmer'. Every seed germinated, and space and the timer were fine."
        }
       ]
      },
@@ -781,12 +781,12 @@
         "n": 23,
         "q": "Why did the students not use cress?",
         "options": [
-         "A It grows too slowly.",
-         "B It is difficult to measure.",
-         "C It was not available."
+         "A It takes too long to grow.",
+         "B Its size causes difficulties.",
+         "C It needs too much space."
         ],
         "answer": "B",
-        "why": "It's so small that measuring it is a nightmare."
+        "why": "'It's so small that measuring it is a nightmare.' It is in fact quicker than radish."
        },
        {
         "n": 24,
@@ -803,29 +803,29 @@
         "n": 25,
         "q": "What does the tutor advise about the two unusually tall plants?",
         "options": [
-         "A remove them from the results",
-         "B grow them again",
-         "C include them and point them out"
+         "A leave them out of the average",
+         "B repeat that part of the experiment",
+         "C report them as exceptions"
         ],
         "answer": "C",
-        "why": "Keep them in, and say that they're unusual."
+        "why": "'Keep them in, and say that they're unusual.'"
        },
        {
         "n": 26,
         "q": "What did the students find about plants grown under blue light?",
         "options": [
-         "A They were the tallest.",
-         "B They had thicker stems.",
-         "C They had pale leaves."
+         "A They grew taller than the others.",
+         "B Their leaves were rather pale.",
+         "C They were sturdier than the red ones."
         ],
-        "answer": "B",
-        "why": "They had thicker stems and darker leaves."
+        "answer": "C",
+        "why": "They were the shortest, but 'they had thicker stems and darker leaves. The red ones were tall but floppy.'"
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -834,17 +834,17 @@
         ],
         "q": "Which TWO measurements do the students decide to suggest for a repeat experiment?",
         "options": [
-         "A number of leaves",
-         "B dry mass",
-         "C root length",
-         "D leaf area",
-         "E stem height"
+         "A the number of leaves",
+         "B weight after drying",
+         "C the length of the roots",
+         "D the height of the stem",
+         "E the size of the leaves"
         ],
         "answers": [
          "B",
-         "D"
+         "E"
         ],
-        "why": "We'll suggest dry mass and leaf area."
+        "why": "'We'll suggest dry mass and leaf area.' Dry mass is found by drying the plants and weighing them."
        }
       ]
      },
@@ -856,23 +856,23 @@
         "n": 29,
         "q": "How should the introduction be changed?",
         "options": [
-         "A It should be made shorter.",
-         "B It should include more history.",
-         "C It should begin with the prediction."
+         "A It needs to be more concise.",
+         "B It needs more background.",
+         "C It needs to start with the prediction."
         ],
         "answer": "A",
-        "why": "Cut it by half."
+        "why": "'Cut it by half.' The history is not needed, and the prediction should come at the end."
        },
        {
         "n": 30,
         "q": "What is wrong with the method section?",
         "options": [
-         "A It lacks detail.",
-         "B It is written as instructions.",
-         "C It is in the wrong order."
+         "A It leaves out important details.",
+         "B It is written in an unsuitable style.",
+         "C It describes things they did not do."
         ],
         "answer": "B",
-        "why": "It's written as a set of instructions."
+        "why": "It is detailed, but 'it's written as a set of instructions' instead of a past tense description."
        }
       ]
      }
@@ -975,12 +975,12 @@
        },
        {
         "n": 34,
-        "before": "Money was raised by selling",
-        "after": "to the public",
+        "before": "Capital came from members of the public, who bought",
+        "after": "",
         "answers": [
          "shares"
         ],
-        "why": "Companies sold shares to the public."
+        "why": "'Companies sold shares to the public.'"
        },
        {
         "n": 35,
@@ -993,21 +993,21 @@
        },
        {
         "n": 36,
-        "before": "Fresh",
-        "after": "could be carried into cities from distant farms",
+        "before": "City people could buy fresh",
+        "after": "from farms a long way away",
         "answers": [
          "milk"
         ],
-        "why": "Fresh milk could now reach city households."
+        "why": "'Fresh milk, for instance, could now reach city households from farms many miles away.'"
        },
        {
         "n": 37,
-        "before": "Railway companies introduced a standard",
+        "before": "Trains could run to a timetable only once every town kept the same",
         "after": "",
         "answers": [
          "time"
         ],
-        "why": "The railway companies adopted a single standard time."
+        "why": "Towns set their own clocks, so 'the railway companies adopted a single standard time'."
        },
        {
         "n": 38,
@@ -1020,7 +1020,7 @@
        },
        {
         "n": 39,
-        "before": "Stations encouraged the growth of",
+        "before": "New stations led to the building of",
         "after": "",
         "answers": [
          "suburbs"
@@ -1029,12 +1029,12 @@
        },
        {
         "n": 40,
-        "before": "In the United States, companies were given",
-        "after": "beside the track",
+        "before": "Some American lines were partly paid for by selling",
+        "after": "that the state had provided",
         "answers": [
          "land"
         ],
-        "why": "Governments gave railway companies large grants of land."
+        "why": "'Governments gave railway companies large grants of land beside the track, which the companies sold to settlers.'"
        }
       ],
       "title": "Early railways as businesses"
@@ -1110,60 +1110,61 @@
        },
        {
         "n": 4,
-        "before": "The first passenger lift was fitted in a",
-        "after": "",
+        "before": "The earliest lift for people helped to bring customers into a",
+        "after": ".",
         "answers": [
-         "department store"
+         "department store",
+         "store"
         ],
-        "why": "Paragraph C: installed in a New York department store."
+        "why": "Paragraph C: it was 'installed in a New York department store' and was partly 'an attraction to draw in customers'."
        },
        {
         "n": 5,
-        "before": "Unlike steam lifts, electric lifts needed no",
-        "after": "",
+        "before": "Unlike one driven by steam, an electric lift could be put into a building that had no",
+        "after": ".",
         "answers": [
          "boiler"
         ],
-        "why": "Paragraph C: did not require a boiler."
+        "why": "Paragraph C: it 'could be installed in almost any building and did not require a boiler'."
        },
        {
         "n": 6,
-        "before": "Some buildings kept",
-        "after": "to work the lifts for many years.",
+        "before": "Because passengers were anxious about using the controls, some buildings went on employing",
+        "after": ".",
         "answers": [
          "attendants"
         ],
-        "why": "Paragraph C: continued to employ attendants."
+        "why": "Paragraph C: many buildings 'continued to employ attendants', partly because passengers were nervous about the buttons."
        }
       ]
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 7,
-        "q": "Otis asked for the rope to be cut while he was on the platform.",
-        "answer": "TRUE",
-        "why": "Paragraph B: standing on a raised platform, he ordered the rope to be cut."
+        "q": "Otis's demonstration immediately brought him a large number of orders.",
+        "answer": "FALSE",
+        "why": "Paragraph B: 'orders were slow to arrive at first'."
        },
        {
         "n": 8,
-        "q": "Otis became wealthy as a result of his demonstration.",
+        "q": "Otis had already installed goods platforms in New York warehouses before 1854.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph B does not mention his wealth."
+        "why": "Paragraph B mentions platforms in warehouses, but not who installed them or any earlier work by Otis."
        },
        {
         "n": 9,
-        "q": "Thick stone walls took up a large part of the lowest floor in very tall masonry buildings.",
+        "q": "In tall buildings of brick or stone, the walls reduced the usable area at ground level.",
         "answer": "TRUE",
-        "why": "Paragraph D: the walls swallowed up much of the ground floor."
+        "why": "Paragraph D: the thick walls 'swallowed up much of the ground floor'."
        },
        {
         "n": 10,
-        "q": "Chicago's buildings were less badly damaged by fire than New York's.",
+        "q": "Iron frames had been tried in other cities before they were used in Chicago.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph D mentions only the Chicago fire and makes no comparison."
+        "why": "Paragraph D calls Chicago a testing ground for the method but says nothing about earlier use elsewhere."
        },
        {
         "n": 11,
@@ -1173,15 +1174,15 @@
        },
        {
         "n": 12,
-        "q": "Double-deck lifts require wider shafts than ordinary lifts.",
-        "answer": "FALSE",
-        "why": "Paragraph E: they carry more people in the same shaft."
+        "q": "Double-deck cars allow more people to be moved without an additional shaft.",
+        "answer": "TRUE",
+        "why": "Paragraph E: they 'carry more people in the same shaft'."
        },
        {
         "n": 13,
-        "q": "A counterweight makes the motor's task easier.",
+        "q": "Without a counterweight, a lift motor would have to work considerably harder.",
         "answer": "TRUE",
-        "why": "Paragraph F: it greatly reduces the work the motor has to do."
+        "why": "Paragraph F: a counterweight 'greatly reduces the work the motor has to do'."
        }
       ]
      }
@@ -1222,7 +1223,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You may use any letter once only.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
        {
         "key": "A",
@@ -1256,7 +1257,7 @@
       "items": [
        {
         "n": 14,
-        "q": "an account of how the body's clock changes over a lifetime",
+        "q": "a comparison of sleeping habits at different stages of life",
         "answer": "E",
         "why": "Paragraph E describes changes through childhood, adolescence and later."
        },
@@ -1274,21 +1275,21 @@
        },
        {
         "n": 17,
-        "q": "a problem faced by people who work through the night",
+        "q": "a reason why travelling home in the morning can be unhelpful",
         "answer": "F",
-        "why": "Paragraph F discusses shift workers."
+        "why": "Paragraph F: for shift workers, 'daylight on the way home tells the brain to stay awake just when they need to sleep'."
        },
        {
         "n": 18,
-        "q": "the possibility that the hour at which medicine is taken matters",
+        "q": "a reason for thinking carefully about when treatment is given",
         "answer": "G",
-        "why": "Paragraph G: some drugs work better at particular hours."
+        "why": "Paragraph G: some drugs work better, or cause fewer side effects, 'at particular hours'."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Look at the following statements and the list of things below. Match each statement with the correct item, A, B or C. You may use any letter more than once.",
+      "instructions": "Look at the following statements (Questions 19-21) and the list of parts and substances of the body below. Match each statement with the correct part or substance, A, B or C. NB You may use any letter more than once.",
       "options": [
        {
         "key": "A",
@@ -1306,21 +1307,21 @@
       "items": [
        {
         "n": 19,
-        "q": "It responds especially to blue light.",
+        "q": "It can keep a person who is blind in step with day and night.",
         "answer": "A",
-        "why": "Paragraph B: separate cells respond particularly to blue wavelengths."
+        "why": "Paragraph B: some people who have lost their sight 'but still possess these cells remain in step with the day'."
        },
        {
         "n": 20,
-        "q": "Without it, sleep is broken into short periods.",
+        "q": "Damage to it affects the pattern of sleep more than the amount.",
         "answer": "B",
-        "why": "Paragraph C: when the cluster is damaged, sleep is scattered."
+        "why": "Paragraph C: animals 'do not sleep much more or less in total, but their sleep is scattered'."
        },
        {
         "n": 21,
-        "q": "It informs the body that it is night.",
+        "q": "It is popularly known by a name that is misleading.",
         "answer": "C",
-        "why": "Paragraph C: melatonin tells the body that night has arrived."
+        "why": "Paragraph C: melatonin is 'sometimes called a sleeping hormone', but is 'better described as a marker of night'."
        }
       ],
       "reuse": true
@@ -1333,48 +1334,48 @@
       "items": [
        {
         "n": 22,
-        "before": "Volunteers without clocks tended to go to bed",
-        "after": "each day, which shows that the internal clock must be reset.",
+        "before": "As the cycle of most volunteers was slightly too long, their bedtimes became",
+        "after": "and they lost track of the time.",
         "answers": [
          "later"
         ],
-        "why": "Paragraph B: going to bed somewhat later each day."
+        "why": "Paragraph B: they went 'to bed somewhat later each day', and some thought it was morning when it was evening."
        },
        {
         "n": 23,
-        "before": "The most powerful signal for resetting it is",
-        "after": "",
+        "before": "The clock is corrected each day chiefly by",
+        "after": ", especially the kind found outdoors.",
         "answers": [
          "light"
         ],
-        "why": "Paragraph B: the most important signal is light."
+        "why": "Paragraph B: 'By far the most important signal for doing this is light.'"
        },
        {
         "n": 24,
-        "before": "Clocks in other tissues also respond to meals and",
-        "after": "",
+        "before": "Clocks elsewhere in the body are influenced not only by the brain but by when a person eats and by",
+        "after": ".",
         "answers": [
          "exercise"
         ],
-        "why": "Paragraph D: events such as meals and exercise."
+        "why": "Paragraph D: they respond to 'events such as meals and exercise'."
        },
        {
         "n": 25,
-        "before": "Differences between early and late risers are partly",
-        "after": "",
+        "before": "Whether someone is an early or a late riser is to some extent",
+        "after": ",",
         "answers": [
          "inherited"
         ],
-        "why": "Paragraph E: partly inherited."
+        "why": "Paragraph E: 'These differences are partly inherited.'"
        },
        {
         "n": 26,
-        "before": "and travellers usually adapt to a new time zone by about one",
-        "after": "a day.",
+        "before": "while a long-distance traveller's clock moves towards local time by roughly one",
+        "after": "every day.",
         "answers": [
          "hour"
         ],
-        "why": "Paragraph F: about one hour for each day."
+        "why": "Paragraph F: a traveller adjusts 'at a rate of about one hour for each day'."
        }
       ],
       "title": "Keeping and resetting time"
@@ -1412,7 +1413,7 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
@@ -1422,9 +1423,9 @@
        },
        {
         "n": 28,
-        "q": "Stories of accidental discovery are largely invented.",
+        "q": "Examples of lucky discoveries are too unreliable to support any argument.",
         "answer": "NO",
-        "why": "Paragraph B: these stories are true."
+        "why": "Paragraph B: 'These stories are true, and they make an important point'."
        },
        {
         "n": 29,
@@ -1440,9 +1441,9 @@
        },
        {
         "n": 31,
-        "q": "A focused programme can never produce important results.",
+        "q": "Focused programmes have succeeded without help from earlier research that had no practical aim.",
         "answer": "NO",
-        "why": "Paragraph E: it can achieve a great deal when the science is mature."
+        "why": "Paragraph E: 'those successes drew on many years of work that had been paid for without any such target in mind'."
        },
        {
         "n": 32,
@@ -1460,49 +1461,49 @@
         "n": 33,
         "q": "The writer mentions the bacterium from a hot spring to illustrate that",
         "options": [
-         "A some findings could not have been planned.",
-         "B medical research is underfunded.",
-         "C committees often choose the wrong people.",
-         "D genetic testing was developed too slowly."
+         "A some results cannot be produced on request.",
+         "B research in remote places deserves more money.",
+         "C committees need more scientists among their members.",
+         "D progress in medical diagnosis has been too slow."
         ],
         "answer": "A",
-        "why": "Paragraph B: nobody could have obtained those results by ordering them."
+        "why": "Paragraph B: 'nobody could have obtained those results by ordering them'."
        },
        {
         "n": 34,
         "q": "What does the writer say is wrong with the list of happy accidents as an argument?",
         "options": [
-         "A Several examples are exaggerated.",
-         "B It leaves out the research that produced little.",
-         "C It concerns only mathematics.",
-         "D It ignores the role of governments."
+         "A Its best-known examples are untrue.",
+         "B It says nothing about work that came to nothing.",
+         "C It proves that the returns are small.",
+         "D It relies on benefits felt in other countries."
         ],
         "answer": "B",
-        "why": "Paragraph C: it passes over the far larger number that led nowhere."
+        "why": "Paragraph C: it 'passes over the far larger number of investigations that led nowhere in particular'. This 'does not show that the returns are small'."
        },
        {
         "n": 35,
         "q": "In the fourth paragraph, the writer argues that basic research",
         "options": [
-         "A is cheaper than applied research.",
-         "B should be published only at home.",
-         "C helps a country make use of work done elsewhere.",
-         "D mainly benefits universities."
+         "A suffers when students leave for industry.",
+         "B ought to be free to read in every country.",
+         "C enables a nation to benefit from foreign discoveries.",
+         "D is worthwhile only if it has an obvious use."
         ],
         "answer": "C",
-        "why": "Paragraph D: it keeps a country able to understand what others discover."
+        "why": "Paragraph D: it keeps 'a country able to understand what others discover'. Students moving to industry is presented as a benefit."
        },
        {
         "n": 36,
         "q": "According to the writer, linking money to promised usefulness leads to",
         "options": [
-         "A fewer applications.",
-         "B faster cures.",
-         "C better use of public money.",
-         "D exaggerated claims in funding requests."
+         "A better-informed decisions about funding.",
+         "B a quicker route to medical cures.",
+         "C closer attention to honest applicants.",
+         "D unrealistic claims about what work will achieve."
         ],
         "answer": "D",
-        "why": "Paragraph E: applications fill with references to remote cures."
+        "why": "Paragraph E: applications 'fill with references to cures that everyone involved knows to be remote'. Honest applicants are at a disadvantage."
        }
       ]
      },
@@ -1514,39 +1515,39 @@
       "items": [
        {
         "n": 37,
-        "before": "The writer recommends a",
-        "after": "of the two kinds of funding.",
+        "before": "Funding should be divided, giving a",
+        "after": "of free and directed research.",
         "answers": [
          "mixture"
         ],
-        "why": "Paragraph F: the sensible course is a mixture."
+        "why": "Paragraph F: 'The sensible course is a mixture'."
        },
        {
         "n": 38,
-        "before": "Part of the money should be reserved for work judged on originality and",
-        "after": "",
+        "before": "One portion would go to proposals that stand out for their originality and",
+        "after": ", whatever their use.",
         "answers": [
          "quality"
         ],
-        "why": "Paragraph F: chosen on its quality and originality."
+        "why": "Paragraph F: work 'chosen on its quality and originality'."
        },
        {
         "n": 39,
-        "before": "Deciding the proportion is a",
-        "after": "judgement,",
+        "before": "The size of each portion should be settled by voters and those they elect, since it is not a",
+        "after": "question.",
         "answers": [
-         "political"
+         "scientific"
         ],
-        "why": "Paragraph F: a political judgement, not a scientific one."
+        "why": "Paragraph F: it is 'a political judgement, not a scientific one'."
        },
        {
         "n": 40,
-        "before": "but frequent changes would make it impossible for a",
-        "after": "to plan ahead.",
+        "before": "If the balance is altered too frequently, no",
+        "after": "will be able to look far ahead.",
         "answers": [
          "laboratory"
         ],
-        "why": "Paragraph F: no laboratory can plan beyond the next election."
+        "why": "Paragraph F: 'no laboratory can plan beyond the next election'."
        }
       ],
       "title": "The writer's proposal"
@@ -1557,7 +1558,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The pie charts below show how water was used by different sectors in one region in 1980 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe pie charts below show how water was used by different sectors in one region in 1980 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "pie",
     "title": "Water consumption by sector",
@@ -1601,7 +1602,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many countries the proportion of older people is increasing. Some people think this creates serious problems for society, while others believe it brings benefits. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries the proportion of older people is increasing. Some people think this creates serious problems for society, while others believe it brings benefits. Discuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "As people live longer and have fewer children, older citizens form a growing part of many populations. While some regard this as a serious burden, others point to the advantages it can bring. In my view, the difficulties are real, but they are manageable and should not hide the benefits.\n\nThose who are worried usually focus on money and care. Pensions and health services are largely paid for by people in work, so when the number of retired people rises in relation to employees, taxes may have to increase or services may be reduced. Families can also feel the strain. A couple in their forties, for example, may be bringing up children while looking after frail parents, and may have to cut their working hours as a result.\n\nOn the other hand, many older people contribute a great deal. A large number remain healthy well into their seventies and provide childcare for their grandchildren, which allows parents to keep their jobs. Others volunteer in charities or continue working part time, passing on skills that younger colleagues have not yet acquired. They are also important consumers, supporting businesses such as travel and leisure.\n\nI believe the outcome depends largely on how governments respond. If people are encouraged to save, to stay active and to work flexibly for longer, an older society need not be a poorer one. Ignoring the change, however, would leave health and pension systems under severe pressure.\n\nTo conclude, an ageing population does raise costs, but it also offers experience and practical support. With sensible planning, I think societies can limit the former and make much better use of the latter.",
    "modelNotes": [
     "Task Response: both views are developed fully before the writer's opinion is confirmed.",
@@ -1684,6 +1685,132 @@
     "q": "Can people learn about the world without travelling?",
     "sample": "To a degree, yes. Books and films can teach you an enormous amount. What they don't give you is the experience of being the person who doesn't understand, and I think that teaches you something quite valuable."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

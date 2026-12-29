@@ -1,340 +1,1815 @@
-{"id":"exam-04","title":"Exam 4",
-"listening":{"parts":[
-{"part":1,"context":"You will hear a woman reporting a lost bag at a railway station.","accent":"en-AU",
-"speakers":[{"id":"A","name":"Officer","gender":"m"},{"id":"B","name":"Passenger","gender":"f"}],
-"script":[
-{"s":"A","t":"Lost property, good evening. What can I do for you?"},
-{"s":"B","t":"Hi. I've done something really silly. I've left my bag on a train."},
-{"s":"A","t":"Don't worry, it happens dozens of times a week. I'll fill in a report and we'll do our best."},
-{"s":"B","t":"That's a relief to hear. I was beginning to think I'd never see it again."},
-{"s":"A","t":"Honestly, most things turn up, especially if they're reported quickly, so you've done the right thing by coming straight here. Take a seat if you like, this only takes five minutes. Can I start with your name?"},
-{"s":"B","t":"It's Helen Marchetti."},
-{"s":"A","t":"How do you spell that last name?"},
-{"s":"B","t":"M, A, R, C, H, E, T, T, I. Marchetti."},
-{"s":"A","t":"Lovely. And which train was it?"},
-{"s":"B","t":"The one that's just come in from Ashford. Well, I got on at Ashford, it actually starts further back. That's A, S, H, F, O, R, D."},
-{"s":"A","t":"That's fine, it's where you boarded that helps. What time was it due in here?"},
-{"s":"B","t":"It was meant to arrive at five, but we were held at a signal, so it didn't get in until six o'clock."},
-{"s":"A","t":"So the actual arrival was six. I'll put that. Do you remember which platform you got off at?"},
-{"s":"B","t":"I think it was platform 4. No, hang on, 4 is where I was standing when I realised. The train came into platform 9."},
-{"s":"A","t":"Platform 9. And which part of the train were you sitting in?"},
-{"s":"B","t":"Near the back. The last carriage but one, I'd say. I was right next to the toilet, if that helps."},
-{"s":"A","t":"It might. Now, can you describe the bag? Is it a suitcase, a rucksack?"},
-{"s":"B","t":"I'll try. I've had it less than a month, so I haven't got a photo of it, I'm afraid."},
-{"s":"B","t":"It's a rucksack. Not a very big one."},
-{"s":"A","t":"Colour?"},
-{"s":"B","t":"Dark green. My old one was black, and I keep telling people it's black, but this new one's definitely green."},
-{"s":"A","t":"Green it is. Any marks or labels that would help us pick it out?"},
-{"s":"B","t":"There's no name label, unfortunately. There is a keyring hanging from the zip, though. It's a little wooden owl."},
-{"s":"A","t":"A wooden owl, that's very useful."},
-{"s":"B","t":"It was a present from my niece. She carved it at school, or at least she painted it, so I'd be really upset to lose it."},
-{"s":"A","t":"I understand. I'll make a note that it has sentimental value, so the staff handle it carefully. Now, what was inside the bag?"},
-{"s":"B","t":"A raincoat, a lunch box, and the important thing is a camera. It's not especially valuable, but it's got all my holiday photos on it."},
-{"s":"A","t":"I see. Any money or bank cards?"},
-{"s":"B","t":"No, those were in my pocket, thank goodness. Oh, and there's a pair of glasses in the front section. Reading glasses, in a red case."},
-{"s":"A","t":"Glasses. Right."},
-{"s":"B","t":"I can manage without them for a few days, I've got a spare pair at home, though they're not as comfortable."},
-{"s":"A","t":"Good. Now, if the bag's handed in, we'll need to get hold of you. What's the best way?"},
-{"s":"B","t":"Probably email, because my phone battery's about to die."},
-{"s":"A","t":"I'll take an email address in a moment, but we also like to have a postal address. Are you local?"},
-{"s":"B","t":"I'm staying with my brother this week. It's 27 Orchard Lane."},
-{"s":"A","t":"27 Orchard Lane. Now, here's your reference number. It's 5836."},
-{"s":"B","t":"5836. Got it. What happens next?"},
-{"s":"A","t":"The train's cleaned at the end of its run, and anything found is sent to our central office. Don't ring this evening. Give us until Friday, and if you haven't heard anything by then, call the number on this card."},
-{"s":"B","t":"Friday. And if you do find it, do I collect it here?"},
-{"s":"A","t":"You can. You'll need to bring some photo identification, your passport or driving licence, and there's a small charge for storage."},
-{"s":"B","t":"I haven't got my passport with me, but I've got my licence."},
-{"s":"A","t":"The licence is fine. If you can't come yourself, someone else can collect it for you, but they'd need a signed note from you and their own identification. We can also send things by courier, though that costs a good deal more and takes about a week."},
-{"s":"B","t":"I'll come myself, so I won't need the courier. How much is the storage charge?"},
-{"s":"A","t":"It's 3 pounds for a small item and 6 for anything large. A rucksack counts as small, so you'd pay 3."},
-{"s":"B","t":"That's perfectly reasonable. Thank you so much for your help."},
-{"s":"A","t":"One more piece of advice. It's worth checking the station's lost property page online tomorrow. Staff add descriptions of items there as they come in, and you might spot yours before we've had a chance to contact you."},
-{"s":"B","t":"I'll do that. Is there anything else you need from me tonight?"},
-{"s":"A","t":"Just your email address, and a signature at the bottom of the form. Then you can get off home and have your dinner."},
-{"s":"B","t":"There you go, all signed. Thanks again."},
-{"s":"A","t":"You're welcome. Fingers crossed."}
-],
-"groups":[
-{"type":"gap","instructions":"Complete the lost property report. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"Lost property report","items":[
-{"n":1,"before":"Surname:","after":"","answers":["marchetti"],"why":"She spells it: M, A, R, C, H, E, T, T, I."},
-{"n":2,"before":"Boarded the train at:","after":"","answers":["ashford"],"why":"'I got on at Ashford, it actually starts further back.'"},
-{"n":3,"before":"Actual arrival time:","after":"pm","answers":["6","six"],"why":"'It didn't get in until six o'clock'; five was the timetabled time."},
-{"n":4,"before":"Arrived at platform:","after":"","answers":["9","nine"],"why":"'The train came into platform 9'; 4 is where she was standing."},
-{"n":5,"before":"Seat was next to the","after":"","answers":["toilet"],"why":"'I was right next to the toilet.'"},
-{"n":6,"before":"Colour of rucksack: dark","after":"","answers":["green"],"why":"'This new one's definitely green'; the old one was black."},
-{"n":7,"before":"Keyring: a wooden","after":"","answers":["owl"],"why":"'It's a little wooden owl.'"},
-{"n":8,"before":"Contents: raincoat, lunch box, glasses and a","after":"","answers":["camera"],"why":"'The important thing is a camera.'"},
-{"n":9,"before":"Reference number:","after":"","answers":["5836"],"why":"'Here's your reference number. It's 5836.'"},
-{"n":10,"before":"Charge for collecting the bag: £","after":"","answers":["3","three"],"why":"'A rucksack counts as small, so you'd pay 3'; 6 is for large items."}
-]}
-]},
-{"part":2,"context":"You will hear a manager giving an induction talk to new members of staff at a hotel.","accent":"en-GB",
-"speakers":[{"id":"A","name":"Manager","gender":"f"}],
-"script":[
-{"s":"A","t":"Good morning, and welcome to the Harbour View Hotel. My name's Joanne and I'm the deputy manager. I'll keep this fairly short, because you'll learn most of the job by doing it."},
-{"s":"A","t":"Some of you are joining us in the kitchen, some on reception and some in housekeeping, so not everything I say will apply to all of you, but I'd like everyone to hear the same information on day one."},
-{"s":"A","t":"First, a little background. The building you're sitting in wasn't designed as a hotel. People often assume it was a private mansion, and the house next door was exactly that, but ours was built as a customs office, where officials checked goods coming off the ships. It was converted into guest rooms about thirty years ago."},
-{"s":"A","t":"Who stays with us? We get plenty of families in August, and a few wedding parties. But for most of the year, the majority of our bedrooms are taken by business travellers, mainly people working at the port. That's why breakfast starts so early."},
-{"s":"A","t":"So please remember that many of them have had a long day, they've often stayed with us before, and they appreciate being greeted by name. Quiet and efficiency matter more to them than lengthy conversation."},
-{"s":"A","t":"Now, last year's guest survey. You'll be pleased to hear that the food scored well, and the rooms did too. The area where we fell down was the speed of checking in. Guests were queuing for far too long on Friday evenings, so we've added an extra person to reception at that time."},
-{"s":"A","t":"A word about uniforms. We provide your shirt and jacket, and we'll also launder them for you, so please don't take them home. The only thing you supply yourself is a pair of plain black shoes."},
-{"s":"A","t":"Used items go in the blue basket outside the linen room at the end of your shift, and clean ones will be hanging on the rail, labelled with your name, by the next morning. Name badges should be worn on the left side, where guests can read them easily."},
-{"s":"A","t":"Breaks. If you work a shift of six hours or more, you're entitled to thirty minutes. Staff meals are free and served in the room behind the kitchen. You may not eat in the guest lounge, even when it's empty."},
-{"s":"A","t":"Please take your break when your supervisor suggests it, rather than all disappearing at once. Personal phones should stay in your locker while you're on duty. I know that's hard, but guests notice, and it gives a very poor impression if someone's scrolling behind the desk. If your family needs to reach you urgently, give them the reception number and we'll come and find you."},
-{"s":"A","t":"There are two things I want to stress that all of you must do in your first week, whatever your role. You don't all need food hygiene training, that's only for kitchen and restaurant staff, and the first aid course is voluntary. What everyone has to do is attend the fire safety session on Wednesday, and read and sign the data protection policy, because every one of you will come across guests' personal details at some point. The tour of the wine cellar is just for fun."},
-{"s":"A","t":"Finally, who to go to. You'll meet several people today, so listen carefully. If you want to swap a shift with a colleague, don't arrange it between yourselves. Speak to Raj, our rota coordinator, who has to approve it."},
-{"s":"A","t":"If there's a mistake in your pay, your instinct may be to come to me, but I can't fix it. Go to Linda in accounts. She's in on Mondays, Tuesdays and Thursdays."},
-{"s":"A","t":"If something in a room is broken, say a shower or a lamp, don't try to mend it, and don't just mention it at reception, because it gets forgotten. Record it in the maintenance log, and Tom, our maintenance supervisor, checks it twice a day."},
-{"s":"A","t":"If it's something dangerous, such as water near an electrical socket, then phone him straight away as well, and don't let the guest back into the room until he says it's safe."},
-{"s":"A","t":"And if a guest makes a serious complaint, one you can't sort out on the spot, fetch the duty manager. It's a different person each day, so check the board in the staff room. Please don't promise refunds yourselves, however tempting it is."},
-{"s":"A","t":"Listen politely, don't argue, and don't blame a colleague. Just say that you're sorry they've been disappointed and that you're going to get someone who can help."},
-{"s":"A","t":"Right. If there are no questions for now, we'll walk round the building. Follow me."}
-],
-"groups":[
-{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
-{"n":11,"q":"The hotel building was originally","options":["A a private house.","B a customs office.","C a sailors' hostel."],"answer":"B","why":"'Ours was built as a customs office'; the mansion was next door."},
-{"n":12,"q":"For most of the year, the majority of guests are","options":["A families.","B wedding groups.","C business travellers."],"answer":"C","why":"'The majority of our bedrooms are taken by business travellers.'"},
-{"n":13,"q":"In last year's survey, guests were least satisfied with","options":["A the food.","B the time taken to check in.","C the bedrooms."],"answer":"B","why":"'The area where we fell down was the speed of checking in.'"},
-{"n":14,"q":"What must new staff provide for themselves?","options":["A shoes","B a jacket","C a shirt"],"answer":"A","why":"'The only thing you supply yourself is a pair of plain black shoes.'"}
-]},
-{"type":"multi","instructions":"Choose TWO letters, A to E.","items":[
-{"n":[15,16],"q":"Which TWO things must all new staff do in their first week?","options":["A complete food hygiene training","B take a first aid course","C attend a fire safety session","D sign a data protection policy","E visit the wine cellar"],"answers":["C","D"],"why":"'What everyone has to do is attend the fire safety session on Wednesday, and read and sign the data protection policy.'"}
-]},
-{"type":"match","instructions":"Who should staff go to in each situation? Choose the correct letter, A to E.","reuse":false,"options":[
-{"key":"A","text":"Joanne, the deputy manager"},{"key":"B","text":"Raj"},{"key":"C","text":"Linda"},{"key":"D","text":"Tom"},{"key":"E","text":"the duty manager"}],
-"items":[
-{"n":17,"q":"wanting to change a shift","answer":"B","why":"'Speak to Raj, our rota coordinator.'"},
-{"n":18,"q":"an error in pay","answer":"C","why":"'Go to Linda in accounts.'"},
-{"n":19,"q":"broken equipment in a room","answer":"D","why":"'Record it in the maintenance log, and Tom ... checks it twice a day.'"},
-{"n":20,"q":"a serious complaint from a guest","answer":"E","why":"'Fetch the duty manager.'"}
-]}
-]},
-{"part":3,"context":"You will hear a student, Aisha, discussing her dissertation on urban noise with her tutor.","accent":"en-US",
-"speakers":[{"id":"A","name":"Tutor","gender":"m"},{"id":"B","name":"Aisha","gender":"f"}],
-"script":[
-{"s":"A","t":"Come in, Aisha. So, urban noise. How did you end up with that? The last time we spoke, you were set on air pollution."},
-{"s":"B","t":"I was, but everyone seems to be doing it. What changed my mind was moving flats in September. My new bedroom faces a delivery yard, and I started wondering why some sounds drove me mad while the main road, which is actually louder, didn't bother me."},
-{"s":"A","t":"Good. A personal itch is often where the best questions come from."},
-{"s":"B","t":"That's what I thought. Although I did worry it was a bit trivial at first, compared with the big environmental topics."},
-{"s":"A","t":"Not at all. Noise is one of the things residents complain about most to councils, so there's nothing trivial about it. And how's the reading going?"},
-{"s":"B","t":"There's no shortage of it. The difficulty is that nearly all of it is about health effects, things like blood pressure and sleep, measured in decibels. There's very little about how people judge sounds."},
-{"s":"A","t":"Which is your gap, so don't see it as a problem."},
-{"s":"B","t":"I suppose so. I found one article that asked office workers to rate different sounds, and another on birdsong in parks, but that was about it."},
-{"s":"A","t":"Those two are both worth including. Look at who they cite, and follow the references backwards. Now, your proposal says you'll take sound level readings at twenty sites."},
-{"s":"B","t":"Yes. I've been wondering about that. The department has two meters, but they're booked for most of the spring."},
-{"s":"A","t":"Even if you could get one, I'm not sure twenty sites would tell you much. A single reading at each only captures that particular moment. I'd cut it to six sites and visit each one at several different times of day."},
-{"s":"B","t":"That makes sense. Six sites, repeated visits."},
-{"s":"B","t":"I was thinking of early morning, midday and late evening, on a weekday and at the weekend."},
-{"s":"A","t":"That's ambitious but sensible. Keep a diary as you go, noting the weather and anything unusual, such as roadworks, because you'll forget otherwise and it could explain an odd result."},
-{"s":"B","t":"I will. What about the interviews? I planned to stop people in the street."},
-{"s":"A","t":"You'll get very short answers that way, and mostly from people who aren't in a hurry. Have you thought about sound walks?"},
-{"s":"B","t":"Where you walk a route with someone and they comment as you go?"},
-{"s":"A","t":"Exactly. It's slower, but people respond to what they're actually hearing instead of trying to remember it."},
-{"s":"B","t":"I like that."},
-{"s":"B","t":"How many people do you think I'd need?"},
-{"s":"A","t":"For this kind of study, depth matters more than numbers. A dozen walkers would give you plenty of material to analyse, provided you transcribe the recordings as you go and don't leave them all until May."},
-{"s":"B","t":"That's manageable. I could recruit through the residents' associations."},
-{"s":"A","t":"You could, though be aware that people who join those tend to be older homeowners. I'd add the student union and one or two local businesses, so you get a mix."},
-{"s":"B","t":"All right. The other thing I'm worried about is ethics approval. Do I need it just for walking and talking?"},
-{"s":"A","t":"You do, because you're recording people. It isn't difficult, but the committee only meets once a month, so get the form in by the end of this week."},
-{"s":"A","t":"Attach your information sheet and consent form, and explain how you'll store the recordings and when you'll delete them. Those are the points they usually send forms back on."},
-{"s":"B","t":"I'll do it tomorrow. Can we go through my chapter plan? I want to know whether each part is in reasonable shape."},
-{"s":"A","t":"Fire away. The introduction first."},
-{"s":"B","t":"I've drafted it already."},
-{"s":"A","t":"I've seen it. It's perfectly readable, but you'll find your argument shifts once you have results. Leave it alone for now and come back to it at the very end."},
-{"s":"B","t":"The literature review?"},
-{"s":"A","t":"At the moment it goes through one author after another. I'd like it organised around themes, perhaps health, annoyance and design."},
-{"s":"B","t":"So restructure it. And the methodology?"},
-{"s":"A","t":"Your description of the procedure is clear. What's missing is any explanation of why you chose it. Why sound walks and not a questionnaire? Put that in."},
-{"s":"B","t":"Justify the choice. What about the findings chapter? I was going to have one table after another."},
-{"s":"A","t":"Please don't just use tables. A map showing your six sites, with the comments attached to each, would let the reader see the pattern at once."},
-{"s":"B","t":"And the recommendations? I had a long list of measures for the city council."},
-{"s":"A","t":"Ten thousand words isn't much, and you can't defend twelve proposals. Keep the two or three your evidence really supports and drop the others."},
-{"s":"B","t":"That's a relief, actually."},
-{"s":"A","t":"Good. Send me the revised review in a fortnight."},
-{"s":"B","t":"I will. Should I send the interview questions as well?"},
-{"s":"A","t":"Yes, put them in the same email, and we'll look at both when we next meet. And don't forget that the library runs a session on referencing software next Thursday. It'll save you days at the end."}
-],
-"groups":[
-{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
-{"n":21,"q":"What made Aisha choose urban noise as her topic?","options":["A a lecture on air pollution","B her own experience after moving home","C a suggestion from her tutor"],"answer":"B","why":"'What changed my mind was moving flats in September.'"},
-{"n":22,"q":"What difficulty has Aisha found with the published research?","options":["A There is too little of it.","B Much of it is out of date.","C It mostly ignores how people judge sounds."],"answer":"C","why":"'There's very little about how people judge sounds.'"},
-{"n":23,"q":"What does the tutor advise about sound measurements?","options":["A using fewer sites and visiting them more often","B borrowing a meter from another department","C taking one reading at more locations"],"answer":"A","why":"'I'd cut it to six sites and visit each one at several different times of day.'"},
-{"n":24,"q":"Why does the tutor recommend sound walks?","options":["A They take less time than interviews.","B People react to sounds as they hear them.","C They avoid the need for ethics approval."],"answer":"B","why":"'People respond to what they're actually hearing instead of trying to remember it.'"},
-{"n":25,"q":"Why should Aisha recruit from more than residents' associations?","options":["A to get a greater number of people","B to save money","C to include a wider range of people"],"answer":"C","why":"'So you get a mix', because members tend to be older homeowners."}
-]},
-{"type":"match","instructions":"What does the tutor advise for each part of the dissertation? Choose the correct letter, A to G.","options":[
-{"key":"A","text":"explain the reasons for a decision"},{"key":"B","text":"revise it at a later stage"},{"key":"C","text":"include less material"},{"key":"D","text":"arrange it by topic"},{"key":"E","text":"present information visually"},{"key":"F","text":"add more recent sources"},{"key":"G","text":"combine it with another chapter"}],
-"items":[
-{"n":26,"q":"Introduction","answer":"B","why":"'Leave it alone for now and come back to it at the very end.'"},
-{"n":27,"q":"Literature review","answer":"D","why":"'I'd like it organised around themes.'"},
-{"n":28,"q":"Methodology","answer":"A","why":"'What's missing is any explanation of why you chose it.'"},
-{"n":29,"q":"Findings","answer":"E","why":"'A map showing your six sites ... would let the reader see the pattern.'"},
-{"n":30,"q":"Recommendations","answer":"C","why":"'Keep the two or three your evidence really supports and drop the others.'"}
-]}
-]},
-{"part":4,"context":"You will hear part of a lecture about the science of fermentation.","accent":"en-GB",
-"speakers":[{"id":"A","name":"Lecturer","gender":"f"}],
-"script":[
-{"s":"A","t":"This morning's topic is fermentation, which is one of the oldest technologies we have, and one that people used for thousands of years without the faintest idea how it worked."},
-{"s":"A","t":"I'd like to cover three things: what the process actually is, how people came to understand it, and why it matters now far beyond the kitchen."},
-{"s":"A","t":"Let me begin with a definition. In everyday speech, fermentation often means anything that bubbles. To a biochemist, it's a way for a cell to release energy from sugar without using oxygen. It's far less efficient than breathing oxygen, so the cell is left with energy rich leftovers. Those leftovers, such as alcohol or acid, are waste to the microbe, but they're often exactly what we're after."},
-{"s":"A","t":"You've probably experienced something related yourselves. When you sprint, your muscles can't get oxygen fast enough, and they switch for a short while to a similar kind of chemistry."},
-{"s":"A","t":"The earliest evidence comes from pottery. Chemical traces inside very old jars show that people were making fermented drinks around nine thousand years ago. Almost certainly it happened by accident at first, when wild organisms settled on stored fruit or honey."},
-{"s":"A","t":"Why did the practice spread so widely? Flavour was part of it, but the main attraction was preservation. A jar of fresh milk spoils in a day or so in a warm climate. Turned into yoghurt or cheese, it lasts far longer, because the acid makes life very hard for harmful bacteria. For communities facing a long winter, that could mean the difference between eating and going hungry."},
-{"s":"A","t":"There were other benefits too. Fermentation can make some foods easier to digest, and it can reduce natural substances in certain plants that would otherwise upset the stomach."},
-{"s":"A","t":"For most of history, the process itself remained mysterious. Many scholars thought it was a purely chemical kind of decay. It was Louis Pasteur, in the middle of the nineteenth century, who showed that living organisms were responsible. He'd been asked to find out why some batches of alcohol at a factory were turning sour, and under his microscope he saw that the bad vats contained different microbes from the good ones."},
-{"s":"A","t":"Bakers and brewers got by on experience. They'd keep a little of a successful batch and add it to the next, which, without knowing it, meant they were breeding the organisms that worked best. A sourdough starter is exactly this, and some families have kept one going for generations."},
-{"s":"A","t":"So who are these workers? The first group is the yeasts, which are single celled fungi. In bread, yeast produces carbon dioxide, and the gas is trapped by gluten, a stretchy network of protein, which is why the dough rises. The alcohol produced at the same time evaporates in the oven. The second group is the lactic acid bacteria. These give us yoghurt, and also sauerkraut, where shredded cabbage is packed with salt. The salt draws water out of the leaves and holds back unwanted organisms until the bacteria take over. The third group is the moulds. In East Asia, a particular mould grown on rice or soybeans is the starting point for soy sauce, because it breaks large molecules down into smaller, tastier ones."},
-{"s":"A","t":"Controlling fermentation is largely a matter of controlling conditions. The most important of these is temperature. Too cold, and the microbes become sluggish. Too hot, and they die, or else the wrong species get the upper hand. Traditional producers often relied on caves or cellars for this very reason."},
-{"s":"A","t":"Acidity and moisture matter as well, and so does the presence or absence of air."},
-{"s":"A","t":"Today the same principle is applied on an enormous scale. In steel tanks, microbes that have been carefully selected, and in some cases genetically modified, produce things that have nothing to do with dinner. Much of the world's insulin is now made this way. So are many vitamins and the enzymes in washing powder."},
-{"s":"A","t":"These tanks may hold many thousands of litres, and sensors monitor them continuously, because a single unwanted organism can ruin an entire batch."},
-{"s":"A","t":"There's also great current interest in fermented foods and health, particularly their effect on the gut. Here I'd urge some caution. Some studies are encouraging, but many are small, and a food being fermented doesn't guarantee that it still contains live organisms when you eat it. Bread, for instance, clearly doesn't, since baking kills them."},
-{"s":"A","t":"Finally, a glimpse ahead. Several companies are experimenting with microbes that produce protein for human consumption, needing only a fraction of the land that cattle require. Whether people will want to eat it is, of course, another question."}
-],
-"groups":[
-{"type":"gap","instructions":"Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"The science of fermentation","items":[
-{"n":31,"before":"Definition: releasing energy from sugar without using","after":"","answers":["oxygen"],"why":"'Release energy from sugar without using oxygen.'"},
-{"n":32,"before":"Earliest evidence: chemical traces found inside ancient","after":"","answers":["jars","pottery"],"why":"'Chemical traces inside very old jars.'"},
-{"n":33,"before":"Main reason the practice spread:","after":"of food","answers":["preservation"],"why":"'The main attraction was preservation.'"},
-{"n":34,"before":"Pasteur was investigating why alcohol at a factory was becoming","after":"","answers":["sour"],"why":"'Some batches of alcohol at a factory were turning sour.'"},
-{"n":35,"before":"Bread: gas is held in by","after":", a network of protein","answers":["gluten"],"why":"'The gas is trapped by gluten.'"},
-{"n":36,"before":"Sauerkraut:","after":"draws water from cabbage","answers":["salt"],"why":"'The salt draws water out of the leaves.'"},
-{"n":37,"before":"Soy sauce: production begins with a type of","after":"","answers":["mould"],"why":"'A particular mould grown on rice or soybeans is the starting point for soy sauce.'"},
-{"n":38,"before":"The most important condition to control is","after":"","answers":["temperature"],"why":"'The most important of these is temperature.'"},
-{"n":39,"before":"Industrial tanks now produce much of the world's","after":"","answers":["insulin"],"why":"'Much of the world's insulin is now made this way.'"},
-{"n":40,"before":"New microbial protein would need far less","after":"than cattle","answers":["land"],"why":"'Needing only a fraction of the land that cattle require.'"}
-]}
-]}
-]},
-"reading":{"passages":[
-{"title":"A clear history: the making of glass","paragraphs":[
-{"label":"A","text":"Glass is so ordinary that we tend to look through it rather than at it, yet it is a strange material. It is made chiefly from sand, one of the commonest substances on the planet, which is melted and then cooled so quickly that its particles never settle into the orderly pattern of a crystal. Nature produces it occasionally. Volcanic eruptions can leave behind a black glass called obsidian, which prehistoric people prized because it breaks to give an extremely sharp edge. Deliberate manufacture came much later, probably in western Asia more than four thousand years ago, and the first products were small objects such as beads. Beads could be shaped by hand from a soft thread of glass and needed very little material, so they were a natural place to begin. They travelled widely along trade routes and were often valued as highly as semi-precious stones, which their colours were intended to imitate."},
-{"label":"B","text":"Pure sand melts only at a temperature that early furnaces could not reach. The solution was to add plant ash or a mineral form of soda, which lowers the melting point considerably. Such glass, however, can be weakened by water, so a third ingredient, lime, was needed to make it durable. Whether the first glassmakers understood this is doubtful; in many cases lime entered the mixture accidentally, as fragments of shell in the sand. Vessels were made by winding soft glass around a core of clay and dung, which was scraped out once the object had cooled. The process was slow, and the results were luxuries for royal courts and temples. Furnaces consumed enormous quantities of wood, and a single small bottle might represent several days of skilled work. Surviving recipes, pressed into clay tablets, mix practical instructions with advice on choosing a favourable day to begin."},
-{"label":"C","text":"The transformation came in the first century BC, on the eastern shore of the Mediterranean, with the discovery that a blob of molten glass on the end of a hollow tube could be inflated like a bubble. Glassblowing was quick, needed little equipment and could produce thin walls and a great variety of shapes. Within a few generations, under Roman rule, glass cups and bottles had become household goods. The Romans also cast small, thick panes for windows, although these let in light without offering much of a view. Broken vessels were collected and melted again, a form of recycling that saved both fuel and raw materials."},
-{"label":"D","text":"In medieval Europe the best-known achievement was the coloured window, assembled from small pieces held in strips of lead. The finest clear glass, however, came from Venice. In 1291 the city's authorities ordered most furnaces to be moved to the island of Murano. The official reason was the danger of fire among crowded wooden buildings, but the move also made it easier to keep watch on craftsmen, who were discouraged from taking their knowledge abroad. In the fifteenth century Murano workers produced a remarkably colourless glass known as cristallo, which was sought after throughout Europe. Venetian craftsmen also became known for extremely delicate drinking vessels and for mirrors, and rulers elsewhere went to considerable lengths to persuade them to move."},
-{"label":"E","text":"The next advance came from England. In the 1670s George Ravenscroft developed a glass containing lead oxide. It was heavier and softer than Venetian glass, which made it easier to cut, and it sparkled brilliantly. Meanwhile, flat glass remained expensive and imperfect. Panes were made either by spinning a large disc, which left a thick 'bull's eye' at the centre, or by blowing a long cylinder that was then split and flattened. Large mirrors and shop windows required plate glass, which had to be ground and polished at great cost. A large mirror could therefore cost as much as a painting by a well-known artist."},
-{"label":"F","text":"The problem was finally solved in the 1950s by the British engineer Alastair Pilkington. In his float process, molten glass flows continuously from a furnace on to a bath of melted tin. Because the tin is perfectly level and the glass floats on top of it, both surfaces emerge flat and smooth, with no grinding needed. Years of costly experiments were required before the method worked reliably, but it was then licensed to manufacturers around the world, and it remains the standard way of making windows."},
-{"label":"G","text":"Glass today is also found in places its early makers could not have imagined. Fibres thinner than a human hair carry telephone calls and internet traffic as pulses of light across oceans. Screens on mobile phones are chemically treated to resist scratches. Glass can, in principle, be melted and remade indefinitely without loss of quality, which makes it attractive to recyclers. In practice, the different colours must be separated, and heatproof dishes and window panes cannot go in with bottles, because their composition is different and they melt at other temperatures."}
-],
-"groups":[
-{"type":"tfng","instructions":"Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.","items":[
-{"n":1,"q":"Obsidian was valued in prehistory for its usefulness in cutting.","answer":"TRUE","why":"Paragraph A: it was prized because it breaks to give 'an extremely sharp edge'."},
-{"n":2,"q":"The earliest manufactured glass objects were large containers.","answer":"FALSE","why":"Paragraph A: the first products were 'small objects such as beads'."},
-{"n":3,"q":"Early glassmakers always added lime deliberately.","answer":"FALSE","why":"Paragraph B: 'in many cases lime entered the mixture accidentally'."},
-{"n":4,"q":"Roman glassblowers were paid more than other craftsmen.","answer":"NOT GIVEN","why":"Paragraph C says nothing about the pay of glassblowers."},
-{"n":5,"q":"Moving furnaces to Murano helped Venice to supervise its glassworkers.","answer":"TRUE","why":"Paragraph D: the move 'made it easier to keep watch on craftsmen'."},
-{"n":6,"q":"Ravenscroft's glass was harder than Venetian glass.","answer":"FALSE","why":"Paragraph E: 'It was heavier and softer than Venetian glass'."}
-]},
-{"type":"gap","instructions":"Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"notes","title":"Techniques and uses","items":[
-{"n":7,"before":"Early vessels: glass wound round a core made of","after":"and dung","answers":["clay"],"why":"Paragraph B: 'a core of clay and dung'."},
-{"n":8,"before":"Glassblowing: air is blown into molten glass through a hollow","after":"","answers":["tube"],"why":"Paragraph C: 'on the end of a hollow tube'."},
-{"n":9,"before":"Medieval windows: coloured pieces joined by strips of","after":"","answers":["lead"],"why":"Paragraph D: 'held in strips of lead'."},
-{"n":10,"before":"One method for flat glass: a","after":"was blown, then split open","answers":["cylinder"],"why":"Paragraph E: 'blowing a long cylinder that was then split and flattened'."},
-{"n":11,"before":"Float process: glass rests on a bath of molten","after":"","answers":["tin"],"why":"Paragraph F: 'a bath of melted tin'."},
-{"n":12,"before":"Modern use: very thin","after":"transmit information as light","answers":["fibres"],"why":"Paragraph G: 'Fibres thinner than a human hair'."},
-{"n":13,"before":"Recycling: bottles must be sorted because they come in different","after":"","answers":["colours"],"why":"Paragraph G: 'the different colours must be separated'."}
-]}
-]},
-{"title":"Finding the way: how migratory birds navigate","paragraphs":[
-{"label":"A","text":"Each autumn, billions of birds set out on journeys that would tax a well-equipped human traveller. Some small songbirds weighing less than a letter cross seas and deserts, and certain seabirds travel from one end of the globe to the other. Many return in spring not merely to the same region but to the same hedge or ledge they used the year before. How they manage this has occupied researchers for more than a century, and although much has been learned, no single explanation has emerged. The best current view is that birds carry several tools and choose among them according to circumstances. Studying this is difficult, since a bird in flight cannot be questioned and may be using more than one tool at once. Researchers therefore try to remove or disturb one source of information at a time and watch what changes. Small electronic tags, light enough to be carried on a bird's back, have added a great deal in recent years by revealing the routes that individuals actually take."},
-{"label":"B","text":"It is useful to distinguish between two abilities. A compass tells a traveller which way is south; a map tells the traveller where it is, and therefore whether south is the right way to go. An elegant demonstration of the difference was provided in the 1950s, when Dutch researchers caught thousands of starlings on migration and released them several hundred kilometres to the south. Young birds making the journey for the first time carried on in their original direction and ended up in the wrong place. Adults, which had made the trip before, changed course and headed for their usual winter quarters. The young birds seemed to be following an inherited instruction about direction and distance, whereas the older ones could work out that they had been moved."},
-{"label":"C","text":"One compass is the sun. Because the sun moves across the sky during the day, a bird using it must also know what time it is, and for this it relies on its internal body clock. Researchers can show this by keeping birds for several days in rooms where artificial lights come on and go off some hours early or late. When released, the birds fly off at an angle to the correct course, and the size of the error corresponds to the amount by which their clocks have been shifted. The same effect is found in several day-flying species, which suggests that the method is widespread."},
-{"label":"D","text":"Night-time migrants have the stars. In experiments carried out in planetariums, young buntings learned to recognise the part of the sky that rotates least, which in the northern hemisphere lies around the Pole Star. When the projected sky was made to turn around a different star, the birds treated that star as marking north. What they inherit, it seems, is not a picture of the constellations but a readiness to watch the sky and find its centre of rotation. This makes sense, because the positions of the stars relative to the Earth's axis change slowly over thousands of years, and a fixed inherited map would gradually become useless."},
-{"label":"E","text":"Birds can also sense the Earth's magnetic field, which continues to work under thick cloud. They appear to detect not which end is north, as a compass needle does, but the angle at which the field lines meet the ground, which is steep near the poles and flat at the equator. The mechanism is still debated. One proposal is that light striking certain molecules in the eye starts a chemical reaction affected by magnetism, so that a bird might in some sense see the field. Consistent with this, the magnetic compass of several species fails in complete darkness."},
-{"label":"F","text":"Smell, long dismissed as unimportant to birds, turns out to matter, at least for some. Homing pigeons deprived of their sense of smell often struggle to find their loft from unfamiliar places, and shearwaters treated in the same way have been seen to wander over the open ocean. The idea is that winds carry odours that vary gradually from place to place, giving a rough chemical map. Familiar landmarks, such as rivers, coastlines and even motorways, help during the final stretch. A bird that has flown the route before may follow them much as a driver follows a familiar road, even when this takes it slightly out of its way."},
-{"label":"G","text":"Understanding these systems is not only a matter of curiosity. Brightly lit buildings can confuse birds travelling at night, drawing them into collisions with windows, and several cities now ask owners to switch off lights during the peak weeks of migration. Weak electromagnetic noise from electrical equipment has been found to disrupt the magnetic compass of robins in laboratory conditions. Conservationists who move threatened species to new sites must also consider the birds' instincts, since adults may simply fly back to where they came from. For this reason, it is often young birds that have not yet migrated which are chosen for such projects."}
-],
-"groups":[
-{"type":"match","instructions":"The passage has seven paragraphs, A to G. Which paragraph contains the following information? Write the correct letter.","options":[{"key":"A","text":"Paragraph A"},{"key":"B","text":"Paragraph B"},{"key":"C","text":"Paragraph C"},{"key":"D","text":"Paragraph D"},{"key":"E","text":"Paragraph E"},{"key":"F","text":"Paragraph F"},{"key":"G","text":"Paragraph G"}],
-"items":[
-{"n":14,"q":"a contrast between the behaviour of inexperienced and experienced travellers","answer":"B","why":"Paragraph B compares young and adult starlings."},
-{"n":15,"q":"a measure taken by city authorities to protect birds","answer":"G","why":"Paragraph G: cities ask owners to switch off lights."},
-{"n":16,"q":"a reference to birds returning to exactly the same spot","answer":"A","why":"Paragraph A: 'the same hedge or ledge'."},
-{"n":17,"q":"an experiment in which the apparent time of day was altered","answer":"C","why":"Paragraph C describes lights coming on early or late."},
-{"n":18,"q":"a suggestion that birds may be able to see a force","answer":"E","why":"Paragraph E: a bird 'might in some sense see the field'."},
-{"n":19,"q":"a sense that was once thought to be of little value to birds","answer":"F","why":"Paragraph F: smell was 'long dismissed as unimportant'."}
-]},
-{"type":"gap","instructions":"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"summary","title":"The tools birds use","items":[
-{"n":20,"before":"To steer by the sun, a bird needs an internal body","after":"so that it can allow for the sun's movement.","answers":["clock"],"why":"Paragraph C: 'relies on its internal body clock'."},
-{"n":21,"before":"At night, young birds learn which area of the sky shows the least","after":".","answers":["rotation"],"why":"Paragraph D: they find the sky's 'centre of rotation', the part that rotates least."},
-{"n":22,"before":"The magnetic sense responds to the","after":"between the field lines and the ground.","answers":["angle"],"why":"Paragraph E: 'the angle at which the field lines meet the ground'."},
-{"n":23,"before":"In several species, this sense does not work in total","after":".","answers":["darkness"],"why":"Paragraph E: it 'fails in complete darkness'."},
-{"n":24,"before":"Some birds may build a map from odours carried by the","after":".","answers":["winds"],"why":"Paragraph F: 'winds carry odours'."},
-{"n":25,"before":"Near the end of a journey, they also make use of familiar","after":".","answers":["landmarks"],"why":"Paragraph F: 'Familiar landmarks ... help during the final stretch'."},
-{"n":26,"before":"Human activity can interfere: for example, electrical equipment has been shown to upset the compass of","after":".","answers":["robins"],"why":"Paragraph G: it disrupts 'the magnetic compass of robins'."}
-]}
-]},
-{"title":"Should cities close their centres to private cars?","paragraphs":[
-{"label":"A","text":"Few proposals in local politics produce as much heat as the suggestion that private cars should be kept out of a city centre. To its supporters it is obvious common sense: the streets become quieter, the air cleaner and the pavements generous enough to linger on. To its opponents it is an attack on freedom and a death sentence for shops. I believe that a ban is usually right for the dense historic core of a large city, but I also think that its advocates often win the argument badly, by pretending that nobody loses. Schemes differ, of course. Some exclude private vehicles around the clock, while others do so only during shopping hours or allow residents through. The principle at stake is the same in each case."},
-{"label":"B","text":"The case begins with space. A parked car occupies around ten square metres and typically stands idle for most of the day; a moving one needs far more. In a street laid out long before engines existed, that space has to be taken from someone, usually people on foot. A bus carrying fifty passengers uses a small fraction of the road that fifty solo drivers would require. It is hard to see why the least efficient way of moving people should have first claim on the most valuable land a city possesses. Drivers often reply that they pay taxes for the roads. So do the people who walk on them, and nobody is proposing that motorists should be unable to reach the centre at all, only that they should complete the last part of the journey in another way."},
-{"label":"C","text":"Traders are frequently the fiercest critics, and their fear is understandable, since a small shop may not survive even a bad six months. Yet where footfall has been measured before and after streets were closed to traffic, it has more often risen than fallen. Shopkeepers also tend to overestimate how many of their customers arrive by car. None of this guarantees that every business gains. A furniture showroom or a builders' merchant, whose customers cannot carry purchases onto a tram, may well be better off elsewhere. Averages are no comfort to the particular trader who has to move. A council that takes its own policy seriously should therefore offer such firms practical help, such as delivery hours in the early morning or a collection point at the edge of the zone."},
-{"label":"D","text":"A more serious objection concerns people who cannot simply walk or cycle. Some disabled residents depend on a car, as do many tradespeople and those who work at night when buses are scarce. A sensible scheme grants them permits. I am less persuaded by the claim that exemptions make a ban pointless. A street used by a few dozen permitted vehicles is a wholly different place from one carrying thousands. The permit system does need to be run with some care. If it is too generous, the street fills up again; if the forms are complicated, the very people it is meant to protect may give up."},
-{"label":"E","text":"There is also the question of where the traffic goes. Critics predict that it will merely be pushed onto surrounding roads, often in poorer districts. This can happen, especially in the first months. Over time, however, some journeys are retimed, some are made by other means and some are not made at all, so the total tends to shrink. Tends is not the same as must. Councils should measure conditions on the boundary roads from the start and be prepared to change the design if residents there are paying the price. A city that improves its showpiece square by sending fumes past a primary school has not improved very much."},
-{"label":"F","text":"What separates successful schemes from failed ones is, in my view, sequence. Where a city first runs frequent buses, builds safe cycle routes and provides parking at the edge with a quick link to the middle, the ban formalises a change that people can already manage. Where barriers appear overnight and improvements are promised for later, resentment is entirely predictable, and the next election may sweep the scheme away. A temporary trial has real merit here, because opinion frequently becomes more favourable once people have experienced a change rather than merely imagined it. A trial also produces local evidence, which is far more useful in a public meeting than figures borrowed from a city on another continent."},
-{"label":"G","text":"Nor should one policy be applied everywhere. In a sprawling suburb or a small market town with a bus every two hours, removing cars would cut people off from the things they need. The argument I have made rests on density and on alternatives. Where both exist, keeping the car at the edge of the centre is among the cheapest improvements a city can make. Where they do not, the alternatives must be built first, and saying so is not a surrender to the motoring lobby."}
-],
-"groups":[
-{"type":"ynng","instructions":"Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.","items":[
-{"n":27,"q":"Supporters of car bans are wrong to suggest that such schemes harm no one.","answer":"YES","why":"Paragraph A: advocates 'often win the argument badly, by pretending that nobody loses'."},
-{"n":28,"q":"Every business benefits when a street is closed to traffic.","answer":"NO","why":"Paragraph C: 'None of this guarantees that every business gains'."},
-{"n":29,"q":"Electric cars would solve the problem of limited road space.","answer":"NOT GIVEN","why":"Electric vehicles are never mentioned."},
-{"n":30,"q":"Granting permits to some drivers means that a ban achieves nothing.","answer":"NO","why":"Paragraph D: the writer is 'less persuaded' by this claim."},
-{"n":31,"q":"The total amount of traffic is certain to fall after a ban.","answer":"NO","why":"Paragraph E: 'Tends is not the same as must'."},
-{"n":32,"q":"Councils should charge drivers who use the roads around the centre.","answer":"NOT GIVEN","why":"Paragraph E asks councils to measure boundary roads but says nothing about charging."},
-{"n":33,"q":"A trial period can be a useful way of introducing a scheme.","answer":"YES","why":"Paragraph F: 'A temporary trial has real merit'."}
-]},
-{"type":"mcq","instructions":"Choose the correct letter, A, B, C or D.","items":[
-{"n":34,"q":"What point does the writer make in paragraph B?","options":["A Buses should be made larger.","B Cars are a poor use of scarce urban land.","C Old streets should be widened.","D Parking ought to be cheaper in the centre."],"answer":"B","why":"Paragraph B questions why 'the least efficient way of moving people' should have first claim on valuable land."},
-{"n":35,"q":"According to the writer, shopkeepers often","options":["A think more of their customers drive than really do.","B refuse to take part in surveys.","C sell goods that are too heavy to carry.","D benefit from parking outside their doors."],"answer":"A","why":"Paragraph C: they 'overestimate how many of their customers arrive by car'."},
-{"n":36,"q":"The writer believes that the most important factor in a scheme's success is","options":["A the size of the area covered.","B the support of the local press.","C the order in which changes are made.","D the number of permits issued."],"answer":"C","why":"Paragraph F: 'What separates successful schemes from failed ones is, in my view, sequence'."},
-{"n":37,"q":"Which of the following best describes the writer's overall position?","options":["A Cars should be banned from all urban areas.","B Bans are suitable where places are dense and have other transport.","C Bans do more harm than good to city life.","D The decision should be left to shop owners."],"answer":"B","why":"Paragraph G: 'The argument I have made rests on density and on alternatives'."}
-]},
-{"type":"match","instructions":"Complete each sentence with the correct ending, A to F.","options":[
-{"key":"A","text":"may find that a different location suits it better."},
-{"key":"B","text":"is likely to cause predictable anger."},
-{"key":"C","text":"would leave people unable to reach what they need."},
-{"key":"D","text":"should be paid compensation by the council."},
-{"key":"E","text":"will always increase the number of visitors."},
-{"key":"F","text":"requires fewer police officers."}],
-"items":[
-{"n":38,"q":"A business whose customers buy bulky items","answer":"A","why":"Paragraph C: it 'may well be better off elsewhere'."},
-{"n":39,"q":"Introducing barriers before improving transport","answer":"B","why":"Paragraph F: 'resentment is entirely predictable'."},
-{"n":40,"q":"Removing cars from a town with very infrequent buses","answer":"C","why":"Paragraph G: it 'would cut people off from the things they need'."}
-]}
-]}
-]},
-"writing":{
-"task1":{"prompt":"The pie charts below show how one university spent its budget in 2005 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-"chart":{"type":"pie","title":"University spending by category","xLabel":"","yLabel":"","unit":"%","categories":["Staff salaries","Buildings and maintenance","Teaching resources","Research","Student services","Other"],
-"series":[{"name":"2005","values":[48,20,12,8,7,5]},{"name":"2020","values":[42,14,11,18,12,3]}]},
-"model":"The two pie charts illustrate how a university divided its spending among six areas in 2005 and fifteen years later, in 2020.\n\nOverall, it is clear that staff salaries were by far the largest expense in both years, although their share declined. The most notable changes were a considerable rise in the proportion devoted to research and, to a lesser extent, to student services.\n\nIn 2005, salaries accounted for 48% of the budget, but by 2020 this figure had fallen to 42%. Buildings and maintenance, the second largest category at the start of the period, also shrank, from 20% to 14%. There was little change in spending on teaching resources, which dipped slightly from 12% to 11%, while other costs fell from 5% to 3%.\n\nIn contrast, the share allocated to research more than doubled, climbing from 8% to 18% and overtaking both buildings and teaching resources to become the second biggest item. Similarly, expenditure on student services increased from 7% to 12%.",
-"modelNotes":["Task Achievement: the overview identifies the largest category and the most significant changes.","Task Achievement: all six categories are covered accurately without personal opinion.","Coherence and Cohesion: falling categories and rising categories are grouped in separate paragraphs.","Lexical Resource: a range of verbs such as shrank, dipped, climbing and overtaking avoids repetition.","Grammatical Range and Accuracy: past simple and past perfect are used correctly to show the time sequence."]},
-"task2":{"prompt":"In many countries, children now begin learning a foreign language at primary school. Do the advantages of this outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-"model":"Introducing a foreign language in the early years of schooling has become common practice. Although there are some drawbacks to this approach, I believe that they are clearly outweighed by its benefits.\n\nThe main disadvantage is the pressure it places on the timetable. Time spent on a second language cannot be spent on reading or mathematics, and pupils who are already struggling in their mother tongue may find an additional one confusing. There is also the problem of staffing. In many primary schools, lessons are taught by class teachers with limited ability in the language, and poor teaching can leave children bored or with habits of pronunciation that are difficult to correct.\n\nOn the other hand, the advantages are considerable. Young children are usually less self-conscious than teenagers and are willing to imitate unfamiliar sounds, which helps them to develop a natural accent. Starting early also means that they have many more years in which to practise before they need the language for study or work. Beyond these practical gains, learning how other people express themselves can make children curious about different cultures. My own niece, for instance, became interested in Japanese festivals simply because her teacher taught a few songs connected with them.\n\nIn conclusion, early language learning does carry risks, particularly where schools lack trained teachers or adequate time. However, these are problems that can be solved with sensible planning, whereas the opportunity offered by childhood cannot easily be recovered later. For this reason, I am firmly in favour of it.",
-"modelNotes":["Task Response: a clear position is given in the introduction and maintained to the end.","Task Response: both sides are developed with reasons and a relevant personal example.","Coherence and Cohesion: each body paragraph has a topic sentence and ideas progress logically.","Lexical Resource: natural collocations such as places pressure on, mother tongue and self-conscious.","Grammatical Range and Accuracy: complex sentences with relative and concessive clauses are well controlled."]}
-},
-"speaking":{
-"part1":[
-{"q":"Do you prefer spending time with one friend or with a group?","sample":"Usually with one friend. You can have a proper conversation that way, whereas in a big group I tend to sit back and listen."},
-{"q":"How did you meet your closest friend?","sample":"We met on the first day of secondary school because we were both lost and looking for the same classroom. We've been in touch ever since."},
-{"q":"How often do you see your friends?","sample":"Not as often as I'd like. Most weeks I manage a coffee with someone, but with work and family it takes a bit of planning."},
-{"q":"Is it easy for adults to make new friends?","sample":"I'd say it's harder than for children. You don't have that daily contact, so you really need to join something or make the first move."},
-{"q":"What kind of weather do you like best?","sample":"A cool, bright morning is perfect for me. I can go for a long walk without feeling either frozen or exhausted."},
-{"q":"Does the weather affect your mood?","sample":"It definitely does. After a week of grey skies I feel sluggish, and one sunny afternoon cheers me up straight away."},
-{"q":"Do you usually check the weather forecast?","sample":"I check it on my phone every morning, mainly to decide whether to take an umbrella. It's not always right, though."},
-{"q":"Has the weather in your area changed in recent years?","sample":"It seems to have. Summers feel hotter than when I was young, and we've had some very heavy downpours that caused flooding."}
-],
-"part2":{"topic":"Describe a time when you helped someone.","points":["who you helped","what the situation was","what you did","and explain how you felt about helping this person"],
-"sample":"I'd like to describe the time I helped an elderly neighbour of mine, Mrs Allen, to start using a tablet. This was a couple of years ago, not long after her daughter moved abroad with the grandchildren.\n\nHer daughter had posted the tablet to her so that they could have video calls, but it sat in its box for about three weeks. She mentioned it to me on the stairs, almost apologising, and said she was afraid of pressing the wrong thing and breaking it. So I offered to come round on Saturday morning.\n\nI'd imagined it would take half an hour. In fact it took most of the month. I set it up, made the icons much bigger, and then wrote out the steps for making a call on a large piece of card, in her words rather than mine. The first few times I sat beside her, and then I deliberately waited in the kitchen so that she'd have to do it herself. She got cross with me once, which I suppose was fair.\n\nThe moment I remember is when her youngest grandson appeared on the screen holding up a drawing, and she just burst into tears. I felt really pleased, but also a bit ashamed, because I'd lived next door for years and hardly spoken to her. Helping her turned into a friendship, and these days she gives me cooking advice, so I'd say I've done rather well out of it.",
-"notes":["The answer follows the four points in order but sounds like a story, not a list.","Specific details such as the card of instructions make it vivid and believable.","A range of past tenses is used, including had imagined and had lived.","The final part gives a mixed and honest feeling, which allows more precise vocabulary."]},
-"part3":[
-{"q":"Why do some people volunteer in their community?","sample":"I think the reasons vary a lot. Some want to give something back, especially if they've been helped themselves. Others are looking for company or for experience to put on a job application. There's nothing wrong with that, as long as the work gets done."},
-{"q":"Should schools require students to do voluntary work?","sample":"I'm in two minds about it. It could open their eyes to people they'd never normally meet. But if it's compulsory, it isn't really voluntary, and some might resent it. Perhaps schools could offer a choice of projects and give proper credit for them."},
-{"q":"Do neighbours help each other less than in the past?","sample":"In big cities I suspect they do. People move more often and work long hours, so they don't get to know each other. That said, when there's a real emergency, like a flood, people still rally round very quickly. The willingness is there, it just needs a reason to show itself."},
-{"q":"What kinds of problems should be solved by governments rather than volunteers?","sample":"Anything essential, in my view, such as health care or housing. Volunteers can do wonderful things, but you can't rely on them turning up every day for years. Where they're really valuable is in adding the personal touch, like visiting someone who's lonely. They shouldn't be a cheap substitute for paid staff."},
-{"q":"How can local authorities encourage people to get involved?","sample":"Making it easy would be the first step. Lots of people would help for a couple of hours but can't commit to every week. A simple website showing one-off tasks would be useful. Providing rooms and covering travel costs would probably help as well."}
-]
-}
+{
+ "id": "exam-04",
+ "title": "Exam 4",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman reporting a lost bag at a railway station.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Officer",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Passenger",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Lost property, good evening. What can I do for you?"
+     },
+     {
+      "s": "B",
+      "t": "Hi. I've done something really silly. I've left my bag on a train."
+     },
+     {
+      "s": "A",
+      "t": "Don't worry, it happens dozens of times a week. I'll fill in a report and we'll do our best."
+     },
+     {
+      "s": "B",
+      "t": "That's a relief to hear. I was beginning to think I'd never see it again."
+     },
+     {
+      "s": "A",
+      "t": "Honestly, most things turn up, especially if they're reported quickly, so you've done the right thing by coming straight here. Take a seat if you like, this only takes five minutes. Can I start with your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Helen Marchetti."
+     },
+     {
+      "s": "A",
+      "t": "How do you spell that last name?"
+     },
+     {
+      "s": "B",
+      "t": "M, A, R, C, H, E, T, T, I. Marchetti."
+     },
+     {
+      "s": "A",
+      "t": "Lovely. And which train was it?"
+     },
+     {
+      "s": "B",
+      "t": "The one that's just come in from Ashford. Well, I got on at Ashford, it actually starts further back. That's A, S, H, F, O, R, D."
+     },
+     {
+      "s": "A",
+      "t": "That's fine, it's where you boarded that helps. What time was it due in here?"
+     },
+     {
+      "s": "B",
+      "t": "It was meant to arrive at five, but we were held at a signal, so it didn't get in until six o'clock."
+     },
+     {
+      "s": "A",
+      "t": "So the actual arrival was six. I'll put that. Do you remember which platform you got off at?"
+     },
+     {
+      "s": "B",
+      "t": "I think it was platform 4. No, hang on, 4 is where I was standing when I realised. The train came into platform 9."
+     },
+     {
+      "s": "A",
+      "t": "Platform 9. And which part of the train were you sitting in?"
+     },
+     {
+      "s": "B",
+      "t": "Near the back. The last carriage but one, I'd say. I like to be by the luggage rack, but that end was full, so I was right next to the toilet, if that helps."
+     },
+     {
+      "s": "A",
+      "t": "It might. Now, can you describe the bag? Is it a suitcase, a rucksack?"
+     },
+     {
+      "s": "B",
+      "t": "I'll try. I've had it less than a month, so I haven't got a photo of it, I'm afraid."
+     },
+     {
+      "s": "B",
+      "t": "It's a rucksack. Not a very big one."
+     },
+     {
+      "s": "A",
+      "t": "Colour?"
+     },
+     {
+      "s": "B",
+      "t": "It's dark. People tend to describe it as black, and my old one was, but if you see it in daylight this one's green."
+     },
+     {
+      "s": "A",
+      "t": "I'll put that. Any marks or labels that would help us pick it out?"
+     },
+     {
+      "s": "B",
+      "t": "There's no name label, unfortunately. There is a keyring hanging from the zip, though. It's a little wooden bird. It was meant to be a duck, but it came out looking like an owl, so that's what we call it."
+     },
+     {
+      "s": "A",
+      "t": "I'll write owl, then. That's very useful."
+     },
+     {
+      "s": "B",
+      "t": "It was a present from my niece. She carved it at school, or at least she painted it, so I'd be really upset to lose it."
+     },
+     {
+      "s": "A",
+      "t": "I understand. I'll make a note that it has sentimental value, so the staff handle it carefully. Now, what was inside the bag?"
+     },
+     {
+      "s": "B",
+      "t": "A raincoat and a lunch box. I'd packed my tablet as well, but I took that out at the last minute. So the only important thing is a camera. It's not especially valuable, but it's got all my holiday photos on it."
+     },
+     {
+      "s": "A",
+      "t": "I see. Any money or bank cards?"
+     },
+     {
+      "s": "B",
+      "t": "No, those were in my pocket, thank goodness. Oh, and there's a pair of glasses in the front section. Reading glasses, in a red case."
+     },
+     {
+      "s": "A",
+      "t": "Glasses. Right."
+     },
+     {
+      "s": "B",
+      "t": "I can manage without them for a few days, I've got a spare pair at home, though they're not as comfortable."
+     },
+     {
+      "s": "A",
+      "t": "Good. Now, if the bag's handed in, we'll need to get hold of you. What's the best way?"
+     },
+     {
+      "s": "B",
+      "t": "Probably email, because my phone battery's about to die."
+     },
+     {
+      "s": "A",
+      "t": "I'll take an email address in a moment, but we also like to have a postal address. Are you local?"
+     },
+     {
+      "s": "B",
+      "t": "I'm staying with my brother this week. It's 27 Orchard Lane."
+     },
+     {
+      "s": "A",
+      "t": "27 Orchard Lane. Now, here's your reference number. It's 5826. Sorry, no, that's the report before yours. You're 5836."
+     },
+     {
+      "s": "B",
+      "t": "Got it. What happens next?"
+     },
+     {
+      "s": "A",
+      "t": "The train's cleaned at the end of its run, and anything found is sent to our central office. Don't ring this evening. Give us until Friday, and if you haven't heard anything by then, call the number on this card."
+     },
+     {
+      "s": "B",
+      "t": "Friday. And if you do find it, do I collect it here?"
+     },
+     {
+      "s": "A",
+      "t": "You can. You'll need to bring some photo identification, your passport or driving licence, and there's a small charge for storage."
+     },
+     {
+      "s": "B",
+      "t": "I haven't got my passport with me, but I've got my licence."
+     },
+     {
+      "s": "A",
+      "t": "The licence is fine. If you can't come yourself, someone else can collect it for you, but they'd need a signed note from you and their own identification. We can also send things by courier, though that costs a good deal more and takes about a week."
+     },
+     {
+      "s": "B",
+      "t": "I'll come myself, so I won't need the courier. How much is the storage charge?"
+     },
+     {
+      "s": "A",
+      "t": "It's 6 pounds for a suitcase or anything that size, and 3 for small items. Yours would certainly go down as small."
+     },
+     {
+      "s": "B",
+      "t": "That's perfectly reasonable. Thank you so much for your help."
+     },
+     {
+      "s": "A",
+      "t": "One more piece of advice. It's worth checking the station's lost property page online tomorrow. Staff add descriptions of items there as they come in, and you might spot yours before we've had a chance to contact you."
+     },
+     {
+      "s": "B",
+      "t": "I'll do that. Is there anything else you need from me tonight?"
+     },
+     {
+      "s": "A",
+      "t": "Just your email address, and a signature at the bottom of the form. Then you can get off home and have your dinner."
+     },
+     {
+      "s": "B",
+      "t": "There you go, all signed. Thanks again."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome. Fingers crossed."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Lost property report",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "marchetti"
+        ],
+        "why": "She spells it: M, A, R, C, H, E, T, T, I."
+       },
+       {
+        "n": 2,
+        "before": "Boarded the train at:",
+        "after": "",
+        "answers": [
+         "ashford"
+        ],
+        "why": "'I got on at Ashford, it actually starts further back.'"
+       },
+       {
+        "n": 3,
+        "before": "Actual arrival time:",
+        "after": "pm",
+        "answers": [
+         "6",
+         "six"
+        ],
+        "why": "'It didn't get in until six o'clock'; five was the timetabled time."
+       },
+       {
+        "n": 4,
+        "before": "Arrived at platform:",
+        "after": "",
+        "answers": [
+         "9",
+         "nine"
+        ],
+        "why": "'The train came into platform 9'; 4 is where she was standing."
+       },
+       {
+        "n": 5,
+        "before": "Position of seat: beside the",
+        "after": "",
+        "answers": [
+         "toilet"
+        ],
+        "why": "The luggage rack end was full, \"so I was right next to the toilet\"."
+       },
+       {
+        "n": 6,
+        "before": "Colour of rucksack: dark",
+        "after": "",
+        "answers": [
+         "green"
+        ],
+        "why": "People describe it as black, and the old one was, but \"if you see it in daylight this one's green\"."
+       },
+       {
+        "n": 7,
+        "before": "Keyring: made of wood, in the form of an",
+        "after": "",
+        "answers": [
+         "owl"
+        ],
+        "why": "It was meant to be a duck but \"it came out looking like an owl\", and the officer says \"I'll write owl, then\"."
+       },
+       {
+        "n": 8,
+        "before": "Other contents: raincoat, lunch box, glasses and a",
+        "after": "",
+        "answers": [
+         "camera"
+        ],
+        "why": "She took the tablet out, so \"the only important thing is a camera\"."
+       },
+       {
+        "n": 9,
+        "before": "Reference number:",
+        "after": "",
+        "answers": [
+         "5836"
+        ],
+        "why": "The officer first reads out the number of another report, then says \"You're 5836\"."
+       },
+       {
+        "n": 10,
+        "before": "Storage charge to be paid: £",
+        "after": "",
+        "answers": [
+         "3",
+         "three"
+        ],
+        "why": "It is \"3 for small items\" and hers \"would certainly go down as small\"; 6 is for large items."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a manager giving an induction talk to new members of staff at a hotel.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Manager",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, and welcome to the Harbour View Hotel. My name's Joanne and I'm the deputy manager. I'll keep this fairly short, because you'll learn most of the job by doing it."
+     },
+     {
+      "s": "A",
+      "t": "Some of you are joining us in the kitchen, some on reception and some in housekeeping, so not everything I say will apply to all of you, but I'd like everyone to hear the same information on day one."
+     },
+     {
+      "s": "A",
+      "t": "First, a little background. The building you're sitting in wasn't designed as a hotel. People often assume it was a private mansion, and the house next door was exactly that, but ours was built as a customs office, where officials checked goods coming off the ships. It was converted into guest rooms about thirty years ago."
+     },
+     {
+      "s": "A",
+      "t": "Who stays with us? We get plenty of families in August, and a few wedding parties. But for most of the year, the majority of our bedrooms are taken by business travellers, mainly people working at the port. That's why breakfast starts so early."
+     },
+     {
+      "s": "A",
+      "t": "So please remember that many of them have had a long day, they've often stayed with us before, and they appreciate being greeted by name. Quiet and efficiency matter more to them than lengthy conversation."
+     },
+     {
+      "s": "A",
+      "t": "Now, last year's guest survey. You'll be pleased to hear that the food scored well, and the rooms did too. The area where we fell down was the speed of checking in. Guests were queuing for far too long on Friday evenings, so we've added an extra person to reception at that time."
+     },
+     {
+      "s": "A",
+      "t": "A word about uniforms. There's a shirt and jacket for each of you, and we'll also launder them, so please don't take them home. We did think about ordering shoes as well, but sizes are so awkward that we leave those to you, as long as they're plain and black."
+     },
+     {
+      "s": "A",
+      "t": "Used items go in the blue basket outside the linen room at the end of your shift, and clean ones will be hanging on the rail, labelled with your name, by the next morning. Name badges should be worn on the left side, where guests can read them easily."
+     },
+     {
+      "s": "A",
+      "t": "Breaks. If you work a shift of six hours or more, you're entitled to thirty minutes. Staff meals are free and served in the room behind the kitchen. You may not eat in the guest lounge, even when it's empty."
+     },
+     {
+      "s": "A",
+      "t": "Please take your break when your supervisor suggests it, rather than all disappearing at once. Personal phones should stay in your locker while you're on duty. I know that's hard, but guests notice, and it gives a very poor impression if someone's scrolling behind the desk. If your family needs to reach you urgently, give them the reception number and we'll come and find you."
+     },
+     {
+      "s": "A",
+      "t": "There are two things I want to stress that all of you must do in your first week, whatever your role. You don't all need food hygiene training, that's only for kitchen and restaurant staff, and the first aid course is voluntary. What everyone has to do is attend the fire safety session on Wednesday, and read and sign the data protection policy, because every one of you will come across guests' personal details at some point. The tour of the wine cellar is just for fun."
+     },
+     {
+      "s": "A",
+      "t": "Finally, who to go to. You'll meet several people today, so listen carefully. If you want to swap a shift with a colleague, don't arrange it between yourselves, and there's no need to trouble the duty manager. The person who has to approve it is Raj, our rota coordinator."
+     },
+     {
+      "s": "A",
+      "t": "If there's a mistake in your pay, your instinct may be to come to me, but I can't fix it. Go to Linda in accounts. She's in on Mondays, Tuesdays and Thursdays."
+     },
+     {
+      "s": "A",
+      "t": "If something in a room is broken, say a shower or a lamp, don't try to mend it, and don't just mention it at reception, because it gets forgotten. Record it in the maintenance log, and Tom, our maintenance supervisor, checks it twice a day."
+     },
+     {
+      "s": "A",
+      "t": "If it's something dangerous, such as water near an electrical socket, then phone him straight away as well, and don't let the guest back into the room until he says it's safe."
+     },
+     {
+      "s": "A",
+      "t": "And if a guest makes a serious complaint, one you can't sort out on the spot, don't come looking for me, because I'm often off site. Fetch the duty manager. It's a different person each day, so check the board in the staff room. Please don't promise refunds yourselves, however tempting it is."
+     },
+     {
+      "s": "A",
+      "t": "Listen politely, don't argue, and don't blame a colleague. Just say that you're sorry they've been disappointed and that you're going to get someone who can help."
+     },
+     {
+      "s": "A",
+      "t": "Right. If there are no questions for now, we'll walk round the building. Follow me."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The hotel building was originally",
+        "options": [
+         "A a customs office.",
+         "B a private house.",
+         "C a sailors' hostel."
+        ],
+        "answer": "A",
+        "why": "'Ours was built as a customs office'; the mansion was next door."
+       },
+       {
+        "n": 12,
+        "q": "For most of the year, the majority of guests are",
+        "options": [
+         "A people on holiday with children.",
+         "B guests attending weddings.",
+         "C people travelling for work."
+        ],
+        "answer": "C",
+        "why": "'The majority of our bedrooms are taken by business travellers.'"
+       },
+       {
+        "n": 13,
+        "q": "In last year's survey, guests were least satisfied with",
+        "options": [
+         "A the food.",
+         "B the time taken to check in.",
+         "C the bedrooms."
+        ],
+        "answer": "B",
+        "why": "'The area where we fell down was the speed of checking in.'"
+       },
+       {
+        "n": 14,
+        "q": "What must new staff provide for themselves?",
+        "options": [
+         "A shoes",
+         "B a jacket",
+         "C a shirt"
+        ],
+        "answer": "A",
+        "why": "A shirt and jacket are supplied, but for shoes \"we leave those to you\"."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A-E.",
+      "items": [
+       {
+        "n": [
+         15,
+         16
+        ],
+        "q": "Which TWO things must all new staff do in their first week?",
+        "options": [
+         "A complete food hygiene training",
+         "B take a first aid course",
+         "C attend a fire safety session",
+         "D sign a data protection policy",
+         "E visit the wine cellar"
+        ],
+        "answers": [
+         "C",
+         "D"
+        ],
+        "why": "'What everyone has to do is attend the fire safety session on Wednesday, and read and sign the data protection policy.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who should staff go to in each situation? Choose your answers from the box and write the correct letter, A-E, next to Questions 17-20.",
+      "reuse": false,
+      "options": [
+       {
+        "key": "A",
+        "text": "Joanne, the deputy manager"
+       },
+       {
+        "key": "B",
+        "text": "Raj"
+       },
+       {
+        "key": "C",
+        "text": "Linda"
+       },
+       {
+        "key": "D",
+        "text": "Tom"
+       },
+       {
+        "key": "E",
+        "text": "the duty manager"
+       }
+      ],
+      "items": [
+       {
+        "n": 17,
+        "q": "wanting to work at a different time",
+        "answer": "B",
+        "why": "\"The person who has to approve it is Raj, our rota coordinator\"; the duty manager need not be troubled."
+       },
+       {
+        "n": 18,
+        "q": "receiving the wrong wages",
+        "answer": "C",
+        "why": "'Go to Linda in accounts.'"
+       },
+       {
+        "n": 19,
+        "q": "finding a fault in a bedroom",
+        "answer": "D",
+        "why": "'Record it in the maintenance log, and Tom ... checks it twice a day.'"
+       },
+       {
+        "n": 20,
+        "q": "being unable to satisfy an unhappy guest",
+        "answer": "E",
+        "why": "For a complaint you can't sort out on the spot, \"Fetch the duty manager\"; Joanne is often off site."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear a student, Aisha, discussing her dissertation on urban noise with her tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Aisha",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Come in, Aisha. So, urban noise. How did you end up with that? The last time we spoke, you were set on air pollution."
+     },
+     {
+      "s": "B",
+      "t": "I was, but everyone seems to be doing it. What changed my mind was moving flats in September. My new bedroom faces a delivery yard, and I started wondering why some sounds drove me mad while the main road, which is actually louder, didn't bother me."
+     },
+     {
+      "s": "A",
+      "t": "Good. A personal itch is often where the best questions come from."
+     },
+     {
+      "s": "B",
+      "t": "That's what I thought. Although I did worry it was a bit trivial at first, compared with the big environmental topics."
+     },
+     {
+      "s": "A",
+      "t": "Not at all. Noise is one of the things residents complain about most to councils, so there's nothing trivial about it. And how's the reading going?"
+     },
+     {
+      "s": "B",
+      "t": "There's no shortage of it. The difficulty is that nearly all of it is about health effects, things like blood pressure and sleep, measured in decibels. There's very little about how people judge sounds."
+     },
+     {
+      "s": "A",
+      "t": "Which is your gap, so don't see it as a problem."
+     },
+     {
+      "s": "B",
+      "t": "I suppose so. I found one article that asked office workers to rate different sounds, and another on birdsong in parks, but that was about it."
+     },
+     {
+      "s": "A",
+      "t": "Those two are both worth including. Look at who they cite, and follow the references backwards. Now, your proposal says you'll take sound level readings at twenty sites."
+     },
+     {
+      "s": "B",
+      "t": "Yes. I've been wondering about that. The department has two meters, but they're booked for most of the spring."
+     },
+     {
+      "s": "A",
+      "t": "Even if you could get one, I'm not sure twenty sites would tell you much. A single reading at each only captures that particular moment. I'd cut it to six sites and visit each one at several different times of day."
+     },
+     {
+      "s": "B",
+      "t": "That makes sense. Six sites, repeated visits."
+     },
+     {
+      "s": "B",
+      "t": "I was thinking of early morning, midday and late evening, on a weekday and at the weekend."
+     },
+     {
+      "s": "A",
+      "t": "That's ambitious but sensible. Keep a diary as you go, noting the weather and anything unusual, such as roadworks, because you'll forget otherwise and it could explain an odd result."
+     },
+     {
+      "s": "B",
+      "t": "I will. What about the interviews? I planned to stop people in the street."
+     },
+     {
+      "s": "A",
+      "t": "You'll get very short answers that way, and mostly from people who aren't in a hurry. Have you thought about sound walks?"
+     },
+     {
+      "s": "B",
+      "t": "Where you walk a route with someone and they comment as you go?"
+     },
+     {
+      "s": "A",
+      "t": "Exactly. It's slower, but people respond to what they're actually hearing instead of trying to remember it."
+     },
+     {
+      "s": "B",
+      "t": "I like that."
+     },
+     {
+      "s": "B",
+      "t": "How many people do you think I'd need?"
+     },
+     {
+      "s": "A",
+      "t": "For this kind of study, depth matters more than numbers. A dozen walkers would give you plenty of material to analyse, provided you transcribe the recordings as you go and don't leave them all until May."
+     },
+     {
+      "s": "B",
+      "t": "That's manageable. I could recruit through the residents' associations."
+     },
+     {
+      "s": "A",
+      "t": "You could, though be aware that people who join those tend to be older homeowners. I'd add the student union and one or two local businesses, so you get a mix."
+     },
+     {
+      "s": "B",
+      "t": "All right. The other thing I'm worried about is ethics approval. Do I need it just for walking and talking?"
+     },
+     {
+      "s": "A",
+      "t": "You do, because you're recording people. It isn't difficult, but the committee only meets once a month, so get the form in by the end of this week."
+     },
+     {
+      "s": "A",
+      "t": "Attach your information sheet and consent form, and explain how you'll store the recordings and when you'll delete them. Those are the points they usually send forms back on."
+     },
+     {
+      "s": "B",
+      "t": "I'll do it tomorrow. Can we go through my chapter plan? I want to know whether each part is in reasonable shape."
+     },
+     {
+      "s": "A",
+      "t": "Fire away. The introduction first."
+     },
+     {
+      "s": "B",
+      "t": "I've drafted it already."
+     },
+     {
+      "s": "A",
+      "t": "I've seen it. It's perfectly readable, but you'll find your argument shifts once you have results. Leave it alone for now and come back to it at the very end."
+     },
+     {
+      "s": "B",
+      "t": "The literature review?"
+     },
+     {
+      "s": "A",
+      "t": "At the moment it goes through one author after another. I'd like it organised around themes, perhaps health, annoyance and design."
+     },
+     {
+      "s": "B",
+      "t": "So restructure it. And the methodology?"
+     },
+     {
+      "s": "A",
+      "t": "Your description of the procedure is clear. What's missing is any explanation of why you chose it. Why sound walks and not a questionnaire? Put that in."
+     },
+     {
+      "s": "B",
+      "t": "Justify the choice. What about the findings chapter? I was going to have one table after another."
+     },
+     {
+      "s": "A",
+      "t": "Please don't just use tables. A map showing your six sites, with the comments attached to each, would let the reader see the pattern at once."
+     },
+     {
+      "s": "B",
+      "t": "And the recommendations? I had a long list of measures for the city council."
+     },
+     {
+      "s": "A",
+      "t": "Ten thousand words isn't much, and you can't defend twelve proposals. Keep the two or three your evidence really supports and drop the others."
+     },
+     {
+      "s": "B",
+      "t": "That's a relief, actually."
+     },
+     {
+      "s": "A",
+      "t": "Good. Send me the revised review in a fortnight."
+     },
+     {
+      "s": "B",
+      "t": "I will. Should I send the interview questions as well?"
+     },
+     {
+      "s": "A",
+      "t": "Yes, put them in the same email, and we'll look at both when we next meet. And don't forget that the library runs a session on referencing software next Thursday. It'll save you days at the end."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What made Aisha choose urban noise as her topic?",
+        "options": [
+         "A the popularity of the subject",
+         "B something she noticed in daily life",
+         "C a suggestion from her tutor"
+        ],
+        "answer": "B",
+        "why": "\"What changed my mind was moving flats in September\", after which she noticed that some sounds annoyed her more than others."
+       },
+       {
+        "n": 22,
+        "q": "What difficulty has Aisha found with the published research?",
+        "options": [
+         "A There is too little of it.",
+         "B Much of it is difficult to understand.",
+         "C It rarely deals with people's opinions."
+        ],
+        "answer": "C",
+        "why": "Nearly all of it is about health effects, and \"There's very little about how people judge sounds.\""
+       },
+       {
+        "n": 23,
+        "q": "What does the tutor advise about sound measurements?",
+        "options": [
+         "A studying fewer places in greater depth",
+         "B borrowing equipment from elsewhere",
+         "C taking a single reading at more places"
+        ],
+        "answer": "A",
+        "why": "'I'd cut it to six sites and visit each one at several different times of day.'"
+       },
+       {
+        "n": 24,
+        "q": "Why does the tutor recommend sound walks?",
+        "options": [
+         "A They can be completed more quickly.",
+         "B They do not depend on people's memory.",
+         "C They do not need official approval."
+        ],
+        "answer": "B",
+        "why": "'People respond to what they're actually hearing instead of trying to remember it.'"
+       },
+       {
+        "n": 25,
+        "q": "Why should Aisha recruit from more than residents' associations?",
+        "options": [
+         "A to reach the number of people she needs",
+         "B to make the process easier to organise",
+         "C to hear from people in varied circumstances"
+        ],
+        "answer": "C",
+        "why": "'So you get a mix', because members tend to be older homeowners."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What does the tutor advise for each part of the dissertation? Choose your answers from the box and write the correct letter, A-G, next to Questions 26-30.",
+      "options": [
+       {
+        "key": "A",
+        "text": "explain the reasons for a decision"
+       },
+       {
+        "key": "B",
+        "text": "revise it at a later stage"
+       },
+       {
+        "key": "C",
+        "text": "include less material"
+       },
+       {
+        "key": "D",
+        "text": "arrange it by topic"
+       },
+       {
+        "key": "E",
+        "text": "present information visually"
+       },
+       {
+        "key": "F",
+        "text": "add more recent sources"
+       },
+       {
+        "key": "G",
+        "text": "combine it with another chapter"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Introduction",
+        "answer": "B",
+        "why": "'Leave it alone for now and come back to it at the very end.'"
+       },
+       {
+        "n": 27,
+        "q": "Literature review",
+        "answer": "D",
+        "why": "'I'd like it organised around themes.'"
+       },
+       {
+        "n": 28,
+        "q": "Methodology",
+        "answer": "A",
+        "why": "'What's missing is any explanation of why you chose it.'"
+       },
+       {
+        "n": 29,
+        "q": "Findings",
+        "answer": "E",
+        "why": "'A map showing your six sites ... would let the reader see the pattern.'"
+       },
+       {
+        "n": 30,
+        "q": "Recommendations",
+        "answer": "C",
+        "why": "'Keep the two or three your evidence really supports and drop the others.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture about the science of fermentation.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "This morning's topic is fermentation, which is one of the oldest technologies we have, and one that people used for thousands of years without the faintest idea how it worked."
+     },
+     {
+      "s": "A",
+      "t": "I'd like to cover three things: what the process actually is, how people came to understand it, and why it matters now far beyond the kitchen."
+     },
+     {
+      "s": "A",
+      "t": "Let me begin with a definition. In everyday speech, fermentation often means anything that bubbles. To a biochemist, it's a way for a cell to release energy from sugar without using oxygen. It's far less efficient than breathing oxygen, so the cell is left with energy rich leftovers. Those leftovers, such as alcohol or acid, are waste to the microbe, but they're often exactly what we're after."
+     },
+     {
+      "s": "A",
+      "t": "You've probably experienced something related yourselves. When you sprint, your muscles can't get oxygen fast enough, and they switch for a short while to a similar kind of chemistry."
+     },
+     {
+      "s": "A",
+      "t": "The earliest evidence comes from pottery. Chemical traces inside very old jars show that people were making fermented drinks around nine thousand years ago. Almost certainly it happened by accident at first, when wild organisms settled on stored fruit or honey."
+     },
+     {
+      "s": "A",
+      "t": "Why did the practice spread so widely? Flavour was part of it, but the main attraction was preservation. A jar of fresh milk spoils in a day or so in a warm climate. Turned into yoghurt or cheese, it lasts far longer, because the acid makes life very hard for harmful bacteria. For communities facing a long winter, that could mean the difference between eating and going hungry."
+     },
+     {
+      "s": "A",
+      "t": "There were other benefits too. Fermentation can make some foods easier to digest, and it can reduce natural substances in certain plants that would otherwise upset the stomach."
+     },
+     {
+      "s": "A",
+      "t": "For most of history, the process itself remained mysterious. Many scholars thought it was a purely chemical kind of decay. It was Louis Pasteur, in the middle of the nineteenth century, who showed that living organisms were responsible. He'd been asked to find out why some batches of alcohol at a factory were turning sour, and under his microscope he saw that the bad vats contained different microbes from the good ones."
+     },
+     {
+      "s": "A",
+      "t": "Bakers and brewers got by on experience. They'd keep a little of a successful batch and add it to the next, which, without knowing it, meant they were breeding the organisms that worked best. A sourdough starter is exactly this, and some families have kept one going for generations."
+     },
+     {
+      "s": "A",
+      "t": "So who are these workers? The first group is the yeasts, which are single celled fungi. In bread, yeast produces carbon dioxide, and the gas is trapped by gluten, a stretchy network of protein, which is why the dough rises. The alcohol produced at the same time evaporates in the oven. The second group is the lactic acid bacteria. These give us yoghurt, and also sauerkraut, where shredded cabbage is packed with salt. The salt draws water out of the leaves and holds back unwanted organisms until the bacteria take over. The third group is the moulds. In East Asia, a particular mould grown on rice or soybeans is the starting point for soy sauce, because it breaks large molecules down into smaller, tastier ones."
+     },
+     {
+      "s": "A",
+      "t": "Controlling fermentation is largely a matter of controlling conditions. Acidity and moisture matter, and so does the presence or absence of air, but what counts above all is temperature. Too cold, and the microbes become sluggish. Too hot, and they die, or else the wrong species get the upper hand. Traditional producers often relied on caves or cellars for this very reason."
+     },
+     {
+      "s": "A",
+      "t": "Today the same principle is applied on an enormous scale. In steel tanks, microbes that have been carefully selected, and in some cases genetically modified, produce things that have nothing to do with dinner. Much of the world's insulin is now made this way. So are many vitamins and the enzymes in washing powder."
+     },
+     {
+      "s": "A",
+      "t": "These tanks may hold many thousands of litres, and sensors monitor them continuously, because a single unwanted organism can ruin an entire batch."
+     },
+     {
+      "s": "A",
+      "t": "There's also great current interest in fermented foods and health, particularly their effect on the gut. Here I'd urge some caution. Some studies are encouraging, but many are small, and a food being fermented doesn't guarantee that it still contains live organisms when you eat it. Bread, for instance, clearly doesn't, since baking kills them."
+     },
+     {
+      "s": "A",
+      "t": "Finally, a glimpse ahead. Several companies are experimenting with microbes that produce protein for human consumption, needing only a fraction of the land that cattle require. Whether people will want to eat it is, of course, another question."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "The science of fermentation",
+      "items": [
+       {
+        "n": 31,
+        "before": "Definition: releasing energy from sugar without using",
+        "after": "",
+        "answers": [
+         "oxygen"
+        ],
+        "why": "'Release energy from sugar without using oxygen.'"
+       },
+       {
+        "n": 32,
+        "before": "Earliest evidence: chemical traces found inside ancient",
+        "after": "",
+        "answers": [
+         "jars",
+         "pottery"
+        ],
+        "why": "'Chemical traces inside very old jars.'"
+       },
+       {
+        "n": 33,
+        "before": "Chief reason the practice spread:",
+        "after": "",
+        "answers": [
+         "preservation"
+        ],
+        "why": "Flavour was only part of it; \"the main attraction was preservation\"."
+       },
+       {
+        "n": 34,
+        "before": "Pasteur was investigating why alcohol at a factory was becoming",
+        "after": "",
+        "answers": [
+         "sour"
+        ],
+        "why": "'Some batches of alcohol at a factory were turning sour.'"
+       },
+       {
+        "n": 35,
+        "before": "Bread: gas is held in by",
+        "after": ", a network of protein",
+        "answers": [
+         "gluten"
+        ],
+        "why": "'The gas is trapped by gluten.'"
+       },
+       {
+        "n": 36,
+        "before": "Sauerkraut:",
+        "after": "keeps unwanted organisms under control at first",
+        "answers": [
+         "salt"
+        ],
+        "why": "\"The salt draws water out of the leaves and holds back unwanted organisms until the bacteria take over.\""
+       },
+       {
+        "n": 37,
+        "before": "Soy sauce: production begins with a type of",
+        "after": "",
+        "answers": [
+         "mould"
+        ],
+        "why": "'A particular mould grown on rice or soybeans is the starting point for soy sauce.'"
+       },
+       {
+        "n": 38,
+        "before": "Factor with the greatest influence on the process:",
+        "after": "",
+        "answers": [
+         "temperature"
+        ],
+        "why": "Acidity, moisture and air all matter, \"but what counts above all is temperature\"."
+       },
+       {
+        "n": 39,
+        "before": "Industrial tanks now produce much of the world's",
+        "after": "",
+        "answers": [
+         "insulin"
+        ],
+        "why": "'Much of the world's insulin is now made this way.'"
+       },
+       {
+        "n": 40,
+        "before": "Advantage of microbial protein over cattle: it requires much less",
+        "after": "",
+        "answers": [
+         "land"
+        ],
+        "why": "'Needing only a fraction of the land that cattle require.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "A clear history: the making of glass",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Glass is so ordinary that we tend to look through it rather than at it, yet it is a strange material. It is made chiefly from sand, one of the commonest substances on the planet, which is melted and then cooled so quickly that its particles never settle into the orderly pattern of a crystal. Nature produces it occasionally. Volcanic eruptions can leave behind a black glass called obsidian, which prehistoric people prized because it breaks to give an extremely sharp edge. Deliberate manufacture came much later, probably in western Asia more than four thousand years ago, and the first products were small objects such as beads. Beads could be shaped by hand from a soft thread of glass and needed very little material, so they were a natural place to begin. They travelled widely along trade routes and were often valued as highly as semi-precious stones, which their colours were intended to imitate."
+     },
+     {
+      "label": "B",
+      "text": "Pure sand melts only at a temperature that early furnaces could not reach. The solution was to add plant ash or a mineral form of soda, which lowers the melting point considerably. Such glass, however, can be weakened by water, so a third ingredient, lime, was needed to make it durable. Whether the first glassmakers understood this is doubtful; in many cases lime entered the mixture accidentally, as fragments of shell in the sand. Vessels were made by winding soft glass around a core of clay and dung, which was scraped out once the object had cooled. The process was slow, and the results were luxuries for royal courts and temples. Furnaces consumed enormous quantities of wood, and a single small bottle might represent several days of skilled work. Surviving recipes, pressed into clay tablets, mix practical instructions with advice on choosing a favourable day to begin."
+     },
+     {
+      "label": "C",
+      "text": "The transformation came in the first century BC, on the eastern shore of the Mediterranean, with the discovery that a blob of molten glass on the end of a hollow tube could be inflated like a bubble. Glassblowing was quick, needed little equipment and could produce thin walls and a great variety of shapes. Within a few generations, under Roman rule, glass cups and bottles had become household goods. The Romans also cast small, thick panes for windows, although these let in light without offering much of a view. Broken vessels were collected and melted again, a form of recycling that saved both fuel and raw materials."
+     },
+     {
+      "label": "D",
+      "text": "In medieval Europe the best-known achievement was the coloured window, assembled from small pieces held in strips of lead. The finest clear glass, however, came from Venice. In 1291 the city's authorities ordered most furnaces to be moved to the island of Murano. The official reason was the danger of fire among crowded wooden buildings, but the move also made it easier to keep watch on craftsmen, who were discouraged from taking their knowledge abroad. In the fifteenth century Murano workers produced a remarkably colourless glass known as cristallo, which was sought after throughout Europe. Venetian craftsmen also became known for extremely delicate drinking vessels and for mirrors, and rulers elsewhere went to considerable lengths to persuade them to move."
+     },
+     {
+      "label": "E",
+      "text": "The next advance came from England. In the 1670s George Ravenscroft developed a glass containing lead oxide. It was heavier and softer than Venetian glass, which made it easier to cut, and it sparkled brilliantly. Meanwhile, flat glass remained expensive and imperfect. Panes were made either by spinning a large disc, which left a thick 'bull's eye' at the centre, or by blowing a long cylinder that was then split and flattened. Large mirrors and shop windows required plate glass, which had to be ground and polished at great cost. A large mirror could therefore cost as much as a painting by a well-known artist."
+     },
+     {
+      "label": "F",
+      "text": "The problem was finally solved in the 1950s by the British engineer Alastair Pilkington. In his float process, molten glass flows continuously from a furnace on to a bath of melted tin. Because the tin is perfectly level and the glass floats on top of it, both surfaces emerge flat and smooth, with no grinding needed. Years of costly experiments were required before the method worked reliably, but it was then licensed to manufacturers around the world, and it remains the standard way of making windows."
+     },
+     {
+      "label": "G",
+      "text": "Glass today is also found in places its early makers could not have imagined. Fibres thinner than a human hair carry telephone calls and internet traffic as pulses of light across oceans. Screens on mobile phones are chemically treated to resist scratches. Glass can, in principle, be melted and remade indefinitely without loss of quality, which makes it attractive to recyclers. In practice, the different colours must be separated, and heatproof dishes and window panes cannot go in with bottles, because their composition is different and they melt at other temperatures."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Obsidian was valued in prehistory for its usefulness in cutting.",
+        "answer": "TRUE",
+        "why": "Paragraph A: it was prized because it breaks to give 'an extremely sharp edge'."
+       },
+       {
+        "n": 2,
+        "q": "The earliest manufactured glass objects were large containers.",
+        "answer": "FALSE",
+        "why": "Paragraph A: the first products were 'small objects such as beads'."
+       },
+       {
+        "n": 3,
+        "q": "Early glassmakers always added lime deliberately.",
+        "answer": "FALSE",
+        "why": "Paragraph B: 'in many cases lime entered the mixture accidentally'."
+       },
+       {
+        "n": 4,
+        "q": "Roman window panes were more expensive to make than glass cups.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C mentions both products but does not compare what they cost to make."
+       },
+       {
+        "n": 5,
+        "q": "Moving furnaces to Murano helped Venice to supervise its glassworkers.",
+        "answer": "TRUE",
+        "why": "Paragraph D: the move 'made it easier to keep watch on craftsmen'."
+       },
+       {
+        "n": 6,
+        "q": "Ravenscroft's glass was more difficult to cut than Venetian glass.",
+        "answer": "FALSE",
+        "why": "Paragraph E: it was 'softer than Venetian glass, which made it easier to cut'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "flow",
+      "title": "Developments in glassmaking",
+      "steps": [
+       "Early vessels: glass is wrapped round a removable centre of dung and {7}",
+       "Glassblowing: a worker inflates a lump of hot glass, using a {8}",
+       "Medieval windows: a metal, {9}, holds the coloured pieces together",
+       "One early method for flat panes: glass is blown into the shape of a {10}, then opened out",
+       "Float process: the glass is kept level by the liquid {11} beneath it",
+       "Modern use: data crosses oceans along extremely fine {12}; before recycling, bottles have to be sorted into separate {13}"
+      ],
+      "items": [
+       {
+        "n": 7,
+        "answers": [
+         "clay"
+        ],
+        "why": "Paragraph B: 'a core of clay and dung'."
+       },
+       {
+        "n": 8,
+        "answers": [
+         "tube"
+        ],
+        "why": "Paragraph C: 'on the end of a hollow tube'."
+       },
+       {
+        "n": 9,
+        "answers": [
+         "lead"
+        ],
+        "why": "Paragraph D: 'held in strips of lead'."
+       },
+       {
+        "n": 10,
+        "answers": [
+         "cylinder"
+        ],
+        "why": "Paragraph E: 'blowing a long cylinder that was then split and flattened'."
+       },
+       {
+        "n": 11,
+        "answers": [
+         "tin"
+        ],
+        "why": "Paragraph F: 'a bath of melted tin'."
+       },
+       {
+        "n": 12,
+        "answers": [
+         "fibres"
+        ],
+        "why": "Paragraph G: 'Fibres thinner than a human hair'."
+       },
+       {
+        "n": 13,
+        "answers": [
+         "colours"
+        ],
+        "why": "Paragraph G: 'the different colours must be separated'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Finding the way: how migratory birds navigate",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Each autumn, billions of birds set out on journeys that would tax a well-equipped human traveller. Some small songbirds weighing less than a letter cross seas and deserts, and certain seabirds travel from one end of the globe to the other. Many return in spring not merely to the same region but to the same hedge or ledge they used the year before. How they manage this has occupied researchers for more than a century, and although much has been learned, no single explanation has emerged. The best current view is that birds carry several tools and choose among them according to circumstances. Studying this is difficult, since a bird in flight cannot be questioned and may be using more than one tool at once. Researchers therefore try to remove or disturb one source of information at a time and watch what changes. Small electronic tags, light enough to be carried on a bird's back, have added a great deal in recent years by revealing the routes that individuals actually take."
+     },
+     {
+      "label": "B",
+      "text": "It is useful to distinguish between two abilities. A compass tells a traveller which way is south; a map tells the traveller where it is, and therefore whether south is the right way to go. An elegant demonstration of the difference was provided in the 1950s, when Dutch researchers caught thousands of starlings on migration and released them several hundred kilometres to the south. Young birds making the journey for the first time carried on in their original direction and ended up in the wrong place. Adults, which had made the trip before, changed course and headed for their usual winter quarters. The young birds seemed to be following an inherited instruction about direction and distance, whereas the older ones could work out that they had been moved."
+     },
+     {
+      "label": "C",
+      "text": "One compass is the sun. Because the sun moves across the sky during the day, a bird using it must also know what time it is, and for this it relies on its internal body clock. Researchers can show this by keeping birds for several days in rooms where artificial lights come on and go off some hours early or late. When released, the birds fly off at an angle to the correct course, and the size of the error corresponds to the amount by which their clocks have been shifted. The same effect is found in several day-flying species, which suggests that the method is widespread."
+     },
+     {
+      "label": "D",
+      "text": "Night-time migrants have the stars. In experiments carried out in planetariums, young buntings learned to recognise the part of the sky that rotates least, which in the northern hemisphere lies around the Pole Star. When the projected sky was made to turn around a different star, the birds treated that star as marking north. What they inherit, it seems, is not a picture of the constellations but a readiness to watch the sky and find its centre of rotation. This makes sense, because the positions of the stars relative to the Earth's axis change slowly over thousands of years, and a fixed inherited map would gradually become useless."
+     },
+     {
+      "label": "E",
+      "text": "Birds can also sense the Earth's magnetic field, which continues to work under thick cloud. They appear to detect not which end is north, as a compass needle does, but the angle at which the field lines meet the ground, which is steep near the poles and flat at the equator. The mechanism is still debated. One proposal is that light striking certain molecules in the eye starts a chemical reaction affected by magnetism, so that a bird might in some sense see the field. Consistent with this, the magnetic compass of several species fails in complete darkness."
+     },
+     {
+      "label": "F",
+      "text": "Smell, long dismissed as unimportant to birds, turns out to matter, at least for some. Homing pigeons deprived of their sense of smell often struggle to find their loft from unfamiliar places, and shearwaters treated in the same way have been seen to wander over the open ocean. The idea is that winds carry odours that vary gradually from place to place, giving a rough chemical map. Familiar landmarks, such as rivers, coastlines and even motorways, help during the final stretch. A bird that has flown the route before may follow them much as a driver follows a familiar road, even when this takes it slightly out of its way."
+     },
+     {
+      "label": "G",
+      "text": "Understanding these systems is not only a matter of curiosity. Brightly lit buildings can confuse birds travelling at night, drawing them into collisions with windows, and several cities now ask owners to switch off lights during the peak weeks of migration. Weak electromagnetic noise from electrical equipment has been found to disrupt the magnetic compass of robins in laboratory conditions. Conservationists who move threatened species to new sites must also consider the birds' instincts, since adults may simply fly back to where they came from. For this reason, it is often young birds that have not yet migrated which are chosen for such projects."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "a contrast between the behaviour of inexperienced and experienced travellers",
+        "answer": "B",
+        "why": "Paragraph B compares young and adult starlings."
+       },
+       {
+        "n": 15,
+        "q": "a measure taken by city authorities to protect birds",
+        "answer": "G",
+        "why": "Paragraph G: cities ask owners to switch off lights."
+       },
+       {
+        "n": 16,
+        "q": "a reference to birds returning to exactly the same spot",
+        "answer": "A",
+        "why": "Paragraph A: 'the same hedge or ledge'."
+       },
+       {
+        "n": 17,
+        "q": "an experiment in which the apparent time of day was altered",
+        "answer": "C",
+        "why": "Paragraph C describes lights coming on early or late."
+       },
+       {
+        "n": 18,
+        "q": "a suggestion that birds may be able to see a force",
+        "answer": "E",
+        "why": "Paragraph E: a bird 'might in some sense see the field'."
+       },
+       {
+        "n": 19,
+        "q": "the correction of a long-held assumption about birds",
+        "answer": "F",
+        "why": "Paragraph F: smell was 'long dismissed as unimportant'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "The tools birds use",
+      "items": [
+       {
+        "n": 20,
+        "before": "Steering by the sun works only if a bird can also judge the hour, which it does by means of a",
+        "after": "inside its body.",
+        "answers": [
+         "clock"
+        ],
+        "why": "Paragraph C: 'relies on its internal body clock'."
+       },
+       {
+        "n": 21,
+        "before": "At night, young birds learn which area of the sky shows the least",
+        "after": ".",
+        "answers": [
+         "rotation"
+        ],
+        "why": "Paragraph D: they find the sky's 'centre of rotation', the part that rotates least."
+       },
+       {
+        "n": 22,
+        "before": "The magnetic sense responds to the",
+        "after": "between the field lines and the ground.",
+        "answers": [
+         "angle"
+        ],
+        "why": "Paragraph E: 'the angle at which the field lines meet the ground'."
+       },
+       {
+        "n": 23,
+        "before": "In several species, this sense seems to depend on light and is lost in total",
+        "after": ".",
+        "answers": [
+         "darkness"
+        ],
+        "why": "Paragraph E: it 'fails in complete darkness'."
+       },
+       {
+        "n": 24,
+        "before": "Scents moved by the",
+        "after": "may give some birds a rough idea of their position.",
+        "answers": [
+         "winds"
+        ],
+        "why": "Paragraph F: 'winds carry odours'."
+       },
+       {
+        "n": 25,
+        "before": "Near the end of a journey, they also make use of familiar",
+        "after": ".",
+        "answers": [
+         "landmarks"
+        ],
+        "why": "Paragraph F: 'Familiar landmarks ... help during the final stretch'."
+       },
+       {
+        "n": 26,
+        "before": "Human activity can interfere: for example, electrical equipment has been shown to upset the compass of",
+        "after": ".",
+        "answers": [
+         "robins"
+        ],
+        "why": "Paragraph G: it disrupts 'the magnetic compass of robins'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Should cities close their centres to private cars?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few proposals in local politics produce as much heat as the suggestion that private cars should be kept out of a city centre. To its supporters it is obvious common sense: the streets become quieter, the air cleaner and the pavements generous enough to linger on. To its opponents it is an attack on freedom and a death sentence for shops. I believe that a ban is usually right for the dense historic core of a large city, but I also think that its advocates often win the argument badly, by pretending that nobody loses. Schemes differ, of course. Some exclude private vehicles around the clock, while others do so only during shopping hours or allow residents through. The principle at stake is the same in each case."
+     },
+     {
+      "label": "B",
+      "text": "The case begins with space. A parked car occupies around ten square metres and typically stands idle for most of the day; a moving one needs far more. In a street laid out long before engines existed, that space has to be taken from someone, usually people on foot. A bus carrying fifty passengers uses a small fraction of the road that fifty solo drivers would require. It is hard to see why the least efficient way of moving people should have first claim on the most valuable land a city possesses. Drivers often reply that they pay taxes for the roads. So do the people who walk on them, and nobody is proposing that motorists should be unable to reach the centre at all, only that they should complete the last part of the journey in another way."
+     },
+     {
+      "label": "C",
+      "text": "Traders are frequently the fiercest critics, and their fear is understandable, since a small shop may not survive even a bad six months. Yet where footfall has been measured before and after streets were closed to traffic, it has more often risen than fallen. Shopkeepers also tend to overestimate how many of their customers arrive by car. None of this guarantees that every business gains. A furniture showroom or a builders' merchant, whose customers cannot carry purchases onto a tram, may well be better off elsewhere. Averages are no comfort to the particular trader who has to move. A council that takes its own policy seriously should therefore offer such firms practical help, such as delivery hours in the early morning or a collection point at the edge of the zone."
+     },
+     {
+      "label": "D",
+      "text": "A more serious objection concerns people who cannot simply walk or cycle. Some disabled residents depend on a car, as do many tradespeople and those who work at night when buses are scarce. A sensible scheme grants them permits. I am less persuaded by the claim that exemptions make a ban pointless. A street used by a few dozen permitted vehicles is a wholly different place from one carrying thousands. The permit system does need to be run with some care. If it is too generous, the street fills up again; if the forms are complicated, the very people it is meant to protect may give up."
+     },
+     {
+      "label": "E",
+      "text": "There is also the question of where the traffic goes. Critics predict that it will merely be pushed onto surrounding roads, often in poorer districts. This can happen, especially in the first months. Over time, however, some journeys are retimed, some are made by other means and some are not made at all, so the total tends to shrink. Tends is not the same as must. Councils should measure conditions on the boundary roads from the start and be prepared to change the design if residents there are paying the price. A city that improves its showpiece square by sending fumes past a primary school has not improved very much."
+     },
+     {
+      "label": "F",
+      "text": "What separates successful schemes from failed ones is, in my view, sequence. Where a city first runs frequent buses, builds safe cycle routes and provides parking at the edge with a quick link to the middle, the ban formalises a change that people can already manage. Where barriers appear overnight and improvements are promised for later, resentment is entirely predictable, and the next election may sweep the scheme away. A temporary trial has real merit here, because opinion frequently becomes more favourable once people have experienced a change rather than merely imagined it. A trial also produces local evidence, which is far more useful in a public meeting than figures borrowed from a city on another continent."
+     },
+     {
+      "label": "G",
+      "text": "Nor should one policy be applied everywhere. In a sprawling suburb or a small market town with a bus every two hours, removing cars would cut people off from the things they need. The argument I have made rests on density and on alternatives. Where both exist, keeping the car at the edge of the centre is among the cheapest improvements a city can make. Where they do not, the alternatives must be built first, and saying so is not a surrender to the motoring lobby."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Supporters of car bans are wrong to suggest that such schemes harm no one.",
+        "answer": "YES",
+        "why": "Paragraph A: advocates 'often win the argument badly, by pretending that nobody loses'."
+       },
+       {
+        "n": 28,
+        "q": "Traders can be sure of attracting more customers once cars are excluded.",
+        "answer": "NO",
+        "why": "Paragraph C: footfall has more often risen than fallen, but 'None of this guarantees that every business gains'."
+       },
+       {
+        "n": 29,
+        "q": "Furniture showrooms have been affected more than builders' merchants by car bans.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C names both as businesses that may be better off elsewhere but does not compare them."
+       },
+       {
+        "n": 30,
+        "q": "Granting permits to some drivers means that a ban achieves nothing.",
+        "answer": "NO",
+        "why": "Paragraph D: the writer is 'less persuaded' by this claim."
+       },
+       {
+        "n": 31,
+        "q": "The total amount of traffic is certain to fall after a ban.",
+        "answer": "NO",
+        "why": "Paragraph E: 'Tends is not the same as must'."
+       },
+       {
+        "n": 32,
+        "q": "Councils should charge drivers who use the roads around the centre.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph E asks councils to measure boundary roads but says nothing about charging."
+       },
+       {
+        "n": 33,
+        "q": "Trying out a scheme can win over people who had doubts about it.",
+        "answer": "YES",
+        "why": "Paragraph F: 'opinion frequently becomes more favourable once people have experienced a change'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 34,
+        "q": "What point does the writer make in paragraph B?",
+        "options": [
+         "A Motorists already pay enough for the roads they use.",
+         "B Cars are a poor use of scarce urban land.",
+         "C Narrow old streets should be widened.",
+         "D Drivers should be prevented from reaching the centre at all."
+        ],
+        "answer": "B",
+        "why": "Paragraph B questions why 'the least efficient way of moving people' should have first claim on valuable land."
+       },
+       {
+        "n": 35,
+        "q": "According to the writer, shopkeepers often",
+        "options": [
+         "A think more of their customers drive than really do.",
+         "B refuse to take part in surveys.",
+         "C sell goods that are too heavy to carry.",
+         "D benefit from parking outside their doors."
+        ],
+        "answer": "A",
+        "why": "Paragraph C: they 'overestimate how many of their customers arrive by car'."
+       },
+       {
+        "n": 36,
+        "q": "The writer believes that the most important factor in a scheme's success is",
+        "options": [
+         "A the size of the area covered.",
+         "B the state of public opinion beforehand.",
+         "C the order in which changes are made.",
+         "D the number of permits issued."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: 'What separates successful schemes from failed ones is, in my view, sequence'."
+       },
+       {
+        "n": 37,
+        "q": "Which of the following best describes the writer's overall position?",
+        "options": [
+         "A Cars should be banned from all urban areas.",
+         "B The decision should be left to shop owners.",
+         "C Bans do more harm than good to city life.",
+         "D Bans are suitable where places are dense and have other transport."
+        ],
+        "answer": "D",
+        "why": "Paragraph G: 'The argument I have made rests on density and on alternatives'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "may find that a different location suits it better."
+       },
+       {
+        "key": "B",
+        "text": "is likely to cause predictable anger."
+       },
+       {
+        "key": "C",
+        "text": "would leave people unable to reach what they need."
+       },
+       {
+        "key": "D",
+        "text": "should be paid compensation by the council."
+       },
+       {
+        "key": "E",
+        "text": "will always increase the number of visitors."
+       },
+       {
+        "key": "F",
+        "text": "has usually reduced traffic on nearby roads."
+       }
+      ],
+      "items": [
+       {
+        "n": 38,
+        "q": "A business whose customers buy bulky items",
+        "answer": "A",
+        "why": "Paragraph C: it 'may well be better off elsewhere'."
+       },
+       {
+        "n": 39,
+        "q": "Introducing barriers before improving transport",
+        "answer": "B",
+        "why": "Paragraph F: 'resentment is entirely predictable'."
+       },
+       {
+        "n": 40,
+        "q": "Removing cars from a town with very infrequent buses",
+        "answer": "C",
+        "why": "Paragraph G: it 'would cut people off from the things they need'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe pie charts below show how one university spent its budget in 2005 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "chart": {
+    "type": "pie",
+    "title": "University spending by category",
+    "xLabel": "",
+    "yLabel": "",
+    "unit": "%",
+    "categories": [
+     "Staff salaries",
+     "Buildings and maintenance",
+     "Teaching resources",
+     "Research",
+     "Student services",
+     "Other"
+    ],
+    "series": [
+     {
+      "name": "2005",
+      "values": [
+       48,
+       20,
+       12,
+       8,
+       7,
+       5
+      ]
+     },
+     {
+      "name": "2020",
+      "values": [
+       42,
+       14,
+       11,
+       18,
+       12,
+       3
+      ]
+     }
+    ]
+   },
+   "model": "The two pie charts illustrate how a university divided its spending among six areas in 2005 and fifteen years later, in 2020.\n\nOverall, it is clear that staff salaries were by far the largest expense in both years, although their share declined. The most notable changes were a considerable rise in the proportion devoted to research and, to a lesser extent, to student services.\n\nIn 2005, salaries accounted for 48% of the budget, but by 2020 this figure had fallen to 42%. Buildings and maintenance, the second largest category at the start of the period, also shrank, from 20% to 14%. There was little change in spending on teaching resources, which dipped slightly from 12% to 11%, while other costs fell from 5% to 3%.\n\nIn contrast, the share allocated to research more than doubled, climbing from 8% to 18% and overtaking both buildings and teaching resources to become the second biggest item. Similarly, expenditure on student services increased from 7% to 12%.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the largest category and the most significant changes.",
+    "Task Achievement: all six categories are covered accurately without personal opinion.",
+    "Coherence and Cohesion: falling categories and rising categories are grouped in separate paragraphs.",
+    "Lexical Resource: a range of verbs such as shrank, dipped, climbing and overtaking avoids repetition.",
+    "Grammatical Range and Accuracy: past simple and past perfect are used correctly to show the time sequence."
+   ]
+  },
+  "task2": {
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, children now begin learning a foreign language at primary school. Do the advantages of this outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "model": "Introducing a foreign language in the early years of schooling has become common practice. Although there are some drawbacks to this approach, I believe that they are clearly outweighed by its benefits.\n\nThe main disadvantage is the pressure it places on the timetable. Time spent on a second language cannot be spent on reading or mathematics, and pupils who are already struggling in their mother tongue may find an additional one confusing. There is also the problem of staffing. In many primary schools, lessons are taught by class teachers with limited ability in the language, and poor teaching can leave children bored or with habits of pronunciation that are difficult to correct.\n\nOn the other hand, the advantages are considerable. Young children are usually less self-conscious than teenagers and are willing to imitate unfamiliar sounds, which helps them to develop a natural accent. Starting early also means that they have many more years in which to practise before they need the language for study or work. Beyond these practical gains, learning how other people express themselves can make children curious about different cultures. My own niece, for instance, became interested in Japanese festivals simply because her teacher taught a few songs connected with them.\n\nIn conclusion, early language learning does carry risks, particularly where schools lack trained teachers or adequate time. However, these are problems that can be solved with sensible planning, whereas the opportunity offered by childhood cannot easily be recovered later. For this reason, I am firmly in favour of it.",
+   "modelNotes": [
+    "Task Response: a clear position is given in the introduction and maintained to the end.",
+    "Task Response: both sides are developed with reasons and a relevant personal example.",
+    "Coherence and Cohesion: each body paragraph has a topic sentence and ideas progress logically.",
+    "Lexical Resource: natural collocations such as places pressure on, mother tongue and self-conscious.",
+    "Grammatical Range and Accuracy: complex sentences with relative and concessive clauses are well controlled."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you prefer spending time with one friend or with a group?",
+    "sample": "Usually with one friend. You can have a proper conversation that way, whereas in a big group I tend to sit back and listen."
+   },
+   {
+    "q": "How did you meet your closest friend?",
+    "sample": "We met on the first day of secondary school because we were both lost and looking for the same classroom. We've been in touch ever since."
+   },
+   {
+    "q": "How often do you see your friends?",
+    "sample": "Not as often as I'd like. Most weeks I manage a coffee with someone, but with work and family it takes a bit of planning."
+   },
+   {
+    "q": "Is it easy for adults to make new friends?",
+    "sample": "I'd say it's harder than for children. You don't have that daily contact, so you really need to join something or make the first move."
+   },
+   {
+    "q": "What kind of weather do you like best?",
+    "sample": "A cool, bright morning is perfect for me. I can go for a long walk without feeling either frozen or exhausted."
+   },
+   {
+    "q": "Does the weather affect your mood?",
+    "sample": "It definitely does. After a week of grey skies I feel sluggish, and one sunny afternoon cheers me up straight away."
+   },
+   {
+    "q": "Do you usually check the weather forecast?",
+    "sample": "I check it on my phone every morning, mainly to decide whether to take an umbrella. It's not always right, though."
+   },
+   {
+    "q": "Has the weather in your area changed in recent years?",
+    "sample": "It seems to have. Summers feel hotter than when I was young, and we've had some very heavy downpours that caused flooding."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a time when you helped someone.",
+   "points": [
+    "who you helped",
+    "what the situation was",
+    "what you did",
+    "and explain how you felt about helping this person"
+   ],
+   "sample": "I'd like to describe the time I helped an elderly neighbour of mine, Mrs Allen, to start using a tablet. This was a couple of years ago, not long after her daughter moved abroad with the grandchildren.\n\nHer daughter had posted the tablet to her so that they could have video calls, but it sat in its box for about three weeks. She mentioned it to me on the stairs, almost apologising, and said she was afraid of pressing the wrong thing and breaking it. So I offered to come round on Saturday morning.\n\nI'd imagined it would take half an hour. In fact it took most of the month. I set it up, made the icons much bigger, and then wrote out the steps for making a call on a large piece of card, in her words rather than mine. The first few times I sat beside her, and then I deliberately waited in the kitchen so that she'd have to do it herself. She got cross with me once, which I suppose was fair.\n\nThe moment I remember is when her youngest grandson appeared on the screen holding up a drawing, and she just burst into tears. I felt really pleased, but also a bit ashamed, because I'd lived next door for years and hardly spoken to her. Helping her turned into a friendship, and these days she gives me cooking advice, so I'd say I've done rather well out of it.",
+   "notes": [
+    "The answer follows the four points in order but sounds like a story, not a list.",
+    "Specific details such as the card of instructions make it vivid and believable.",
+    "A range of past tenses is used, including had imagined and had lived.",
+    "The final part gives a mixed and honest feeling, which allows more precise vocabulary."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do some people volunteer in their community?",
+    "sample": "I think the reasons vary a lot. Some want to give something back, especially if they've been helped themselves. Others are looking for company or for experience to put on a job application. There's nothing wrong with that, as long as the work gets done."
+   },
+   {
+    "q": "Should schools require students to do voluntary work?",
+    "sample": "I'm in two minds about it. It could open their eyes to people they'd never normally meet. But if it's compulsory, it isn't really voluntary, and some might resent it. Perhaps schools could offer a choice of projects and give proper credit for them."
+   },
+   {
+    "q": "Do neighbours help each other less than in the past?",
+    "sample": "In big cities I suspect they do. People move more often and work long hours, so they don't get to know each other. That said, when there's a real emergency, like a flood, people still rally round very quickly. The willingness is there, it just needs a reason to show itself."
+   },
+   {
+    "q": "What kinds of problems should be solved by governments rather than volunteers?",
+    "sample": "Anything essential, in my view, such as health care or housing. Volunteers can do wonderful things, but you can't rely on them turning up every day for years. Where they're really valuable is in adding the personal touch, like visiting someone who's lonely. They shouldn't be a cheap substitute for paid staff."
+   },
+   {
+    "q": "How can local authorities encourage people to get involved?",
+    "sample": "Making it easy would be the first step. Lots of people would help for a couple of hours but can't commit to every week. A simple website showing one-off tasks would be useful. Providing rooms and covering travel costs would probably help as well."
+   }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ }
 }

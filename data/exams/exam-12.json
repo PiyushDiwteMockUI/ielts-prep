@@ -70,11 +70,11 @@
      },
      {
       "s": "B",
-      "t": "I sent out about ninety invitations, but several people can't make it, so I think we'll be looking at seventy."
+      "t": "I sent out about ninety invitations, and for a while it looked like seventy. But a whole group of cousins has just pulled out, so sixty is more realistic."
      },
      {
       "s": "A",
-      "t": "Seventy guests. And would they be sitting down for a meal, or is it more of a standing event?"
+      "t": "Right, I'll put that down. And would they be sitting down for a meal, or is it more of a standing event?"
      },
      {
       "s": "B",
@@ -110,15 +110,23 @@
      },
      {
       "s": "A",
-      "t": "Our team can carry the poles through, so don't worry. Now, would you like a floor? It's optional. You can have coconut matting, which is the cheapest, or a wooden floor."
+      "t": "Our team can carry the poles through, so don't worry. Now, would you like a floor? It's optional. You can have coconut matting, which is the cheapest, rubber tiles or wood."
      },
      {
       "s": "B",
-      "t": "Matting sounds tempting, but my grandmother uses a walking frame. I think we'd better have wood."
+      "t": "Matting sounds tempting, but my grandmother uses a walking frame and it might catch. Are the tiles any smoother?"
      },
      {
       "s": "A",
-      "t": "Very sensible. A wooden floor it is. What about lighting? We do fairy lights, spotlights or lanterns."
+      "t": "They are, although they do get rather hot in the sun, and some people complain about the smell."
+     },
+     {
+      "s": "B",
+      "t": "Oh dear. We'd better go for the wood, then, even if it costs more."
+     },
+     {
+      "s": "A",
+      "t": "Very sensible. What about lighting? We do fairy lights, spotlights or lanterns."
      },
      {
       "s": "B",
@@ -138,7 +146,7 @@
      },
      {
       "s": "B",
-      "t": "I'll risk it. But we will need somewhere to plug things in. The caterers want power, and the only socket is a long way from the orchard."
+      "t": "My father feels the cold, so I was going to say yes, but let's not. We will need somewhere to plug things in. The caterers want power, and the only socket is a long way from the orchard."
      },
      {
       "s": "A",
@@ -146,15 +154,23 @@
      },
      {
       "s": "B",
-      "t": "Yes, please add a generator. When would you put the marquee up?"
+      "t": "Yes, put one of those on the list."
      },
      {
       "s": "A",
-      "t": "For a Saturday booking we normally come on the Friday, but that week we're very busy, so it would be Thursday. Is that all right?"
+      "t": "And a small stage for your musicians?"
      },
      {
       "s": "B",
-      "t": "Thursday is actually better. It gives us more time to decorate. And when do you take it down?"
+      "t": "They'd love it, but they can stand on the floor like everybody else. When would you put the marquee up?"
+     },
+     {
+      "s": "A",
+      "t": "For a Saturday booking we normally come on the Friday, but our teams are all out then. I could do the Thursday, or the Wednesday if you want longer to decorate."
+     },
+     {
+      "s": "B",
+      "t": "The Wednesday's their real anniversary, and they'll want a quiet day. So the day after, please. And when do you take it down?"
      },
      {
       "s": "A",
@@ -182,11 +198,11 @@
      },
      {
       "s": "A",
-      "t": "Just one thing. Before we confirm, one of our staff will need to visit the site, mainly to look for underground water pipes, since our pegs go quite deep."
+      "t": "Just one thing. Before we confirm, one of our staff will need to visit the site. He'll glance at the gate and any low branches, but the real reason is that our pegs go quite deep, and we have to know what's under the grass."
      },
      {
       "s": "B",
-      "t": "Pipes. Yes, I'll ask my father where they run. Would next week suit for the visit?"
+      "t": "Oh, the water pipes. Yes, I'll ask my father where they run. Would next week suit for the visit?"
      },
      {
       "s": "A",
@@ -240,13 +256,13 @@
        },
        {
         "n": 4,
-        "before": "Number of guests:",
+        "before": "Expected number of guests:",
         "after": "",
         "answers": [
-         "70",
-         "seventy"
+         "60",
+         "sixty"
         ],
-        "why": "About ninety were invited, but 'we'll be looking at seventy'."
+        "why": "About ninety were invited and seventy seemed likely, but some cousins have pulled out, 'so sixty is more realistic'."
        },
        {
         "n": 5,
@@ -264,7 +280,7 @@
         "answers": [
          "wood"
         ],
-        "why": "Matting is rejected: 'I think we'd better have wood'."
+        "why": "Matting could catch the walking frame and the tiles get hot, so 'we'd better go for the wood'."
        },
        {
         "n": 7,
@@ -285,34 +301,34 @@
         "n": 8,
         "q": "Which extra item does the customer decide to add?",
         "options": [
-         "A a heater",
-         "B a generator",
-         "C some fairy lights"
+         "A a source of electricity",
+         "B a heating system",
+         "C a stage for the band"
         ],
-        "answer": "B",
-        "why": "She says 'please add a generator' and declines heating."
+        "answer": "A",
+        "why": "Offered a generator for plugging things in, she says, 'put one of those on the list'. She turns down heating and a stage."
        },
        {
         "n": 9,
         "q": "On which day will the marquee be put up?",
         "options": [
-         "A Thursday",
-         "B Friday",
-         "C Monday"
+         "A Wednesday",
+         "B Thursday",
+         "C Friday"
         ],
-        "answer": "A",
-        "why": "Friday is usual, but 'that week we're very busy, so it would be Thursday'."
+        "answer": "B",
+        "why": "The teams are out on the Friday and the Wednesday is the real anniversary, so she asks for 'the day after', which is Thursday."
        },
        {
         "n": 10,
-        "q": "What will the site visitor mainly check for?",
+        "q": "What is the main purpose of the site visit?",
         "options": [
-         "A overhanging branches",
-         "B the width of the gate",
-         "C water pipes"
+         "A to look at overhanging branches",
+         "B to measure the entrance",
+         "C to find out what is buried there"
         ],
         "answer": "C",
-        "why": "The visit is 'mainly to look for underground water pipes'."
+        "why": "'The real reason is that our pegs go quite deep, and we have to know what's under the grass.' The gate and branches are only glanced at."
        }
       ]
      }
@@ -348,7 +364,7 @@
      },
      {
       "s": "A",
-      "t": "Today we have around two hundred volunteers. We're never short of people who want to drive the trains, as you can imagine. What we really struggle to find are people to maintain the track. It's heavy work, outdoors in all weathers, so if you know anybody, do send them our way."
+      "t": "Today we have around two hundred volunteers. We're never short of people who want to drive the trains, as you can imagine, and when a guide leaves, somebody always steps in. Where we really struggle is with the track. Looking after it is heavy work, outdoors in all weathers, so if you know anybody, do send them our way."
      },
      {
       "s": "A",
@@ -356,7 +372,7 @@
      },
      {
       "s": "A",
-      "t": "Now, a word about your tickets. Your ticket lets you ride as many times as you like on the day. It doesn't include lunch, and it won't get you onto the footplate with the driver, which has to be booked separately. But it is valid for every train until five o'clock."
+      "t": "Now, a word about your tickets. People often assume it's for a single return trip, but you can hop on and off as often as you like until the last train at five o'clock. Lunch is cheaper if you're a member, not with an ordinary ticket, and a place on the footplate with the driver has to be booked separately."
      },
      {
       "s": "A",
@@ -401,50 +417,50 @@
         "q": "The railway was originally built mainly to transport",
         "options": [
          "A gold.",
-         "B timber.",
-         "C passengers."
+         "B passengers.",
+         "C timber."
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "'What the line really existed for was timber.'"
        },
        {
         "n": 12,
         "q": "Restoration of the first section of track was paid for by",
         "options": [
-         "A a government grant.",
-         "B the sale of sleepers.",
+         "A the sale of sleepers.",
+         "B a government grant.",
          "C ticket income."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "It was restored 'using money raised by selling individual sleepers'."
        },
        {
         "n": 13,
-        "q": "Which volunteers are hardest to recruit?",
+        "q": "For which role does the railway find it hardest to attract volunteers?",
         "options": [
-         "A train drivers",
-         "B track workers",
-         "C tour guides"
+         "A driving",
+         "B maintenance",
+         "C guiding"
         ],
         "answer": "B",
-        "why": "'What we really struggle to find are people to maintain the track.'"
+        "why": "'Where we really struggle is with the track. Looking after it is heavy work.' Drivers and guides are easy to replace."
        },
        {
         "n": 14,
-        "q": "What does the ordinary ticket allow visitors to do?",
+        "q": "What does the ordinary ticket entitle visitors to?",
         "options": [
-         "A travel repeatedly on the same day",
-         "B have lunch at a reduced price",
-         "C ride beside the driver"
+         "A more than one journey",
+         "B reduced prices for meals",
+         "C a ride beside the driver"
         ],
         "answer": "A",
-        "why": "'Your ticket lets you ride as many times as you like on the day.'"
+        "why": "'You can hop on and off as often as you like until the last train.' Cheaper lunches are for members, and the footplate is booked separately."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Write the correct letter, A to G, next to Questions 15 to 20.",
+      "instructions": "Label the plan below. Write the correct letter, A-G, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -658,7 +674,7 @@
      },
      {
       "s": "B",
-      "t": "At first we thought about giving them a written list to tick, but that would only make it worse. Now we show pictures and ask them to tell a short story about what's happening. The words come out much more naturally."
+      "t": "At first we thought about giving them a written list to tick, but that would only make it worse. Ben suggested leaving a recorder running at family meals, but you can't control what people talk about. Now we show pictures and ask for a short story about what's happening. The words come out much more naturally."
      },
      {
       "s": "A",
@@ -754,15 +770,15 @@
      },
      {
       "s": "B",
-      "t": "All right, I'll find the speakers. What about designing the picture cards?"
+      "t": "All right, I'll find the speakers. What about designing the picture cards? I could take those on as well."
      },
      {
       "s": "C",
-      "t": "We've both got ideas, so let's do those together."
+      "t": "You draw better than I do, but I've got the list of words. Why don't we sit down with it on Saturday?"
      },
      {
       "s": "B",
-      "t": "Fine. And the literature review?"
+      "t": "That's fairer. And the literature review?"
      },
      {
       "s": "C",
@@ -810,22 +826,22 @@
         "q": "What was the main problem in the pilot study?",
         "options": [
          "A It was hard to find volunteers.",
-         "B People offered words they considered correct.",
-         "C The recordings were unclear."
+         "B The recordings were unclear.",
+         "C People offered words they considered correct."
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "People gave 'what they thought was the correct word, not the one they'd actually use'."
        },
        {
         "n": 23,
         "q": "How will the students now collect words?",
         "options": [
-         "A by giving people a list to tick",
-         "B by asking people to describe pictures in a story",
-         "C by recording family conversations"
+         "A by asking people to complete a written task",
+         "B by getting people to make up a story",
+         "C by recording people chatting at home"
         ],
         "answer": "B",
-        "why": "'Now we show pictures and ask them to tell a short story.'"
+        "why": "'Now we show pictures and ask for a short story about what's happening.' The written list and the recorder at family meals were rejected."
        },
        {
         "n": 24,
@@ -842,7 +858,7 @@
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -867,7 +883,7 @@
      },
      {
       "type": "match",
-      "instructions": "Who will be responsible for each task? Choose A, B or C. You may use any letter more than once.",
+      "instructions": "Who will be responsible for each task? Write the correct letter, A, B or C, next to Questions 27-30. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -900,7 +916,7 @@
         "n": 29,
         "q": "designing picture cards",
         "answer": "C",
-        "why": "Ben suggests 'let's do those together' and Maya agrees."
+        "why": "Maya offers to do them alone, but Ben says, 'Why don't we sit down with it on Saturday?' and she agrees."
        },
        {
         "n": 30,
@@ -1111,7 +1127,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1153,15 +1169,22 @@
      },
      {
       "type": "gap",
-      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "summary",
+      "layout": "flow",
       "title": "The success of one population",
+      "steps": [
+       "The horses which spread so widely had a calmer {7}, probably because breeders repeatedly chose such animals",
+       "A second change, affecting the {8}, made injury less likely when they were ridden",
+       "The gap between generations narrowed as breeders tried to keep up with {9}",
+       "Leaders elsewhere were quick to copy a form of transport first seen on the grasslands: {10}",
+       "Riding, which may have begun as a way of controlling livestock, in time produced whole {11} of soldiers on horseback",
+       "Longer journeys had a harmful side as well, since {12} could travel with the horses",
+       "The number of {13} that one person could manage rose several times over"
+      ],
       "items": [
        {
         "n": 7,
-        "before": "DNA suggests that the horses which spread so widely had a calmer",
-        "after": ", probably because breeders repeatedly chose such animals.",
         "answers": [
          "temperament"
         ],
@@ -1169,8 +1192,6 @@
        },
        {
         "n": 8,
-        "before": "They also had a stronger",
-        "after": ", so they could be ridden for longer.",
         "answers": [
          "back"
         ],
@@ -1178,8 +1199,6 @@
        },
        {
         "n": 9,
-        "before": "People seem to have bred from young animals to satisfy rising",
-        "after": ".",
         "answers": [
          "demand"
         ],
@@ -1187,8 +1206,6 @@
        },
        {
         "n": 10,
-        "before": "Soon, light",
-        "after": "with spoked wheels were being used by rulers in several regions.",
         "answers": [
          "chariots"
         ],
@@ -1196,8 +1213,6 @@
        },
        {
         "n": 11,
-        "before": "Riding eventually allowed the creation of mounted",
-        "after": ".",
         "answers": [
          "armies"
         ],
@@ -1205,8 +1220,6 @@
        },
        {
         "n": 12,
-        "before": "Horses also helped to carry goods, ideas, languages and",
-        "after": "over long distances.",
         "answers": [
          "diseases"
         ],
@@ -1214,8 +1227,6 @@
        },
        {
         "n": 13,
-        "before": "In addition, a mounted herder could look after far more",
-        "after": "than one on foot.",
         "answers": [
          "sheep"
         ],
@@ -1260,7 +1271,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Choose the correct heading for paragraphs A to G from the list of headings below.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i-x.",
       "options": [
        {
         "key": "i",
@@ -1276,19 +1287,19 @@
        },
        {
         "key": "iv",
-        "text": "A comparison of prices"
+        "text": "Protecting the hearing of aircrew"
        },
        {
         "key": "v",
-        "text": "An old idea waiting for better equipment"
+        "text": "An early idea waiting for better equipment"
        },
        {
         "key": "vi",
-        "text": "Uses in vehicles and the limits of open spaces"
+        "text": "Where else the method works, and where it struggles"
        },
        {
         "key": "vii",
-        "text": "The parts inside the device and what each does"
+        "text": "A rapid cycle of measuring and correcting"
        },
        {
         "key": "viii",
@@ -1296,11 +1307,11 @@
        },
        {
         "key": "ix",
-        "text": "Public objections to the technology"
+        "text": "Medical warnings against regular use"
        },
        {
         "key": "x",
-        "text": "How earplugs were first developed"
+        "text": "The importance of a close fit"
        }
       ],
       "items": [
@@ -1314,13 +1325,13 @@
         "n": 15,
         "q": "Paragraph B",
         "answer": "v",
-        "why": "Paragraph B: patents existed in the 1930s but electronics were not yet capable."
+        "why": "Paragraph B: patents existed in the 1930s but electronics were not yet capable. Aircrew hearing (iv) is only one detail."
        },
        {
         "n": 16,
         "q": "Paragraph C",
         "answer": "vii",
-        "why": "Paragraph C describes microphones, processor and speaker."
+        "why": "Paragraph C: sound is picked up, an opposing signal is calculated, and errors at the ear are corrected many thousands of times a second. The fit of the cup (x) is only the final detail."
        },
        {
         "n": 17,
@@ -1332,13 +1343,13 @@
         "n": 18,
         "q": "Paragraph E",
         "answer": "vi",
-        "why": "Paragraph E covers cars, aircraft and the difficulty of large open spaces."
+        "why": "Paragraph E covers cars and aircraft, where it works, and large open spaces, where it is far harder."
        },
        {
         "n": 19,
         "q": "Paragraph F",
         "answer": "i",
-        "why": "Paragraph F describes a feeling of pressure and risk to pedestrians."
+        "why": "Paragraph F describes a feeling of pressure and risk to pedestrians. Heading ix is wrong because specialists' advice is 'generally positive'."
        },
        {
         "n": 20,
@@ -1402,12 +1413,12 @@
        },
        {
         "n": 26,
-        "before": "More selective headsets would use a great deal of",
-        "after": "power.",
+        "before": "A headset that could tell sounds apart would need its",
+        "after": "charged more often.",
         "answers": [
          "battery"
         ],
-        "why": "Paragraph G: the processing consumes considerable battery power."
+        "why": "Paragraph G: the processing involved 'consumes considerable battery power'."
        }
       ]
      }
@@ -1448,7 +1459,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Which paragraph, A to G, contains the following information?",
+      "instructions": "Reading Passage 3 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
        {
         "key": "A",
@@ -1508,13 +1519,13 @@
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 31,
-        "q": "The dangers of idealising the past are completely imaginary.",
+        "q": "The criticisms usually made of nostalgia have no foundation.",
         "answer": "NO",
-        "why": "Paragraph B: the writer accepts all of this as a risk."
+        "why": "Paragraph B: the writer accepts 'all of this as a risk' and calls the objections 'not trivial'."
        },
        {
         "n": 32,
@@ -1524,9 +1535,9 @@
        },
        {
         "n": 33,
-        "q": "There are weaknesses in the research that has been carried out on nostalgia.",
+        "q": "The way the experiments were organised may have affected their results.",
         "answer": "YES",
-        "why": "Paragraph D: short-term measures, student participants and possible guessing."
+        "why": "Paragraph D: a volunteer 'may well guess what answer is hoped for', and effects are measured only minutes later."
        },
        {
         "n": 34,
@@ -1556,13 +1567,13 @@
         "n": 37,
         "q": "What does the writer say about the meaning of the word nostalgia?",
         "options": [
-         "A It has always referred to a past time.",
-         "B It has moved from a longing for a place to a longing for a time.",
-         "C It is now generally used as praise.",
-         "D It was first used by soldiers."
+         "A It has always referred to an earlier time.",
+         "B Its focus has shifted from where to when.",
+         "C It has gradually become a term of praise.",
+         "D It began as an expression used by soldiers."
         ],
         "answer": "B",
-        "why": "Paragraph A: the meaning has drifted from place to time."
+        "why": "Paragraph A: it has drifted 'from a longing for a place to a longing for a time'."
        },
        {
         "n": 38,
@@ -1580,12 +1591,12 @@
         "n": 39,
         "q": "The example of the widower is used to show that remembering can",
         "options": [
-         "A prevent a person from moving on.",
-         "B prepare a person to take part in life again.",
+         "A prepare a person to take part in life again.",
+         "B prevent a person from moving on.",
          "C make grief disappear.",
          "D replace the need for company."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph E: he may be gathering the courage to accept an invitation."
        },
        {
@@ -1594,10 +1605,10 @@
         "options": [
          "A by ridiculing those who feel the longing",
          "B by banning such campaigns",
-         "C by challenging the version of history presented",
-         "D by ignoring them"
+         "C by ignoring them",
+         "D by challenging the version of history presented"
         ],
-        "answer": "C",
+        "answer": "D",
         "why": "Paragraph F: question the account of the past that is offered."
        }
       ]
@@ -1608,7 +1619,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The table below shows information about health spending in five countries in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table below shows information about health spending in five countries in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "table",
     "title": "Health spending in five countries",
@@ -1675,7 +1686,7 @@
    ]
   },
   "task2": {
-   "prompt": "Some people think that zoos are cruel and should be closed. Others believe that they play an important role in protecting animals. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that zoos are cruel and should be closed. Others believe that they play an important role in protecting animals. Discuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Whether zoos deserve a place in modern society is a question that divides opinion. While some regard them as prisons for animals, others see them as vital to conservation. In my view, zoos can be justified, but only when they meet demanding standards.\n\nThose who oppose zoos point mainly to the suffering that captivity can cause. Animals that would naturally travel great distances, such as elephants or polar bears, are confined to enclosures that are tiny by comparison. Many develop repetitive behaviour, like pacing up and down, which is widely read as a sign of distress. Critics also argue that visitors learn very little from watching a bored creature behind glass, particularly now that excellent wildlife documentaries show animals behaving normally in their own habitats.\n\nSupporters, on the other hand, stress what zoos can achieve. Some species have been saved from disappearing altogether because they were bred in captivity and later returned to the wild; the Arabian oryx is a well-known example. Zoos also fund research and field projects, and a child who has stood close to a tiger may grow up caring far more about its survival than one who has only seen it on a screen.\n\nI find the second argument persuasive, but not for every institution. A zoo that keeps animals simply to attract crowds is difficult to defend. By contrast, one that provides spacious, stimulating environments, concentrates on threatened species and contributes money to protecting habitats does genuine good. Governments should therefore inspect zoos rigorously and close those that fall short.\n\nIn conclusion, although the concerns about cruelty are serious, abolishing all zoos would remove an important tool for conservation. Reforming them seems a wiser course than closing them.",
    "modelNotes": [
     "Task Response: both views are developed fairly and the writer's position is stated early and repeated consistently.",
@@ -1757,6 +1768,132 @@
     "q": "Do you think computers will make more decisions for us in the future?",
     "sample": "They already do, really, when you think about what we watch or which route we drive. I expect that'll spread to things like money and health. It could be helpful, but I'd be uneasy if nobody could explain how a decision had been reached. For anything serious, I'd want a person to have the final say."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    37,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    24,
+    6
+   ],
+   [
+    20,
+    5.5
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    8,
+    3.5
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

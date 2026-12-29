@@ -5,7 +5,7 @@
   "parts": [
    {
     "part": 1,
-    "context": "A man telephones an arts centre to ask about joining its film club.",
+    "context": "You will hear a man telephoning an arts centre to ask about joining its film club.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -94,11 +94,11 @@
      },
      {
       "s": "A",
-      "t": "We used to meet on Mondays, but the hall is now used for a dance class then, so screenings are on Wednesday evenings."
+      "t": "I know the website still says Mondays, but a dance class has the hall then. We tried Thursdays in the autumn and hardly anyone came, so it's Wednesday evenings now."
      },
      {
       "s": "B",
-      "t": "Wednesdays suit me better anyway. What time do they begin?"
+      "t": "That suits me better anyway. What time do they begin?"
      },
      {
       "s": "A",
@@ -110,7 +110,7 @@
      },
      {
       "s": "A",
-      "t": "There is, usually for about twenty minutes. People stay in the screening room if it's free, but most weeks we move to the cafe, because it's more comfortable."
+      "t": "There is, usually for about twenty minutes. People can stay in the screening room if it's free, and in summer we've even sat out in the garden, but as a rule we go down to the cafe."
      },
      {
       "s": "B",
@@ -118,11 +118,11 @@
      },
      {
       "s": "A",
-      "t": "A real mixture. Each season has a theme. Last autumn it was comedies from the nineteen fifties. This spring the theme is journeys."
+      "t": "A real mixture. Each season has a theme. Last autumn it was comedies from the nineteen fifties. For this spring somebody suggested food, but the vote went to journeys."
      },
      {
       "s": "B",
-      "t": "Journeys. So road movies, that sort of thing?"
+      "t": "So road movies, that sort of thing?"
      },
      {
       "s": "A",
@@ -138,11 +138,11 @@
      },
      {
       "s": "B",
-      "t": "Well, she told me the details, but I actually first saw a poster at the dentist's."
+      "t": "Well, she told me the details, and there's a poster up at the swimming pool as well. But the first one I noticed was while I was waiting at the dentist's."
      },
      {
       "s": "A",
-      "t": "Oh, I'm pleased those posters are working. I'll put dentist. Do members need anything else? Let me see. You'll get a membership card, which you should bring each week."
+      "t": "Oh, I'm pleased those posters are working. Do members need anything else? Let me see. You'll get a membership card, which you should bring each week."
      },
      {
       "s": "B",
@@ -158,7 +158,7 @@
      },
      {
       "s": "A",
-      "t": "Yes. A guest pays 5 pounds at the door. It used to be 3, but we had to raise it last year."
+      "t": "Yes. People who just turn up pay 7 pounds at the door, but anyone who comes with a member is only charged 5. It was 3 until last year."
      },
      {
       "s": "B",
@@ -190,11 +190,11 @@
      },
      {
       "s": "A",
-      "t": "There's a car park behind the centre, but it fills up quickly on Wednesdays. I'd recommend using the one next to the library. It's free after 6."
+      "t": "There's a car park behind the centre, but it fills up quickly on film nights. Some people use the one by the station, though you have to pay there all evening. The one next to the library is free after 6, so I'd go there."
      },
      {
       "s": "B",
-      "t": "Next to the library. Right. And do I need to bring anything on the first night?"
+      "t": "I'll try that. And do I need to bring anything on the first night?"
      },
      {
       "s": "A",
@@ -206,13 +206,13 @@
      },
      {
       "s": "A",
-      "t": "You're welcome, Owen. We'll see you on Wednesday."
+      "t": "You're welcome, Owen. We'll see you this week."
      }
     ],
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Film club membership form",
@@ -251,7 +251,7 @@
         "answers": [
          "wednesday"
         ],
-        "why": "'Screenings are on Wednesday evenings'; Monday was the old night."
+        "why": "'It's Wednesday evenings now.' Monday is out of date and Thursday was tried and dropped."
        },
        {
         "n": 5,
@@ -261,7 +261,7 @@
          "cafe",
          "café"
         ],
-        "why": "'Most weeks we move to the cafe.'"
+        "why": "'As a rule we go down to the cafe.' The screening room and garden are only used sometimes."
        },
        {
         "n": 6,
@@ -270,7 +270,7 @@
         "answers": [
          "journeys"
         ],
-        "why": "'This spring the theme is journeys'; comedies were last autumn."
+        "why": "'The vote went to journeys.' Comedies were last autumn, and food was only a suggestion."
        },
        {
         "n": 7,
@@ -290,7 +290,7 @@
          "dentist's",
          "dentists"
         ],
-        "why": "'I actually first saw a poster at the dentist's.'"
+        "why": "'The first one I noticed was while I was waiting at the dentist's.' The swimming pool poster came later."
        },
        {
         "n": 9,
@@ -300,7 +300,7 @@
          "5",
          "five"
         ],
-        "why": "'A guest pays 5 pounds at the door'; 3 was the old price."
+        "why": "'Anyone who comes with a member is only charged 5.' Seven pounds is for people without a member, and 3 was the old price."
        },
        {
         "n": 10,
@@ -309,7 +309,7 @@
         "answers": [
          "library"
         ],
-        "why": "'I'd recommend using the one next to the library.'"
+        "why": "'The one next to the library is free after 6, so I'd go there.' The car park behind the centre fills up and the station one charges all evening."
        }
       ]
      }
@@ -317,7 +317,7 @@
    },
    {
     "part": 2,
-    "context": "A guide welcomes a group of visitors to a botanical garden.",
+    "context": "You will hear a guide welcoming a group of visitors to a botanical garden.",
     "accent": "en-AU",
     "speakers": [
      {
@@ -333,7 +333,7 @@
      },
      {
       "s": "A",
-      "t": "People often assume that the garden was created by a wealthy family for their own enjoyment, because of the grand iron gates. In fact, it was set up in 1871 by the town's medical school, which needed somewhere to grow plants used in medicines. The family house next door was only added to the property much later."
+      "t": "People often assume that the garden was created by a wealthy family for their own enjoyment, because of the grand iron gates. These days it's the town council that pays the bills, but the people who set it up, in 1871, were from the local medical school, which needed somewhere to grow plants used in medicines. The family house next door was only added to the property much later."
      },
      {
       "s": "A",
@@ -345,7 +345,7 @@
      },
      {
       "s": "A",
-      "t": "A word about rules. You're welcome to walk on the lawns, and you can take photographs anywhere. Dogs are fine as long as they're on a lead. The one thing we really must ask is that you don't pick up anything from the ground, even fallen seeds or cones, because our staff collect them for the seed store."
+      "t": "A word about rules. There are still a few old signs telling you to keep off the lawns, but please ignore them. Dogs are fine as long as they're on a lead. What does cause us problems is people filling their pockets with fallen seeds and cones, because our staff need those for the seed store."
      },
      {
       "s": "A",
@@ -357,23 +357,23 @@
      },
      {
       "s": "A",
-      "t": "The glasshouse, with our tropical plants, is at the far end of the garden. Walk straight ahead from the entrance, past the pond, and it's directly in front of you at the northern end."
+      "t": "The glasshouse, with our tropical plants, takes a little longer to reach. Go straight ahead from the entrance, carry on past the pond as far as you can, and you'll walk right up to its doors."
      },
      {
       "s": "A",
-      "t": "The herb garden, where the medicinal beds are, is in one of the corners. Head for the north-west, that's the top left as you look at your plan, and you'll smell it before you see it."
+      "t": "The herb garden, where the medicinal beds are, is in one of the corners. When you're facing the glasshouse, take the path to your left and follow it to the end. You'll smell it before you see it."
      },
      {
       "s": "A",
-      "t": "Families often want the children's trail. It begins in the corner just to your left as you come in, the south-west corner, and winds gently round a small wood."
+      "t": "Families often want the children's trail. It used to set off from beside the herbs, but that was a long way for little legs. Now it starts in the corner nearest to us here, on the left, and winds gently round a small wood."
      },
      {
       "s": "A",
-      "t": "The seed store isn't normally open, but on the first Saturday of the month you can look through its windows. It's in the north-east corner, at the top on the right."
+      "t": "The seed store isn't normally open, but on the first Saturday of the month you can look through its windows. It's up at the far end as well, but in the corner over to the east, so nowhere near the herbs."
      },
      {
       "s": "A",
-      "t": "And lastly, the rock garden. It used to sit beside the glasshouse, but it was too shady there, so it was moved. You'll now find it on the western side, level with the lily pond, directly opposite the tea room."
+      "t": "And lastly, the rock garden. It used to sit beside the glasshouse, but it was too shady there, so it was moved. These days it's just west of the pond, so people sitting in the tea room look across the water at it."
      },
      {
       "s": "A",
@@ -401,23 +401,23 @@
         "n": 11,
         "q": "The garden was originally established by",
         "options": [
-         "A a wealthy family.",
-         "B a medical school.",
+         "A a place where doctors were trained.",
+         "B a wealthy local family.",
          "C the town council."
         ],
-        "answer": "B",
-        "why": "'It was set up in 1871 by the town's medical school.'"
+        "answer": "A",
+        "why": "The people who set it up 'were from the local medical school'. The council pays the bills now, and the family is a common mistake."
        },
        {
         "n": 12,
         "q": "Most staff time is now spent on",
         "options": [
-         "A caring for a seed collection.",
-         "B teaching school classes.",
-         "C growing medicinal plants."
+         "A protecting rare plants.",
+         "B teaching school groups.",
+         "C growing plants for medicine."
         ],
         "answer": "A",
-        "why": "'The thing that takes up most of our staff's time is looking after a seed collection.'"
+        "why": "What takes up most time is 'looking after a seed collection', which stores seeds from rare plants so that they can be replanted."
        },
        {
         "n": 13,
@@ -425,27 +425,27 @@
         "options": [
          "A cheaper food and drink.",
          "B lower prices for plants.",
-         "C free entry to evening events."
+         "C visits outside normal hours."
         ],
         "answer": "C",
-        "why": "'What they do get now is free entry to evening openings.'"
+        "why": "'What they do get now is free entry to evening openings.' The tea room discount has ended and plants cost everyone the same."
        },
        {
         "n": 14,
         "q": "Visitors are asked not to",
         "options": [
          "A walk on the grass.",
-         "B collect things from the ground.",
-         "C bring dogs."
+         "B take natural objects away.",
+         "C bring animals in."
         ],
         "answer": "B",
-        "why": "'Don't pick up anything from the ground, even fallen seeds or cones.'"
+        "why": "'What does cause us problems is people filling their pockets with fallen seeds and cones.' The lawn signs can be ignored and dogs are allowed on a lead."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to G, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-G, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -559,31 +559,31 @@
         "n": 16,
         "q": "Glasshouse",
         "answer": "B",
-        "why": "'Directly in front of you at the northern end.'"
+        "why": "Go straight ahead, 'carry on past the pond as far as you can', which leads to the middle of the northern end."
        },
        {
         "n": 17,
         "q": "Herb garden",
         "answer": "A",
-        "why": "'Head for the north-west, that's the top left.'"
+        "why": "It is in a corner. Facing the glasshouse at the north end, 'take the path to your left and follow it to the end', which is the north-west corner."
        },
        {
         "n": 18,
         "q": "Children's trail",
         "answer": "F",
-        "why": "'The corner just to your left as you come in, the south-west corner.'"
+        "why": "The trail used to begin beside the herbs, but 'now it starts in the corner nearest to us here, on the left'. The group is at the entrance."
        },
        {
         "n": 19,
         "q": "Seed store",
         "answer": "C",
-        "why": "'It's in the north-east corner, at the top on the right.'"
+        "why": "It is 'up at the far end as well, but in the corner over to the east', so the north-east."
        },
        {
         "n": 20,
         "q": "Rock garden",
         "answer": "D",
-        "why": "'On the western side, level with the lily pond.'"
+        "why": "It was moved from beside the glasshouse. 'These days it's just west of the pond', across the water from the tea room."
        }
       ]
      }
@@ -591,7 +591,7 @@
    },
    {
     "part": 3,
-    "context": "Two geology students, Hana and Leo, discuss plans for a field trip with their tutor.",
+    "context": "You will hear two geology students, Hana and Leo, discussing plans for a field trip with their tutor.",
     "accent": "en-US",
     "speakers": [
      {
@@ -617,7 +617,7 @@
      },
      {
       "s": "H",
-      "t": "At first we liked it because it's cheap to get to. But when we checked, the coach actually costs more than going to the inland quarries."
+      "t": "Last year's group spoke well of it, and we thought it'd be cheap to get to. But when we checked, the coach actually costs more than going to the inland quarries."
      },
      {
       "s": "L",
@@ -657,7 +657,7 @@
      },
      {
       "s": "H",
-      "t": "But we thought people would rely on each other's notes. So now each student submits their field notebook on the final evening. It's marked as it is."
+      "t": "But we thought people would rely on each other's notes, and group talks have the same problem. So now everyone hands over their own field notebook on the final evening, and it's marked as it is."
      },
      {
       "s": "T",
@@ -669,15 +669,15 @@
      },
      {
       "s": "L",
-      "t": "We had a drone on the list to photograph the cliffs, but flying one there needs a permit, and there are nesting birds, so it's out."
+      "t": "Well, a drone would give us lovely pictures of the cliffs, but you need a permit to fly one there, and there are nesting birds."
      },
      {
       "s": "H",
-      "t": "And rock hammers. The site is protected, so we can't break off samples anyway. Those are the two we're removing."
+      "t": "I did wonder about the hand lenses, because most students own one, but they always forget to bring them. The rock hammers are different. The site is protected, so nobody can break off samples anyway."
      },
      {
       "s": "T",
-      "t": "Right. Hand lenses and measuring tapes will still be needed, and waterproof notebooks. What about the accommodation?"
+      "t": "So those two go, and the lenses stay, along with the measuring tapes and waterproof notebooks. What about the accommodation?"
      },
      {
       "s": "H",
@@ -705,7 +705,7 @@
      },
      {
       "s": "L",
-      "t": "That's where the fossils are. I know collecting isn't allowed, so people will count them inside a square frame and compare different layers."
+      "t": "That's where the fossils are. Collecting isn't allowed, and photographs don't show enough. So people will lay a square frame on the rock, note how many there are inside it, and compare different layers."
      },
      {
       "s": "T",
@@ -713,7 +713,7 @@
      },
      {
       "s": "H",
-      "t": "That's flat and open, so it's the safest place to use instruments. Students will measure the angle and direction of the beds there."
+      "t": "That's flat and open, so nobody's going to fall while they're looking at a compass. They can work out how steeply the beds slope, and which way."
      },
      {
       "s": "T",
@@ -777,23 +777,23 @@
         "n": 21,
         "q": "What is the main reason the students chose the Carrick coast?",
         "options": [
-         "A It is inexpensive to reach.",
-         "B Several rock types can be seen close together.",
-         "C It has been used successfully before."
+         "A The journey there is inexpensive.",
+         "B It makes comparison easy.",
+         "C An earlier group recommended it."
         ],
         "answer": "B",
-        "why": "'Within one short walk you can see three kinds of rock.'"
+        "why": "'The real attraction is that within one short walk you can see three kinds of rock... Students can compare them on the same day.'"
        },
        {
         "n": 22,
-        "q": "Why will the trip take place in late April?",
+        "q": "What was the deciding reason for choosing late April?",
         "options": [
-         "A There are no examinations.",
-         "B The days are warmer.",
-         "C The tides are suitable."
+         "A Students are free of examinations.",
+         "B The weather is more reliable.",
+         "C The sea level is suitable."
         ],
         "answer": "C",
-        "why": "'The thing that settled it was the tides.'"
+        "why": "'The thing that settled it was the tides', because the lower platform is uncovered for long enough."
        },
        {
         "n": 23,
@@ -810,18 +810,18 @@
         "n": 24,
         "q": "What will be assessed?",
         "options": [
-         "A a report written afterwards",
-         "B a notebook handed in during the trip",
-         "C a group presentation"
+         "A a report written after the trip",
+         "B a personal record of the work",
+         "C a talk given by each group"
         ],
         "answer": "B",
-        "why": "'Each student submits their field notebook on the final evening.'"
+        "why": "'Everyone hands over their own field notebook on the final evening, and it's marked as it is.'"
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -840,13 +840,13 @@
          "A",
          "C"
         ],
-        "why": "The drone 'needs a permit... so it's out', and hammers go because samples cannot be broken off."
+        "why": "A drone needs a permit and there are nesting birds, and nobody can use rock hammers on a protected site. The tutor confirms, 'So those two go, and the lenses stay.'"
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What will students mainly do at each site? Choose four answers from A to F.",
+      "instructions": "What will students mainly do at each site? Choose your answers from the box and write the correct letter, A-F, next to Questions 27-30.",
       "options": [
        {
         "key": "A",
@@ -890,13 +890,13 @@
         "n": 29,
         "q": "Middle bay",
         "answer": "B",
-        "why": "'People will count them inside a square frame.'"
+        "why": "'People will lay a square frame on the rock, note how many there are inside it.' Collecting and photographs are ruled out."
        },
        {
         "n": 30,
         "q": "South platform",
         "answer": "E",
-        "why": "'Students will measure the angle and direction of the beds there.'"
+        "why": "'They can work out how steeply the beds slope, and which way', using a compass."
        }
       ]
      }
@@ -904,7 +904,7 @@
    },
    {
     "part": 4,
-    "context": "A lecture on the history of weather forecasting.",
+    "context": "You will hear part of a lecture on the history of weather forecasting.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -932,7 +932,7 @@
      },
      {
       "s": "A",
-      "t": "One early spur to action was war. In 1854, a violent storm in the Black Sea destroyed a large number of French and British ships. Afterwards, an astronomer in Paris showed that the storm's path could have been followed across Europe, and that the fleet might have been warned."
+      "t": "One early spur to action came in 1854. France and Britain were fighting a war against Russia when a violent storm in the Black Sea destroyed a large number of their ships. Afterwards, an astronomer in Paris showed that the storm's path could have been followed across Europe, and that the fleet might have been warned."
      },
      {
       "s": "A",
@@ -966,15 +966,24 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "flow",
       "title": "Weather forecasting",
+      "steps": [
+       "Barometer: a sudden drop in {31} often came before a storm",
+       "The {32} allowed readings from many places to be collected quickly",
+       "1854: ships taking part in a {33} were sunk by bad weather in the Black Sea",
+       "FitzRoy's predictions were published in {34}; some fleet owners blamed him for a loss of {35}",
+       "Map forecasting relied on the forecaster's {36} and experience",
+       "Aircraft crews reported strong high-level winds, now called the {37} stream",
+       "Satellites filled a gap, because few people were recording the weather over the {38}",
+       "Lorenz: even the slightest {39} become serious as time passes",
+       "Today: when model runs disagree, the forecast is given as a {40}"
+      ],
       "items": [
        {
         "n": 31,
-        "before": "Barometer: a sudden drop in",
-        "after": "often came before a storm",
         "answers": [
          "pressure"
         ],
@@ -982,8 +991,6 @@
        },
        {
         "n": 32,
-        "before": "The",
-        "after": "allowed readings from many places to be collected quickly",
         "answers": [
          "telegraph"
         ],
@@ -991,17 +998,13 @@
        },
        {
         "n": 33,
-        "before": "1854: many ships were lost in a Black Sea storm during a",
-        "after": "",
         "answers": [
          "war"
         ],
-        "why": "'One early spur to action was war. In 1854...'"
+        "why": "'France and Britain were fighting a war against Russia when a violent storm in the Black Sea destroyed a large number of their ships.'"
        },
        {
         "n": 34,
-        "before": "FitzRoy's predictions were published in",
-        "after": "",
         "answers": [
          "newspapers"
         ],
@@ -1009,8 +1012,6 @@
        },
        {
         "n": 35,
-        "before": "Some fleet owners said warnings cost them",
-        "after": "",
         "answers": [
          "money"
         ],
@@ -1018,8 +1019,6 @@
        },
        {
         "n": 36,
-        "before": "Map forecasting relied on the forecaster's",
-        "after": "and experience",
         "answers": [
          "memory"
         ],
@@ -1027,8 +1026,6 @@
        },
        {
         "n": 37,
-        "before": "Aircraft crews reported strong high-level winds, now called the",
-        "after": "stream",
         "answers": [
          "jet"
         ],
@@ -1036,8 +1033,6 @@
        },
        {
         "n": 38,
-        "before": "Satellites showed storms forming above the",
-        "after": "",
         "answers": [
          "oceans"
         ],
@@ -1045,8 +1040,6 @@
        },
        {
         "n": 39,
-        "before": "Lorenz: very small",
-        "after": "increase over time",
         "answers": [
          "errors"
         ],
@@ -1054,8 +1047,6 @@
        },
        {
         "n": 40,
-        "before": "When model runs disagree, the forecast is given as a",
-        "after": "",
         "answers": [
          "probability"
         ],
@@ -1108,7 +1099,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1142,23 +1133,23 @@
        },
        {
         "n": 6,
-        "q": "Adding more clay to the mixture makes the line darker.",
+        "q": "A soft pencil requires a higher proportion of clay than a hard one.",
         "answer": "FALSE",
-        "why": "Paragraph D: more clay gave a harder pencil and a paler line."
+        "why": "Paragraph D: 'more clay produced a harder pencil', while less produced a softer one."
        }
       ]
      },
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "notes",
       "title": "Later developments",
       "items": [
        {
         "n": 7,
-        "before": "American machines produced grooved",
-        "after": "in large numbers",
+        "before": "Mass production relied on machines that made",
+        "after": "with channels cut in them",
         "answers": [
          "slats"
         ],
@@ -1166,46 +1157,46 @@
        },
        {
         "n": 8,
-        "before": "Cedar was reused from old barns and",
+        "before": "When cedar became scarce, firms obtained it from farm buildings and",
         "after": "",
         "answers": [
          "fences"
         ],
-        "why": "Paragraph E: 'old cedar fences and barns'."
+        "why": "Paragraph E: companies bought 'old cedar fences and barns'. Barns are the farm buildings."
        },
        {
         "n": 9,
-        "before": "Before the 1890s, paint was thought to conceal",
-        "after": "in the wood",
+        "before": "A pencil without paint was a sign that the timber was free of",
+        "after": "",
         "answers": [
          "defects",
          "flaws"
         ],
-        "why": "Paragraph F: paint was 'a way of hiding defects'."
+        "why": "Paragraph F: pencils were left in natural wood 'to show that the timber had no flaws', and paint was 'a way of hiding defects'."
        },
        {
         "n": 10,
-        "before": "Yellow was linked with fine graphite from",
+        "before": "A yellow coating suggested to buyers that the core came from",
         "after": "",
         "answers": [
          "asia"
         ],
-        "why": "Paragraph F: 'high-quality graphite from Asia'."
+        "why": "Paragraph F: the colour was associated with 'high-quality graphite from Asia'. Paris was only where the pencil was shown."
        },
        {
         "n": 11,
-        "before": "The patent for a pencil with a",
-        "after": "attached was later cancelled",
+        "before": "A court decided that a pencil with a built-in",
+        "after": "was not a true invention",
         "answers": [
          "rubber",
          "eraser"
         ],
-        "why": "Paragraph G: fixing a piece of rubber into one end."
+        "why": "Paragraph G: fixing 'a piece of rubber into one end' merely combined two existing things."
        },
        {
         "n": 12,
-        "before": "Some schools thought it would make pupils",
-        "after": "",
+        "before": "There were schools which feared that the new design would lead to",
+        "after": "work",
         "answers": [
          "careless"
         ],
@@ -1213,7 +1204,7 @@
        },
        {
         "n": 13,
-        "before": "A pencil can be used without any",
+        "before": "Unlike electronic devices, pencils do not depend on a supply of",
         "after": "",
         "answers": [
          "power"
@@ -1263,7 +1254,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to H.",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.",
       "options": [
        {
         "key": "A",
@@ -1301,19 +1292,19 @@
       "items": [
        {
         "n": 14,
-        "q": "a reason why it is sensible for older ants to do risky work",
+        "q": "an explanation of why the most hazardous work is left until last",
         "answer": "C",
-        "why": "Paragraph C: it is less costly to risk a worker with little time left."
+        "why": "Paragraph C: foraging is dangerous, and 'it is less costly to risk a worker that has already contributed much'."
        },
        {
         "n": 15,
-        "q": "a description of how differences in body size relate to jobs",
+        "q": "an example of a species in which roles are decided by build",
         "answer": "B",
         "why": "Paragraph B describes large, middle-sized and small leafcutter workers."
        },
        {
         "n": 16,
-        "q": "examples of the use of ant behaviour in technology",
+        "q": "ways in which people have imitated ants",
         "answer": "H",
         "why": "Paragraph H mentions delivery routes, data networks and robots."
        },
@@ -1333,33 +1324,33 @@
      },
      {
       "type": "gap",
-      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "summary",
       "title": "Sharing information",
       "items": [
        {
         "n": 19,
-        "before": "Ants have a waxy coating which varies with the",
-        "after": "they are doing.",
+        "before": "An ant's body carries a fine",
+        "after": "of wax, whose make-up depends on the jobs that the insect performs.",
         "answers": [
-         "work"
+         "layer"
         ],
-        "why": "Paragraph E: composition changes with the work they do."
+        "why": "Paragraph E: ants are 'covered in a thin waxy layer whose composition changes with the work they do'."
        },
        {
         "n": 20,
-        "before": "They identify these differences using their",
-        "after": "",
+        "before": "Nestmates notice such variations by means of their",
+        "after": ".",
         "answers": [
          "antennae"
         ],
-        "why": "Paragraph E: 'touching one another with their antennae'."
+        "why": "Paragraph E: 'By touching one another with their antennae, ants can detect these differences.'"
        },
        {
         "n": 21,
-        "before": ". Among harvester ants living in the",
-        "after": "the choice to go out depends on how often an ant meets others coming back.",
+        "before": "Among ants whose habitat is the",
+        "after": ", the choice to go out depends on how often an individual meets others coming back.",
         "answers": [
          "desert"
         ],
@@ -1367,21 +1358,21 @@
        },
        {
         "n": 22,
-        "before": "Frequent meetings indicate that",
-        "after": "is plentiful,",
+        "before": "Many encounters within a short time are a sign of abundant",
+        "after": ".",
         "answers": [
          "food"
         ],
-        "why": "Paragraph E: 'food was plentiful and easy to collect'."
+        "why": "Paragraph E: a quick succession of meetings suggested that 'food was plentiful and easy to collect'."
        },
        {
         "n": 23,
-        "before": "while a slow",
-        "after": "of returning ants indicates that the journey is not worthwhile.",
+        "before": "A mere",
+        "after": "of returning ants, on the other hand, indicates that the journey is not worthwhile.",
         "answers": [
          "trickle"
         ],
-        "why": "Paragraph E: 'a slow trickle'."
+        "why": "Paragraph E: 'a slow trickle suggested that it was not worth going out'."
        }
       ]
      },
@@ -1393,13 +1384,13 @@
         "n": 24,
         "q": "What does the writer say about the queen?",
         "options": [
-         "A She decides which workers forage.",
-         "B Her function is reproduction, not command.",
-         "C She communicates mainly by touch.",
-         "D She is replaced when the colony grows."
+         "A She decides which workers search for food.",
+         "B Her title gives a misleading idea of her role.",
+         "C She collects information from her nestmates.",
+         "D Her importance falls as the colony grows."
         ],
         "answer": "B",
-        "why": "Paragraph A: she gives no orders; her role is to lay eggs."
+        "why": "Paragraph A: 'despite her title', she gives no orders; her role is to lay eggs. It is each worker that gathers information."
        },
        {
         "n": 25,
@@ -1468,7 +1459,7 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
@@ -1516,12 +1507,12 @@
         "n": 33,
         "q": "What criticism does the writer make of area-based targets?",
         "options": [
-         "A They are set too low.",
-         "B They ignore how useful a space actually is.",
+         "A They ignore how useful a space actually is.",
+         "B They are set too low.",
          "C Developers rarely meet them.",
          "D They discourage the building of tall blocks."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph D: a large but poor space can satisfy the figure."
        },
        {
@@ -1564,57 +1555,57 @@
      },
      {
       "type": "match",
-      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
       "options": [
        {
         "key": "A",
-        "text": "because private gardens are becoming smaller."
+        "text": "because it mainly benefits people who already have gardens."
        },
        {
         "key": "B",
-        "text": "because it may force residents into car-dependent suburbs beyond the city."
+        "text": "because the city may then spread over a wider area."
        },
        {
         "key": "C",
-        "text": "if it is made a legal condition with a stated standard."
+        "text": "if the city makes its approval depend on it."
        },
        {
         "key": "D",
-        "text": "if people can reach it quickly on foot."
+        "text": "if getting to it takes very little time."
        },
        {
         "key": "E",
-        "text": "because those able to attend are not representative."
+        "text": "because those who can be there are untypical of the people concerned."
        },
        {
         "key": "F",
-        "text": "if it is paid for by a tax on new residents."
+        "text": "if its upkeep is left to the developer."
        }
       ],
       "items": [
        {
         "n": 37,
-        "q": "A small park is likely to be well used",
-        "answer": "D",
-        "why": "Paragraph D: people are far more likely to visit a park a few minutes' walk away."
+        "q": "Protecting every urban field can harm nature",
+        "answer": "B",
+        "why": "Paragraph B: a city that refuses to grow inwards 'will grow outwards', taking farmland and woodland."
        },
        {
         "n": 38,
-        "q": "Green space promised with new housing is more likely to be delivered",
-        "answer": "C",
-        "why": "Paragraph F: make it binding and specify quality and size."
+        "q": "A small park is likely to be well used",
+        "answer": "D",
+        "why": "Paragraph D: people are 'far more likely to visit a park within a few minutes' walk' and cross a square on the way to the shops."
        },
        {
         "n": 39,
-        "q": "Protecting every urban field can harm nature",
-        "answer": "B",
-        "why": "Paragraph B: growth moves outwards to car-dependent suburbs."
+        "q": "Green space promised with new housing is more likely to be delivered",
+        "answer": "C",
+        "why": "Paragraph F: cities should 'make the green element a binding condition' and refuse occupation until it is delivered."
        },
        {
         "n": 40,
         "q": "Evening meetings give a distorted picture",
         "answer": "E",
-        "why": "Paragraph H: they attract those with time and an interest in stopping change."
+        "why": "Paragraph H: meetings attract 'those with time to spare' and an interest in preventing change, while future residents are absent."
        }
       ]
      }
@@ -1624,7 +1615,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The bar chart shows the average amount of household waste produced per person in four countries in 2000, 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe bar chart below shows the average amount of household waste produced per person in four countries in 2000, 2010 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "bar",
     "title": "Household waste per person per year",
@@ -1677,7 +1668,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many countries, a growing number of people work at night or on rotating shifts. What are the advantages and disadvantages of this? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, a growing number of people work at night or on rotating shifts. What are the advantages and disadvantages of this?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Hospitals, factories, transport networks and call centres increasingly operate around the clock, so more employees than ever work at night or on changing shifts. Although this arrangement brings clear benefits to society and to some individuals, I believe its drawbacks for workers are serious and need to be managed carefully.\n\nThe most obvious advantage is that essential services remain available at all hours. A patient who has a heart attack at three in the morning needs a nurse as urgently as one who falls ill at midday, and goods delivered overnight keep shops supplied without adding to daytime traffic. Businesses also gain because expensive equipment does not stand idle. For employees, shifts can offer higher pay and a flexible pattern of life. A parent, for instance, may work at night while a partner works during the day, which reduces the cost of childcare.\n\nOn the other hand, the human cost can be considerable. Our bodies are designed to sleep in darkness, and people who constantly change their hours often sleep badly. Over time, this is likely to affect their concentration and health, and tiredness can lead to dangerous mistakes, particularly among drivers and machine operators. Social life suffers too. Someone who works most weekends may gradually lose touch with friends and miss important family occasions, leaving them feeling isolated.\n\nIn conclusion, shift work is unavoidable in a modern economy and provides both reliable services and extra income. However, these gains should not be achieved at the expense of employees' wellbeing. Employers ought to give staff predictable timetables, adequate rest between shifts and regular health checks, so that those who serve others at night are not harmed by doing so.",
    "modelNotes": [
     "Task Response: both advantages and disadvantages are developed with reasons and examples, and a view is stated.",
@@ -1719,12 +1710,12 @@
     "sample": "Only a few, mainly ones of my grandparents. The rest just sit on my phone, which is a bit of a shame really."
    },
    {
-    "q": "Did you play any sport at school?",
-    "sample": "I played a bit of netball, but I was never much good. I enjoyed being part of a team more than the game itself."
+    "q": "Did you take many photographs when you were a child?",
+    "sample": "Hardly any, because we only had one camera and film was expensive. My dad was in charge of it, so I'm in lots of the pictures but I didn't take them."
    },
    {
-    "q": "Do you prefer watching sport or playing it?",
-    "sample": "Playing, definitely. Watching a match on television makes me restless unless it's a really close final."
+    "q": "Would you like to be better at photography?",
+    "sample": "Yes, I think so. I'd like to learn how to use light properly, because my evening photos always come out dark and blurry."
    }
   ],
   "part2": {
@@ -1764,6 +1755,132 @@
     "q": "Do you think architects should be free to design whatever they like?",
     "sample": "Within limits. A private house in the countryside is one thing, but a large public building affects thousands of people who never chose it. So I think residents should have some say, without designing it by committee."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

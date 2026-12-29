@@ -102,7 +102,7 @@
      },
      {
       "s": "A",
-      "t": "The fee is paid by the term. It's sixty dollars. It was fifty-five last year, but the rent went up."
+      "t": "You pay by the term. It was fifty-five dollars last year, and when the rent went up we thought it might have to be seventy, but we've managed to keep it to sixty."
      },
      {
       "s": "B",
@@ -158,7 +158,7 @@
      },
      {
       "s": "A",
-      "t": "Twice a year, usually. Our next concert is in December, and it's at the hospital this time. We normally sing in the library courtyard, but they're doing building work."
+      "t": "Twice a year, usually. The next one's in December. We normally sing in the library courtyard, but they're doing building work, and the school couldn't fit us in, so this time we'll be at the hospital."
      },
      {
       "s": "B",
@@ -166,7 +166,7 @@
      },
      {
       "s": "A",
-      "t": "We'll lend you the music, but please bring a folder to keep it in, because loose pages end up everywhere. Don't worry about water, there's a tap and plenty of cups."
+      "t": "We'll lend you the music, and there's always a jar of pencils on the piano. Don't worry about water either, there's a tap and plenty of cups. But loose pages end up everywhere, so we do ask people to have their own folder."
      },
      {
       "s": "B",
@@ -174,7 +174,7 @@
      },
      {
       "s": "A",
-      "t": "Black trousers or a black skirt, and then a shirt or top in one colour. For years it was red, but everyone voted to change, so now it's blue."
+      "t": "Black trousers or a black skirt, and then a shirt or top in one colour. For years it was red. Then we had a vote, and it was very close between green and blue, but blue just won."
      },
      {
       "s": "B",
@@ -212,7 +212,7 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Community choir: new member",
@@ -263,7 +263,7 @@
          "60",
          "sixty"
         ],
-        "why": "'It's sixty dollars. It was fifty-five last year.'"
+        "why": "It was fifty-five and might have been seventy, 'but we've managed to keep it to sixty'."
        },
        {
         "n": 6,
@@ -291,25 +291,25 @@
         "answers": [
          "hospital"
         ],
-        "why": "'It's at the hospital this time.'"
+        "why": "The library and the school are not available, 'so this time we'll be at the hospital'."
        },
        {
         "n": 9,
-        "before": "Bring to rehearsals: a",
+        "before": "Must provide own",
         "after": "",
         "answers": [
          "folder"
         ],
-        "why": "'Please bring a folder to keep it in.'"
+        "why": "Music, pencils and water are supplied, but 'we do ask people to have their own folder'."
        },
        {
         "n": 10,
-        "before": "Colour of concert shirt:",
+        "before": "Colour now worn on top half at concerts:",
         "after": "",
         "answers": [
          "blue"
         ],
-        "why": "'Everyone voted to change, so now it's blue.'"
+        "why": "It used to be red, and in the vote between green and blue, 'blue just won'."
        }
       ]
      }
@@ -381,11 +381,11 @@
      },
      {
       "s": "A",
-      "t": "In the hedgehog ward, the job is weighing. Every hedgehog is weighed each morning, and a drop in weight is often the first sign that something's wrong."
+      "t": "In the hedgehog ward, the vet deals with any medicine. You'll be putting every patient on the scales each morning, because losing even a few grams is often the first sign that something's wrong."
      },
      {
       "s": "A",
-      "t": "The waterfowl yard has pools for swans and ducks. You'll mainly be cleaning those. It's wet, smelly and, I'm afraid, endless."
+      "t": "The waterfowl yard has pools for swans and ducks. The staff see to their food, so your part is scrubbing out the pools and changing the water. It's wet, smelly and, I'm afraid, endless."
      },
      {
       "s": "A",
@@ -393,11 +393,11 @@
      },
      {
       "s": "A",
-      "t": "The long aviary is where birds build up their flying strength before release. Your job is simply to watch from the hide and record which birds are flying well. It sounds restful, and it is, but the notes really matter."
+      "t": "The long aviary is where birds build up their flying strength before release. Your job is simply to sit in the hide with a clipboard and note down which birds are getting off the ground well. It sounds restful, and it is, but the notes really matter."
      },
      {
       "s": "A",
-      "t": "Finally, the outdoor pens, where foxes and badgers recover. You won't go inside. What we need there is help with repairs, because the animals are expert at digging and chewing."
+      "t": "Finally, the outdoor pens, where foxes and badgers recover. You won't go inside. What we need there is people who are handy with a hammer and a roll of wire, because the animals are expert at digging and chewing their way out."
      },
      {
       "s": "A",
@@ -435,12 +435,12 @@
         "n": 13,
         "q": "Why must volunteers not talk to the animals?",
         "options": [
-         "A The animals should not become used to people.",
-         "B Noise slows their recovery.",
-         "C It disturbs other volunteers' records."
+         "A Noise slows down their recovery.",
+         "B It could put them at risk after release.",
+         "C It might lead people to give them names."
         ],
-        "answer": "A",
-        "why": "'They mustn't get used to human voices.'"
+        "answer": "B",
+        "why": "'They mustn't get used to human voices, or they won't be safe back in the wild.'"
        },
        {
         "n": 14,
@@ -455,20 +455,20 @@
        },
        {
         "n": 15,
-        "q": "What must volunteers bring themselves?",
+        "q": "What do volunteers have to provide for themselves?",
         "options": [
-         "A gloves",
-         "B boots",
+         "A hand protection",
+         "B footwear",
          "C an apron"
         ],
         "answer": "B",
-        "why": "'You need to supply your own boots.'"
+        "why": "Gloves and aprons are provided, but 'you need to supply your own boots'."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What is the volunteers' main task in each area? Choose FIVE answers from the box and write the correct letter, A to G, next to questions 16 to 20.",
+      "instructions": "What is the volunteers' main task in each area? Choose your answers from the box and write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
@@ -510,25 +510,25 @@
         "n": 17,
         "q": "hedgehog ward",
         "answer": "F",
-        "why": "'In the hedgehog ward, the job is weighing.'"
+        "why": "'You'll be putting every patient on the scales each morning'; the vet gives the medicine."
        },
        {
         "n": 18,
         "q": "waterfowl yard",
         "answer": "A",
-        "why": "'You'll mainly be cleaning those' pools."
+        "why": "'Your part is scrubbing out the pools and changing the water.'"
        },
        {
         "n": 19,
         "q": "long aviary",
         "answer": "E",
-        "why": "'Watch from the hide and record which birds are flying well.'"
+        "why": "'Sit in the hide with a clipboard and note down which birds are getting off the ground well.'"
        },
        {
         "n": 20,
         "q": "outdoor pens",
         "answer": "G",
-        "why": "'What we need there is help with repairs.'"
+        "why": "'People who are handy with a hammer and a roll of wire', because the animals damage the pens."
        }
       ]
      }
@@ -654,7 +654,7 @@
      },
      {
       "s": "B",
-      "t": "I'll rewrite the form. I've filled one in for my own project."
+      "t": "Callum offered to do the form, but I've filled one in for my own project, so I'd better take it."
      },
      {
       "s": "A",
@@ -735,7 +735,7 @@
         "q": "What did Priya notice first about the practical?",
         "options": [
          "A the strength of the acid",
-         "B the lack of room",
+         "B how crowded the working area was",
          "C the shortage of goggles"
         ],
         "answer": "B",
@@ -745,9 +745,9 @@
         "n": 22,
         "q": "What change do the students suggest to reduce movement?",
         "options": [
-         "A running two separate sessions",
-         "B reducing the number of benches",
-         "C placing chemicals in several locations"
+         "A dividing the class into two sessions",
+         "B putting fewer students at each bench",
+         "C changing where materials are collected"
         ],
         "answer": "C",
         "why": "'Laying out the chemicals at three points in the room instead of one.'"
@@ -756,12 +756,12 @@
         "n": 23,
         "q": "What is wrong with the current instructions, according to Callum?",
         "options": [
-         "A They contain inaccurate information.",
-         "B They are too long to read in the session.",
-         "C The warnings are in the wrong place."
+         "A Some of the details are wrong.",
+         "B There is too much to read.",
+         "C Important advice comes too late."
         ],
         "answer": "C",
-        "why": "'The warnings are all collected on the last page.'"
+        "why": "'The warnings are all collected on the last page. By the time you read them, you've already done the step.'"
        },
        {
         "n": 24,
@@ -778,7 +778,7 @@
      },
      {
       "type": "match",
-      "instructions": "Who will carry out each task? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "instructions": "Who will carry out each task? Write the correct letter, A, B or C, next to Questions 25-28. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -799,7 +799,7 @@
         "n": 25,
         "q": "rewrite the risk assessment form",
         "answer": "A",
-        "why": "Priya: 'I'll rewrite the form. I've filled one in for my own project.'"
+        "why": "Callum had offered, but Priya says 'I'd better take it'."
        },
        {
         "n": 26,
@@ -823,7 +823,7 @@
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -832,15 +832,15 @@
         ],
         "q": "Which TWO things does Dr Lindqvist want in the students' report?",
         "options": [
-         "A a list of costs",
-         "B problems ranked by how serious they are",
-         "C photographs of the laboratory",
-         "D a way of judging whether each change works",
-         "E comments from first-year students"
+         "A the most serious problems placed first",
+         "B the order in which problems were noticed",
+         "C details of last year's accidents",
+         "D comments from the postgraduate helpers",
+         "E how the success of each change could be judged"
         ],
         "answers": [
-         "B",
-         "D"
+         "A",
+         "E"
         ],
         "why": "'Give the problems in order of seriousness' and 'say how we'd know whether your change had worked.'"
        }
@@ -902,21 +902,78 @@
      },
      {
       "s": "A",
-      "t": "Which brings me to testing. The cheapest time to discover that something doesn't work is before it's manufactured, so good teams build rough models out of cardboard or foam and hand them to strangers. The rule is that you mustn't help. You sit quietly and watch, and where the person hesitates, you have found your problem. For next week, I'd like each of you to find one object at home that annoys you, and bring in a photograph."
+      "t": "Which brings me to testing. The cheapest time to discover that something doesn't work is before it's manufactured, so good teams build rough models out of cardboard or foam and hand them to strangers. The rule is that you mustn't help. You sit quietly and watch, and where the person hesitates, you have found your problem. For next week, I'd like each of you to find one object at home that annoys you. Please don't carry it in, and I don't need a written description. A photograph will do."
      }
     ],
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "table",
       "title": "The design of everyday objects",
+      "table": {
+       "headers": [
+        "Topic",
+        "Example",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Affordance",
+         "a flat metal {31} on a door",
+         "suggests pushing"
+        ],
+        [
+         "Controls",
+         "a cooker with knobs in a line",
+         "shows a problem of {32}"
+        ],
+        [
+         "Feedback",
+         "pressing a button",
+         "without feedback, people may {33} what they asked for"
+        ],
+        [
+         "Feedback",
+         "electric cars",
+         "have artificial {34} added to warn pedestrians"
+        ],
+        [
+         "Universal design",
+         "a new peeler",
+         "had a thick handle of soft {35}"
+        ],
+        [
+         "Universal design",
+         "dropped kerbs",
+         "made for {36} users, now help many others"
+        ],
+        [
+         "Constraints",
+         "a diesel {37}",
+         "will not fit many petrol cars"
+        ],
+        [
+         "Compromise",
+         "a thinner phone",
+         "leaves less room for the {38}"
+        ],
+        [
+         "Testing",
+         "early models",
+         "can be made from foam or {39}"
+        ],
+        [
+         "Homework",
+         "an annoying object",
+         "{40} to be shown in class"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "A flat metal",
-        "after": "on a door suggests pushing",
         "answers": [
          "plate"
         ],
@@ -924,8 +981,6 @@
        },
        {
         "n": 32,
-        "before": "A cooker with knobs in a line shows a problem of",
-        "after": "",
         "answers": [
          "mapping"
         ],
@@ -933,8 +988,6 @@
        },
        {
         "n": 33,
-        "before": "Feedback: without it, people may",
-        "after": "what they asked for",
         "answers": [
          "cancel"
         ],
@@ -942,8 +995,6 @@
        },
        {
         "n": 34,
-        "before": "Electric cars have artificial",
-        "after": "added to warn pedestrians",
         "answers": [
          "sound",
          "sounds"
@@ -952,8 +1003,6 @@
        },
        {
         "n": 35,
-        "before": "A new peeler had a thick handle of soft",
-        "after": "",
         "answers": [
          "rubber"
         ],
@@ -961,8 +1010,6 @@
        },
        {
         "n": 36,
-        "before": "Dropped kerbs, made for",
-        "after": "users, now help many others",
         "answers": [
          "wheelchair"
         ],
@@ -970,8 +1017,6 @@
        },
        {
         "n": 37,
-        "before": "A diesel",
-        "after": "will not fit many petrol cars",
         "answers": [
          "nozzle"
         ],
@@ -979,8 +1024,6 @@
        },
        {
         "n": 38,
-        "before": "A thinner phone has a smaller",
-        "after": "",
         "answers": [
          "battery"
         ],
@@ -988,8 +1031,6 @@
        },
        {
         "n": 39,
-        "before": "Early models can be made from foam or",
-        "after": "",
         "answers": [
          "cardboard"
         ],
@@ -997,13 +1038,11 @@
        },
        {
         "n": 40,
-        "before": "Homework: bring a",
-        "after": "of an annoying object",
         "answers": [
          "photograph",
          "photo"
         ],
-        "why": "'Find one object at home that annoys you, and bring in a photograph.'"
+        "why": "Not the object itself or a description: 'A photograph will do.'"
        }
       ]
      }
@@ -1048,15 +1087,20 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
-      "title": "Producing silk thread",
+      "layout": "flow",
+      "title": "How silk is produced",
+      "steps": [
+       "Silkworms are fed mainly on {1} leaves",
+       "Each makes a cocoon consisting of one long {2}",
+       "The insect is killed using {3} or hot air",
+       "The {4} that binds the fibres is loosened in hot water",
+       "Several cocoons are reeled together to make one strong strand"
+      ],
       "items": [
        {
         "n": 1,
-        "before": "Silkworms eat mainly",
-        "after": "leaves",
         "answers": [
          "mulberry"
         ],
@@ -1064,8 +1108,6 @@
        },
        {
         "n": 2,
-        "before": "Each cocoon consists of one long",
-        "after": "",
         "answers": [
          "thread"
         ],
@@ -1073,8 +1115,6 @@
        },
        {
         "n": 3,
-        "before": "The insect is killed using",
-        "after": "or hot air",
         "answers": [
          "steam"
         ],
@@ -1082,17 +1122,24 @@
        },
        {
         "n": 4,
-        "before": "Hot water softens the",
-        "after": "in the cocoon",
         "answers": [
          "gum"
         ],
         "why": "Paragraph A: 'to soften the gum'."
-       },
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Silk in early China",
+      "items": [
        {
         "n": 5,
-        "before": "The export of silkworm",
-        "after": "was not allowed",
+        "before": "To guard their method, the Chinese would not let the insect's",
+        "after": "leave the country",
         "answers": [
          "eggs"
         ],
@@ -1100,7 +1147,7 @@
        },
        {
         "n": 6,
-        "before": "In China, soldiers were partly paid in silk and it was used to secure",
+        "before": "Silk was used as wages for soldiers and given to nearby peoples in return for",
         "after": "",
         "answers": [
          "peace"
@@ -1111,13 +1158,13 @@
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 7,
-        "q": "Traders at the time referred to their routes as the Silk Road.",
+        "q": "The name 'Silk Road' came into general use while the trade was at its height.",
         "answer": "FALSE",
-        "why": "Paragraph C: 'the name was not used at the time'."
+        "why": "Paragraph C: 'the name was not used at the time' but was popularised in the nineteenth century."
        },
        {
         "n": 8,
@@ -1139,7 +1186,7 @@
        },
        {
         "n": 11,
-        "q": "Transport by sea was cheaper for heavy loads than transport by camel.",
+        "q": "Camels were a relatively expensive way of moving large loads.",
         "answer": "TRUE",
         "why": "Paragraph E: ships 'could move bulky cargoes far more cheaply than camels could'."
        },
@@ -1151,9 +1198,9 @@
        },
        {
         "n": 13,
-        "q": "Silk is no longer used for any medical purpose.",
+        "q": "The use of silk in medicine began with recent laboratory research.",
         "answer": "FALSE",
-        "why": "Paragraph G: it 'has long been used to stitch wounds' and is being tested further."
+        "why": "Paragraph G: it 'has long been used to stitch wounds'; only the work on tissue is recent."
        }
       ]
      }
@@ -1194,7 +1241,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? Write the correct letter, A to G. You may use any letter only once.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
        {
         "key": "A",
@@ -1228,9 +1275,9 @@
       "items": [
        {
         "n": 14,
-        "q": "a description of a process that permanently removes a pollutant as a gas",
+        "q": "how one pollutant is turned into something that does no damage",
         "answer": "C",
-        "why": "Paragraph C: bacteria turn nitrate into 'nitrogen gas, which escapes'."
+        "why": "Paragraph C: bacteria convert nitrate into 'nitrogen gas, which escapes harmlessly into the atmosphere'."
        },
        {
         "n": 15,
@@ -1240,9 +1287,9 @@
        },
        {
         "n": 16,
-        "q": "a former attitude that led to the loss of wetlands",
+        "q": "evidence that official policy once favoured the loss of wetlands",
         "answer": "A",
-        "why": "Paragraph A: they were 'regarded as waste ground' and drained."
+        "why": "Paragraph A: 'Drainage was often encouraged with public money'."
        },
        {
         "n": 17,
@@ -1277,30 +1324,31 @@
        },
        {
         "n": 20,
-        "before": "Oxygen reaches only a",
-        "after": "at the top of saturated soil.",
+        "before": "Apart from a",
+        "after": "at the top, the ground in a wetland contains no oxygen.",
         "answers": [
-         "thin layer"
+         "thin layer",
+         "layer"
         ],
-        "why": "Paragraph C: 'only a thin layer at the surface'."
+        "why": "Paragraph C: 'oxygen penetrates only a thin layer at the surface. Below that, conditions are airless.'"
        },
        {
         "n": 21,
-        "before": "A little oxygen escapes from plant",
-        "after": "into the mud.",
+        "before": "By releasing oxygen, the",
+        "after": "of wetland plants create small areas in which a mixture of microbes can live.",
         "answers": [
          "roots"
         ],
-        "why": "Paragraph D: 'Their roots leak a little oxygen'."
+        "why": "Paragraph D: 'Their roots leak a little oxygen into the surrounding mud, creating tiny zones' for different microbes."
        },
        {
         "n": 22,
-        "before": "Artificial systems usually have beds containing",
-        "after": "and planted with reeds.",
+        "before": "An artificial system will work badly if its",
+        "after": "becomes blocked.",
         "answers": [
          "gravel"
         ],
-        "why": "Paragraph E: 'filled with gravel'."
+        "why": "Paragraph E: beds are filled with gravel, and 'if the gravel clogs ... performance falls sharply'."
        }
       ]
      },
@@ -1324,13 +1372,13 @@
         "n": 24,
         "q": "Which is mentioned as a drawback of wetlands?",
         "options": [
-         "A They require specialist staff.",
-         "B They use much electricity.",
-         "C They work less well in cold conditions.",
-         "D They discourage wildlife."
+         "A They must be run by specialist staff.",
+         "B They consume a lot of electricity.",
+         "C Their effectiveness changes during the year.",
+         "D They drive away birds and other animals."
         ],
         "answer": "C",
-        "why": "Paragraph F: 'bacteria work more slowly in cold water'."
+        "why": "Paragraph F: 'Their performance varies with the seasons, since bacteria work more slowly in cold water.'"
        },
        {
         "n": 25,
@@ -1475,10 +1523,10 @@
         "n": 36,
         "q": "What is the purpose of registering a study plan in advance?",
         "options": [
-         "A to prevent the research question being altered afterwards",
-         "B to attract funding",
-         "C to allow reviewers to be named",
-         "D to stop others copying the idea"
+         "A to make a hidden change of aim more difficult",
+         "B to show funders that the money is needed",
+         "C to let reviewers comment before the work starts",
+         "D to stop other scientists from copying the idea"
         ],
         "answer": "A",
         "why": "Paragraph E: so authors 'cannot quietly change their question'."
@@ -1487,7 +1535,7 @@
      },
      {
       "type": "match",
-      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
       "options": [
        {
         "key": "A",
@@ -1547,7 +1595,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The chart below shows the number of books sold in one country in three different formats in 2014, 2018 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe chart below shows the number of books sold in one country in three different formats in 2014, 2018 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "bar",
     "title": "Book sales by format",
@@ -1596,7 +1644,7 @@
    ]
   },
   "task2": {
-   "prompt": "An increasing number of students choose to study at universities outside their own country. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nAn increasing number of students choose to study at universities outside their own country. Do the advantages of this trend outweigh the disadvantages?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "More young people than ever now leave their home country to take a degree. Although this brings real difficulties, I believe that the benefits are considerably greater.\n\nThe drawbacks are not trivial. Studying abroad is expensive, and fees for overseas students are often several times higher than those paid by local people, which can put families into debt. There is also the personal cost. A nineteen-year-old who is studying in a second language, far from friends and relatives, may feel isolated, and some struggle academically as a result. In addition, poorer countries can lose talented graduates who decide not to return.\n\nNevertheless, the gains tend to be greater and longer lasting. Students can follow courses that may not exist at home, in areas such as marine engineering or renewable energy, and many gain access to better laboratories and libraries. Living in another culture also develops independence and fluency in a foreign language, qualities that employers value highly. The advantages extend beyond the individual, too. Host universities benefit from extra income and a wider range of views in seminars, while those who go back take new methods and international contacts with them. A doctor trained abroad, for example, may introduce techniques that improve care in an entire hospital.\n\nIn conclusion, although cost, loneliness and the loss of skilled people are serious concerns, I think they are outweighed by the knowledge and confidence that international study provides. Scholarships that require graduates to work at home for a period could reduce the main disadvantage still further.",
    "modelNotes": [
     "Task Response: a clear position is stated at the start and kept to the end.",
@@ -1683,6 +1731,132 @@
     "q": "Will people need to retrain more often in future?",
     "sample": "Almost certainly. Machines are taking over routine tasks, and I suspect many of us will change career at least once. Being willing to be a beginner again may be the most useful quality."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

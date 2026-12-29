@@ -70,15 +70,15 @@
      },
      {
       "s": "A",
-      "t": "Saturday arrival. The house is ready from 4 o'clock."
+      "t": "Saturday arrival. Now, you'll want to know when you can get in."
      },
      {
       "s": "B",
-      "t": "Not 3? I thought the website said 3."
+      "t": "It's 3 o'clock, isn't it? That's what the website said."
      },
      {
       "s": "A",
-      "t": "It did until this spring. It's 4 now, to give the cleaners more time."
+      "t": "It was until this spring. We've made it 4 now, to give the cleaners more time."
      },
      {
       "s": "B",
@@ -86,7 +86,7 @@
      },
      {
       "s": "A",
-      "t": "August is our high season. It's 840 pounds for the week. You'd pay a deposit of 200 pounds now and the rest six weeks before you come."
+      "t": "August is our high season. In July it would be 720 pounds, but that week is 840. You'd pay a deposit of 200 pounds now and the rest six weeks before you come."
      },
      {
       "s": "B",
@@ -94,11 +94,11 @@
      },
      {
       "s": "A",
-      "t": "Electricity is included, and so is bed linen. Towels aren't, so bring your own. If you light the wood burner, we do charge for logs, though I doubt you'll want it in August."
+      "t": "Electricity is included, and so is bed linen. We used to supply towels as well, but not any more, so you'd need your own. If you light the wood burner, we do charge for logs, though I doubt you'll want it in August."
      },
      {
       "s": "B",
-      "t": "Towels, right. What about the kitchen?"
+      "t": "Right. What about the kitchen?"
      },
      {
       "s": "A",
@@ -110,7 +110,7 @@
      },
      {
       "s": "A",
-      "t": "We allow one dog in Heron. There's an extra charge of 30 pounds for the week. We just ask that it stays downstairs and off the furniture."
+      "t": "We allow one dog in Heron. There's an extra charge, I'm afraid. It was 25 pounds for the week, but it's gone up to 30. We just ask that it stays downstairs and off the furniture."
      },
      {
       "s": "B",
@@ -126,7 +126,7 @@
      },
      {
       "s": "A",
-      "t": "It's about ten minutes on foot. You follow the lane past the church. There's a shorter way across the fields, but it gets very muddy."
+      "t": "It's about ten minutes on foot. There's a short cut behind the pub and across the fields, but it gets very muddy. You're better off staying on the lane until you've gone past the church, and then you'll see the sea."
      },
      {
       "s": "B",
@@ -134,11 +134,11 @@
      },
      {
       "s": "A",
-      "t": "The village has a bakery, which is excellent. For a supermarket you need to drive into Wexby, about six miles away. There's also a farmers' market in the village on Wednesdays."
+      "t": "The village has a bakery, which is excellent. For a supermarket you need to drive into Wexby, about six miles away. There's also a farmers' market in the village. That was always on Sundays, but they've moved it to Wednesdays."
      },
      {
       "s": "B",
-      "t": "Wednesdays. We'll look out for that. Is there anything to do if it rains?"
+      "t": "We'll look out for that. Is there anything to do if it rains?"
      },
      {
       "s": "A",
@@ -239,59 +239,59 @@
        },
        {
         "n": 4,
-        "before": "Arrival time: from",
+        "before": "House available from:",
         "after": "pm",
         "answers": [
          "4",
          "four"
         ],
-        "why": "It was 3 until this spring; it's 4 now."
+        "why": "It was 3 until this spring: 'We've made it 4 now.'"
        },
        {
         "n": 5,
-        "before": "Price for the week: £",
+        "before": "Rent for the chosen week: £",
         "after": "",
         "answers": [
          "840"
         ],
-        "why": "It's 840 pounds for the week; 200 is only the deposit."
+        "why": "July would be 720, 'but that week is 840'; 200 is only the deposit."
        },
        {
         "n": 6,
-        "before": "Guests must bring their own",
+        "before": "No longer supplied:",
         "after": "",
         "answers": [
          "towels"
         ],
-        "why": "Towels aren't included, so bring your own."
+        "why": "'We used to supply towels as well, but not any more.' Bed linen is included."
        },
        {
         "n": 7,
-        "before": "Extra charge for a dog: £",
+        "before": "Supplement for pet: £",
         "after": "",
         "answers": [
          "30"
         ],
-        "why": "There's an extra charge of 30 pounds."
+        "why": "'It was 25 pounds for the week, but it's gone up to 30.'"
        },
        {
         "n": 8,
-        "before": "Way to the beach: follow the lane past the",
+        "before": "Best route to the beach: along the lane, beyond the",
         "after": "",
         "answers": [
          "church"
         ],
-        "why": "You follow the lane past the church."
+        "why": "'Staying on the lane until you've gone past the church'; the short cut behind the pub is muddy."
        },
        {
         "n": 9,
-        "before": "Farmers' market held on",
+        "before": "Local produce on sale in the village on",
         "after": "",
         "answers": [
          "wednesdays",
          "wednesday"
         ],
-        "why": "A farmers' market in the village on Wednesdays."
+        "why": "The farmers' market 'was always on Sundays, but they've moved it to Wednesdays'."
        },
        {
         "n": 10,
@@ -341,7 +341,7 @@
      },
      {
       "s": "A",
-      "t": "We've also got lessons starting in two weeks. They're already popular, and the only classes that still have spaces are those for adult beginners. So if you've always wanted to learn, now's your chance."
+      "t": "We've also got lessons starting in two weeks. The toddler and schoolchildren's groups filled up within days, and the only classes that still have spaces are those for adult beginners. So if you've always wanted to learn, now's your chance."
      },
      {
       "s": "A",
@@ -353,7 +353,7 @@
      },
      {
       "s": "A",
-      "t": "The large rectangle right across the top of the plan is the main pool. You can't miss it. Down the left-hand side there are three rooms. The one in the top left corner, next to the main pool, is the learner pool. Below that, in the middle of the left side, are the changing rooms. They're all private cubicles, so families can change together. And the room nearest the entrance on that side is the café, which you can use even if you're not swimming."
+      "t": "The large rectangle right across the top of the plan is the main pool. You can't miss it. Down the left-hand side there are three rooms. The learner pool is the one furthest from the entrance, and it shares a wall with the main pool. To get to it you go through the changing rooms, which are right next to it. They're all private cubicles, so families can change together. The remaining room on that side was going to be an office, but it's ended up as the café, which you can use even if you're not swimming."
      },
      {
       "s": "A",
@@ -361,11 +361,11 @@
      },
      {
       "s": "A",
-      "t": "Below the sauna, to the right of the entrance, is a room we call the studio. We'll use it for exercise classes and children's parties."
+      "t": "That leaves one room on that side, the closest one to where you came in, and we call it the studio. We'll use it for exercise classes and children's parties."
      },
      {
       "s": "A",
-      "t": "Lastly, the first aid room. It's the small room in the middle of the building, between reception and the main pool, where our lifeguards can reach it quickly from either pool."
+      "t": "Lastly, the first aid room. It was meant to go beside the plant room, but we've put it directly behind reception instead, where our lifeguards can reach it quickly from either pool."
      },
      {
       "s": "A",
@@ -385,51 +385,51 @@
         "n": 11,
         "q": "Why was the old pool replaced?",
         "options": [
-         "A too few people were using it",
-         "B the roof was too expensive to repair",
-         "C it was too small for lessons"
+         "A The number of swimmers had fallen.",
+         "B Maintaining it would have cost too much.",
+         "C It was not suitable for lessons."
         ],
         "answer": "B",
-        "why": "The cost of repairing the roof persuaded the council to start again."
+        "why": "'The cost of repairing the roof was what finally persuaded the council.' Numbers had in fact been rising."
        },
        {
         "n": 12,
         "q": "What is Dean most proud of?",
         "options": [
-         "A the length of the main pool",
-         "B the temperature of the water",
-         "C a floor that can change height"
+         "A the size of the main pool",
+         "B the warmth of the learner pool",
+         "C the adjustable depth of one pool"
         ],
         "answer": "C",
-        "why": "The feature I'm proudest of is the moving floor."
+        "why": "'The feature I'm proudest of, though, is the moving floor in the learner pool. It can be raised or lowered.'"
        },
        {
         "n": 13,
         "q": "Members have the advantage of being able to",
         "options": [
-         "A book further in advance.",
-         "B swim before the pool opens.",
-         "C use lockers free of charge."
+         "A reserve a place earlier.",
+         "B swim before other people arrive.",
+         "C use the lockers without paying."
         ],
         "answer": "A",
-        "why": "Members can book eight days ahead; non-members five."
+        "why": "Members 'can book eight days ahead, whereas non-members can book five days ahead'. Lockers no longer take coins from anyone."
        },
        {
         "n": 14,
-        "q": "Which lessons still have places?",
+        "q": "Who can still sign up for lessons?",
         "options": [
-         "A toddler classes",
-         "B children's classes",
-         "C classes for adult beginners"
+         "A children under five",
+         "B pupils from local schools",
+         "C grown-ups who cannot swim yet"
         ],
         "answer": "C",
-        "why": "The only classes that still have spaces are those for adult beginners."
+        "why": "'The only classes that still have spaces are those for adult beginners.' The toddler and schoolchildren's groups are full."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -548,19 +548,19 @@
         "n": 15,
         "q": "learner pool",
         "answer": "B",
-        "why": "The one in the top left corner, next to the main pool, is the learner pool."
+        "why": "It is the room on the left 'furthest from the entrance', and it 'shares a wall with the main pool'."
        },
        {
         "n": 16,
         "q": "changing rooms",
         "answer": "C",
-        "why": "In the middle of the left side are the changing rooms."
+        "why": "They are 'right next to' the learner pool on the left side, so they are the middle room."
        },
        {
         "n": 17,
         "q": "café",
         "answer": "D",
-        "why": "The room nearest the entrance on that side is the café."
+        "why": "'The remaining room on that side' has become the café; the other two are the learner pool and changing rooms."
        },
        {
         "n": 18,
@@ -572,13 +572,13 @@
         "n": 19,
         "q": "studio",
         "answer": "G",
-        "why": "Below the sauna, to the right of the entrance, is the studio."
+        "why": "It is the one room left on the right, 'the closest one to where you came in'."
        },
        {
         "n": 20,
         "q": "first aid room",
         "answer": "H",
-        "why": "The small room in the middle of the building, between reception and the main pool."
+        "why": "It is 'directly behind reception', in the middle of the building, not beside the plant room."
        }
       ]
      }
@@ -792,12 +792,12 @@
         "n": 21,
         "q": "What gave the students the idea for their topic?",
         "options": [
-         "A a lecture on friendship",
-         "B Ben's own experience",
-         "C a discussion on a student forum"
+         "A something said in a lecture",
+         "B a problem one of them had",
+         "C comments on a student forum"
         ],
         "answer": "B",
-        "why": "It was because Ben works three nights a week and kept turning down invitations."
+        "why": "'It was because Ben works three nights a week in a restaurant, and he kept turning down invitations.'"
        },
        {
         "n": 22,
@@ -814,49 +814,49 @@
         "n": 23,
         "q": "The tutor says the students should not ask for a student number because",
         "options": [
-         "A people may not remember it.",
-         "B they have promised that answers are anonymous.",
-         "C it would make the form too long."
+         "A people might then reply twice.",
+         "B it goes against something they have promised.",
+         "C the department does not permit it."
         ],
         "answer": "B",
-        "why": "You can't promise anonymity and collect identifying details."
+        "why": "'You can't promise anonymity and collect identifying details.' The number was meant to stop people answering twice."
        },
        {
         "n": 24,
         "q": "What is wrong with the first question?",
         "options": [
-         "A It encourages a particular answer.",
-         "B It is too long.",
-         "C It uses a technical term."
+         "A It is not neutral.",
+         "B It is not precise.",
+         "C It is too personal."
         ],
         "answer": "A",
-        "why": "It pushes people towards yes."
+        "why": "'It pushes people towards yes.' Imprecise answers are the problem with question four."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What does the tutor advise about each of the following? Choose your answers from the box and write the correct letter, A to G, for each.",
+      "instructions": "What does the tutor advise about each of the following? Choose your answers from the box and write the correct letter, A-G, next to Questions 25-29.",
       "options": [
        {
         "key": "A",
-        "text": "remove it from the form"
+        "text": "do without it"
        },
        {
         "key": "B",
-        "text": "use figures instead of vague words"
+        "text": "make the choices more exact"
        },
        {
         "key": "C",
-        "text": "make it much shorter"
+        "text": "reduce it considerably"
        },
        {
         "key": "D",
-        "text": "test it on a few people first"
+        "text": "try it out on a small scale"
        },
        {
         "key": "E",
-        "text": "obtain permission before contacting anyone"
+        "text": "obtain agreement from it before starting"
        },
        {
         "key": "F",
@@ -864,7 +864,7 @@
        },
        {
         "key": "G",
-        "text": "add more possible answers"
+        "text": "ask for it in an interview instead"
        }
       ],
       "items": [
@@ -872,31 +872,31 @@
         "n": 25,
         "q": "question about how often students socialise",
         "answer": "B",
-        "why": "Give numbers, such as how many evenings in the past week."
+        "why": "'Often, sometimes and rarely' mean different things to different people, so 'give numbers'."
        },
        {
         "n": 26,
         "q": "question about income",
         "answer": "A",
-        "why": "If it doesn't help you answer your research question, leave it out."
+        "why": "'If it doesn't help you answer your research question, leave it out.'"
        },
        {
         "n": 27,
         "q": "time taken to complete the form",
         "answer": "C",
-        "why": "Fifteen minutes is too long; aim for five."
+        "why": "Fifteen minutes is 'too long. Aim for five.'"
        },
        {
         "n": 28,
         "q": "the finished questionnaire",
         "answer": "D",
-        "why": "Try it on a handful of people who aren't in the sample."
+        "why": "'Try it on a handful of people who aren't in the sample.'"
        },
        {
         "n": 29,
         "q": "the department",
         "answer": "E",
-        "why": "Approval is needed from the department before you contact anyone."
+        "why": "Approval is needed 'from the department, before you contact anyone'."
        }
       ]
      },
@@ -908,12 +908,12 @@
         "n": 30,
         "q": "What does the tutor most want to see in the report?",
         "options": [
-         "A careful interpretation of the results",
-         "B a large number of tables",
-         "C proof that jobs reduce social life"
+         "A awareness of what the results do not show",
+         "B clear presentation of the percentages",
+         "C evidence that jobs reduce social life"
         ],
         "answer": "A",
-        "why": "I'm interested in how you interpret them, and in what you can't conclude."
+        "why": "'I'm interested in how you interpret them, and in what you can't conclude', not 'the percentages for their own sake'."
        }
       ]
      }
@@ -971,14 +971,62 @@
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "instructions": "Complete the table below. Write ONE WORD ONLY for each answer.",
       "wordLimit": "ONE WORD ONLY",
-      "layout": "notes",
+      "layout": "table",
+      "title": "Types of camouflage",
+      "table": {
+       "headers": [
+        "Type or topic",
+        "How it works",
+        "Example or evidence"
+       ],
+       "rows": [
+        [
+         "Background matching",
+         "colour and pattern resemble the surface",
+         "pale peppered moths were hidden on trunks covered in {31}; pollution darkened the bark with {32}"
+        ],
+        [
+         "Countershading",
+         "shadow is cancelled out because the lower side is {33}",
+         "deer, sharks and many other fish"
+        ],
+        [
+         "Disruptive patterns",
+         "break up the animal's {34}",
+         "a dark band can make one noticeable part, the {35}, harder to see"
+        ],
+        [
+         "Masquerade",
+         "animal is mistaken for something of no interest",
+         "some insects pass for parts of a plant, such as old leaves or {36}"
+        ],
+        [
+         "Motion dazzle",
+         "may confuse a predator about speed or direction",
+         "evidence is weak for zebras, whose stripes may instead offer protection from {37}"
+        ],
+        [
+         "Seasonal coat change",
+         "triggered mainly by the length of the {38}",
+         "Arctic foxes and hares"
+        ],
+        [
+         "Rapid colour change",
+         "uses sacs of {39} in the skin",
+         "cuttlefish"
+        ],
+        [
+         "The viewer",
+         "camouflage is aimed at a particular viewer",
+         "a tiger is hard for deer to see because orange and {40} look alike to them"
+        ]
+       ]
+      },
       "items": [
        {
         "n": 31,
-        "before": "Pale peppered moths were hidden on trunks covered in",
-        "after": "",
         "answers": [
          "lichen"
         ],
@@ -986,8 +1034,6 @@
        },
        {
         "n": 32,
-        "before": "Pollution darkened the bark with",
-        "after": "",
         "answers": [
          "soot"
         ],
@@ -995,17 +1041,13 @@
        },
        {
         "n": 33,
-        "before": "Countershading: darker on top and",
-        "after": "underneath",
         "answers": [
          "paler"
         ],
-        "why": "Darker on top and paler underneath."
+        "why": "'They're darker on top and paler underneath, which flattens their appearance.'"
        },
        {
         "n": 34,
-        "before": "Disruptive patterns break up the animal's",
-        "after": "",
         "answers": [
          "outline"
         ],
@@ -1013,35 +1055,27 @@
        },
        {
         "n": 35,
-        "before": "A dark stripe may be used to hide the",
-        "after": "",
         "answers": [
          "eye"
         ],
-        "why": "A related trick is to hide the eye."
+        "why": "'A related trick is to hide the eye, which is otherwise very conspicuous.'"
        },
        {
         "n": 36,
-        "before": "Masquerade: some insects resemble dead leaves or",
-        "after": "",
         "answers": [
          "twigs"
         ],
-        "why": "Some insects look exactly like twigs or dead leaves."
+        "why": "'Some insects look exactly like twigs or dead leaves.'"
        },
        {
         "n": 37,
-        "before": "Zebra stripes may discourage biting",
-        "after": "",
         "answers": [
          "flies"
         ],
-        "why": "Stripes deter biting flies."
+        "why": "There is better support for the view 'that stripes deter biting flies'."
        },
        {
         "n": 38,
-        "before": "Seasonal coat change is triggered mainly by the length of the",
-        "after": "",
         "answers": [
          "day"
         ],
@@ -1049,8 +1083,6 @@
        },
        {
         "n": 39,
-        "before": "Cuttlefish change quickly using sacs of",
-        "after": "in the skin",
         "answers": [
          "pigment"
         ],
@@ -1058,15 +1090,12 @@
        },
        {
         "n": 40,
-        "before": "Deer cannot tell orange apart from",
-        "after": "",
         "answers": [
          "green"
         ],
-        "why": "Deer can't distinguish orange from green."
+        "why": "Deer 'can't distinguish orange from green'."
        }
-      ],
-      "title": "Types of camouflage"
+      ]
      }
     ]
    }
@@ -1083,7 +1112,7 @@
      },
      {
       "label": "B",
-      "text": "Salt was produced in several ways. Where the climate was hot and dry, seawater could be let into shallow ponds and left until the sun had driven off the water. In cooler, wetter places this was rarely practical, and brine from the sea or from salt springs was boiled in pans over fires, a method that consumed enormous quantities of wood. Near some of these works, whole forests were cut down, and fuel could be a bigger expense than labour. Some producers therefore let the brine drip over walls of brushwood first, so that the wind removed part of the water before boiling began. In some regions people dug solid rock salt from the ground. Mines in the Austrian Alps were being worked well before the Roman period, and the salt has preserved wooden tools, leather bags and even pieces of clothing left behind by the miners."
+      "text": "Salt was produced in several ways. Where the climate was hot and dry, seawater could be let into shallow ponds and left until the sun had driven off the water. In cooler, wetter places this was rarely practical, and brine from the sea or from salt springs was boiled in pans over fires, a method that consumed enormous quantities of wood. Near some of these works, whole forests were cut down, and feeding the fires could cost more than labour. Some producers therefore let the brine drip over walls of brushwood first, so that the wind removed part of the water before boiling began. In some regions people dug solid rock salt from the ground. Mines in the Austrian Alps were being worked well before the Roman period, and the salt has preserved wooden tools, leather bags and even pieces of clothing left behind by the miners."
      },
      {
       "label": "C",
@@ -1138,46 +1167,46 @@
        },
        {
         "n": 4,
-        "before": "Main historical use of salt:",
-        "after": "of food",
+        "before": "More important historically than flavour: its role in",
+        "after": "",
         "answers": [
          "preservation"
         ],
-        "why": "Paragraph C: not flavour but preservation."
+        "why": "Paragraph C: 'Its chief value in the past was not flavour but preservation.'"
        },
        {
         "n": 5,
-        "before": "Trade in salted herring and",
-        "after": "enriched some ports",
+        "before": "Some ports grew wealthy by dealing in herring and",
+        "after": "",
         "answers": [
          "cod"
         ],
-        "why": "Paragraph C: salted herring and cod."
+        "why": "Paragraph C: 'The great trade in salted herring and cod made several European ports rich.'"
        },
        {
         "n": 6,
-        "before": "France: different tax rates led to",
-        "after": "",
+        "before": "France: because the tax was uneven,",
+        "after": "became more common",
         "answers": [
          "smuggling"
         ],
-        "why": "Paragraph D: which encouraged smuggling."
+        "why": "Paragraph D: rates differed between provinces, 'which encouraged smuggling'."
        },
        {
         "n": 7,
-        "before": "West Africa: slabs of salt were exchanged for",
-        "after": "and other goods",
+        "before": "West Africa: merchants bringing slabs from the desert could obtain other goods as well as",
+        "after": "",
         "answers": [
          "gold"
         ],
-        "why": "Paragraph E: exchanged for gold."
+        "why": "Paragraph E: slabs were taken to markets 'where they were exchanged for gold and other goods'."
        }
       ],
       "title": "Salt: production, use and trade"
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 8,
@@ -1187,33 +1216,33 @@
        },
        {
         "n": 9,
-        "q": "The Austrian mines were first opened by the Romans.",
+        "q": "Rock salt was first dug from the Austrian Alps during the Roman period.",
         "answer": "FALSE",
-        "why": "Paragraph B: they were being worked well before the Roman period."
+        "why": "Paragraph B: the mines 'were being worked well before the Roman period'."
        },
        {
         "n": 10,
-        "q": "Gandhi's march ended with his arrest on the beach.",
+        "q": "Gandhi's march led the British to change the rules on making salt.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph D says he broke the law but does not describe an arrest."
+        "why": "Paragraph D describes the march and the breaking of the law, but not how the British responded."
        },
        {
         "n": 11,
-        "q": "There is solid proof that Roman soldiers received salt as their wages.",
+        "q": "The belief that the word salary is connected with salt is mistaken.",
         "answer": "FALSE",
-        "why": "Paragraph E: there is no good evidence."
+        "why": "Paragraph E: 'The word does come from the Latin for salt'; only the story about soldiers' wages lacks evidence."
        },
        {
         "n": 12,
-        "q": "Most salt produced today is not used as food.",
+        "q": "Food accounts for less than half of the salt used today.",
         "answer": "TRUE",
-        "why": "Paragraph F: only a small share is eaten."
+        "why": "Paragraph F: 'only a small share of the world's salt is eaten. Most goes into the chemical industry' or is used on roads."
        },
        {
         "n": 13,
-        "q": "Iodine added to salt costs manufacturers very little.",
+        "q": "Adding iodine changes the taste of table salt slightly.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph F mentions the benefit but not the cost."
+        "why": "Paragraph F mentions the health benefit of iodine but not its effect on taste."
        }
       ]
      }
@@ -1254,39 +1283,39 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-viii.",
       "options": [
        {
         "key": "i",
-        "text": "Trying out the completed structure"
+        "text": "A rehearsal before opening"
        },
        {
         "key": "ii",
-        "text": "Checking a design before building begins"
+        "text": "Predicting how a structure will behave"
        },
        {
         "key": "iii",
-        "text": "Money as an obstacle"
+        "text": "Priorities when resources are short"
        },
        {
         "key": "iv",
-        "text": "What the eye and the hand can find"
+        "text": "Traditional methods that are still relied on"
        },
        {
         "key": "v",
-        "text": "Looking beneath the surface"
+        "text": "Finding faults that are hidden from view"
        },
        {
         "key": "vi",
-        "text": "Constant monitoring and its limits"
+        "text": "More information than is easy to use"
        },
        {
         "key": "vii",
-        "text": "How bridges are built over deep water"
+        "text": "Protecting foundations from moving water"
        },
        {
         "key": "viii",
-        "text": "Training the next generation of inspectors"
+        "text": "Why experienced staff are hard to find"
        }
       ],
       "items": [
@@ -1294,37 +1323,37 @@
         "n": 14,
         "q": "Paragraph B",
         "answer": "ii",
-        "why": "B describes calculations and wind tunnel models before construction."
+        "why": "Paragraph B describes calculations and wind tunnel models used before construction."
        },
        {
         "n": 15,
         "q": "Paragraph C",
         "answer": "i",
-        "why": "C describes load testing a finished bridge."
+        "why": "Paragraph C describes loading a finished bridge with lorries 'before the public is admitted'."
        },
        {
         "n": 16,
         "q": "Paragraph D",
         "answer": "iv",
-        "why": "D concerns visual inspection and hammer tapping."
+        "why": "Paragraph D: the commonest check 'is also the oldest: a trained person looking at it'. Scour is only one detail."
        },
        {
         "n": 17,
         "q": "Paragraph E",
         "answer": "v",
-        "why": "E describes methods that find hidden damage."
+        "why": "Paragraph E: 'Much damage, however, cannot be seen', and methods such as ultrasonic testing find it."
        },
        {
         "n": 18,
         "q": "Paragraph F",
         "answer": "vi",
-        "why": "F covers continuous sensors and the difficulty of the data."
+        "why": "Paragraph F: sensors produce 'a vast quantity of data', and sorting out genuine warnings is difficult."
        },
        {
         "n": 19,
         "q": "Paragraph G",
         "answer": "iii",
-        "why": "G says budgets have not kept pace."
+        "why": "Paragraph G: budgets have not kept pace, so some authorities rank bridges and 'spend accordingly'."
        }
       ]
      },
@@ -1336,39 +1365,39 @@
       "items": [
        {
         "n": 20,
-        "before": "In what piece of equipment are physical models of long bridges often tested?",
+        "before": "Where are models of long, slender bridges tried out?",
         "after": "",
         "answers": [
          "wind tunnel"
         ],
-        "why": "Paragraph B: placed in a wind tunnel."
+        "why": "Paragraph B: a physical model is often 'placed in a wind tunnel'."
        },
        {
         "n": 21,
-        "before": "What is the name for the washing away of the river bed around foundations?",
+        "before": "Which process, caused by the current, often leads to bridge failure?",
         "after": "",
         "answers": [
          "scour"
         ],
-        "why": "Paragraph D: a process known as scour."
+        "why": "Paragraph D: scour is 'among the most frequent causes of bridge failure'."
        },
        {
         "n": 22,
-        "before": "What is the name for the effect on steel of being loaded and unloaded very many times?",
+        "before": "What effect of repeated loading causes steel to crack?",
         "after": "",
         "answers": [
          "fatigue"
         ],
-        "why": "Paragraph E: fatigue, the effect of being loaded and unloaded millions of times."
+        "why": "Paragraph E: 'Steel can develop tiny cracks through fatigue'."
        },
        {
         "n": 23,
-        "before": "Which method can show where steel bars lie inside concrete?",
+        "before": "What can be used to discover water inside concrete?",
         "after": "",
         "answers": [
          "radar"
         ],
-        "why": "Paragraph E: radar can reveal the position of steel bars."
+        "why": "Paragraph E: radar can 'show places where water has collected'."
        }
       ]
      },
@@ -1380,37 +1409,37 @@
         "n": 24,
         "q": "In a load test, engineers are mainly interested in",
         "options": [
-         "A how many lorries the bridge can hold before it breaks.",
-         "B whether the movement matches what was expected.",
-         "C the weight of the sand and gravel.",
-         "D how quickly traffic can cross."
+         "A how much weight the bridge can bear without damage.",
+         "B how closely the bending agrees with earlier calculations.",
+         "C how the bridge compares with others of its type.",
+         "D how changes of temperature affect the deck."
         ],
         "answer": "B",
-        "why": "Paragraph C: the figure matters less than the comparison."
+        "why": "Paragraph C: 'The figure matters less than the comparison', that is, whether the movement 'is close to what was predicted'."
        },
        {
         "n": 25,
         "q": "Why might an inspector strike concrete with a hammer?",
         "options": [
-         "A to remove rust",
-         "B to tighten bolts",
-         "C to measure its age",
-         "D to detect separation inside it"
+         "A to loosen rust that is covering a crack",
+         "B to find bolts that have worked loose",
+         "C to locate the steel bars within it",
+         "D to learn whether a layer has come apart"
         ],
         "answer": "D",
-        "why": "Paragraph D: a hollow note suggests a layer has separated."
+        "why": "Paragraph D: 'a hollow note suggests that a layer has separated inside'. Radar is used to find steel bars."
        },
        {
         "n": 26,
         "q": "What does the writer say about sensors?",
         "options": [
-         "A They support human inspection but do not replace it.",
-         "B They are too expensive for large bridges.",
-         "C They are unaffected by the weather.",
-         "D They have made load tests unnecessary."
+         "A They cannot take the place of human inspectors.",
+         "B They are most useful when first installed.",
+         "C They record too little data to be reliable.",
+         "D They detect only the effects of heavy traffic."
         ],
         "answer": "A",
-        "why": "Paragraph F: a supplement to inspection rather than a replacement."
+        "why": "Paragraph F: they are 'a supplement to inspection rather than a replacement for it'. They produce a vast quantity of data and need months of readings."
        }
       ]
      }
@@ -1501,7 +1530,7 @@
      },
      {
       "type": "match",
-      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
       "options": [
        {
         "key": "A",
@@ -1509,23 +1538,23 @@
        },
        {
         "key": "B",
-        "text": "because it encourages a false sense of safety."
+        "text": "because it implies that the danger has been removed."
        },
        {
         "key": "C",
-        "text": "when something unexpected occurs."
+        "text": "if the situation suddenly changes."
        },
        {
         "key": "D",
-        "text": "because the hands are not free."
+        "text": "because people lack the willpower to obey it."
        },
        {
         "key": "E",
-        "text": "since some jobs involve constantly dealing with people."
+        "text": "since responding to others is the main part of certain jobs."
        },
        {
         "key": "F",
-        "text": "when the radio is too loud."
+        "text": "when it has been learned only recently."
        }
       ],
       "items": [
@@ -1539,25 +1568,25 @@
         "n": 32,
         "q": "A law allowing hands-free calls may be harmful",
         "answer": "B",
-        "why": "Paragraph D: suggesting that one is safe."
+        "why": "Paragraph D: such laws 'may do harm by suggesting that one is safe'."
        },
        {
         "n": 33,
         "q": "A well-practised activity takes back our attention",
         "answer": "C",
-        "why": "Paragraph E: when something unexpected happens."
+        "why": "Paragraph E: 'When something unexpected happens, however, the automatic task reclaims our attention'."
        },
        {
         "n": 34,
         "q": "A ban on interruptions in offices would be unsuitable",
         "answer": "E",
-        "why": "Paragraph F: some work consists largely of responding to other people."
+        "why": "Paragraph F: 'some work consists largely of responding to other people'. Willpower is mentioned as a separate point."
        }
       ]
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 35,
@@ -1567,44 +1596,44 @@
        },
        {
         "n": 36,
-        "q": "Young people switch between tasks more skilfully than older people.",
-        "answer": "NOT GIVEN",
-        "why": "The passage makes no comparison by age."
+        "q": "Talking to a passenger is as risky for a driver as talking to a distant caller.",
+        "answer": "NO",
+        "why": "Paragraph D: a passenger, 'by contrast, tends to fall silent when the road becomes difficult'."
        },
        {
         "n": 37,
-        "q": "The main danger of phoning while driving lies in using the hands.",
-        "answer": "NO",
-        "why": "Paragraph D: the difficulty was never mainly in the hands."
+        "q": "Supertaskers are more common in some professions than in others.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph E says supertaskers are rare but does not link them to any profession."
        },
        {
         "n": 38,
-        "q": "Many people wrongly believe that they are supertaskers.",
+        "q": "The number of people who think they are supertaskers is greater than the number who are.",
         "answer": "YES",
-        "why": "Paragraph E: far more people believe they belong to this group than possibly can."
+        "why": "Paragraph E: 'far more people believe they belong to this group than possibly can'."
        },
        {
         "n": 39,
-        "q": "Individuals could solve the problem entirely through willpower.",
+        "q": "Avoiding distraction is simply a matter of personal determination.",
         "answer": "NO",
-        "why": "Paragraph F: the writer does not think willpower can solve everything."
+        "why": "Paragraph F: the writer does not think 'that individuals can solve everything by willpower, when so many devices are designed to summon them'."
        }
       ]
      },
      {
       "type": "gap",
-      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the sentence below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
       "layout": "sentences",
       "items": [
        {
         "n": 40,
-        "before": "The writer suggests protecting important tasks, possibly for up to an",
-        "after": "at a time.",
+        "before": "A realistic goal would be to protect the most important tasks for an",
+        "after": "or less at a time.",
         "answers": [
          "hour"
         ],
-        "why": "Paragraph F: for no more than an hour at a time."
+        "why": "Paragraph F: 'perhaps for no more than an hour at a time'."
        }
       ]
      }
@@ -1614,7 +1643,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The table below shows the average number of cinema visits per person per year in five countries in 1995, 2005 and 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table below shows the average number of cinema visits per person per year in five countries in 1995, 2005 and 2015.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "table",
     "title": "Average cinema visits per person per year",
@@ -1671,7 +1700,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many towns and cities, public transport services are being reduced because there is not enough money to run them. What problems does this cause, and what measures could be taken to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many towns and cities, public transport services are being reduced because there is not enough money to run them. What problems does this cause, and what measures could be taken to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Cuts to bus and train services have become common in places where local budgets are under pressure. This creates difficulties for both individuals and the wider community, but there are realistic ways of addressing them.\n\nThe most immediate problem is that people without cars lose access to essential places. Teenagers, many elderly residents and those on low incomes may find it hard to reach work, college or a doctor. A nurse who finishes a shift late at night, for instance, may have to pay for a taxi or give up the job. A second problem is that those who can drive are likely to do so more, which worsens congestion and air pollution. Fewer services can also start a downward spiral, because an unreliable timetable drives passengers away, income falls and further cuts follow.\n\nOne solution is to find a more stable source of money. Some cities charge drivers for entering the busiest areas, or for parking at large workplaces, and spend the revenue on buses. This has the advantage of discouraging car use while improving the alternative. Another measure is to run services more efficiently. In rural areas, where large buses often travel almost empty, small vehicles that can be booked in advance might serve more people at a lower cost. National governments could also provide funding over several years rather than one, so that operators can plan and invest.\n\nIn conclusion, reducing public transport isolates vulnerable people and adds to traffic. These effects can be limited if authorities raise reliable funds, partly from road users, and adapt services to the number of people who actually need them.",
    "modelNotes": [
     "Task Response: both parts of the question, problems and solutions, are answered in full.",
@@ -1754,6 +1783,132 @@
     "q": "Do you think young people care about brands?",
     "sample": "Many do, because a brand can be a way of fitting in. But I've also noticed that second-hand clothes are fashionable now, which would have been unthinkable to some of my friends a few years ago."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    24,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

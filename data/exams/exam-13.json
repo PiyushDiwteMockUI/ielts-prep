@@ -130,11 +130,11 @@
      },
      {
       "s": "B",
-      "t": "My parents send me 800, and I'm hoping to earn about another three hundred working in a cafe. But I can't count on the job yet, so just put 800."
+      "t": "My parents were going to send me 800, but the rent's lower than we expected, so we've settled on 750. I'm hoping to earn another three hundred working in a cafe, though nobody's offered me anything yet."
      },
      {
       "s": "A",
-      "t": "800 it is. Let me tell you about the features. There's no monthly fee for as long as you're a student."
+      "t": "Then I'll leave the job out until it's definite. Let me tell you about the features. There's no monthly fee for as long as you're a student."
      },
      {
       "s": "B",
@@ -142,11 +142,11 @@
      },
      {
       "s": "A",
-      "t": "You can apply for one. In the first year the limit is 500 pounds, interest free. It goes up to a thousand in later years, but not straight away."
+      "t": "You can apply for one. The leaflet there says a thousand pounds, but that's only for people in their final year now. You'd begin with 500, interest free."
      },
      {
       "s": "B",
-      "t": "500 is probably plenty. I saw a poster about a free gift for new students. Is that still going?"
+      "t": "That's probably plenty. I saw a poster about a free gift for new students. Is that still going?"
      },
      {
       "s": "A",
@@ -182,15 +182,15 @@
      },
      {
       "s": "A",
-      "t": "You can do that online. There's a fee for each transfer, but it's lower if you do it in the app than at the counter."
+      "t": "You can do that here, over the phone or on your mobile. There's a fee for each transfer. Phoning us used to be the cheapest way, but now that costs the same as coming in. It's only in the app that you pay less."
      },
      {
       "s": "B",
-      "t": "I'll use the app. Is there anything else I should watch out for?"
+      "t": "I'll do it that way, then. And if I travel, should I look up the exchange rate first?"
      },
      {
       "s": "A",
-      "t": "Using the card at machines overseas can be expensive, so check the charges before you travel. And never tell anyone your number, even someone who says they're calling from the bank."
+      "t": "The rate's the same whoever you bank with, and the card's accepted nearly everywhere. What catches people out is cash machines overseas. Some of them charge a lot, so find that out before you go. And never tell anyone your number, even someone who says they're calling from the bank."
      },
      {
       "s": "B",
@@ -244,21 +244,21 @@
        },
        {
         "n": 5,
-        "before": "Expected monthly payments in: £",
+        "before": "Amount likely to be paid in each month: £",
         "after": "",
         "answers": [
-         "800"
+         "750"
         ],
-        "why": "The cafe job is uncertain, so 'just put 800'."
+        "why": "The first figure was 800 'but the rent's lower than we expected, so we've settled on 750'. The cafe money is left out."
        },
        {
         "n": 6,
-        "before": "First-year overdraft limit: £",
+        "before": "Overdraft available to new students: £",
         "after": "",
         "answers": [
          "500"
         ],
-        "why": "'In the first year the limit is 500 pounds.'"
+        "why": "A thousand is only for final-year students. 'You'd begin with 500, interest free.'"
        },
        {
         "n": 7,
@@ -288,25 +288,25 @@
        },
        {
         "n": 9,
-        "q": "Sending money abroad is cheaper if it is done",
+        "q": "What is now the least expensive way for Daniel to send money abroad?",
         "options": [
-         "A at the counter.",
-         "B by telephone.",
-         "C in the app."
+         "A at the counter",
+         "B by telephone",
+         "C in the app"
         ],
         "answer": "C",
-        "why": "'It's lower if you do it in the app than at the counter.'"
+        "why": "Phoning used to be cheapest, but now 'It's only in the app that you pay less.'"
        },
        {
         "n": 10,
-        "q": "What does the employee warn Daniel to check before travelling?",
+        "q": "What does the employee recommend finding out before a trip?",
         "options": [
-         "A the exchange rate",
-         "B the charges for using machines overseas",
-         "C the expiry date of his card"
+         "A the current rate of exchange",
+         "B the cost of withdrawing cash",
+         "C whether the card will be accepted"
         ],
         "answer": "B",
-        "why": "'Using the card at machines overseas can be expensive, so check the charges.'"
+        "why": "She says the rate and acceptance are not a problem, but 'What catches people out is cash machines overseas. Some of them charge a lot, so find that out before you go.'"
        }
       ]
      }
@@ -350,7 +350,7 @@
      },
      {
       "s": "A",
-      "t": "Many of you have asked whether you should bring a CV. You can, but most recruiters prefer not to collect paper these days. What they do want is for you to scan the code on their stand, which sends them your details."
+      "t": "Many of you have asked whether you should bring a CV. You can, but most recruiters prefer not to collect paper these days. Last year they gave out cards and asked you to write to them afterwards, but hardly anybody got round to sending an email. So now there's a square code on each stand. Just point your phone at it, and they'll have everything they need."
      },
      {
       "s": "A",
@@ -362,15 +362,15 @@
      },
      {
       "s": "A",
-      "t": "The fair runs from ten until four. It's usually packed around lunchtime, between twelve and two. If you'd like a proper conversation, I'd come in the last hour, when the crowds have thinned out. The opening hour is busier than you might expect, because everyone has the same idea about getting here early."
+      "t": "The fair runs from ten until four. It's usually packed around lunchtime, between twelve and two. If you'd like a proper conversation, you may be tempted to get here as the doors open, but everyone else has the same idea. I'd leave it until after three, when the crowds have thinned out."
      },
      {
       "s": "A",
-      "t": "Two other things before I describe the rooms. Please don't eat in the sports hall, because we're not allowed to by the building managers. There's a cafe by the front doors. And if you have a few minutes on your way out, fill in our feedback form. Everyone who does will be entered in a draw to win a tablet computer. We used to give away book vouchers, but not many people seemed interested in those."
+      "t": "Two other things before I describe the rooms. Please don't eat in the sports hall, because we're not allowed to by the building managers. There's a cafe by the front doors. And if you have a few minutes on your way out, fill in our feedback form. Everyone who does will be entered in a draw. We used to give away book vouchers, but not many people seemed interested in those. Somebody suggested a restaurant meal, but in the end we decided on a tablet computer."
      },
      {
       "s": "A",
-      "t": "Now let me tell you what's happening in each of the rooms. The Blue Room, which is just on your left, is where you can have your CV looked at. Our advisers will give you fifteen minutes each. In previous years this room was used for practice interviews, but those have moved."
+      "t": "Now let me tell you what's happening in each of the rooms. The Blue Room, which is just on your left, is where our advisers will go through what you've written about yourself and suggest improvements. You get fifteen minutes each. In previous years this room was used for practice interviews, but those have moved."
      },
      {
       "s": "A",
@@ -378,7 +378,7 @@
      },
      {
       "s": "A",
-      "t": "Next, the Gallery, upstairs. A photographer will be there all day, taking portraits that you can use on your professional profile. It's free, which I think is a pretty good deal."
+      "t": "Next, the Gallery, upstairs. We'd planned to put the talks up there, but there weren't enough seats. Instead, someone with a camera will be there all day, to help you look your best on your professional profile. It's free, which I think is a pretty good deal."
      },
      {
       "s": "A",
@@ -386,7 +386,7 @@
      },
      {
       "s": "A",
-      "t": "The Library Annexe is where employers are giving short talks. There's one every half hour. You might think that's where you'd find information about further study, but postgraduate advice has its own area."
+      "t": "The Library Annexe is where you can find out what a firm is really like to work for. Someone from a different company will be speaking every half hour. You might think that's where you'd find information about further study, but postgraduate advice has its own area."
      },
      {
       "s": "A",
@@ -394,7 +394,7 @@
      },
      {
       "s": "A",
-      "t": "Finally, the Red Room. If you're thinking of starting a business of your own, that's the place for you. Some recent graduates will talk about how they got going, and what they wish they'd known."
+      "t": "Finally, the Red Room. Some of you will remember it as the place to ask about jobs overseas, but we couldn't offer that this time. Instead, if you don't like the idea of having a boss, that's the place for you. Some recent graduates who work for themselves will talk about how they got going, and what they wish they'd known."
      },
      {
       "s": "A",
@@ -414,62 +414,62 @@
         "n": 11,
         "q": "Why are there more employers this year?",
         "options": [
-         "A The fair has moved to a larger building.",
-         "B Additional rooms are being used.",
+         "A Additional rooms are being used.",
+         "B The fair has moved to a larger building.",
          "C The fair now lasts longer."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "'We're now spreading things across the neighbouring rooms as well.'"
        },
        {
         "n": 12,
-        "q": "What does Marcus advise students to do?",
+        "q": "What is Marcus's main advice to students?",
         "options": [
-         "A collect as many leaflets as possible",
-         "B visit every stand briefly",
-         "C choose a few employers beforehand"
+         "A to gather information from as many stands as possible",
+         "B to begin with the largest firms",
+         "C to be selective about whom they approach"
         ],
         "answer": "C",
-        "why": "'It's much better to pick five or six organisations in advance.'"
+        "why": "'Don't try to visit every stand.' He says 'It's much better to pick five or six organisations in advance'."
        },
        {
         "n": 13,
-        "q": "How do most recruiters want to receive students' details?",
+        "q": "How will most recruiters collect students' details this year?",
         "options": [
-         "A on paper",
-         "B by scanning a code",
-         "C by email after the fair"
+         "A on a printed CV",
+         "B by means of a phone",
+         "C in an email"
         ],
         "answer": "B",
-        "why": "They want you 'to scan the code on their stand'."
+        "why": "Paper is not wanted and the emails failed last year. 'Just point your phone at it, and they'll have everything they need.'"
        },
        {
         "n": 14,
-        "q": "When does Marcus recommend coming for a long conversation?",
+        "q": "When does Marcus suggest coming for a longer conversation?",
         "options": [
-         "A at the start",
-         "B at lunchtime",
-         "C in the final hour"
+         "A as soon as the fair opens",
+         "B in the middle of the day",
+         "C shortly before the fair closes"
         ],
         "answer": "C",
-        "why": "'I'd come in the last hour, when the crowds have thinned out.'"
+        "why": "The fair ends at four and he says 'I'd leave it until after three, when the crowds have thinned out.'"
        },
        {
         "n": 15,
-        "q": "What can students win by completing the feedback form?",
+        "q": "What is this year's prize for completing the feedback form?",
         "options": [
-         "A a tablet computer",
+         "A an electronic device",
          "B a book voucher",
-         "C a free photograph"
+         "C a meal"
         ],
         "answer": "A",
-        "why": "They are 'entered in a draw to win a tablet computer'."
+        "why": "Vouchers were given in the past and a meal was only suggested, 'but in the end we decided on a tablet computer'."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What can students do in each room? Choose your answers from the box and write the correct letter, A to G, next to Questions 16 to 20.",
+      "instructions": "What can students do in each room? Choose your answers from the box and write the correct letter, A-G, next to Questions 16-20.",
       "options": [
        {
         "key": "A",
@@ -505,19 +505,19 @@
         "n": 16,
         "q": "Blue Room",
         "answer": "A",
-        "why": "'The Blue Room ... is where you can have your CV looked at.'"
+        "why": "'our advisers will go through what you've written about yourself and suggest improvements'. Practice interviews have moved elsewhere."
        },
        {
         "n": 17,
         "q": "Gallery",
         "answer": "C",
-        "why": "'A photographer will be there all day, taking portraits.'"
+        "why": "The talks were only planned for this room. 'Instead, someone with a camera will be there all day'."
        },
        {
         "n": 18,
         "q": "Library Annexe",
         "answer": "D",
-        "why": "'The Library Annexe is where employers are giving short talks.'"
+        "why": "'Someone from a different company will be speaking every half hour.'"
        },
        {
         "n": 19,
@@ -529,7 +529,7 @@
         "n": 20,
         "q": "Red Room",
         "answer": "F",
-        "why": "It is for those 'thinking of starting a business of your own'."
+        "why": "Jobs overseas are not offered this time. The room is for those who 'don't like the idea of having a boss', with talks by graduates 'who work for themselves'."
        }
       ]
      }
@@ -695,7 +695,7 @@
      },
      {
       "s": "B",
-      "t": "Honestly, the modelling package was easier than I expected. What took ages was checking its results by hand, to be sure they were reasonable."
+      "t": "Honestly, the modelling package was easier than I expected. What took ages was working out the main figures again on paper, to be sure they were reasonable."
      },
      {
       "s": "B",
@@ -719,7 +719,7 @@
      },
      {
       "s": "A",
-      "t": "I wouldn't. Your audience will include people from the council. Start with the site and the problem you're solving. Show the structure after that, and keep the numbers for questions."
+      "t": "I wouldn't. Your audience will include people from the council. What they'll want to know first is where it's going and why anyone needs it. Show the structure after that, and keep the numbers for questions."
      },
      {
       "s": "C",
@@ -778,20 +778,20 @@
        },
        {
         "n": 24,
-        "q": "Which situation have the students not yet analysed?",
+        "q": "Which situation must the students still analyse?",
         "options": [
          "A changes in temperature",
-         "B people on only one half of the bridge",
+         "B an uneven spread of people",
          "C strong winds"
         ],
         "answer": "B",
-        "why": "They checked wind and temperature 'but not that', meaning half loading."
+        "why": "The tutor asks about 'when one half is loaded and the other is empty'. They have done wind and temperature 'but not that'."
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -803,12 +803,12 @@
          "A the dimensions",
          "B the drainage of the deck",
          "C the foundations",
-         "D the ramps",
-         "E the lighting"
+         "D the lighting",
+         "E the ramps"
         ],
         "answers": [
          "B",
-         "D"
+         "E"
         ],
         "why": "He cannot find drainage drawings and also wants 'a view showing the ramps'."
        }
@@ -820,47 +820,47 @@
       "items": [
        {
         "n": 27,
-        "q": "What took Hannah the most time?",
+        "q": "Which part of the computer modelling took longest?",
         "options": [
-         "A learning to use the software",
-         "B checking the results by hand",
-         "C preparing the materials list"
+         "A learning how to use the package",
+         "B confirming that the results made sense",
+         "C entering the units correctly"
         ],
         "answer": "B",
-        "why": "'What took ages was checking its results by hand.'"
+        "why": "'What took ages was working out the main figures again on paper, to be sure they were reasonable.' The units were a single mistake."
        },
        {
         "n": 28,
-        "q": "What has been most difficult about working together?",
+        "q": "What has been the students' main difficulty in working together?",
         "options": [
-         "A dividing up the tasks",
-         "B losing two group members",
-         "C finding times to meet in the laboratory"
+         "A sharing out the tasks",
+         "B managing with a smaller group",
+         "C arranging to work side by side"
         ],
         "answer": "C",
-        "why": "'The hard part has been finding times when we can both be in the lab.'"
+        "why": "'The hard part has been finding times when we can both be in the lab.' Losing two people was 'manageable'."
        },
        {
         "n": 29,
         "q": "The tutor advises the students to begin their presentation with",
         "options": [
-         "A the site and the problem.",
-         "B the calculations.",
-         "C the structure."
+         "A the location and purpose of the bridge.",
+         "B the results of the calculations.",
+         "C the form of the structure."
         ],
         "answer": "A",
-        "why": "'Start with the site and the problem you're solving.'"
+        "why": "'What they'll want to know first is where it's going and why anyone needs it.' The structure comes 'after that'."
        },
        {
         "n": 30,
-        "q": "What does the tutor say about a physical model?",
+        "q": "What is the tutor's opinion of building a physical model?",
         "options": [
-         "A It is essential for the council.",
-         "B It is probably not worth making.",
-         "C It should be built by Friday."
+         "A The council will expect to see one.",
+         "B A picture would do the job equally well.",
+         "C There is enough time to complete one."
         ],
         "answer": "B",
-        "why": "'Only if you have time, and I doubt you do.'"
+        "why": "He doubts they have time and says 'A good computer image will serve just as well.'"
        }
       ]
      }
@@ -941,12 +941,12 @@
       "items": [
        {
         "n": 31,
-        "before": "Flow equals",
-        "after": "multiplied by speed",
+        "before": "The number of vehicles on a given stretch of road is called",
+        "after": "",
         "answers": [
          "density"
         ],
-        "why": "'Flow equals density multiplied by speed.'"
+        "why": "'The third is density, which is the number of vehicles occupying a given length of road'. Flow is the number passing a fixed point."
        },
        {
         "n": 32,
@@ -1014,12 +1014,12 @@
        },
        {
         "n": 39,
-        "before": "Extra lanes fill up because of induced",
+        "before": "The extra travel that wider roads encourage is known as induced",
         "after": "",
         "answers": [
          "demand"
         ],
-        "why": "'A phenomenon called induced demand.'"
+        "why": "Easier journeys lead more people to travel, 'a phenomenon called induced demand'."
        },
        {
         "n": 40,
@@ -1055,7 +1055,7 @@
      },
      {
       "label": "D",
-      "text": "The solution came from an American who had spent years experimenting, often in great poverty. In 1839 Charles Goodyear found that rubber heated together with sulphur did not melt but instead became tough and elastic over a wide range of temperatures. The process was later named vulcanisation, after the Roman god of fire. Goodyear was slow to patent his discovery abroad, and an English manufacturer who had examined samples of his work secured the British rights first. Goodyear fought several court cases and died deeply in debt. The story that he stumbled on the answer by dropping a mixture onto a hot stove is often repeated, although he himself insisted that only a person who had spent years watching the material would have understood what he saw. The rubber he produced could be stretched repeatedly and still return to its original shape."
+      "text": "The solution came from an American who had spent years experimenting, often in great poverty. In 1839, after disappointing trials with magnesia and lime, Charles Goodyear found that rubber heated together with sulphur did not melt but instead became tough and elastic over a wide range of temperatures. The process was later named vulcanisation, after the Roman god of fire. Goodyear was slow to patent his discovery abroad, and an English manufacturer who had examined samples of his work secured the British rights first. Goodyear fought several court cases and died deeply in debt. The story that he stumbled on the answer by dropping a mixture onto a hot stove is often repeated, although he himself insisted that only a person who had spent years watching the material would have understood what he saw. The rubber he produced could be stretched repeatedly and still return to its original shape."
      },
      {
       "label": "E",
@@ -1106,55 +1106,55 @@
        },
        {
         "n": 4,
-        "before": "Goodyear discovered that heating rubber with",
-        "after": "made it far more stable.",
+        "before": "The ingredient that finally enabled Goodyear to make a stable material was",
+        "after": ".",
         "answers": [
          "sulphur",
          "sulfur"
         ],
-        "why": "Paragraph D: rubber heated together with sulphur."
+        "why": "Paragraph D: magnesia and lime had disappointed, but rubber heated together with sulphur became tough and elastic."
        },
        {
         "n": 5,
-        "before": "Wealthy traders in Manaus paid for the construction of an",
-        "after": "house.",
+        "before": "Merchants used some of their profits to provide Manaus with a venue for",
+        "after": ".",
         "answers": [
          "opera"
         ],
-        "why": "Paragraph E: built an opera house."
+        "why": "Paragraph E: they built an opera house in the jungle city of Manaus."
        },
        {
         "n": 6,
-        "before": "Trees grown in Asia were safe from the leaf",
+        "before": "One reason why the trees did well in Asia was the absence of a",
         "after": "found in South America.",
         "answers": [
          "disease"
         ],
-        "why": "Paragraph F: far from the leaf disease."
+        "why": "Paragraph F: they were planted far from the leaf disease that attacks the tree in its homeland."
        }
       ]
      },
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 7,
-        "q": "Ancient rubber balls have survived to the present day.",
+        "q": "Wet conditions helped some early rubber objects to survive.",
         "answer": "TRUE",
-        "why": "Paragraph A: balls over three thousand years old have been recovered."
+        "why": "Paragraph A: several balls were preserved for more than three thousand years in waterlogged ground."
        },
        {
         "n": 8,
-        "q": "Europeans began making use of rubber as soon as they heard of it.",
+        "q": "Samples sent by a French expedition quickly led to the widespread use of rubber in Europe.",
         "answer": "FALSE",
-        "why": "Paragraph B: little serious interest for another two hundred years."
+        "why": "Paragraph B: after the samples arrived, Europeans still saw the material as a curiosity that was difficult to transport and shape."
        },
        {
         "n": 9,
-        "q": "Some American rubber firms failed because their goods melted in warm weather.",
+        "q": "Hot weather contributed to the failure of some businesses in the United States.",
         "answer": "TRUE",
-        "why": "Paragraph C: companies collapsed when customers returned melted products."
+        "why": "Paragraph C: companies collapsed when customers returned melted products during a warm summer."
        },
        {
         "n": 10,
@@ -1164,9 +1164,9 @@
        },
        {
         "n": 11,
-        "q": "Workers collecting latex in the Amazon were generally well rewarded.",
+        "q": "Rubber workers in the Amazon suffered worse conditions than those in any part of Africa.",
         "answer": "FALSE",
-        "why": "Paragraph E: they were often trapped by debt and cruelly treated."
+        "why": "Paragraph E: conditions in parts of central Africa were worse still than those in the Amazon."
        },
        {
         "n": 12,
@@ -1205,7 +1205,7 @@
      },
      {
       "label": "E",
-      "text": "Studies of immigrant families allow some of these ideas to be tested. A long-running project in Canada found that older children, aged around eight to ten at arrival, initially learned faster than younger ones, especially in vocabulary and in the language needed for schoolwork. Within several years, however, those who had arrived youngest had generally caught up, and they were more likely to be mistaken for native speakers. Early starting seems to matter more for pronunciation than for almost anything else. The researchers were careful to point out that the children differed in many ways besides age, including how much schooling they had had before moving and how often they used the new language outside class. Such factors can easily matter as much as the age of arrival itself."
+      "text": "Studies of immigrant families allow some of these ideas to be tested. A long-running project in Canada found that older children, aged around eight to ten at arrival, initially learned faster than younger ones, not so much in accent as in vocabulary and in the language needed for schoolwork. Within several years, however, those who had arrived youngest had generally caught up, and they were more likely to be mistaken for native speakers. Early starting seems to matter more for pronunciation than for almost anything else. The researchers were careful to point out that the children differed in many ways besides age, including how much schooling they had had before moving and how often they used the new language outside class. Such factors can easily matter as much as the age of arrival itself."
      },
      {
       "label": "F",
@@ -1223,7 +1223,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Which paragraph, A to H, contains the following information?",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H.",
       "options": [
        {
         "key": "A",
@@ -1279,9 +1279,9 @@
        },
        {
         "n": 17,
-        "q": "suggestions for preserving the home language",
+        "q": "advice on how to stop a skill from being lost",
         "answer": "G",
-        "why": "Paragraph G: books, songs, visits and other speakers."
+        "why": "Paragraph G: families who want to keep the first language alive should provide books, songs, visits and other speakers."
        },
        {
         "n": 18,
@@ -1293,7 +1293,7 @@
      },
      {
       "type": "match",
-      "instructions": "Match each statement with the correct view of language learning, A, B or C. You may use any letter more than once.",
+      "instructions": "Look at the following statements (Questions 19-22) and the list of views of language learning below. Match each statement with the correct view, A, B or C. NB You may use any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -1345,39 +1345,39 @@
       "items": [
        {
         "n": 23,
-        "before": "In a Canadian study, children who arrived when they were older made quicker early progress, particularly in",
-        "after": "and school language.",
+        "before": "In a Canadian study, children who were older on arrival were ahead at first, mainly in terms of",
+        "after": "and the kind of language used for study.",
         "answers": [
          "vocabulary"
         ],
-        "why": "Paragraph E: especially in vocabulary."
+        "why": "Paragraph E: they learned faster, not so much in accent as in vocabulary and the language needed for schoolwork."
        },
        {
         "n": 24,
-        "before": "Later, the youngest arrivals had usually",
-        "after": "up.",
+        "before": "Later, those who had come at the youngest age were more often assumed to be",
+        "after": "speakers.",
         "answers": [
-         "caught"
+         "native"
         ],
-        "why": "Paragraph E: had generally caught up."
+        "why": "Paragraph E: the youngest arrivals were more likely to be mistaken for native speakers."
        },
        {
         "n": 25,
-        "before": "Many children also go through a",
-        "after": "period, when they mostly listen.",
+        "before": "Many children also have what is known as a",
+        "after": "period, when they take in the language without using it.",
         "answers": [
          "silent"
         ],
-        "why": "Paragraph F: a silent period."
+        "why": "Paragraph F: a silent period, in which they listen but say almost nothing. The critical period in paragraph C is a different idea."
        },
        {
         "n": 26,
-        "before": "Pushing them to talk then may make a shy pupil more",
+        "before": "If they are made to talk at this stage, reserved children may become more",
         "after": ".",
         "answers": [
          "anxious"
         ],
-        "why": "Paragraph F: can make a shy pupil more anxious."
+        "why": "Paragraph F: forcing speech can make a shy pupil more anxious."
        }
       ]
      }
@@ -1418,27 +1418,27 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "instructions": "Reading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-G from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
-        "text": "A claimed benefit to the environment"
+        "text": "An untested case for restoring a landscape"
        },
        {
         "key": "ii",
-        "text": "Valuable uses of the same methods for surviving species"
+        "text": "A more acceptable purpose for the same methods"
        },
        {
         "key": "iii",
-        "text": "Why the revived creature would not be the original"
+        "text": "The limits of what can really be recreated"
        },
        {
         "key": "iv",
-        "text": "Public enthusiasm around the world"
+        "text": "Why private investors have refused to pay"
        },
        {
         "key": "v",
-        "text": "Suffering that the process may cause"
+        "text": "The price paid by the creatures involved"
        },
        {
         "key": "vi",
@@ -1446,15 +1446,15 @@
        },
        {
         "key": "vii",
-        "text": "A diversion of limited resources"
+        "text": "What might be neglected as a result"
        },
        {
         "key": "viii",
-        "text": "Legal ownership of new animals"
+        "text": "How young animals learn to survive"
        },
        {
         "key": "ix",
-        "text": "The history of cloning"
+        "text": "A reason to stop all further research"
        }
       ],
       "items": [
@@ -1462,31 +1462,31 @@
         "n": 27,
         "q": "Paragraph B",
         "answer": "iii",
-        "why": "Paragraph B: the result would be an altered relative."
+        "why": "Paragraph B: the result would only resemble the lost animal, and for some species even that is impossible."
        },
        {
         "n": 28,
         "q": "Paragraph C",
         "answer": "i",
-        "why": "Paragraph C: grazers might restore grassland and keep soil cold."
+        "why": "Paragraph C: enthusiasts say grazers would restore the grassland, but this is untested on any meaningful scale."
        },
        {
         "n": 29,
         "q": "Paragraph D",
         "answer": "vii",
-        "why": "Paragraph D: money and attention would be drawn from conservation."
+        "why": "Paragraph D: money and a sense of urgency could be drawn away from saving living species. Private investors have in fact paid."
        },
        {
         "n": 30,
         "q": "Paragraph E",
         "answer": "v",
-        "why": "Paragraph E concerns the welfare of the animals."
+        "why": "Paragraph E: failed pregnancies, sickly young, risks to surrogate mothers and lonely animals. Learning from parents is only one detail."
        },
        {
         "n": 31,
         "q": "Paragraph F",
         "answer": "ii",
-        "why": "Paragraph F: the techniques could help rare living species."
+        "why": "Paragraph F: the writer would not ban the research, because the techniques could help rare living species, which is easier to defend."
        },
        {
         "n": 32,
@@ -1498,7 +1498,7 @@
      },
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 33,
@@ -1520,9 +1520,9 @@
        },
        {
         "n": 36,
-        "q": "Research into the revival of species ought to be prohibited.",
-        "answer": "NO",
-        "why": "Paragraph F: I would not ban the research."
+        "q": "Scientists should be allowed to continue developing these techniques.",
+        "answer": "YES",
+        "why": "Paragraph F: the writer would not ban the research and says the techniques have obvious value."
        },
        {
         "n": 37,
@@ -1552,12 +1552,12 @@
         "n": 39,
         "q": "What does the writer see as a weakness in the case made in paragraph C?",
         "options": [
-         "A Grazers would destroy the frozen soil.",
-         "B The necessary numbers could not be produced quickly enough.",
+         "A The necessary numbers could not be produced quickly enough.",
+         "B Grazers would destroy the frozen soil.",
          "C The northern lands are already grassland.",
          "D The animals would not eat young trees."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Paragraph C: many thousands are needed and they reproduce slowly."
        },
        {
@@ -1580,7 +1580,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The chart below shows investment in four types of renewable energy in one region in 2012, 2017 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe chart below shows investment in four types of renewable energy in one region in 2012, 2017 and 2022.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "bar",
     "title": "Investment in renewable energy in one region",
@@ -1633,7 +1633,7 @@
    ]
   },
   "task2": {
-   "prompt": "In many countries, the number of children being born is falling. What problems can this cause, and what measures could be taken to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nIn many countries, the number of children being born is falling. What problems can this cause, and what measures could be taken to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Birth rates have dropped sharply in a large number of countries. This trend creates serious economic and social difficulties, although there are practical steps that governments can take in response.\n\nThe most pressing problem is that the population gradually ages. As fewer young people enter the workforce, there are fewer taxpayers to fund pensions and healthcare, just when the number of elderly citizens is rising. Employers may also struggle to fill vacancies, particularly in areas such as nursing. In addition, communities can suffer: in parts of Japan and southern Europe, village schools have closed and shops have disappeared because there are simply not enough residents to support them.\n\nOne solution is to make it easier for people to have the families they want. Many couples delay or limit parenthood because housing and childcare are so expensive. Subsidised nurseries, generous leave for both mothers and fathers and more affordable homes could all reduce this pressure, although the effects are likely to be modest and slow.\n\nFor this reason, governments also need to adapt to a smaller workforce. They could encourage older people to remain in employment by offering flexible hours and retraining. Carefully managed immigration can fill shortages relatively quickly, provided newcomers are helped to settle. Finally, investment in technology would allow each worker to produce more, so that a shrinking labour force does not necessarily mean a shrinking economy.\n\nIn conclusion, a falling birth rate threatens public finances, the supply of workers and the life of local communities. No single policy will solve these problems, but a combination of support for families and adjustment to an older society would greatly reduce their impact.",
    "modelNotes": [
     "Task Response: both parts of the question, problems and measures, are fully developed.",
@@ -1715,6 +1715,132 @@
     "q": "Do you think people get too much advice nowadays?",
     "sample": "I suspect they do, mainly online. You can find someone confidently recommending the opposite of whatever you just read. That can be paralysing. So the useful skill now is filtering, working out who actually knows what they're talking about."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    6,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

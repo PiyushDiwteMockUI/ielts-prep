@@ -174,15 +174,15 @@
      },
      {
       "s": "A",
-      "t": "I've got another job this Saturday, but I could come on Friday evening, about six."
+      "t": "I've got another job this Saturday. How about Thursday evening, around six?"
      },
      {
       "s": "B",
-      "t": "Friday at six would work."
+      "t": "Thursday's my book group, I'm afraid. The same time the day after would work."
      },
      {
       "s": "A",
-      "t": "Good. Before then, could you do one thing for me? Take a photo of the wall and send it to this number, so I know what I'm walking into."
+      "t": "Friday at six, then. Before that, could you do one thing for me? There's no need to draw me a plan, but take a photo of the wall and send it to this number, so I know what I'm walking into."
      },
      {
       "s": "B",
@@ -198,17 +198,17 @@
      },
      {
       "s": "A",
-      "t": "Just enough to cover the wood, which is usually thirty percent."
+      "t": "Just enough to cover the wood. If you'd gone for oak, I'd have asked for fifty percent, but for yours it's thirty."
      },
      {
       "s": "B",
-      "t": "Thirty percent. Great, I'll see you Friday."
+      "t": "That's fair. Great, I'll see you then."
      }
     ],
     "groups": [
      {
       "type": "gap",
-      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
       "layout": "notes",
       "title": "Martin's Joinery: enquiry",
@@ -283,27 +283,27 @@
         "answers": [
          "friday"
         ],
-        "why": "'I could come on Friday evening'; Saturday is not possible."
+        "why": "Saturday and Thursday are not possible, so they agree on 'Friday at six, then'."
        },
        {
         "n": 9,
-        "before": "Before the visit: send a",
-        "after": "of the wall",
+        "before": "Before the visit: customer to send a",
+        "after": "",
         "answers": [
          "photo",
          "photograph"
         ],
-        "why": "'Take a photo of the wall and send it.'"
+        "why": "'There's no need to draw me a plan, but take a photo of the wall and send it.'"
        },
        {
         "n": 10,
-        "before": "Deposit:",
+        "before": "To pay in advance:",
         "after": "per cent",
         "answers": [
          "30",
          "thirty"
         ],
-        "why": "'Which is usually thirty percent.'"
+        "why": "Fifty per cent would be for oak, 'but for yours it's thirty'."
        }
       ]
      }
@@ -367,23 +367,23 @@
      },
      {
       "s": "A",
-      "t": "The supermarket stays the same size but moves. It currently sits by the main entrance, and it'll be going to the far end, taking the whole of the top right corner."
+      "t": "The supermarket stays the same size but moves. It currently sits by the main entrance, and it'll be going to the far end of the building, taking the whole of the corner on the right as you walk in."
      },
      {
       "s": "A",
-      "t": "In the opposite corner, top left, will be the library. It's moving out of its building on Station Road, which the council is selling."
+      "t": "At the other end of that same back wall will be the library. It's moving out of its building on Station Road, which the council is selling."
      },
      {
       "s": "A",
-      "t": "Between those two, in the middle of the top side, we're creating a food hall with seven or eight independent stalls."
+      "t": "Then there's the food hall, with seven or eight independent stalls. We first drew it right beside the square, but you'd have had cooking smells everywhere, so it's going between the supermarket and the library."
      },
      {
       "s": "A",
-      "t": "People often ask about the health centre. Early drawings put it upstairs, but doctors pointed out that patients shouldn't depend on a lift. So it's now on the ground floor, halfway down the right-hand side."
+      "t": "People often ask about the health centre. Early drawings put it upstairs, but doctors pointed out that patients shouldn't depend on a lift. So it's now on the ground floor, on the same side as the supermarket and just below it on your plan."
      },
      {
       "s": "A",
-      "t": "The market traders, who've been in the car park on Fridays, get a permanent covered space. That's halfway down the left-hand side, with its own doors to the street so it can open early."
+      "t": "The market traders, who've been in the car park on Fridays, get a permanent covered space. That'll be directly across the building from the health centre, against the outside wall, with its own doors to the street so it can open early."
      },
      {
       "s": "A",
@@ -391,7 +391,7 @@
      },
      {
       "s": "A",
-      "t": "And the bottom left corner is for a community room that local groups can book at no charge on weekday mornings, and at a low rate otherwise."
+      "t": "And if you turn the other way as you come in, the corner is for a community room that local groups can book at no charge on weekday mornings, and at a low rate otherwise."
      },
      {
       "s": "A",
@@ -444,18 +444,18 @@
         "n": 14,
         "q": "What did residents ask for most in the survey?",
         "options": [
-         "A more places to eat",
-         "B lower parking charges",
-         "C free places to sit"
+         "A a wider choice of cafes",
+         "B more clothes shops",
+         "C a place to rest without spending money"
         ],
         "answer": "C",
-        "why": "'Somewhere to sit that didn't involve buying a coffee.'"
+        "why": "'Somewhere to sit that didn't involve buying a coffee'; the manager had expected clothes shops."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Label the plan below. Write the correct letter, A to H, next to questions 15 to 20.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 15-20.",
       "options": [
        {
         "key": "A",
@@ -581,37 +581,37 @@
         "n": 15,
         "q": "supermarket",
         "answer": "C",
-        "why": "'Taking the whole of the top right corner.'"
+        "why": "It goes to 'the far end of the building', in 'the corner on the right as you walk in'."
        },
        {
         "n": 16,
         "q": "library",
         "answer": "A",
-        "why": "'In the opposite corner, top left, will be the library.'"
+        "why": "It is 'at the other end of that same back wall' from the supermarket, so the top left corner."
        },
        {
         "n": 17,
         "q": "food hall",
         "answer": "B",
-        "why": "'In the middle of the top side, we're creating a food hall.'"
+        "why": "The place beside the square was rejected, 'so it's going between the supermarket and the library'."
        },
        {
         "n": 18,
         "q": "health centre",
         "answer": "E",
-        "why": "'It's now on the ground floor, halfway down the right-hand side.'"
+        "why": "It is 'on the same side as the supermarket and just below it on your plan'."
        },
        {
         "n": 19,
         "q": "covered market",
         "answer": "D",
-        "why": "'Halfway down the left-hand side, with its own doors.'"
+        "why": "It is 'directly across the building from the health centre, against the outside wall'."
        },
        {
         "n": 20,
         "q": "community room",
         "answer": "G",
-        "why": "'The bottom left corner is for a community room.'"
+        "why": "The toilets are to the right of the main entrance; the community room is in the corner if 'you turn the other way as you come in'."
        }
       ]
      }
@@ -757,7 +757,7 @@
      },
      {
       "s": "B",
-      "t": "Accurate. The minister's own letter confirms it."
+      "t": "I was sure that was a mistake, because the council's website still shows the old date. But the minister's own letter confirms it."
      },
      {
       "s": "A",
@@ -802,21 +802,21 @@
         "q": "Why did the students choose the cycling article?",
         "options": [
          "A It had been widely shared.",
-         "B It contained many figures that could be tested.",
-         "C It was about schools."
+         "B It gave them plenty of claims to test.",
+         "C It contained a range of strong opinions."
         ],
         "answer": "B",
-        "why": "'The cycling article was full of numbers'; sharing was discovered afterwards."
+        "why": "'The cycling article was full of numbers'; the other article was mostly opinion, and the sharing was discovered afterwards."
        },
        {
         "n": 22,
         "q": "What did Hannah think they should do first?",
         "options": [
          "A consult official statistics",
-         "B check the headline",
-         "C sort testable claims from the others"
+         "B sort testable claims from the others",
+         "C check the headline"
         ],
-        "answer": "C",
+        "answer": "B",
         "why": "'Separate the claims that could be tested from the ones that couldn't.'"
        },
        {
@@ -845,7 +845,7 @@
      },
      {
       "type": "match",
-      "instructions": "What was the students' verdict on each claim? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "instructions": "What was the students' verdict on each claim? Write the correct letter, A, B or C, next to Questions 25-28. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -884,13 +884,13 @@
         "n": 28,
         "q": "A new law has been delayed.",
         "answer": "A",
-        "why": "'Accurate. The minister's own letter confirms it.'"
+        "why": "Hannah had expected a mistake, 'But the minister's own letter confirms it.'"
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -900,16 +900,16 @@
         "q": "Which TWO things does the tutor ask the students to do in their report?",
         "options": [
          "A include pictures of every source",
-         "B stop suggesting the writer meant to deceive",
-         "C interview the surgeon",
-         "D explain what they were unable to verify",
-         "E shorten each verdict"
+         "B explain why the writer was in a hurry",
+         "C find a new quotation from the surgeon",
+         "D mention the limits of their investigation",
+         "E remove a criticism they cannot support"
         ],
         "answers": [
-         "B",
-         "D"
+         "D",
+         "E"
         ],
-        "why": "'You haven't shown anyone intended to deceive' and 'a short paragraph on what you couldn't check'."
+        "why": "The tutor says 'You haven't shown anyone intended to deceive' and asks for 'a short paragraph on what you couldn't check'."
        }
       ]
      }
@@ -999,8 +999,8 @@
        },
        {
         "n": 32,
-        "before": "French-derived",
-        "after": "is the meat, while cow is the animal",
+        "before": "English uses words of French origin for some meats, for example",
+        "after": "",
         "answers": [
          "beef"
         ],
@@ -1071,8 +1071,8 @@
        },
        {
         "n": 40,
-        "before": "Languages die when",
-        "after": "stop speaking them to children",
+        "before": "A language is really in danger when",
+        "after": "no longer pass it on",
         "answers": [
          "parents"
         ],
@@ -1121,7 +1121,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1143,7 +1143,7 @@
        },
        {
         "n": 4,
-        "q": "Under the old British system, the person receiving a letter usually paid for it.",
+        "q": "Before the reform, sending a letter normally cost the writer nothing.",
         "answer": "TRUE",
         "why": "Paragraph C: charges 'were normally paid by the recipient'."
        },
@@ -1188,12 +1188,13 @@
        },
        {
         "n": 9,
-        "before": "The picture",
-        "after": "developed into a small industry",
+        "before": "Small trades grew up around the greeting card and the",
+        "after": "",
         "answers": [
+         "picture postcard",
          "postcard"
         ],
-        "why": "Paragraph E: 'the picture postcard became small industries'."
+        "why": "Paragraph E: 'The greeting card and the picture postcard became small industries.'"
        },
        {
         "n": 10,
@@ -1216,7 +1217,7 @@
        },
        {
         "n": 12,
-        "before": "Online shopping has increased the number of",
+        "before": "Although people write to each other less, delivery firms now handle more",
         "after": "",
         "answers": [
          "parcels"
@@ -1225,10 +1226,10 @@
        },
        {
         "n": 13,
-        "before": "Companies in the private sector can select",
+        "before": "Companies in the private sector can select routes that are",
         "after": "and ignore isolated homes",
         "answers": [
-         "profitable routes"
+         "profitable"
         ],
         "why": "Paragraph G: they 'can choose the profitable routes'."
        }
@@ -1267,7 +1268,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has six paragraphs, A to F. Choose the correct heading for each paragraph from the list of headings.",
+      "instructions": "Reading Passage 2 has six paragraphs, A-F. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i-viii.",
       "options": [
        {
         "key": "i",
@@ -1283,7 +1284,7 @@
        },
        {
         "key": "iv",
-        "text": "The search for better materials"
+        "text": "Testing wood by tapping it"
        },
        {
         "key": "v",
@@ -1291,7 +1292,7 @@
        },
        {
         "key": "vi",
-        "text": "How training changes a musician's hearing"
+        "text": "Why orchestras need to tune"
        },
        {
         "key": "vii",
@@ -1319,13 +1320,13 @@
         "n": 16,
         "q": "Paragraph C",
         "answer": "vii",
-        "why": "Paragraph C describes how the body makes the string audible and colours it."
+        "why": "Paragraph C describes how the body makes an almost inaudible string audible; the tapping of plates (iv) is only a detail."
        },
        {
         "n": 17,
         "q": "Paragraph D",
         "answer": "iii",
-        "why": "Paragraph D shows that the air column's length and shape control the sound."
+        "why": "Paragraph D shows that the air column's length and shape control the sound; tuning (vi) is mentioned only at the end."
        },
        {
         "n": 18,
@@ -1343,7 +1344,7 @@
      },
      {
       "type": "match",
-      "instructions": "Match each statement with the correct instrument, A to E. You may use any letter more than once.",
+      "instructions": "Look at the following statements (Questions 20-23) and the list of instruments below. Match each statement with the correct instrument, A-E. NB You may use any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -1370,15 +1371,15 @@
       "items": [
        {
         "n": 20,
-        "q": "Parts of its structure strengthen certain frequencies more than others.",
+        "q": "The part that makes it loud enough to hear also favours certain frequencies.",
         "answer": "A",
         "why": "Paragraph C: the violin body 'boosts some harmonics and suppresses others'."
        },
        {
         "n": 21,
-        "q": "Its tube produces mainly odd-numbered harmonics.",
+        "q": "Its notes are lower than its size might lead one to expect.",
         "answer": "C",
-        "why": "Paragraph D: the clarinet 'favours only the odd-numbered ones'."
+        "why": "Paragraph D: the clarinet 'sounds almost an octave lower than a flute of similar length'."
        },
        {
         "n": 22,
@@ -1388,9 +1389,9 @@
        },
        {
         "n": 23,
-        "q": "Its sound is heard as a crash rather than a definite note.",
+        "q": "Listeners have trouble saying which note it is producing.",
         "answer": "E",
-        "why": "Paragraph E: 'a cymbal sounds like a crash'."
+        "why": "Paragraph E: the ear 'finds it hard to assign a definite pitch, which is why a cymbal sounds like a crash and not a note'."
        }
       ]
      },
@@ -1413,7 +1414,7 @@
        {
         "n": 25,
         "before": "the",
-        "after": "fills it in, a fact used by the designers of small loudspeakers.",
+        "after": "makes up for the gap, so small loudspeakers can seem to produce deep sounds.",
         "answers": [
          "brain"
         ],
@@ -1437,7 +1438,7 @@
     "paragraphs": [
      {
       "label": "A",
-      "text": "Few arguments about the environment are as stubborn as the one over economic growth. On one side are those who hold that an economy which grows for ever on a finite planet is a contradiction, and that rich countries must deliberately produce and consume less. On the other are advocates of what is called green growth, who maintain that technology will allow output to rise while the damage falls. I find neither position satisfactory as usually stated, partly because each treats as settled something that is still very much open. The disagreement matters because it shapes what governments are urged to do, and because people who are told that only one of two dramatic courses is possible may reasonably decide that neither is, and give up."
+      "text": "Few arguments about the environment are as stubborn as the one over economic growth. On one side are those who hold that an economy which grows for ever on a finite planet is a contradiction, and that rich countries must deliberately produce and consume less. On the other are advocates of what is called green growth, who maintain that technology will allow output to rise while the damage falls. I find neither position satisfactory as usually stated, partly because each treats as settled something that is still very much open. Both deserve a more careful hearing than they usually give each other. The disagreement matters because it shapes what governments are urged to do, and because people who are told that only one of two dramatic courses is possible may reasonably decide that neither is, and give up."
      },
      {
       "label": "B",
@@ -1608,7 +1609,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The table below shows the amount of money spent on space exploration by five government space programmes in 2005, 2015 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table below shows the amount of money spent on space exploration by five government space programmes in 2005, 2015 and 2023.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "table",
     "title": "Annual government spending on space exploration",
@@ -1665,7 +1666,7 @@
    ]
   },
   "task2": {
-   "prompt": "Many people now get their news mainly from social media. Some believe that this has made the public better informed. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nMany people now get their news mainly from social media. Some believe that this has made the public better informed. To what extent do you agree or disagree?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Social media has become the first source of news for millions of people. Although it has made information faster and easier to reach, I largely disagree that the public is better informed as a result.\n\nIt is true that these platforms have brought certain gains. Events can be reported within minutes, often by people who are there, and stories that traditional editors might ignore, such as a flood in a remote district, can attract national attention. Young people who would never buy a newspaper at least come across headlines while chatting with friends.\n\nHowever, coming across news is not the same as understanding it. Most users see a headline or a short clip and move on, so complicated issues such as tax reform are reduced to slogans. A more serious problem is the way content is selected. Because platforms tend to show people material similar to what they have already enjoyed, many rarely meet a well-argued opposing view, and may wrongly assume that almost everyone agrees with them. Finally, false claims can travel widely before anyone checks them. Had a newspaper printed such claims, it could have been forced to publish a correction, whereas an anonymous account faces few consequences.\n\nThat said, the outcome depends partly on the individual. Someone who follows reliable organisations and reads full articles may well know more than readers did in the past. In my view, though, such people are not the majority.\n\nIn conclusion, social media has widened access to news, but speed and quantity have not produced better understanding. Teaching pupils to check sources would help to close this gap.",
    "modelNotes": [
     "Task Response: a clear degree of disagreement is stated and maintained.",
@@ -1752,6 +1753,132 @@
     "q": "How might losing be useful?",
     "sample": "It shows you where your weak points are, which success tends to hide. It also teaches you that a bad result isn't the end of anything, although that's easier to say afterwards than at the time."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    14,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    4,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

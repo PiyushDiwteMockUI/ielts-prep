@@ -5,7 +5,7 @@
   "parts": [
    {
     "part": 1,
-    "context": "A woman telephones a removal company to book a van and some storage.",
+    "context": "You will hear a woman telephoning a removal company to book a van and some storage.",
     "accent": "en-AU",
     "speakers": [
      {
@@ -82,7 +82,7 @@
      },
      {
       "s": "A",
-      "t": "I'll note down stairs, then, so the team knows. Now, how much are you moving? Is it a studio, one bedroom, two?"
+      "t": "I'll put that on the form, then, so the team knows. Now, how much are you moving? Is it a studio, one bedroom, two?"
      },
      {
       "s": "B",
@@ -98,11 +98,11 @@
      },
      {
       "s": "A",
-      "t": "It's 95 dollars an hour, with a minimum booking of three hours."
+      "t": "It was 85 dollars an hour until last month, but it's now 95, with a minimum booking of three hours."
      },
      {
       "s": "B",
-      "t": "Is that 95 including both movers?"
+      "t": "And does that include both movers?"
      },
      {
       "s": "A",
@@ -110,11 +110,11 @@
      },
      {
       "s": "B",
-      "t": "All right. Are there any particular items you won't take? I've got a piano."
+      "t": "All right. Are there any particular items you won't take? I should have mentioned I've got a piano."
      },
      {
       "s": "A",
-      "t": "We can move a piano, but we need to know in advance, because it takes a third person. What we can't carry at all is paint, gas bottles or anything else that might catch fire."
+      "t": "Two people can manage the wardrobe and the washing machine, but I'm glad you've told me about that, because we'll have to send a third person. What we can't carry at all is paint, gas bottles or anything else that might catch fire."
      },
      {
       "s": "B",
@@ -122,7 +122,7 @@
      },
      {
       "s": "A",
-      "t": "I'll add a piano to the form. Now, you mentioned storage."
+      "t": "That's fine, I've added it. Now, you mentioned storage."
      },
      {
       "s": "B",
@@ -134,7 +134,7 @@
      },
      {
       "s": "B",
-      "t": "I think the smaller one would be a squeeze with a sofa. I'll take the six."
+      "t": "Three would be a squeeze with a sofa. I'd better have the other one."
      },
      {
       "s": "A",
@@ -186,7 +186,7 @@
      },
      {
       "s": "A",
-      "t": "And then just a deposit of 50 dollars to hold the date. I'll send you a link by email. And one tip. If you want packing boxes, order them this week. We deliver them free, and they tend to run out at the end of the month."
+      "t": "And then just a deposit to hold the date. It's normally a hundred dollars, but for a local move we only ask for 50. I'll send you a link by email. And one tip. If you want packing boxes, order them this week. We deliver them free, and they tend to run out at the end of the month."
      },
      {
       "s": "B",
@@ -194,7 +194,7 @@
      },
      {
       "s": "A",
-      "t": "Twenty boxes. I'll have them dropped round on Tuesday."
+      "t": "Twenty boxes. We're out your way on Monday. No, sorry, that van's full, so I'll have them dropped round on Tuesday."
      },
      {
       "s": "B",
@@ -204,10 +204,10 @@
     "groups": [
      {
       "type": "gap",
-      "layout": "notes",
-      "title": "Booking form: Swiftway Removals and Storage",
       "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
       "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Booking form: Swiftway Removals and Storage",
       "items": [
        {
         "n": 1,
@@ -240,45 +240,75 @@
        },
        {
         "n": 4,
-        "before": "Access: movers will use the",
+        "before": "Way in and out of the flat: by the",
         "after": "",
         "answers": [
          "stairs"
         ],
-        "why": "The lift is often out of order, so \"I'll note down stairs\"."
-       },
+        "why": "There is a lift but it is often out of order, so \"I'd assume your people will be using the stairs\"."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "table",
+      "title": "Services and costs",
+      "table": {
+       "headers": [
+        "Service",
+        "Cost",
+        "Details"
+       ],
+       "rows": [
+        [
+         "Medium van with two movers",
+         "${5} per hour",
+         "extra mover to be sent because of the {6}"
+        ],
+        [
+         "Storage unit",
+         "$180 per month",
+         "{7} square metres; to visit: access code and photo identification, e.g. driving {8}"
+        ],
+        [
+         "Deposit",
+         "${9}",
+         "to hold the date"
+        ],
+        [
+         "Packing boxes",
+         "free",
+         "to be delivered on {10}"
+        ]
+       ]
+      },
+      "items": [
        {
         "n": 5,
-        "before": "Medium van with two movers: $",
-        "after": "per hour",
         "answers": [
          "95"
         ],
-        "why": "\"It's 95 dollars an hour.\""
+        "why": "\"It was 85 dollars an hour until last month, but it's now 95.\""
        },
        {
         "n": 6,
-        "before": "Item that needs a third mover: a",
-        "after": "",
         "answers": [
          "piano"
         ],
-        "why": "She says \"The piano is definitely coming\"; the paint will not be moved."
+        "why": "Two people can manage the wardrobe and washing machine, but the piano means \"we'll have to send a third person\"."
        },
        {
         "n": 7,
-        "before": "Storage unit: ",
-        "after": "square metres",
         "answers": [
          "6",
          "six"
         ],
-        "why": "The three metre unit would be a squeeze, so \"I'll take the six\"."
+        "why": "The three square metre unit would be a squeeze, so she takes \"the other one\", which is six square metres."
        },
        {
         "n": 8,
-        "before": "To visit storage: access code and photo identification, e.g. driving",
-        "after": "",
         "answers": [
          "licence",
          "license"
@@ -287,22 +317,18 @@
        },
        {
         "n": 9,
-        "before": "Deposit to hold the date: $",
-        "after": "",
         "answers": [
          "50",
          "fifty"
         ],
-        "why": "\"just a deposit of 50 dollars to hold the date.\""
+        "why": "The deposit is \"normally a hundred dollars, but for a local move we only ask for 50\"."
        },
        {
         "n": 10,
-        "before": "Boxes to be delivered on",
-        "after": "",
         "answers": [
          "tuesday"
         ],
-        "why": "\"I'll have them dropped round on Tuesday.\""
+        "why": "Monday's van is full, \"so I'll have them dropped round on Tuesday\"."
        }
       ]
      }
@@ -310,7 +336,7 @@
    },
    {
     "part": 2,
-    "context": "A library manager talks on local radio about the town's new public library.",
+    "context": "You will hear a library manager talking on local radio about the town's new public library.",
     "accent": "en-GB",
     "speakers": [
      {
@@ -346,11 +372,11 @@
      },
      {
       "s": "A",
-      "t": "We've made some changes to borrowing. You can now take out up to fifteen items, and the loan period stays at three weeks. What's gone altogether is the fine for late returns on children's books. We found it was putting families off, and frankly it cost almost as much to collect as it brought in."
+      "t": "We've made some changes to borrowing. You can now take out up to fifteen items instead of ten, and the loan period stays at three weeks. What's gone altogether is the fine for late returns on children's books. We found it was putting families off, and frankly it cost almost as much to collect as it brought in."
      },
      {
       "s": "A",
-      "t": "As for opening hours, we'll be open seven days a week. The late night, which used to be Tuesday, moves to Thursday, when we'll stay open until nine. We chose Thursday because the shops nearby stay open late then as well."
+      "t": "As for opening hours, we'll be open seven days a week. The late night used to be Tuesday. Quite a few of you asked for Saturday instead, but in the end we wanted to match the shops nearby, so it's on Thursday that we'll stay open until nine."
      },
      {
       "s": "A",
@@ -366,7 +392,7 @@
      },
      {
       "s": "A",
-      "t": "The children's library is on the ground floor. We did consider putting it upstairs, away from the entrance, but parents told us very clearly that they didn't want to struggle with pushchairs."
+      "t": "The children's library was going to be upstairs, away from the entrance. But parents told us very clearly that they didn't want to struggle with pushchairs, so you'll now find it at street level, just inside the main doors."
      },
      {
       "s": "A",
@@ -378,7 +404,7 @@
      },
      {
       "s": "A",
-      "t": "Something quite new for us is the music practice room, with a piano you can book by the hour. That's down in the basement, for reasons I probably don't need to explain."
+      "t": "Something quite new for us is the music practice room, with a piano you can book by the hour. We've put that right at the bottom of the building, below street level, for reasons I probably don't need to explain."
      },
      {
       "s": "A",
@@ -405,9 +431,9 @@
         "n": 12,
         "q": "What is the manager most pleased about?",
         "options": [
-         "A the larger number of books",
-         "B the faster computers",
-         "C the extra seating"
+         "A the wider choice of books",
+         "B the improved technology",
+         "C the room for people to sit down"
         ],
         "answer": "C",
         "why": "\"The real change for me is the amount of seating.\""
@@ -416,20 +442,20 @@
         "n": 13,
         "q": "Existing members will need to",
         "options": [
-         "A apply for a new card.",
-         "B pick a new number for the machines.",
+         "A set up a new code.",
+         "B apply for a new card.",
          "C pay a small fee."
         ],
-        "answer": "B",
+        "answer": "A",
         "why": "Cards still work, but members \"need to\" choose \"a new four figure number\"."
        },
        {
         "n": 14,
         "q": "What has changed about borrowing?",
         "options": [
-         "A There are no late fines on children's books.",
-         "B The loan period is longer.",
-         "C Fewer items can be borrowed."
+         "A One type of charge has been removed.",
+         "B Items can be kept for longer.",
+         "C Fewer items can be taken out."
         ],
         "answer": "A",
         "why": "\"What's gone altogether is the fine for late returns on children's books.\""
@@ -443,13 +469,13 @@
          "C Saturdays."
         ],
         "answer": "B",
-        "why": "The late night \"moves to Thursday\"."
+        "why": "Tuesday was the old late night and Saturday was only requested; \"it's on Thursday that we'll stay open until nine\"."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Where in the new library can the following be found? Choose A, B, C or D.",
+      "instructions": "Where in the new library can the following be found? Write the correct letter, A, B, C or D, next to Questions 16-20. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -480,7 +506,7 @@
         "n": 17,
         "q": "children's library",
         "answer": "B",
-        "why": "\"The children's library is on the ground floor.\""
+        "why": "It was going to be upstairs, but it is now \"at street level, just inside the main doors\"."
        },
        {
         "n": 18,
@@ -498,7 +524,7 @@
         "n": 20,
         "q": "music practice room",
         "answer": "A",
-        "why": "\"That's down in the basement.\""
+        "why": "It is \"right at the bottom of the building, below street level\"."
        }
       ]
      }
@@ -506,7 +532,7 @@
    },
    {
     "part": 3,
-    "context": "Two students, Priya and Ben, discuss their presentation on research into sleep and memory.",
+    "context": "You will hear two students, Priya and Ben, discussing their presentation on research into sleep and memory.",
     "accent": "en-US",
     "speakers": [
      {
@@ -523,11 +549,11 @@
     "script": [
      {
       "s": "P",
-      "t": "So we've got fifteen minutes for this presentation on sleep and memory, and we haven't decided how to open it."
+      "t": "So, Ben, we've got fifteen minutes for this presentation on sleep and memory, and we haven't decided how to open it."
      },
      {
       "s": "B",
-      "t": "Is that fifteen including questions?"
+      "t": "Is that including questions, Priya?"
      },
      {
       "s": "P",
@@ -555,7 +581,7 @@
      },
      {
       "s": "P",
-      "t": "That's it. What did you make of it?"
+      "t": "That's it. What did you make of it, Ben?"
      },
      {
       "s": "B",
@@ -643,15 +669,15 @@
      },
      {
       "s": "B",
-      "t": "I'm happy to do the background."
+      "t": "I'm happy to do the background, unless you want it."
      },
      {
       "s": "P",
-      "t": "Then I'll leave that to you. What about the method of the main study? I don't mind doing it, since I've read it closely."
+      "t": "I'd half prepared something, but you've read more of the early work, so I'll leave that to you, Ben. What about the method of the main study? I don't mind doing it, since I've read it closely."
      },
      {
       "s": "B",
-      "t": "Yes, you take that one. But the limitations, I think we should both speak there. I'll raise the timing problem and you can add the sample."
+      "t": "Yes, you take that one, Priya. But the limitations, I think we should both speak there. I'll raise the timing problem and you can add the sample."
      },
      {
       "s": "P",
@@ -667,7 +693,7 @@
      },
      {
       "s": "B",
-      "t": "Deal. So the slides are all yours. Should we use graphs?"
+      "t": "Deal. Should we use graphs?"
      },
      {
       "s": "P",
@@ -699,31 +725,31 @@
         "n": 21,
         "q": "How do the students decide to begin the presentation?",
         "options": [
-         "A by describing early experiments",
-         "B by putting a question to the audience",
-         "C by showing a graph"
+         "A by outlining the history of the topic",
+         "B by showing the audience a graph",
+         "C by getting the audience to take part"
         ],
-        "answer": "B",
+        "answer": "C",
         "why": "Priya suggests \"beginning with a question to the audience\" and Ben says \"I like that\"."
        },
        {
         "n": 22,
         "q": "What does Ben see as the problem with the word-pair study?",
         "options": [
-         "A Only students took part.",
-         "B The groups were tested at different times of day.",
-         "C The result was unclear."
+         "A All the participants were similar.",
+         "B The difference between the groups was small.",
+         "C Something else could explain the result."
         ],
-        "answer": "B",
-        "why": "\"You can't tell whether it's the sleep or just the time of day.\""
+        "answer": "C",
+        "why": "\"You can't tell whether it's the sleep or just the time of day.\" It was Priya who noticed that all the participants were students."
        },
        {
         "n": 23,
         "q": "What surprised both students about the study of naps?",
         "options": [
-         "A that a short nap had an effect",
-         "B that everyone was tested at the same hour",
-         "C that naps were better than a night's sleep"
+         "A how little sleep was needed",
+         "B how carefully the timing was controlled",
+         "C how often people chose to nap"
         ],
         "answer": "A",
         "why": "\"Even quite a short nap, under an hour, made a measurable difference.\""
@@ -732,9 +758,9 @@
         "n": 24,
         "q": "What do they agree to say about memory replay during sleep?",
         "options": [
-         "A It has been proved in humans.",
-         "B It is the main explanation but needs more testing in people.",
-         "C It has been rejected by most researchers."
+         "A It has been confirmed in people.",
+         "B It is likely but not yet established.",
+         "C It is no longer widely accepted."
         ],
         "answer": "B",
         "why": "Ben proposes calling it \"the leading explanation\" that \"still needs testing in people\"."
@@ -743,7 +769,7 @@
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -754,21 +780,21 @@
         "options": [
          "A avoid screens before bed",
          "B drink less coffee",
-         "C go to bed at regular times",
-         "D spread study over several days",
+         "C follow a fixed sleep pattern",
+         "D avoid doing all their revision at once",
          "E take a nap after studying"
         ],
         "answers": [
          "C",
          "D"
         ],
-        "why": "Priya sums up: \"So regular bedtimes and spreading out study.\""
+        "why": "They choose \"keeping regular hours\" and \"spread revision over several days\"; screens, coffee and naps are all rejected."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Who will be responsible for each part of the work? Choose A, B or C.",
+      "instructions": "Who will be responsible for each part of the work? Write the correct letter, A, B or C, next to Questions 27-30. You may choose any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -789,7 +815,7 @@
         "n": 27,
         "q": "the background",
         "answer": "B",
-        "why": "Ben offers and Priya says \"I'll leave that to you\"."
+        "why": "Priya had half prepared something, but she tells Ben \"I'll leave that to you\"."
        },
        {
         "n": 28,
@@ -807,7 +833,7 @@
         "n": 30,
         "q": "the slides",
         "answer": "A",
-        "why": "Priya says \"I'll do the slides\" and Ben confirms they are all hers."
+        "why": "Priya says \"I'll do the slides if you do the handout\", and Ben answers \"Deal\"."
        }
       ]
      }
@@ -835,7 +861,7 @@
      },
      {
       "s": "A",
-      "t": "Some of the oldest objects that have been described as maps are very local. They show fields, watercourses or a settlement, and seem to have had practical purposes, such as recording who owned what. One of the best known early attempts to show the whole world comes from ancient Mesopotamia. It was made on a tablet of clay, and it shows the known lands as a disc surrounded by a ring of water. It's less a guide for travellers than a statement about where its makers stood, which was, naturally, in the middle."
+      "t": "Some of the oldest objects that have been described as maps are very local. They show fields, watercourses or a settlement, and seem to have had practical purposes, such as recording who owned what. One of the best known early attempts to show the whole world comes from ancient Mesopotamia. It wasn't carved in stone, as you might expect, but made on a tablet of clay, and it shows the known lands as a disc surrounded by a ring of water. It's less a guide for travellers than a statement about where its makers stood, which was, naturally, in the middle."
      },
      {
       "s": "A",
@@ -843,7 +869,7 @@
      },
      {
       "s": "A",
-      "t": "In medieval Europe, many world maps had a religious purpose. They commonly placed east at the top, which, incidentally, is where our word orientation comes from, and often put the holy city of Jerusalem at the centre. Nobody was expected to find their way with them. They were closer to an encyclopaedia, crowded with stories and strange animals."
+      "t": "In medieval Europe, many world maps had a religious purpose. They commonly placed not north but east at the top, which, incidentally, is where our word orientation comes from, and often put the holy city of Jerusalem at the centre. Nobody was expected to find their way with them. They were closer to an encyclopaedia, crowded with stories and strange animals."
      },
      {
       "s": "A",
@@ -876,12 +902,12 @@
       "items": [
        {
         "n": 31,
-        "before": "Mesopotamian world map: made on a tablet of",
+        "before": "Mesopotamian world map: material used was",
         "after": "",
         "answers": [
          "clay"
         ],
-        "why": "\"It was made on a tablet of clay.\""
+        "why": "\"It wasn't carved in stone, as you might expect, but made on a tablet of clay.\""
        },
        {
         "n": 32,
@@ -894,7 +920,7 @@
        },
        {
         "n": 33,
-        "before": "Ptolemy's error: showed the earth as too",
+        "before": "Ptolemy's main error: his figure for the size of the earth was too",
         "after": "",
         "answers": [
          "small"
@@ -903,12 +929,12 @@
        },
        {
         "n": 34,
-        "before": "Medieval world maps often had",
-        "after": "at the top",
+        "before": "Medieval world maps: the direction at the top was usually",
+        "after": "",
         "answers": [
          "east"
         ],
-        "why": "\"They commonly placed east at the top.\""
+        "why": "\"They commonly placed not north but east at the top.\""
        },
        {
         "n": 35,
@@ -921,8 +947,8 @@
        },
        {
         "n": 36,
-        "before": "Effect of printing: maps became cheaper, but",
-        "after": "were repeated",
+        "before": "Effect of printing: prices fell, but",
+        "after": "were repeated for many years",
         "answers": [
          "mistakes"
         ],
@@ -930,8 +956,8 @@
        },
        {
         "n": 37,
-        "before": "Many maps wrongly showed California as an",
-        "after": "",
+        "before": "California: often drawn as an",
+        "after": ", despite reports from travellers",
         "answers": [
          "island"
         ],
@@ -939,8 +965,8 @@
        },
        {
         "n": 38,
-        "before": "Mercator projection: helpful for",
-        "after": ", but distorts areas",
+        "before": "Mercator projection: well suited to",
+        "after": "at sea, but poor for comparing the size of countries",
         "answers": [
          "navigation"
         ],
@@ -1007,7 +1033,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1047,23 +1073,27 @@
        },
        {
         "n": 7,
-        "q": "A potato plant grown from a piece of tuber has the same genes as its parent.",
-        "answer": "TRUE",
+        "q": "A crop grown from pieces of tuber contains plants whose genes differ from those of the parent.",
+        "answer": "FALSE",
         "why": "Paragraph G: each new plant is genetically identical to its parent."
        }
       ]
      },
      {
       "type": "gap",
-      "layout": "notes",
-      "title": "The potato",
-      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
       "wordLimit": "ONE WORD ONLY",
+      "layout": "flow",
+      "title": "Making chuño",
+      "steps": [
+       "After dark, the potatoes {8} in the open air",
+       "The next day, once the sun has softened them, they are {9} to force out the moisture",
+       "They become light, dry lumps that can be kept for years",
+       "The reserves provide meals for labourers and {10}"
+      ],
       "items": [
        {
         "n": 8,
-        "before": "Making chuño: potatoes are left to",
-        "after": "at night",
         "answers": [
          "freeze"
         ],
@@ -1071,8 +1101,6 @@
        },
        {
         "n": 9,
-        "before": "They are then thawed and",
-        "after": "to force out water",
         "answers": [
          "trampled"
         ],
@@ -1080,16 +1108,23 @@
        },
        {
         "n": 10,
-        "before": "Stored food fed workers and",
-        "after": "",
         "answers": [
          "soldiers"
         ],
         "why": "Paragraph D: the reserves fed workers and soldiers."
-       },
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The potato in Europe",
+      "items": [
        {
         "n": 11,
-        "before": "Europeans were wary partly because it was related to poisonous plants such as deadly",
+        "before": "Reasons for European suspicion: no mention in the Bible, hidden growth and a link to harmful plants, for example deadly",
         "after": "",
         "answers": [
          "nightshade"
@@ -1098,8 +1133,8 @@
        },
        {
         "n": 12,
-        "before": "Advantage in wartime: the crop was less likely to be taken or burned by",
-        "after": "",
+        "before": "Benefit in times of conflict: harder for",
+        "after": "to steal or destroy",
         "answers": [
          "armies"
         ],
@@ -1107,7 +1142,7 @@
        },
        {
         "n": 13,
-        "before": "Ireland in the 1840s: harvests destroyed by a disease caused by a water",
+        "before": "Ireland in the 1840s: the crop disease came from a type of",
         "after": "",
         "answers": [
          "mould"
@@ -1157,7 +1192,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Match each statement with the correct growing method, A, B or C. You may use any letter more than once.",
+      "instructions": "Look at the following statements (Questions 14-18) and the list of growing methods below. Match each statement with the correct growing method, A, B or C. NB You may use any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -1188,15 +1223,15 @@
        },
        {
         "n": 16,
-        "q": "A loss of electricity can damage plants very rapidly.",
+        "q": "A technical failure leaves very little time to save the crop.",
         "answer": "B",
         "why": "Paragraph C: after a power cut exposed roots may dry out within hours."
        },
        {
         "n": 17,
-        "q": "It has a long history of use under glass.",
+        "q": "It was already familiar to growers before vertical farms appeared.",
         "answer": "A",
-        "why": "Paragraph B: it has been used in greenhouses for many decades."
+        "why": "Paragraph B: the method is well understood, having been used in greenhouses for many decades."
        },
        {
         "n": 18,
@@ -1215,7 +1250,7 @@
       "items": [
        {
         "n": 19,
-        "before": "The largest cost for an indoor farm is providing",
+        "before": "The largest cost for an indoor farm is providing artificial",
         "after": ", which outdoor growers get for nothing.",
         "answers": [
          "light",
@@ -1225,8 +1260,8 @@
        },
        {
         "n": 20,
-        "before": "As a result, suitable crops are mainly leafy vegetables,",
-        "after": "and seedlings.",
+        "before": "As a result, production is mostly limited to salad leaves, very young plants and",
+        "after": ".",
         "answers": [
          "herbs"
         ],
@@ -1243,8 +1278,8 @@
        },
        {
         "n": 22,
-        "before": "Outside deserts and regions with long winters, an ordinary",
-        "after": "is likely to be better value.",
+        "before": "Except where the climate is extreme, a",
+        "after": "that switches on lamps only when daylight is insufficient is likely to be better value.",
         "answers": [
          "greenhouse"
         ],
@@ -1254,7 +1289,7 @@
      },
      {
       "type": "match",
-      "instructions": "Which paragraph, A to H, contains the following information? You may use any letter more than once.",
+      "instructions": "Reading Passage 2 has eight paragraphs, A-H. Which paragraph contains the following information? Write the correct letter, A-H. NB You may use any letter more than once.",
       "reuse": true,
       "options": [
        {
@@ -1299,13 +1334,13 @@
        },
        {
         "n": 24,
-        "q": "a reference to businesses that have failed",
+        "q": "an explanation of why some firms have stopped operating",
         "answer": "E",
         "why": "Paragraph E: several well-funded companies have closed."
        },
        {
         "n": 25,
-        "q": "a way of saving money by changing when the lights are on",
+        "q": "a change of routine designed to reduce costs",
         "answer": "H",
         "why": "Paragraph H: some operators run lamps mainly at night."
        },
@@ -1354,11 +1389,11 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
-        "q": "Every object taken from another country should be returned immediately.",
+        "q": "The case for returning objects is strong enough to justify doing so without delay in every instance.",
         "answer": "NO",
         "why": "Paragraph A: many should go back, though not all at once."
        },
@@ -1370,15 +1405,15 @@
        },
        {
         "n": 29,
-        "q": "Museums should charge foreign visitors less for entry.",
+        "q": "Travelling exhibitions cost museums more to organise than long-term partnerships.",
         "answer": "NOT GIVEN",
-        "why": "The writer mentions visas but never discusses entry charges."
+        "why": "Paragraph B suggests both as ways of sharing but says nothing about what either costs."
        },
        {
         "n": 30,
-        "q": "Western museums have proved that they can protect objects from all harm.",
+        "q": "As a rule, objects are safer in Western museums than in the countries they came from.",
         "answer": "NO",
-        "why": "Paragraph C: they have suffered fires, floods, thefts and clumsy cleaning."
+        "why": "Paragraph C: this may be true in particular cases, but 'as a general principle, however, it will not do'."
        },
        {
         "n": 31,
@@ -1388,15 +1423,15 @@
        },
        {
         "n": 32,
-        "q": "Private collectors are harder to persuade than public museums.",
+        "q": "Foreign administrators signed more permits than local rulers did.",
         "answer": "NOT GIVEN",
-        "why": "Private collectors are not discussed."
+        "why": "Paragraph D mentions a permit signed by a foreign administrator but makes no comparison with local rulers."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Choose the correct heading for paragraphs B to F from the list of headings below.",
+      "instructions": "Reading Passage 3 has seven paragraphs, A-G. Choose the correct heading for paragraphs B-F from the list of headings below. Write the correct number, i-viii.",
       "options": [
        {
         "key": "i",
@@ -1412,7 +1447,7 @@
        },
        {
         "key": "iv",
-        "text": "The cost of transporting fragile items"
+        "text": "Records that museums would prefer to hide"
        },
        {
         "key": "v",
@@ -1424,11 +1459,11 @@
        },
        {
         "key": "vii",
-        "text": "The public's lack of interest"
+        "text": "Visitors who object to empty galleries"
        },
        {
         "key": "viii",
-        "text": "Copies as a substitute for originals"
+        "text": "A plan to return every object in storage"
        }
       ],
       "items": [
@@ -1482,12 +1517,12 @@
        },
        {
         "n": 39,
-        "q": "According to paragraph F, claims for return usually concern",
+        "q": "According to paragraph F, requests for the return of objects usually involve",
         "options": [
-         "A large numbers of stored items.",
-         "B coins and pots.",
-         "C particular objects of special importance.",
-         "D items that are already on loan."
+         "A most of what a museum holds in storage.",
+         "B everyday objects such as coins and pots.",
+         "C a limited number of items with exceptional meaning.",
+         "D works that are already on loan."
         ],
         "answer": "C",
         "why": "Paragraph F: claims concern particular pieces of special religious or historical weight."
@@ -1496,10 +1531,10 @@
         "n": 40,
         "q": "What does the writer recommend as the most useful step?",
         "options": [
-         "A publishing the full history of disputed objects",
-         "B returning items as long-term loans",
-         "C asking governments to decide each case",
-         "D building better galleries in other countries"
+         "A being open about how disputed objects were obtained",
+         "B exchanging objects with other museums on long-term loan",
+         "C leaving governments to decide each case",
+         "D helping other countries to build better galleries"
         ],
         "answer": "A",
         "why": "Paragraph G: museums should publish full accounts of how each contested object reached them."
@@ -1512,7 +1547,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The graph below shows the number of visitors, in thousands, to four types of attraction in one region between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe graph below shows the number of visitors, in thousands, to four types of attraction in one region between 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "line",
     "title": "Annual visitors to four types of attraction",
@@ -1579,7 +1614,7 @@
    ]
   },
   "task2": {
-   "prompt": "Some people think that working from home is good for employees, while others believe that it is better to work in an office. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that working from home is good for employees, while others believe that it is better to work in an office. Discuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Remote work has become normal for many people, and opinions differ about whether it benefits employees more than office life does. Both arrangements have real strengths, although I believe that a combination of the two is usually best.\n\nThose who favour working from home point first to the time it saves. Someone who previously spent two hours a day commuting can use that time for sleep, exercise or family. It is also easier to concentrate on demanding tasks without constant interruptions, and people can often arrange their day around their own responsibilities. For parents and carers in particular, this flexibility can make the difference between keeping a job and leaving it.\n\nOn the other hand, supporters of the office argue that work is a social activity. New employees learn a great deal by watching experienced colleagues, and problems can often be solved in a few minutes of conversation that would otherwise take a long chain of messages. An office also draws a line between work and private life. People working at their kitchen table may find that they never really stop, and those who live alone can become isolated.\n\nIn my opinion, the best arrangement depends on the person and the job, but most office workers would gain from dividing their week. They could spend two or three days with their team for meetings and training, and keep the remaining days for quiet, individual work at home. This preserves relationships without forcing anyone to travel every day.\n\nIn conclusion, home working offers freedom and focus, while the office provides support and company. A sensible mixture allows employees to enjoy the advantages of both.",
    "modelNotes": [
     "Task Response: both views are discussed fully and a clear opinion is given.",
@@ -1662,6 +1697,132 @@
     "q": "How do you think tourism will change in the future?",
     "sample": "I expect people will think more carefully about flying, so there may be more holidays closer to home. Technology will probably let people preview places in great detail. I don't believe that'll replace real travel, though. Looking at a mountain on a screen just isn't the same."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    23,
+    5.5
+   ],
+   [
+    20,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

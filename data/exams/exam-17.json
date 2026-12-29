@@ -166,7 +166,7 @@
      },
      {
       "s": "A",
-      "t": "Leaflet, lovely. Now, to hold your place we need a deposit of 20 dollars today, and the rest on the morning of the class."
+      "t": "Leaflet, lovely. Now, to hold your place we take part of the money today. It used to be 10 dollars, but people kept not turning up, so these days it's 20, and you settle the rest on the morning of the class."
      },
      {
       "s": "B",
@@ -190,19 +190,19 @@
      },
      {
       "s": "A",
-      "t": "We're at the top end of Mill Street, above the bakery. There's no parking right outside, but you can use the church car park, which is free on Saturdays."
+      "t": "We're at the top end of Mill Street, above the bakery. There's no parking right outside. A lot of people try the library, but that's permit holders only now. The church lets anyone use its spaces on a Saturday, and it doesn't ask for anything."
      },
      {
       "s": "B",
-      "t": "The church car park. Got it. And is there a way to get in if the bakery's busy?"
+      "t": "The church. Got it. And is there a way to get in if the bakery's busy?"
      },
      {
       "s": "A",
-      "t": "You don't need to go through the shop. Use the blue door at the side and go up the stairs."
+      "t": "You don't need to go through the shop. There are two doors around the side. The green one belongs to the apartment, so take the blue one and come up the stairs."
      },
      {
       "s": "B",
-      "t": "Blue door. Perfect. I'm looking forward to it."
+      "t": "The blue one. Perfect. I'm looking forward to it."
      },
      {
       "s": "A",
@@ -282,31 +282,31 @@
        },
        {
         "n": 8,
-        "before": "Deposit payable today:",
+        "before": "Amount to pay now:",
         "after": "dollars",
         "answers": [
          "20",
          "twenty"
         ],
-        "why": "\"We need a deposit of 20 dollars today.\""
+        "why": "The advance payment \"used to be 10 dollars\", but \"these days it's 20\"."
        },
        {
         "n": 9,
-        "before": "Free parking at the",
-        "after": "car park",
+        "before": "Can park without paying at the",
+        "after": "",
         "answers": [
          "church"
         ],
-        "why": "\"You can use the church car park.\""
+        "why": "\"The church lets anyone use its spaces on a Saturday\"; the library is for permit holders only."
        },
        {
         "n": 10,
-        "before": "Enter by the",
-        "after": "door at the side",
+        "before": "Way in: the",
+        "after": "door at the side of the building",
         "answers": [
          "blue"
         ],
-        "why": "\"Use the blue door at the side.\""
+        "why": "\"Take the blue one\"; the green door belongs to the apartment."
        }
       ],
       "title": "Cookery class booking"
@@ -355,7 +355,7 @@
      },
      {
       "s": "A",
-      "t": "Any new animal has to spend about six weeks in quarantine before it joins the others, so that it can't pass on disease. You might think we'd put that next to the entrance for deliveries, but we keep it as far from the public as we can, in the top right hand corner."
+      "t": "Any new animal has to spend about six weeks in quarantine before it joins the others, so that it can't pass on disease. You might think we'd put that next to the entrance for deliveries, but we keep it as far from the public as we can. If you carry on to the right from the pump room, it's the last room along that wall, in the corner."
      },
      {
       "s": "A",
@@ -363,7 +363,7 @@
      },
      {
       "s": "A",
-      "t": "And the last room I want to point out is the nursery, where we raise young fish and baby seahorses. It's the warmest place in the building, and it's in the bottom left corner, just beside where we're standing."
+      "t": "And the last room I want to point out is the nursery, where we raise young fish and baby seahorses. It's the warmest place in the building. We did think of using the corner to the right of this entrance, but there's a draught from the loading doors. So it's in the corner on the other side of the entrance, the one you'd pass on your way to the food room."
      },
      {
       "s": "A",
@@ -375,7 +375,7 @@
      },
      {
       "s": "A",
-      "t": "Photography is welcome in most places. The only thing we ask is that you switch off your flash, which startles the fish. There's no need to turn your phones off."
+      "t": "Photography is welcome everywhere we're going, and you don't need to check with me first. The only thing we ask is that you switch off your flash, which startles the fish. There's no need to turn your phones off."
      },
      {
       "s": "A",
@@ -383,7 +383,7 @@
      },
      {
       "s": "A",
-      "t": "People often ask what takes up most of our time. It isn't feeding, and it isn't looking after sick animals. By a long way it's cleaning. The glass alone takes a diver two hours every morning."
+      "t": "People often ask what takes up most of our time. It isn't feeding, although that's what visitors love to watch, and it isn't looking after sick animals, although that's what keeps us awake at night. The glass alone takes a diver two hours every morning, and then there are the filters, the floors and all those buckets. By a long way, it's keeping everything spotless."
      },
      {
       "s": "A",
@@ -397,7 +397,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 11-15.",
       "options": [
        {
         "key": "A",
@@ -449,7 +449,7 @@
         "n": 13,
         "q": "Quarantine room",
         "answer": "E",
-        "why": "It is kept \"in the top right hand corner\"."
+        "why": "It is \"to the right from the pump room ... the last room along that wall, in the corner\"."
        },
        {
         "n": 14,
@@ -461,7 +461,7 @@
         "n": 15,
         "q": "Nursery",
         "answer": "A",
-        "why": "It is \"in the bottom left corner\"."
+        "why": "The corner to the right of the entrance was rejected; the nursery is \"the one you'd pass on your way to the food room\", so the bottom left corner."
        }
       ],
       "figure": {
@@ -552,56 +552,56 @@
         "n": 16,
         "q": "What must visitors do before the tour?",
         "options": [
-         "A put on gloves",
-         "B take off loose jewellery",
-         "C switch off their phones"
+         "A put on protective gloves",
+         "B remove certain things they are wearing",
+         "C turn off their mobile phones"
         ],
         "answer": "B",
         "why": "\"Please do remove any loose jewellery, especially earrings.\""
        },
        {
         "n": 17,
-        "q": "What does the guide say about photographs?",
+        "q": "What does the guide say about taking photographs?",
         "options": [
-         "A They are not allowed.",
-         "B Flash must not be used.",
-         "C Phones may not be used to take them."
+         "A Visitors must ask before they take any.",
+         "B Extra light upsets the animals.",
+         "C Phones may not be used for this."
         ],
         "answer": "B",
-        "why": "\"Switch off your flash, which startles the fish.\""
+        "why": "\"Switch off your flash, which startles the fish\"; there is no need to ask or to turn phones off."
        },
        {
         "n": 18,
         "q": "What takes up most of the staff's time?",
         "options": [
          "A feeding the animals",
-         "B treating sick animals",
-         "C cleaning"
+         "B caring for sick animals",
+         "C keeping the place clean"
         ],
         "answer": "C",
-        "why": "\"By a long way it's cleaning.\""
+        "why": "\"By a long way, it's keeping everything spotless.\" Feeding and sick animals are both ruled out."
        },
        {
         "n": 19,
         "q": "Most of the animals at the aquarium",
         "options": [
-         "A were rescued",
-         "B were caught nearby",
-         "C were bred in aquariums"
+         "A were rescued from danger",
+         "B came from local waters",
+         "C were born in captivity"
         ],
         "answer": "C",
-        "why": "\"The majority were bred in aquariums.\""
+        "why": "\"The majority were bred in aquariums\"; only a few were rescued or caught locally."
        },
        {
         "n": 20,
         "q": "Money from the adoption scheme is used for",
         "options": [
-         "A restoring sea grass",
-         "B improving the building",
-         "C reducing ticket prices"
+         "A improving a natural habitat",
+         "B maintaining the building",
+         "C keeping ticket prices down"
         ],
         "answer": "A",
-        "why": "\"It supports a project restoring sea grass along the coast.\""
+        "why": "\"It supports a project restoring sea grass along the coast, which is where many young fish shelter.\""
        }
       ]
      }
@@ -817,7 +817,7 @@
     "groups": [
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -826,23 +826,23 @@
         ],
         "q": "Which TWO features of the class do the students mention?",
         "options": [
-         "A they are unusually noisy",
-         "B they like talking in pairs",
-         "C their reading is weak",
-         "D they are afraid of being wrong",
-         "E they cannot concentrate for long"
+         "A they are louder than most classes",
+         "B they enjoy speaking to a partner",
+         "C they read below the expected level",
+         "D they lack confidence in their answers",
+         "E they lose interest quickly"
         ],
         "answers": [
          "B",
          "D"
         ],
-        "why": "They agree the children are keen to talk in pairs and do not want to be wrong."
+        "why": "Joel says they are \"very keen to talk in pairs\" and Hana that \"they don't want to be wrong\"; noise, reading and concentration are all ruled out."
        }
       ]
      },
      {
       "type": "multi",
-      "instructions": "Choose TWO letters, A to E.",
+      "instructions": "Choose TWO letters, A-E.",
       "items": [
        {
         "n": [
@@ -851,23 +851,23 @@
         ],
         "q": "Which TWO aims do the students now have for the lesson?",
         "options": [
-         "A to use scientific vocabulary correctly",
+         "A to use a scientific term correctly",
          "B to describe the whole water cycle",
-         "C to predict what affects how fast things dry",
-         "D to read a thermometer",
-         "E to understand that the water goes into the air"
+         "C to judge which conditions make things dry sooner",
+         "D to take accurate temperature readings",
+         "E to realise that the water still exists"
         ],
         "answers": [
          "C",
          "E"
         ],
-        "why": "Hana says the two aims are predicting what speeds drying and knowing the water has gone into the air."
+        "why": "Hana says the two aims now are predicting \"what will speed up drying\" and understanding that \"the water hasn't disappeared\"."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "What is the main purpose of each activity? Choose the correct letter, A to G.",
+      "instructions": "What is the main purpose of each activity? Choose your answers from the box and write the correct letter, A-G, next to Questions 25-30.",
       "options": [
        {
         "key": "A",
@@ -887,7 +887,7 @@
        },
        {
         "key": "E",
-        "text": "to practise fair testing"
+        "text": "to learn how to control an experiment"
        },
        {
         "key": "F",
@@ -895,7 +895,7 @@
        },
        {
         "key": "G",
-        "text": "to encourage pupils to explain their reasoning"
+        "text": "to get pupils to justify their decisions"
        }
       ],
       "items": [
@@ -915,7 +915,7 @@
         "n": 27,
         "q": "paper towels",
         "answer": "E",
-        "why": "\"The point is for them to practise a fair test\"; teamwork was Joel's first idea."
+        "why": "\"The point is for them to practise a fair test, changing only one thing\"; teamwork was Joel's first idea."
        },
        {
         "n": 28,
@@ -927,7 +927,7 @@
         "n": 29,
         "q": "card sorting",
         "answer": "G",
-        "why": "\"It gets them explaining their reasoning aloud.\""
+        "why": "\"They have to say why, so it gets them explaining their reasoning aloud.\""
        },
        {
         "n": 30,
@@ -977,7 +977,7 @@
      },
      {
       "s": "A",
-      "t": "Queues can also develop their own government. Where people must wait for days, for example to buy tickets for a major sporting final, informal arrangements appear. Early arrivals may draw up a list of names, and hold a roll call at certain hours. Members are allowed short absences, so long as they return in time. Some groups even hand out numbers, written on the back of the hand."
+      "t": "Queues can also develop their own government. Where people must wait for days, for example to buy tickets for a major sporting final, informal arrangements appear. Early arrivals may draw up a list of names, and hold a roll call at certain hours. Members are allowed short absences, so long as they return in time. Some groups even give out numbers, not on a ticket, which could be passed to somebody else, but inked on the back of the hand."
      },
      {
       "s": "A",
@@ -1017,7 +1017,7 @@
       "items": [
        {
         "n": 31,
-        "before": "The central principle of a queue is",
+        "before": "People in a queue are held together mainly by a belief in",
         "after": "",
         "answers": [
          "fairness"
@@ -1044,12 +1044,12 @@
        },
        {
         "n": 34,
-        "before": "Some groups write a number on the back of each person's",
+        "before": "A person's place may be recorded on his or her",
         "after": "",
         "answers": [
          "hand"
         ],
-        "why": "Numbers are \"written on the back of the hand\"."
+        "why": "Numbers are \"inked on the back of the hand\", not on a ticket."
        },
        {
         "n": 35,
@@ -1080,7 +1080,7 @@
        },
        {
         "n": 38,
-        "before": "Theme parks and airlines now sell",
+        "before": "Some businesses now allow customers to pay for",
         "after": "",
         "answers": [
          "priority"
@@ -1145,7 +1145,7 @@
     "groups": [
      {
       "type": "tfng",
-      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
       "items": [
        {
         "n": 1,
@@ -1167,27 +1167,27 @@
        },
        {
         "n": 4,
-        "q": "The height of the Pole Star gives an approximate measure of latitude.",
+        "q": "The Pole Star appears at a different height as a ship travels north or south.",
         "answer": "TRUE",
-        "why": "Paragraph C says it is roughly equal to latitude."
+        "why": "Paragraph C: its height is roughly equal to the observer's latitude, and sailors went north or south until the height matched that of the home port."
        },
        {
         "n": 5,
-        "q": "Arab navigators learned the use of the knotted cord from Chinese sailors.",
+        "q": "Arab navigators obtained better results with the wooden board than with their fingers.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph C describes the board and cord but not where it came from."
+        "why": "Paragraph C mentions both ways of measuring but does not compare their results."
        },
        {
         "n": 6,
-        "q": "The sextant could be used while a ship was moving.",
+        "q": "A ship's motion caused fewer problems with the sextant than with the astrolabe.",
         "answer": "TRUE",
-        "why": "Paragraph D says the angle could be read while the ship moved."
+        "why": "Paragraph D: the hanging line or weight was 'a serious weakness' on a rolling deck, and the sextant 'solved much of the problem'."
        },
        {
         "n": 7,
-        "q": "The sextant was cheaper to make than the astrolabe.",
+        "q": "Most seamen learned to use the sextant within a short time.",
         "answer": "NOT GIVEN",
-        "why": "Paragraph D compares accuracy, not cost."
+        "why": "Paragraph D explains how the sextant worked but says nothing about how long it took to learn."
        }
       ]
      },
@@ -1199,58 +1199,58 @@
       "items": [
        {
         "n": 8,
-        "before": "Longitude can be worked out by comparing local",
-        "after": "with the time at a known place.",
+        "before": "A ship's position east or west can be worked out by setting its",
+        "after": "time against that of a place already known.",
         "answers": [
-         "time"
+         "local"
         ],
-        "why": "Paragraph E: the difference between local time and time elsewhere."
+        "why": "Paragraph E: 'the difference between local time and the time at a known place reveals how far round the globe one has travelled'."
        },
        {
         "n": 9,
-        "before": "However,",
-        "after": "clocks could not be used on a ship.",
+        "before": "However, any clock that depended on a",
+        "after": "was useless on board.",
         "answers": [
          "pendulum"
         ],
-        "why": "Paragraph E: pendulum clocks did not work at sea."
+        "why": "Paragraph E: 'pendulum clocks did not work at sea'."
        },
        {
         "n": 10,
-        "before": "One method used the",
-        "after": "as a kind of clock hand,",
+        "before": "One answer was to observe how the",
+        "after": "changed position in relation to the stars,",
         "answers": [
          "moon"
         ],
-        "why": "Paragraph E: treat the Moon as a clock hand."
+        "why": "Paragraph E: 'treat the Moon as a clock hand moving against the background of the stars'."
        },
        {
         "n": 11,
-        "before": "though this required printed",
-        "after": "and long calculations.",
+        "before": "although this meant looking up figures in",
+        "after": "and doing hours of arithmetic.",
         "answers": [
          "tables"
         ],
-        "why": "Paragraph E: consult printed tables."
+        "why": "Paragraph E: 'consult printed tables, but the calculations could take several hours'."
        },
        {
         "n": 12,
-        "before": "Harrison's solution was a device similar in size to a large pocket",
-        "after": "",
+        "before": "Harrison's alternative was scarcely bigger than a large",
+        "after": ".",
         "answers": [
          "watch"
         ],
-        "why": "Paragraph E: not much larger than a big pocket watch."
+        "why": "Paragraph E: 'not much larger than a big pocket watch'."
        },
        {
         "n": 13,
-        "before": "When the sky was covered by",
-        "after": ", navigators had to estimate their position instead.",
+        "before": "Even then, whenever",
+        "after": "got in the way, crews had to estimate their position from their speed and direction.",
         "answers": [
          "cloud",
          "clouds"
         ],
-        "why": "Paragraph F: when cloud hid the stars."
+        "why": "Paragraph F: 'When cloud hid the stars, crews relied on dead reckoning'."
        }
       ],
       "title": "The problem of longitude"
@@ -1292,7 +1292,7 @@
     "groups": [
      {
       "type": "match",
-      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs A to F from the list below.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for paragraphs A-F from the list of headings below. Write the correct number, i-ix.",
       "options": [
        {
         "key": "i",
@@ -1300,7 +1300,7 @@
        },
        {
         "key": "ii",
-        "text": "Checks carried out before any human is involved"
+        "text": "Work completed before any human is involved"
        },
        {
         "key": "iii",
@@ -1308,7 +1308,7 @@
        },
        {
         "key": "iv",
-        "text": "Why some people refuse to be vaccinated"
+        "text": "Protecting those who take part in a study"
        },
        {
         "key": "v",
@@ -1316,11 +1316,11 @@
        },
        {
         "key": "vi",
-        "text": "Continuing to watch for rare problems"
+        "text": "Why a licence does not bring checking to a close"
        },
        {
         "key": "vii",
-        "text": "Doing several stages at once"
+        "text": "Saving time without lowering the standard"
        },
        {
         "key": "viii",
@@ -1328,7 +1328,7 @@
        },
        {
         "key": "ix",
-        "text": "The price of a dose in different countries"
+        "text": "Finding the money for large-scale production"
        }
       ],
       "items": [
@@ -1348,7 +1348,7 @@
         "n": 16,
         "q": "Paragraph C",
         "answer": "iii",
-        "why": "It sets out three phases with growing numbers."
+        "why": "It sets out three phases with growing numbers; the committee that protects volunteers (iv) is only one detail."
        },
        {
         "n": 17,
@@ -1360,19 +1360,19 @@
         "n": 18,
         "q": "Paragraph E",
         "answer": "vi",
-        "why": "Surveillance looks for side effects too rare for trials."
+        "why": "'Approval is not the end of scrutiny': surveillance looks for effects too rare to appear in trials."
        },
        {
         "n": 19,
         "q": "Paragraph F",
         "answer": "vii",
-        "why": "It explains how the timetable was compressed by overlapping phases."
+        "why": "The timetable was compressed but 'the standards of evidence required for approval did not fall'; payment for manufacture (ix) is only one detail."
        }
       ]
      },
      {
       "type": "match",
-      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G.",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
       "options": [
        {
         "key": "A",
@@ -1406,7 +1406,7 @@
       "items": [
        {
         "n": 20,
-        "q": "a reason why a group of people might not be given a particular kind of vaccine",
+        "q": "a health-related reason why one type of vaccine may be the wrong choice for some people",
         "answer": "A",
         "why": "Paragraph A: live vaccines may be unsuitable for people with impaired immunity."
        },
@@ -1432,8 +1432,8 @@
       "items": [
        {
         "n": 23,
-        "before": "A protein vaccine may require an added ingredient known as an",
-        "after": "to produce a sufficient response.",
+        "before": "Vaccines made from a single protein sometimes rely on an extra substance, known as an",
+        "after": ", to make the body react strongly enough.",
         "answers": [
          "adjuvant"
         ],
@@ -1441,8 +1441,8 @@
        },
        {
         "n": 24,
-        "before": "The first human phase mainly studies safety and",
-        "after": "",
+        "before": "The first group of volunteers helps researchers to settle on a suitable",
+        "after": ", as well as showing whether the product is harmful.",
         "answers": [
          "dose"
         ],
@@ -1450,19 +1450,20 @@
        },
        {
         "n": 25,
-        "before": "The system for keeping vaccines at the right temperature is called the",
-        "after": "",
+        "before": "The",
+        "after": "is particularly difficult to operate where power supplies and transport links are poor.",
         "answers": [
          "cold chain"
         ],
-        "why": "Paragraph G: known as the cold chain."
+        "why": "Paragraph G: keeping vaccines at the right temperature is 'known as the cold chain', and unreliable electricity or poor roads make this the hardest part."
        },
        {
         "n": 26,
-        "before": "Researchers are developing dried powders and skin",
-        "after": "that can withstand heat.",
+        "before": "Forms of vaccine that tolerate heat include powders and",
+        "after": "placed on the body.",
         "answers": [
-         "patches"
+         "patches",
+         "small patches"
         ],
         "why": "Paragraph G: small patches applied to the skin."
        }
@@ -1505,7 +1506,7 @@
     "groups": [
      {
       "type": "ynng",
-      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
       "items": [
        {
         "n": 27,
@@ -1547,7 +1548,7 @@
      },
      {
       "type": "match",
-      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "instructions": "Complete each sentence with the correct ending, A-F, below. Write the correct letter, A-F.",
       "options": [
        {
         "key": "A",
@@ -1609,49 +1610,49 @@
         "n": 37,
         "q": "Why does the writer mention a composer?",
         "options": [
-         "A to show that music is harder to imitate",
-         "B to argue that human work also depends on earlier examples",
-         "C to suggest that composers dislike new technology",
-         "D to prove that machines can write music"
+         "A to show that musical rules can be written as a program",
+         "B to give an example of an artist who cannot explain an idea",
+         "C to argue that human work also depends on earlier examples",
+         "D to suggest that the most original work has no models"
         ],
-        "answer": "B",
-        "why": "Paragraph B compares learning from others."
+        "answer": "C",
+        "why": "Paragraph B: a composer 'learns harmony from other people's music', and even the most original work 'has visible ancestors'."
        },
        {
         "n": 38,
         "q": "The writer suggests that adding conditions to the definition of creativity",
         "options": [
-         "A may be a way of excluding machines unfairly",
-         "B is necessary for all human art",
-         "C has been done by engineers",
-         "D makes the word impossible to use"
+         "A may be no more than an excuse for excluding machines",
+         "B is needed because machine results are rarely valuable",
+         "C has helped engineers to accept unusual designs",
+         "D can never be justified by a sensible argument"
         ],
         "answer": "A",
-        "why": "Paragraph C: conditions may be chosen simply to keep machines out."
+        "why": "Paragraph C: it is fair to ask whether conditions are 'being chosen simply to keep machines out'. D goes too far, as paragraph D accepts one condition as reasonable."
        },
        {
         "n": 39,
         "q": "The example of a letter of sympathy is used to show that",
         "options": [
-         "A printed forms are unkind",
-         "B the origin of a work affects its meaning",
-         "C audiences cannot judge quality",
-         "D poetry should be signed"
+         "A people judge a text by how well it is written",
+         "B knowing the source of a work alters what it means",
+         "C audiences are simply prejudiced against computers",
+         "D sincere feelings are difficult to put into words"
         ],
         "answer": "B",
-        "why": "Paragraph E: knowing no one is there changes what the words are."
+        "why": "Paragraph E: learning that no one is there 'changes what the words are'; the writer rejects the idea of simple prejudice."
        },
        {
         "n": 40,
         "q": "What is the writer's purpose in mentioning cameras?",
         "options": [
-         "A to show that an art form can adapt to new technology",
-         "B to argue that photography is not creative",
-         "C to show that painters were right to worry",
-         "D to compare the cost of two tools"
+         "A to show that every tool hides human choices",
+         "B to argue that photography is not a true art",
+         "C to show that painters were right to be afraid",
+         "D to suggest that a new tool need not end an older art"
         ],
-        "answer": "A",
-        "why": "Paragraph G: painting changed, and continued."
+        "answer": "D",
+        "why": "Paragraph G: cameras 'were once said to threaten painting. Painting changed, and continued'. The point about hidden choices belongs to paragraph D."
        }
       ]
      }
@@ -1661,7 +1662,7 @@
  },
  "writing": {
   "task1": {
-   "prompt": "The chart below shows the distances that people living in three types of area travel to work in one country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe chart below shows the distances that people living in three types of area travel to work in one country.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
    "chart": {
     "type": "bar",
     "title": "Commuting distance by place of residence",
@@ -1714,7 +1715,7 @@
    ]
   },
   "task2": {
-   "prompt": "Some people think that governments should spend money supporting the arts, while others believe that artists should be paid only by those who enjoy their work. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nSome people think that governments should spend money supporting the arts, while others believe that artists should be paid only by those who enjoy their work. Discuss both these views and give your own opinion.\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
    "model": "Public funding for theatres, galleries and orchestras is often questioned, particularly when budgets are tight. While there is a fair argument for leaving the arts to their audiences, I believe that governments should provide some support.\n\nThose who oppose subsidies point out that money is limited and that hospitals and schools have a more urgent claim on it. They also argue that it is unfair to make a factory worker pay, through taxes, for an opera that he will never attend and that may be enjoyed mainly by wealthier people. In addition, artists who depend on ticket sales have a strong reason to produce work that the public actually wants.\n\nOn the other side, many valuable activities would not survive on sales alone. A small museum in a rural town, for instance, may never cover its costs, yet it preserves local history and gives children a chance to see real objects. Public money can also keep prices low, which answers the complaint that culture is only for the rich. Furthermore, new or unusual work often takes years to find an audience, and a system based purely on popularity would discourage experiments.\n\nIn my view, the second argument is stronger, provided that the funding is targeted. Grants should go chiefly to organisations that widen access, such as free school visits or touring companies, rather than to events whose audiences could easily pay more. This approach respects taxpayers while protecting things that the market tends to neglect.\n\nIn conclusion, although it is reasonable to expect people to pay for their entertainment, a modest and carefully directed amount of public support benefits society as a whole.",
    "modelNotes": [
     "Task Response: both views are developed fairly and the writer's position is explicit.",
@@ -1797,6 +1798,132 @@
     "q": "Is it better to have one skill or many?",
     "sample": "It depends on the field. A surgeon clearly needs great depth in one area, whereas someone running a small business has to be a bit of everything. Ideally I'd have one real strength and enough of the others to work with people who do them better."
    }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    30,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    18,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    11,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    16,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    10,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
   ]
  }
 }

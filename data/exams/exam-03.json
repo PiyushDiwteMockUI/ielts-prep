@@ -1,329 +1,1900 @@
-{"id":"exam-03","title":"Exam 3",
-"listening":{"parts":[
-{"part":1,"context":"You will hear a man phoning an arts centre to enrol on an evening pottery course.","accent":"en-GB",
-"speakers":[{"id":"A","name":"Receptionist","gender":"f"},{"id":"B","name":"Daniel","gender":"m"}],
-"script":[
-{"s":"A","t":"Good afternoon, Riverside Arts Centre, how can I help you?"},
-{"s":"B","t":"Hello. I'm ringing about the evening pottery course. I'd like to sign up, if there's still room."},
-{"s":"A","t":"You're in luck, we've had a couple of new places come up."},
-{"s":"A","t":"People do tend to drop out before the start because of work or family, so it's always worth ringing even if the website says we're full. Let me open an enrolment form. Can I have your name, please?"},
-{"s":"B","t":"Yes, it's Daniel Fairclough."},
-{"s":"A","t":"Could you spell your surname for me?"},
-{"s":"B","t":"Of course. It's F, A, I, R, C, L, O, U, G, H. Fairclough."},
-{"s":"A","t":"Thank you. Now, we run the beginners' class on two evenings. Which would suit you, Tuesday or Thursday?"},
-{"s":"B","t":"Tuesday would be ideal, because I finish work early then."},
-{"s":"A","t":"Ah, I'm afraid the Tuesday group filled up last week. It's only Thursday that has places."},
-{"s":"B","t":"Oh. Well, I can manage Thursday, I'll just have to swap a shift. Put me down for that. And it starts at six, is that right? That's what I saw on a leaflet."},
-{"s":"A","t":"That must be an old leaflet. It did start at six last year, but people struggled to get here after work, so it now begins at seven o'clock and finishes at nine."},
-{"s":"B","t":"That's much better for me. How many weeks does it run for?"},
-{"s":"A","t":"It's a ten week course. We used to offer eight, but students said they didn't have time to finish their pieces."},
-{"s":"B","t":"Great. And what does it cost?"},
-{"s":"A","t":"The full price is 165 pounds. There's a reduced rate of 130 for students and retired people. Do either of those apply to you?"},
-{"s":"B","t":"No, neither, so I'll be paying the full 165."},
-{"s":"A","t":"That's absolutely fine. You can also pay in two halves if that's easier, although most people prefer to get it over with in one go."},
-{"s":"B","t":"Does that include materials, or do I have to buy my own?"},
-{"s":"A","t":"The fee covers the teaching and all your clay. Glazes and firing are charged separately at the end, depending on how much you've made."},
-{"s":"B","t":"I see. And what about tools?"},
-{"s":"A","t":"There are plenty of tools in the studio, so don't go out and buy any. The one thing you do need to bring is an apron. It gets very messy. We provide towels for drying your hands, but not anything to protect your clothes."},
-{"s":"B","t":"An apron. Right, I've made a note of that. Where exactly is the class held? Is it in the main building?"},
-{"s":"A","t":"Not any more. The studio moved over the summer. If you come to the main entrance, go past it and round the side, you'll find the studio directly behind the library."},
-{"s":"B","t":"Behind the library. Is there somewhere to park?"},
-{"s":"A","t":"Our own car park is locked at eight in the evening, so please don't use it or you'll be stuck. There's a free one in Mill Street, about two minutes' walk away."},
-{"s":"B","t":"Mill Street, got it. One other question. When can I take home the things I make?"},
-{"s":"A","t":"Everything has to dry and then go through the kiln, so it isn't instant. People often expect to collect after a week, but you should allow about three weeks."},
-{"s":"B","t":"That's no problem. So the things from the final class would be ready three weeks later."},
-{"s":"A","t":"Exactly. We'll send you a message when they're on the collection shelf. Now, just for our records, how did you hear about the course? Was it through our website?"},
-{"s":"B","t":"I did look at the website afterwards, but the first I heard of it was from a poster in my dentist's waiting room."},
-{"s":"A","t":"A poster. It's good to know those are working. Would you like to pay now over the phone, or on the first evening?"},
-{"s":"B","t":"I'll pay now, if that secures the place."},
-{"s":"A","t":"It does. I'll just bring up the payment screen. While that's loading, is there anything else you'd like to ask?"},
-{"s":"B","t":"No, I think you've covered everything. I'm really looking forward to it. I haven't touched clay since I was at school."},
-{"s":"A","t":"You'll be in good company. Most of the group are complete beginners, and the tutor is very patient."}
-],
-"groups":[
-{"type":"gap","instructions":"Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"Enrolment form: evening pottery","items":[
-{"n":1,"before":"Surname:","after":"","answers":["fairclough"],"why":"He spells it: F, A, I, R, C, L, O, U, G, H."},
-{"n":2,"before":"Class day:","after":"","answers":["thursday"],"why":"The receptionist says 'It's only Thursday that has places'; Tuesday is full."},
-{"n":3,"before":"Start time:","after":"pm","answers":["7","seven"],"why":"'It now begins at seven o'clock'; six was last year's time."},
-{"n":4,"before":"Length of course:","after":"weeks","answers":["10","ten"],"why":"'It's a ten week course'; eight was the old length."},
-{"n":5,"before":"Fee to pay: £","after":"","answers":["165"],"why":"Daniel says 'I'll be paying the full 165'; 130 is the reduced rate."},
-{"n":6,"before":"Fee includes teaching and","after":"","answers":["clay"],"why":"'The fee covers the teaching and all your clay.'"},
-{"n":7,"before":"Student must bring an","after":"","answers":["apron"],"why":"'The one thing you do need to bring is an apron.'"}
-]},
-{"type":"gap","instructions":"Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"Other information","items":[
-{"n":8,"before":"The studio is behind the","after":"","answers":["library"],"why":"'You'll find the studio directly behind the library.'"},
-{"n":9,"before":"Finished pieces can be collected after about","after":"weeks","answers":["3","three"],"why":"'You should allow about three weeks'; one week is what people expect."},
-{"n":10,"before":"Daniel first heard about the course from a","after":"","answers":["poster"],"why":"'The first I heard of it was from a poster in my dentist's waiting room.'"}
-]}
-]},
-{"part":2,"context":"You will hear a guide welcoming a group of visitors to a coastal nature reserve.","accent":"en-AU",
-"speakers":[{"id":"A","name":"Guide","gender":"f"}],
-"script":[
-{"s":"A","t":"Good morning, everyone, and welcome to Saltmarsh Point. My name's Kerry and I'm one of the wardens here. Before you head off, I'll tell you a bit about the place, and then I'll show you where everything is."},
-{"s":"A","t":"I can see some of you have brought binoculars, which is excellent, and for those who haven't, we have a few pairs to lend at the desk."},
-{"s":"A","t":"Looking around today, it's hard to believe that this was ever anything but wild. In fact, for well over a century people made salt here. Seawater was let into shallow pans and left to evaporate in the sun. You may have heard that it was a military training ground, but that was the headland further down the coast, not this one. Nor was it ever much use for farming, because the soil is far too salty."},
-{"s":"A","t":"The salt works closed in the nineteen sixties and the land sat idle for years. Then a company put forward a plan to build a holiday park on it. That was what really stirred things up. Local residents organised a campaign, collected thousands of signatures and raised enough money to buy the site. So although the government now contributes to our running costs, it was the community that saved it."},
-{"s":"A","t":"You can still see some of the old stone walls of the pans at low water, if you know where to look."},
-{"s":"A","t":"People often ask what makes us special. We do get seals offshore in winter, and we have some very handsome butterflies in summer. But the thing that brings experts here from all over the country is our colony of little terns. They're small seabirds that nest directly on the shingle, and there are very few safe places left for them."},
-{"s":"A","t":"Which brings me to the rules. You're welcome to take photographs, and you can bring a dog as long as it stays on a lead. What we do ask is that, between April and August, you don't walk on the shingle beach itself. The eggs look exactly like pebbles and it's extremely easy to tread on them."},
-{"s":"A","t":"One last thing before the map. If you enjoy your visit, we're always looking for volunteers. Our guided walks are fully covered at the moment, and the shop has a waiting list. Where we're really short of people is for the monthly bird counts. You don't need to be an expert, because we'll train you."},
-{"s":"A","t":"Right, let's look at the plan. We're standing in the visitor centre, at the bottom, and the sea runs right along the top. In the middle is the lagoon, which you'll see as soon as you set off north."},
-{"s":"A","t":"Most of you will want the bird hide. Follow the main path up to the lagoon and then turn right. The hide is on the eastern bank. It used to be on the western side, but the afternoon sun made it impossible to see anything, so we moved it."},
-{"s":"A","t":"If you've brought children, they'll love the rock pools. They're a bit of a trek, right up in the far north west corner, where the headland meets the sea. Please check the tide times before you go."},
-{"s":"A","t":"Now, the picnic area. A lot of maps you'll find online show it beside the car park, but it isn't there any longer. You'll now find it immediately to the east of this building, so it's very handy for the toilets."},
-{"s":"A","t":"In spring and early summer, don't miss the wildflower meadow. It's on the western side, just north of the car park, before you get as far as the lagoon. Stick to the mown paths so that you don't flatten the plants."},
-{"s":"A","t":"And finally, the lookout tower. From the top you can see the whole reserve and, on a clear day, the islands. You'll find it in the north east corner, up by the sea. There are forty two steps, so take your time."},
-{"s":"A","t":"The centre closes at five, although the paths stay open until dusk. Enjoy your morning, and do come and find me if you have any questions."}
-],
-"groups":[
-{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
-{"n":11,"q":"In the past, the land was mainly used for","options":["A military training.","B producing salt.","C growing crops."],"answer":"B","why":"'For well over a century people made salt here'; the training ground was a different headland."},
-{"n":12,"q":"The land became a reserve mainly because of","options":["A a government decision.","B a gift from a company.","C action by local people."],"answer":"C","why":"'It was the community that saved it.'"},
-{"n":13,"q":"Experts visit the reserve chiefly to see its","options":["A little terns.","B seals.","C butterflies."],"answer":"A","why":"'The thing that brings experts here from all over the country is our colony of little terns.'"},
-{"n":14,"q":"From April to August, visitors are asked not to","options":["A take photographs.","B bring dogs.","C walk on the shingle beach."],"answer":"C","why":"'Between April and August, you don't walk on the shingle beach itself.'"},
-{"n":15,"q":"Volunteers are most needed to","options":["A lead guided walks.","B help count birds.","C work in the shop."],"answer":"B","why":"'Where we're really short of people is for the monthly bird counts.'"}
-]},
-{"type":"match","instructions":"Label the plan. Choose the correct letter, A to H, for each place.","options":[{"key":"A","text":"A"},{"key":"B","text":"B"},{"key":"C","text":"C"},{"key":"D","text":"D"},{"key":"E","text":"E"},{"key":"F","text":"F"},{"key":"G","text":"G"},{"key":"H","text":"H"}],
-"figure":{"type":"plan","w":100,"h":70,"title":"Saltmarsh Point nature reserve (north at top)","shapes":[
-{"x":0,"y":0,"w":100,"h":6,"name":"Sea"},
-{"x":38,"y":28,"w":24,"h":16,"name":"Lagoon"},
-{"x":42,"y":58,"w":16,"h":9,"name":"Visitor centre"},
-{"x":6,"y":58,"w":18,"h":9,"name":"Car park"},
-{"x":5,"y":9,"w":12,"h":8,"label":"A"},
-{"x":44,"y":12,"w":12,"h":8,"label":"B"},
-{"x":83,"y":9,"w":12,"h":8,"label":"C"},
-{"x":20,"y":32,"w":12,"h":8,"label":"D"},
-{"x":66,"y":32,"w":12,"h":8,"label":"E"},
-{"x":84,"y":47,"w":12,"h":8,"label":"F"},
-{"x":9,"y":45,"w":12,"h":8,"label":"G"},
-{"x":64,"y":58,"w":12,"h":9,"label":"H"}
-],"notes":"entrance at bottom"},
-"items":[
-{"n":16,"q":"Bird hide","answer":"E","why":"'The hide is on the eastern bank' of the lagoon."},
-{"n":17,"q":"Rock pools","answer":"A","why":"'Right up in the far north west corner, where the headland meets the sea.'"},
-{"n":18,"q":"Picnic area","answer":"H","why":"'Immediately to the east of this building.'"},
-{"n":19,"q":"Wildflower meadow","answer":"G","why":"'On the western side, just north of the car park, before you get as far as the lagoon.'"},
-{"n":20,"q":"Lookout tower","answer":"C","why":"'In the north east corner, up by the sea.'"}
-]}
-]},
-{"part":3,"context":"You will hear two business students, Priya and Marcus, discussing their tutor's feedback on a marketing case study.","accent":"en-US",
-"speakers":[{"id":"A","name":"Priya","gender":"f"},{"id":"B","name":"Marcus","gender":"m"}],
-"script":[
-{"s":"A","t":"So, have you had a chance to read the comments on our bakery case study?"},
-{"s":"B","t":"The ones she typed at the end, or all the little notes in the margins?"},
-{"s":"A","t":"Both. I printed it out so we can go through it properly."},
-{"s":"B","t":"I read them on the bus. It's better than I expected, to be honest. I thought she'd tear apart our writing style."},
-{"s":"A","t":"She didn't say much about the writing either way. What she did like was our interviews with customers. She said very few groups had gone out and collected anything first hand."},
-{"s":"B","t":"Yes, that was worth the two Saturdays. And the other thing she praised was the way we compared the subscription box with what the competitors were offering."},
-{"s":"A","t":"Right. She said the comparison was thorough. I was hoping she'd mention the financial forecast, after all the hours I put in."},
-{"s":"B","t":"Sorry. That's one of the things she wants us to work on."},
-{"s":"A","t":"I noticed. Still, what did you think was her biggest criticism?"},
-{"s":"B","t":"At first I assumed it was the length, since we went over the word limit. But she only mentioned that in passing. Her main point was that we describe what the bakery did without ever asking why it did it."},
-{"s":"A","t":"That's fair. It reads like a diary. First they did this, then they did that."},
-{"s":"B","t":"And she suggested a framework for fixing it."},
-{"s":"A","t":"The one from week three, about customer segments. I'd been avoiding it, because I didn't think a small bakery had segments."},
-{"s":"B","t":"But it clearly does. The office workers who want lunch are completely different from the families at weekends. I think I didn't use it because I hadn't really understood it until the seminar last week, and by then we'd handed in."},
-{"s":"A","t":"Well, I understood it, I just thought it was too formal for such a tiny company. I was wrong. What about the survey? She raised something there."},
-{"s":"B","t":"She said thirty responses is small, but acceptable for a student project. The problem is that we handed it out inside the shop."},
-{"s":"A","t":"So we only heard from people who already buy there."},
-{"s":"B","t":"Exactly. We can't say anything about why other people stay away."},
-{"s":"A","t":"Which is a pity, because that's probably what the owner would most like to know."},
-{"s":"A","t":"I'm not sure we have time to run a new one. Shall we just admit it openly as a limitation?"},
-{"s":"B","t":"I think that's the honest option. Now, how should we revise it? Do we divide it up and each rewrite half?"},
-{"s":"A","t":"Last time that gave us two different styles. I'd rather we sat together and did the analysis first, and only then split the editing."},
-{"s":"B","t":"Fine by me. Let's go through it section by section. The introduction?"},
-{"s":"A","t":"It's far too long. We spend a page on the history of bread. If we cut it to a paragraph, that solves some of our word count."},
-{"s":"B","t":"Agreed, shorten it. Then the market overview. She wrote unsupported in the margin three times."},
-{"s":"A","t":"The claims are probably right, but we need figures and sources behind them. I've got an industry report we can use."},
-{"s":"B","t":"Good. Next, the description of the subscription box. She said it's clear but hard to picture, with all those options in one long sentence."},
-{"s":"A","t":"What if we turned it into a diagram? Three box sizes, two delivery frequencies. It'd take up half the space."},
-{"s":"B","t":"Perfect. And then the competitor comparison."},
-{"s":"A","t":"Well, she praised that, and I can't see anything that needs doing. Let's not touch it."},
-{"s":"B","t":"Suits me. That leaves the financial forecast."},
-{"s":"A","t":"Which I'm not looking forward to. She says the assumptions don't make sense, especially that sales grow every single month."},
-{"s":"B","t":"So do we tweak the numbers?"},
-{"s":"A","t":"Tweaking won't do it. The whole thing rests on that growth assumption, so we'll have to start it again from scratch."},
-{"s":"B","t":"All right. I'll help with that one, so you're not on your own. Are you free on Friday afternoon?"},
-{"s":"A","t":"After two, yes. Let's book a room in the library."}
-],
-"groups":[
-{"type":"multi","instructions":"Choose TWO letters, A to E.","items":[
-{"n":[21,22],"q":"Which TWO things did the tutor praise?","options":["A the writing style","B the customer interviews","C the financial forecast","D the comparison with competitors","E the introduction"],"answers":["B","D"],"why":"She liked 'our interviews with customers' and 'the way we compared the subscription box with what the competitors were offering'."}
-]},
-{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
-{"n":23,"q":"According to Marcus, the tutor's main criticism was that the case study","options":["A was too long.","B described events without analysing them.","C used too few sources."],"answer":"B","why":"'We describe what the bakery did without ever asking why it did it.'"},
-{"n":24,"q":"Why did Priya not use the framework about customer segments?","options":["A She had not understood it.","B She had missed the seminar on it.","C She thought it unsuitable for a small business."],"answer":"C","why":"'I just thought it was too formal for such a tiny company'; not understanding it was Marcus's reason."},
-{"n":25,"q":"What was the problem with their survey?","options":["A Only existing customers answered it.","B The number of responses was unacceptable.","C The questions were unclear."],"answer":"A","why":"'We only heard from people who already buy there'; thirty responses was called acceptable."},
-{"n":26,"q":"How will they approach the revision?","options":["A by each rewriting one half","B by doing the analysis together before dividing the editing","C by asking the tutor to check a new plan"],"answer":"B","why":"'I'd rather we sat together and did the analysis first, and only then split the editing.'"}
-]},
-{"type":"match","instructions":"What will the students do with each section? Choose the correct letter, A to F.","options":[
-{"key":"A","text":"rewrite it completely"},{"key":"B","text":"shorten it"},{"key":"C","text":"add supporting data"},{"key":"D","text":"present it visually"},{"key":"E","text":"leave it unchanged"},{"key":"F","text":"move it to an appendix"}],
-"items":[
-{"n":27,"q":"Market overview","answer":"C","why":"'We need figures and sources behind them.'"},
-{"n":28,"q":"Description of the subscription box","answer":"D","why":"'What if we turned it into a diagram?'"},
-{"n":29,"q":"Competitor comparison","answer":"E","why":"'Let's not touch it.'"},
-{"n":30,"q":"Financial forecast","answer":"A","why":"'We'll have to start it again from scratch.'"}
-]}
-]},
-{"part":4,"context":"You will hear part of a lecture about how concrete changed architecture.","accent":"en-GB",
-"speakers":[{"id":"A","name":"Lecturer","gender":"m"}],
-"script":[
-{"s":"A","t":"Today I want to look at a material so common that we hardly notice it, and that is concrete. My argument is that it didn't simply make building cheaper. It changed what architects were able to imagine."},
-{"s":"A","t":"Let's begin with the Romans. They weren't the first to use a binding mortar, but they made a remarkably good one by mixing lime with volcanic ash. That ingredient allowed their concrete to set even under water, which made it ideal for harbours. The most famous example of what they could do is the dome of the Pantheon in Rome. The builders were clever about weight. Near the base they used heavy stone in the mix, but towards the top they switched to pumice, a rock so light that some pieces will float. The result is a dome that's still standing after nearly two thousand years."},
-{"s":"A","t":"After the fall of the western empire, this knowledge was largely neglected. Builders went back to stone, brick and timber for many centuries. Interest revived in the eighteenth century, when an English engineer building a lighthouse experimented to find a lime that would harden in seawater. The real turning point, though, came in 1824, when a bricklayer from Leeds took out a patent for what he called Portland cement. He chose the name because he thought the finished product resembled a fine building stone quarried at Portland."},
-{"s":"A","t":"Cement on its own, however, wasn't enough. The next step came from an unexpected direction. In France, a gardener who was tired of his clay containers cracking began making large plant pots out of concrete with an iron mesh inside. He later applied the same idea to water tanks and bridges. We now call it reinforced concrete."},
-{"s":"A","t":"Why does it work so well? Concrete is very strong when you squeeze it, that is, in compression. But pull it, and it cracks easily. In engineering terms it's weak in tension. Steel is just the opposite, or at least it's superb at resisting being pulled. Put the two together and each makes up for what the other lacks. There's also a happy coincidence. The two materials expand at almost exactly the same rate when heated, so changes in temperature don't tear them apart."},
-{"s":"A","t":"Now, what did this mean for design? In a traditional stone building, the outer walls hold everything up, so they have to be thick, and any opening weakens them. With a frame of reinforced concrete, the columns and floors do that job. The walls no longer carry the building, and architects in the early twentieth century realised that they could fill them with enormous windows, running in long bands right across the front. Interiors changed too, because rooms didn't have to be stacked directly on top of one another."},
-{"s":"A","t":"Engineers then found they could go further by stretching the steel before loading the structure, a method known as prestressing. This made very long bridges possible. Others explored form instead of strength, creating thin curved roofs, sometimes only a few centimetres thick, that cover sports halls and markets without a single internal support. Their strength comes from their shape, much as an eggshell's does."},
-{"s":"A","t":"Of course, not everyone was delighted. In the decades after the Second World War, concrete was used quickly and in huge quantities, often with the surface left bare. In sunny climates this can look dramatic. In wetter ones, rain leaves dark stains, and many people came to associate the material with neglected estates and grey car parks."},
-{"s":"A","t":"The more serious objection today is environmental. Making cement requires very high temperatures, and the chemical reaction itself releases carbon dioxide. The industry is responsible for something like eight per cent of global emissions. Researchers are therefore testing several alternatives. One of the most intriguing is so called self healing concrete, which contains bacteria that lie dormant until water enters a crack. They then produce limestone, which seals the gap. If that can be made affordable, structures might last far longer and need much less repair. Next week we'll look at timber, which some people see as concrete's great rival."}
-],
-"groups":[
-{"type":"gap","instructions":"Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"Concrete and architecture","items":[
-{"n":31,"before":"Roman concrete: lime mixed with volcanic","after":", so it could set under water","answers":["ash"],"why":"'By mixing lime with volcanic ash.'"},
-{"n":32,"before":"Pantheon: the upper part of the dome contains","after":"to reduce weight","answers":["pumice"],"why":"'Towards the top they switched to pumice.'"},
-{"n":33,"before":"Portland cement was patented in","after":"","answers":["1824"],"why":"'In 1824, when a bricklayer from Leeds took out a patent.'"},
-{"n":34,"before":"Reinforcement: a French gardener used iron mesh to make stronger plant","after":"","answers":["pots"],"why":"'Making large plant pots out of concrete with an iron mesh inside.'"},
-{"n":35,"before":"Concrete resists compression well but is weak in","after":"","answers":["tension"],"why":"'In engineering terms it's weak in tension.'"},
-{"n":36,"before":"Steel and concrete expand at a similar rate when","after":"","answers":["heated"],"why":"'Expand at almost exactly the same rate when heated.'"},
-{"n":37,"before":"Frame construction allowed walls with very large","after":"","answers":["windows"],"why":"'They could fill them with enormous windows.'"},
-{"n":38,"before":"Thin curved","after":"could span large spaces with no internal support","answers":["roofs"],"why":"'Creating thin curved roofs ... without a single internal support.'"},
-{"n":39,"before":"Criticism: in wet climates,","after":"marks the bare surface with stains","answers":["rain"],"why":"'In wetter ones, rain leaves dark stains.'"},
-{"n":40,"before":"Self-healing concrete contains","after":"that produce limestone in cracks","answers":["bacteria"],"why":"'Contains bacteria that lie dormant until water enters a crack.'"}
-]}
-]}
-]},
-"reading":{"passages":[
-{"title":"The machine that set people moving","paragraphs":[
-{"label":"A","text":"Few inventions look as inevitable as the bicycle. Two wheels, a frame, a saddle and a chain seem such an obvious arrangement that it is surprising to learn how long it took to arrive. The first widely recognised ancestor appeared in 1817, when a German official named Karl von Drais built a wooden 'running machine'. The rider sat astride it and pushed against the ground with each foot in turn. It had a steerable front wheel but no pedals. On a firm, level road it could travel considerably faster than a person on foot, and for a short while it became a fashionable amusement. The craze soon faded. Road surfaces were poor, riders often took to the pavements, and several cities responded by banning the machines. Historians still disagree about what prompted the experiment. One suggestion is that a failed harvest had made horses expensive to feed, but von Drais left no clear statement of his motive."},
-{"label":"B","text":"Half a century passed before the idea advanced significantly. In the 1860s, workshops in France began fitting cranks and pedals directly to the front wheel. The new 'velocipede' allowed riders to keep their feet off the ground, but it was heavy, and wheels with iron rims transmitted every bump to the body, which earned it the nickname 'boneshaker'. Because one turn of the pedals produced exactly one turn of the wheel, the only way to go faster without pedalling furiously was to make that wheel larger. Even so, the machines attracted enthusiasts. Riding schools opened so that beginners could practise indoors on smooth floors, and the first organised races drew curious crowds to public parks."},
-{"label":"C","text":"The logical result was the high-wheeler of the 1870s, later known as the penny-farthing, with an enormous front wheel and a tiny rear one. It was fast and, thanks to wire spokes and solid rubber tyres, far more comfortable than the boneshaker. It was also dangerous. The rider sat almost directly above the front axle, and a stone or rut could throw him head first over the handlebars. Unsurprisingly, its users were mostly athletic young men with money to spare, who often formed clubs with uniforms and strict rules. To most other people, cycling remained something to watch rather than to do."},
-{"label":"D","text":"What opened it to everyone else was the so-called safety bicycle, of which the Rover, produced in England by John Kemp Starley from 1885, was the most influential. Its two wheels were of similar size, the rider sat between them, and a chain drove the rear wheel, so that gearing, not sheer diameter, determined speed. Three years later, John Boyd Dunlop, a veterinary surgeon living in Belfast, patented an air-filled tyre, initially to give his son a smoother ride. Within a few years the safety bicycle on air-filled tyres had all but replaced its rivals, and its basic shape has changed remarkably little since. Early advertisements stressed exactly what the high-wheeler had lacked: the rider could put a foot on the ground when stopping, and a sudden obstacle was far less likely to send him flying."},
-{"label":"E","text":"The boom that followed in the 1890s had consequences well beyond sport. A bicycle, unlike a horse, needed no food or stable, and as mass production and a second-hand market developed, prices fell far enough for many clerks and factory workers to afford one. Labourers could live further from their workplaces, and families could spend a Sunday in countryside that had previously been out of reach. Shop assistants who had rarely travelled beyond their own district now set out with a packed lunch and a folding map, and country inns that had declined since the arrival of the railways found customers at their doors again. Some geneticists have since argued that by widening the area in which young people could find a partner, the bicycle had a measurable effect on the mixing of rural populations."},
-{"label":"F","text":"For many women the change was especially striking. A woman on a bicycle could travel without a chaperone and without asking anyone to harness a carriage. Long, heavy skirts were awkward and could catch in the moving parts, and some riders adopted divided garments or loose trousers gathered at the knee. These outfits provoked ridicule in newspapers and occasionally open hostility in the street. Campaigners for dress reform, who had made limited progress for decades, suddenly had a practical argument that was hard to dismiss. A costume that allowed a woman to pedal safely could hardly be called a mere whim."},
-{"label":"G","text":"The bicycle also prepared the ground, quite literally, for the motor age. Cyclists' organisations in several countries lobbied for better-surfaced roads, published maps and put up warning signs. Manufacturers learned to produce ball bearings, steel tubing and interchangeable parts in large quantities. Many early makers of cars and motorcycles began as bicycle firms, and the American brothers who built the first successful powered aeroplane ran a bicycle shop. It is ironic that the car, which owed so much to the bicycle, went on to push it to the margins of the very roads that cyclists had campaigned to improve."}
-],
-"groups":[
-{"type":"tfng","instructions":"Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.","items":[
-{"n":1,"q":"The running machine of 1817 was propelled by the rider's feet touching the ground.","answer":"TRUE","why":"Paragraph A says the rider 'pushed against the ground with each foot in turn'."},
-{"n":2,"q":"Von Drais made a large profit from selling his invention.","answer":"NOT GIVEN","why":"Paragraph A describes the craze but says nothing about sales profits or his income."},
-{"n":3,"q":"The velocipede was more comfortable than the high-wheeler.","answer":"FALSE","why":"Paragraph C says the high-wheeler was 'far more comfortable than the boneshaker'."},
-{"n":4,"q":"Dunlop's original purpose in developing his tyre was to win cycle races.","answer":"FALSE","why":"Paragraph D says it was 'initially to give his son a smoother ride'."},
-{"n":5,"q":"Women who wore trousers for cycling were sometimes treated with hostility.","answer":"TRUE","why":"Paragraph F mentions ridicule 'and occasionally open hostility in the street'."}
-]},
-{"type":"match","instructions":"The passage has seven paragraphs, A to G. Which paragraph contains the following information? Write the correct letter.","options":[{"key":"A","text":"Paragraph A"},{"key":"B","text":"Paragraph B"},{"key":"C","text":"Paragraph C"},{"key":"D","text":"Paragraph D"},{"key":"E","text":"Paragraph E"},{"key":"F","text":"Paragraph F"},{"key":"G","text":"Paragraph G"}],
-"items":[
-{"n":6,"q":"a reference to official prohibition of an early machine","answer":"A","why":"Paragraph A: 'several cities responded by banning the machines'."},
-{"n":7,"q":"an explanation of why wheel size once limited speed","answer":"B","why":"Paragraph B: one turn of the pedals gave one turn of the wheel, so a larger wheel was needed."},
-{"n":8,"q":"a possible biological effect of increased mobility","answer":"E","why":"Paragraph E reports geneticists' argument about the mixing of rural populations."},
-{"n":9,"q":"mention of a later technology that reduced the bicycle's importance","answer":"G","why":"Paragraph G says the car 'went on to push it to the margins'."}
-]},
-{"type":"gap","instructions":"Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"notes","title":"Developments in bicycle design","items":[
-{"n":10,"before":"Velocipede: pedals fixed to the front wheel; rough ride because of wheels with","after":"rims","answers":["iron"],"why":"Paragraph B: 'wheels with iron rims transmitted every bump'."},
-{"n":11,"before":"High-wheeler: more comfortable because of solid rubber tyres and wire","after":"","answers":["spokes"],"why":"Paragraph C: 'thanks to wire spokes and solid rubber tyres'."},
-{"n":12,"before":"Safety bicycle: rear wheel turned by means of a","after":"","answers":["chain"],"why":"Paragraph D: 'a chain drove the rear wheel'."},
-{"n":13,"before":"Safety bicycle: speed depended on","after":"rather than the size of the wheel","answers":["gearing"],"why":"Paragraph D: 'gearing, not sheer diameter, determined speed'."}
-]}
-]},
-{"title":"When languages fall silent","paragraphs":[
-{"label":"A","text":"Around seven thousand languages are spoken in the world today, but they are very unevenly shared out. A couple of dozen of them account for roughly half of humanity, while thousands are used by communities smaller than a modest town. Linguists widely expect that a large proportion of the total, by some estimates nearly half, will have disappeared or be close to disappearing by the end of this century. Languages have always come and gone. What is unusual about the present is the speed: losses that might once have been spread over many centuries are being compressed into a few generations. Some regions are especially exposed. Parts of the Pacific, the Amazon basin and northern Australia contain many languages that are each spoken by only a handful of elderly people."},
-{"label":"B","text":"It might be assumed that a language dies when its speakers do. This does happen, as a result of epidemics, natural disasters or violence, but it is not the usual story. Far more often the people survive and their children simply grow up speaking something else. The process, known as language shift, typically passes through a recognisable sequence. One generation speaks the ancestral language at home and learns a more powerful one for dealing with outsiders. The next is comfortably bilingual but favours the outside language. Their children understand their grandparents, more or less, but answer in the newcomer. By the time anyone notices that something is wrong, there may be no young speakers left at all. The change is rarely announced, and within any single family it can feel like nothing more than a series of small conveniences."},
-{"label":"C","text":"Economic pressure is perhaps the strongest force behind this shift. When secure jobs are found in cities, and when those jobs require a national or international language, parents make what seems to them a sensible choice. A mother who was held back by her poor command of the official language may be determined that her daughter will not suffer in the same way. She need not feel any contempt for her own tongue. She may love it, and still judge that it will not put food on the table. Improved roads, television and the internet add to the pressure by bringing the dominant language into homes that it seldom reached before. A village that was once linguistically self-contained can find that its evenings are now filled with voices from the capital."},
-{"label":"D","text":"Choice, however, has not always come into it. Many governments have treated linguistic variety as a threat to national unity. In numerous countries during the nineteenth and twentieth centuries, children were punished for speaking their home language in the school yard, and some were sent to boarding schools far from their families for the express purpose of breaking the chain of transmission. Even where such policies have been abandoned, their effects linger. Adults who were shamed as children often hesitate to pass on the language that brought them trouble. In some families, grandchildren discover only late in life that a grandparent had been fluent in a language nobody had ever heard him use."},
-{"label":"E","text":"Why should anyone outside the affected community care? Some argue that fewer languages would mean easier communication. Yet bilingualism already allows people to join wider conversations without giving up narrower ones. Meanwhile, much is at risk. Languages that have never been written down hold detailed knowledge of local plants, tides and weather, organised in categories that may have no neat equivalent elsewhere. They also contain sounds and grammatical patterns that show researchers what the human mind is capable of producing. When the last speaker dies, any of this that has not been recorded is gone. There is also the matter of identity. Many people describe their ancestral language as the thing that connects them to a place and to those who lived there before them, and they experience its disappearance as a personal loss."},
-{"label":"F","text":"Documentation is one response. Researchers record conversations, stories and songs, and compile dictionaries and grammars. This work is valuable, but an archive is not a living language. A collection of recordings on a university server can no more keep a language alive than a pressed flower can produce seeds. Survival depends on children using it, and that requires reasons for them to do so. Recordings nevertheless have their uses, since later generations who wish to relearn a language may have little else to work from."},
-{"label":"G","text":"Some communities have managed to supply those reasons. In New Zealand, preschools known as 'language nests', where fluent elders speak only Maori to young children, helped to reverse a steep decline. Welsh has been supported by schooling, broadcasting and its use in public services. Hebrew, long used mainly for worship and writing, became once more an everyday spoken language. None of these cases was quick or cheap, and each relied on determined local people as much as on official backing. They suggest that decline is not irreversible, provided action is taken while there are still speakers from whom others can learn."}
-],
-"groups":[
-{"type":"match","instructions":"The passage has seven paragraphs, A to G. Choose the correct heading for each paragraph from the list of headings.","options":[
-{"key":"i","text":"Successful efforts at revival"},
-{"key":"ii","text":"The role of official suppression"},
-{"key":"iii","text":"A loss happening unusually fast"},
-{"key":"iv","text":"Why recording is not enough"},
-{"key":"v","text":"Practical decisions made by families"},
-{"key":"vi","text":"A gradual handover across generations"},
-{"key":"vii","text":"What disappears along with a language"},
-{"key":"viii","text":"The spread of writing systems"},
-{"key":"ix","text":"Disease as the main cause"}],
-"items":[
-{"n":14,"q":"Paragraph A","answer":"iii","why":"Paragraph A stresses that 'what is unusual about the present is the speed'."},
-{"n":15,"q":"Paragraph B","answer":"vi","why":"Paragraph B sets out language shift from one generation to the next."},
-{"n":16,"q":"Paragraph C","answer":"v","why":"Paragraph C describes parents choosing the language that leads to jobs."},
-{"n":17,"q":"Paragraph D","answer":"ii","why":"Paragraph D concerns government policies of punishment and forced schooling."},
-{"n":18,"q":"Paragraph E","answer":"vii","why":"Paragraph E lists the knowledge and grammatical patterns that are lost."},
-{"n":19,"q":"Paragraph F","answer":"iv","why":"Paragraph F argues that an archive cannot keep a language alive."},
-{"n":20,"q":"Paragraph G","answer":"i","why":"Paragraph G gives examples of communities that reversed decline."}
-]},
-{"type":"gap","instructions":"Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"sentences","items":[
-{"n":21,"before":"The process by which a community gradually adopts another language is called language","after":".","answers":["shift"],"why":"Paragraph B: 'The process, known as language shift'."},
-{"n":22,"before":"Parents may change languages when secure work is concentrated in","after":".","answers":["cities"],"why":"Paragraph C: 'When secure jobs are found in cities'."},
-{"n":23,"before":"Some governments have regarded having many languages as a danger to national","after":".","answers":["unity"],"why":"Paragraph D: 'a threat to national unity'."},
-{"n":24,"before":"The writer points out that","after":"lets people take part in wider communication while keeping their own language.","answers":["bilingualism"],"why":"Paragraph E: 'bilingualism already allows people to join wider conversations'."},
-{"n":25,"before":"The writer compares a language preserved only in recordings to a pressed","after":".","answers":["flower"],"why":"Paragraph F: 'no more ... than a pressed flower can produce seeds'."},
-{"n":26,"before":"In Maori language nests, young children hear the language from fluent","after":".","answers":["elders"],"why":"Paragraph G: 'where fluent elders speak only Maori to young children'."}
-]}
-]},
-{"title":"In praise of doing nothing? Boredom and creativity","paragraphs":[
-{"label":"A","text":"Boredom has had a remarkable change of reputation. Once regarded as a mark of an idle mind, it is now promoted in newspaper columns and parenting guides as a secret source of creativity. Leave a child with nothing to do, we are told, and imagination will rush in to fill the gap; put your phone away on the train, and your best idea of the year may arrive. I understand the appeal of this story. It offers something for nothing, and it flatters those of us who spend a fair amount of time staring out of windows. The trouble is that the evidence for it is a good deal thinner than its popularity would suggest. That matters, because advice built on it is now being offered to parents, teachers and managers with considerable confidence."},
-{"label":"B","text":"The case usually rests on a type of experiment that is easy to describe. Participants are first given a dull task, such as copying numbers out of a telephone directory, while a comparison group does something neutral. Both then attempt a creative exercise, typically listing as many uses as they can for an everyday object. In several such studies the bored group has produced more answers. This is an interesting result, and I see no reason to doubt that it occurred. But larger repetitions have often found weaker effects or none at all, and the creative exercise itself is a narrow one. Thinking of thirty things to do with a plastic cup is not the same as writing a novel or designing a bridge. Nor does a burst of answers in a laboratory tell us whether any of them were worth having, or whether the effect lasts beyond a few minutes. A finding can be perfectly genuine and still be far too slight to support a philosophy of childhood."},
-{"label":"C","text":"There is also a confusion about what boredom is. Psychologists generally describe it as the uncomfortable state of wanting to be engaged in something satisfying and being unable to manage it. It is therefore quite different from rest, reflection or daydreaming, all of which can be thoroughly absorbing. A person walking slowly home, turning over a problem, is not bored, even though an observer might say that nothing is happening. Much of what is praised under the name of boredom is, I suspect, simply uninterrupted thought. That is well worth defending, but it deserves to be called by its proper name. The distinction is more than a quibble over words. If we believe that the discomfort itself does the creative work, we will try to produce discomfort; if the work is done by free attention, we will try to produce something quite different."},
-{"label":"D","text":"What, then, does real boredom do? The most persuasive accounts treat it as a signal. Like hunger, it tells us that something is missing and pushes us to look for it. This helps to explain why the research findings are so mixed. A signal to change course does not specify which course to take. One bored teenager learns the guitar; another scrolls through videos for three hours; a third kicks a hole in a fence. In one much-discussed set of experiments, some volunteers left alone in a bare room chose to give themselves mild electric shocks rather than sit with their thoughts. It would take a generous observer to call that creativity. Boredom may get us moving, but it is indifferent to the direction. Surveys that link a tendency to boredom with careless spending and risk-taking point the same way. To praise the feeling as such is to notice only the cases that turned out well."},
-{"label":"E","text":"The more useful question is what turns the signal into something productive. Here the answer seems to lie in the surroundings and in the person. A child who has paints, cardboard or a patch of garden, and some earlier experience of making things, has somewhere for restlessness to go. A child with none of these may simply be miserable. Advising parents to let their children be bored, without mentioning this, is rather like advising them to let their children be hungry in an empty kitchen and expecting them to become cooks. The same applies to adults. An office worker with an unfinished project and a notebook may use a slack afternoon well. Someone trapped at a checkout, forbidden to sit, read or talk, gains nothing from the empty hours except a wish for them to end. Freedom to act on the signal is as important as the signal itself."},
-{"label":"F","text":"None of this is an argument for filling every spare minute. I share the worry that a screen within arm's reach allows us to silence the signal before we have properly heard it. The half-formed thought that might have developed during a dull quarter of an hour never gets the chance. But the remedy is not to seek out tedium, still less to impose it on others. It is to protect stretches of time in which attention is free and materials are close at hand. Schools could do this by leaving some periods unplanned, and employers by not treating every quiet desk as a problem. Whether the hour that follows feels boring is beside the point. What matters is whether anyone is in a position to do something with it."}
-],
-"groups":[
-{"type":"ynng","instructions":"Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.","items":[
-{"n":27,"q":"Newspaper columns have done more than parenting guides to spread the idea that boredom aids creativity.","answer":"NOT GIVEN","why":"Paragraph A says the idea appears in both newspaper columns and parenting guides, but does not say which has had more influence."},
-{"n":28,"q":"The results of the early experiments with a dull task were probably invented.","answer":"NO","why":"Paragraph B: 'I see no reason to doubt that it occurred'."},
-{"n":29,"q":"Listing uses for an object is a limited measure of creativity.","answer":"YES","why":"Paragraph B calls the creative exercise 'a narrow one'."},
-{"n":30,"q":"Daydreaming should be regarded as a form of boredom.","answer":"NO","why":"Paragraph C says boredom 'is therefore quite different from rest, reflection or daydreaming'."},
-{"n":31,"q":"Adults experience boredom less often than children do.","answer":"NOT GIVEN","why":"The writer never compares how often adults and children are bored."},
-{"n":32,"q":"Screens can stop people from developing ideas that were beginning to form.","answer":"YES","why":"Paragraph F says the half-formed thought 'never gets the chance'."}
-]},
-{"type":"mcq","instructions":"Choose the correct letter, A, B, C or D.","items":[
-{"n":33,"q":"In paragraph C, the writer suggests that much of what people praise as boredom is really","options":["A a form of physical exercise.","B thinking that has not been disturbed.","C an unpleasant wish for entertainment.","D a lack of interest in problems."],"answer":"B","why":"Paragraph C: 'simply uninterrupted thought'."},
-{"n":34,"q":"Why does the writer compare boredom to hunger?","options":["A to show that it prompts action without deciding what the action will be","B to suggest that it is harmful to health","C to argue that children need it in regular amounts","D to explain why it is stronger in some people"],"answer":"A","why":"Paragraph D: it pushes us to look, but 'does not specify which course to take'."},
-{"n":35,"q":"The volunteers who gave themselves electric shocks are mentioned to show that","options":["A experiments on boredom are often unethical.","B people enjoy taking risks in empty rooms.","C responses to boredom are not necessarily creative.","D sitting quietly improves concentration."],"answer":"C","why":"Paragraph D: 'It would take a generous observer to call that creativity'."},
-{"n":36,"q":"What is the writer's main conclusion?","options":["A Parents should deliberately create dull situations for children.","B Every spare minute ought to be filled with useful activity.","C Research on boredom should be abandoned.","D People need free time combined with the means to use it."],"answer":"D","why":"Paragraph F: protect time 'in which attention is free and materials are close at hand'."}
-]},
-{"type":"gap","instructions":"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"summary","title":"Turning boredom to good use","items":[
-{"n":37,"before":"The writer believes that boredom works as a","after":"telling us that something is lacking.","answers":["signal"],"why":"Paragraph D: 'treat it as a signal'."},
-{"n":38,"before":"Whether it leads anywhere useful depends on the person and on the","after":".","answers":["surroundings"],"why":"Paragraph E: 'in the surroundings and in the person'."},
-{"n":39,"before":"A child without materials or experience may just become","after":".","answers":["miserable"],"why":"Paragraph E: 'may simply be miserable'."},
-{"n":40,"before":"The writer proposes that schools could help by leaving certain periods","after":".","answers":["unplanned"],"why":"Paragraph F: 'by leaving some periods unplanned'."}
-]}
-]}
-]},
-"writing":{
-"task1":{"prompt":"The table below shows the percentage of electricity generated from three types of source in five countries in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
-"chart":{"type":"table","title":"Share of electricity generation by source","xLabel":"Country","yLabel":"Share of electricity","unit":"%","categories":["Norland","Verrin","Castellia","Ostara","Meru"],
-"series":[{"name":"Fossil fuels 2000","values":[40,75,20,90,65]},{"name":"Fossil fuels 2020","values":[20,50,15,70,70]},{"name":"Nuclear 2000","values":[10,20,70,0,5]},{"name":"Nuclear 2020","values":[5,20,65,0,5]},{"name":"Renewables 2000","values":[50,5,10,10,30]},{"name":"Renewables 2020","values":[75,30,20,30,25]}]},
-"model":"The table compares how five countries generated their electricity from fossil fuels, nuclear power and renewable sources in 2000 and 2020.\n\nOverall, renewable energy became more important in four of the five nations, while reliance on fossil fuels generally declined. Meru was the only exception to both trends, and the role of nuclear power changed very little.\n\nThe most striking growth in renewables occurred in Norland and Verrin, where the share rose by 25 percentage points, to 75% and 30% respectively. In Ostara it tripled from 10% to 30%, and in Castellia it doubled to 20%. By contrast, Meru's figure slipped from 30% to 25%.\n\nOstara remained heavily dependent on fossil fuels, although their contribution fell from 90% to 70%. Verrin saw a similarly large drop, from three quarters to half, and Norland's share halved to just 20%. Meru, however, recorded a slight increase from 65% to 70%.\n\nCastellia stood out for its use of nuclear power, which supplied 70% of its electricity in 2000 and 65% two decades later. Elsewhere, nuclear energy accounted for no more than a fifth, and Ostara used none at all.",
-"modelNotes":["Task Achievement: a clear overview states the main trends and the one exception before any detail.","Task Achievement: key figures are selected and compared instead of every cell being listed.","Coherence and Cohesion: each body paragraph deals with one energy source, so comparisons are easy to follow.","Lexical Resource: varied language of change such as slipped, tripled, halved and recorded a slight increase.","Grammatical Range and Accuracy: relative clauses and contrast structures are used accurately."]},
-"task2":{"prompt":"Plastic waste is a growing problem in many parts of the world. What problems does it cause, and what measures could be taken to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
-"model":"Plastic is cheap, light and durable, and these very qualities have made its disposal one of the most stubborn environmental difficulties of our time. This essay will outline the main problems it creates and suggest how governments and individuals might respond.\n\nThe most visible harm is to wildlife. Because most plastic does not biodegrade, discarded bags and bottles accumulate in rivers and oceans, where turtles, seabirds and fish become entangled in them or mistake them for food. Over time, larger items also break into tiny fragments that enter the food chain, and although the effects on human health are not yet fully understood, this is clearly a cause for concern. In addition, litter blocks drains, which can worsen flooding in crowded cities, and damages the tourist industry on which some coastal communities depend.\n\nTackling these problems requires action at several levels. The most effective step is to reduce the quantity of plastic produced in the first place. Governments can ban unnecessary single-use items or place a charge on them; where shoppers have had to pay for bags, many have quickly learned to bring their own. Manufacturers could also be made responsible for the cost of collecting their packaging, which would give them a strong incentive to design it so that it can be reused. At the same time, councils need to provide reliable collection and recycling services, since even well-intentioned citizens cannot recycle if there is nowhere to take their waste.\n\nIn conclusion, plastic waste threatens wildlife, public health and local economies. I believe that it can be brought under control, but only if laws that limit production are combined with practical facilities that make responsible behaviour easy.",
-"modelNotes":["Task Response: both parts of the question are answered fully, with problems and solutions developed in turn.","Task Response: ideas are supported with specific examples such as bag charges and blocked drains.","Coherence and Cohesion: a clear four-part structure with linking phrases such as in addition and at the same time.","Lexical Resource: precise topic vocabulary including biodegrade, food chain, single-use and incentive.","Grammatical Range and Accuracy: a mix of conditional, passive and relative structures with few errors."]}
-},
-"speaking":{
-"part1":[
-{"q":"Do you work or are you a student?","sample":"I work at the moment. I'm an assistant in an accounts office, although I'm hoping to go back to study next year, which is partly why I'm taking this test."},
-{"q":"What do you enjoy most about your work or studies?","sample":"Probably the people, to be honest. The tasks can be quite repetitive, but my team's really friendly and we help each other out when it gets busy."},
-{"q":"Is there anything you would like to change about it?","sample":"I'd change the hours a bit. Starting at eight is tough for me, and I'm sure I'd get more done if I could begin later."},
-{"q":"What did you want to do when you were a child?","sample":"For ages I wanted to be a vet, mainly because we had a dog I adored. Then I found out how much science was involved and quietly changed my mind."},
-{"q":"How do you usually get to work or college?","sample":"I take the train and then walk for about ten minutes. It's not the quickest way, but I can read on the journey, so I don't mind."},
-{"q":"Is public transport good where you live?","sample":"It's reasonable in the centre, with buses every few minutes. Out in the suburbs it's another story, and you can easily wait half an hour."},
-{"q":"Do you prefer travelling by bus or by train?","sample":"By train, definitely. There's more room and you don't get stuck in traffic, whereas buses always seem to make me feel a bit sick."},
-{"q":"How might transport in your town be improved?","sample":"I think proper cycle lanes would make a huge difference. Lots of people would ride if they didn't have to share the road with lorries."}
-],
-"part2":{"topic":"Describe a book or film that changed how you think.","points":["what it was","when you first read or watched it","what it was about","and explain how it changed the way you think"],
-"sample":"I'd like to talk about a documentary film I watched about three years ago. It followed an elderly woman who kept bees on a hillside, a long way from the nearest town. I came across it completely by chance one evening when I was ill and couldn't be bothered to choose anything, so I just let it play.\n\nOn the surface, very little happens. You see her climbing up to the hives, collecting honey, cooking, and looking after her mother. The thing that really stuck with me was her rule about the honey: she only ever took half and left the rest for the bees. Later, some new neighbours arrive who want to take as much as they can sell, and everything starts to go wrong, for them and for her.\n\nBefore watching it, I'd always thought of environmental problems as something huge and distant, to do with governments and factories. The film made me see that it's also about small, ordinary decisions, like how much you actually need. I started noticing how often I bought things just because they were on offer and then threw half of them away.\n\nI wouldn't claim I've become a completely different person, but I do plan my shopping now, and I've tried to mend things instead of replacing them. What impressed me most is that the film never lectures you. It simply shows you a way of living and lets you draw your own conclusions, which I think is far more persuasive.",
-"notes":["All four points are covered, with most time on the final part, explaining how it changed the speaker.","A clear story shape: how it was found, what happens, then the change in thinking.","Natural spoken phrases such as couldn't be bothered and the thing that really stuck with me.","Contrast between before and after gives a chance to use past perfect and present perfect accurately."]},
-"part3":[
-{"q":"Do people read less than they used to?","sample":"I don't think they read less, they just read differently. Most of us spend hours a day looking at words on a screen, whether it's messages or news. What has probably declined is long, uninterrupted reading. It takes a bit of effort to sit with a novel when your phone keeps buzzing."},
-{"q":"Why is it considered important for children to read for pleasure?","sample":"Partly because it builds vocabulary without it feeling like work. A child who enjoys stories picks up all sorts of words and sentence patterns. I also think it helps them imagine how other people feel, since you spend a long time inside someone else's head. That's hard to get from a short video."},
-{"q":"Can films teach people as much as books?","sample":"In some ways they can. A good film can make you understand a place or a situation very quickly, because you see and hear it. Books are probably better for detail and for explaining complicated arguments, though. I'd say it depends on what you're trying to learn and how actively you're watching."},
-{"q":"How has the way people get their news changed?","sample":"It's changed enormously. My grandparents waited for the evening bulletin or the morning paper, whereas now news arrives all day, often through social media. That's convenient, but it means people tend to see headlines without the background. It can also be harder to tell which sources are reliable."},
-{"q":"Should governments support public libraries?","sample":"Yes, I believe they should. Libraries aren't only about borrowing books any more, they give people free internet access and a quiet place to study. For someone without much money or space at home, that can make a real difference. If they close, it's usually those people who suffer."}
-]
-}
+{
+ "id": "exam-03",
+ "title": "Exam 3",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man phoning an arts centre to enrol on an evening pottery course.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Receptionist",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Daniel",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, Riverside Arts Centre, how can I help you?"
+     },
+     {
+      "s": "B",
+      "t": "Hello. I'm ringing about the evening pottery course. I'd like to sign up, if there's still room."
+     },
+     {
+      "s": "A",
+      "t": "You're in luck, we've had a couple of new places come up."
+     },
+     {
+      "s": "A",
+      "t": "People do tend to drop out before the start because of work or family, so it's always worth ringing even if the website says we're full. Let me open an enrolment form. Can I have your name, please?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, it's Daniel Fairclough."
+     },
+     {
+      "s": "A",
+      "t": "Could you spell your surname for me?"
+     },
+     {
+      "s": "B",
+      "t": "Of course. It's F, A, I, R, C, L, O, U, G, H. Fairclough."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. Now, we run the beginners' class on two evenings. Which would suit you, Tuesday or Thursday?"
+     },
+     {
+      "s": "B",
+      "t": "Tuesday would be ideal, because I finish work early then."
+     },
+     {
+      "s": "A",
+      "t": "Ah, I'm afraid the Tuesday group filled up last week. It's only Thursday that has places."
+     },
+     {
+      "s": "B",
+      "t": "Oh. Well, I can manage Thursday, I'll just have to swap a shift. Put me down for that. And it starts at six, is that right? That's what I saw on a leaflet."
+     },
+     {
+      "s": "A",
+      "t": "That must be an old leaflet. It did start at six last year, but people struggled to get here after work, so it now begins at seven o'clock and finishes at nine."
+     },
+     {
+      "s": "B",
+      "t": "That's much better for me. How many weeks does it run for?"
+     },
+     {
+      "s": "A",
+      "t": "It was eight weeks until last spring, but students said they didn't have time to finish their pieces, so it's been extended to ten."
+     },
+     {
+      "s": "B",
+      "t": "Great. And what does it cost?"
+     },
+     {
+      "s": "A",
+      "t": "The full price is 165 pounds. There's a reduced rate of 130 for students and retired people. Do either of those apply to you?"
+     },
+     {
+      "s": "B",
+      "t": "No, neither, unfortunately."
+     },
+     {
+      "s": "A",
+      "t": "It'll be the standard fee, then. You can also pay in two halves if that's easier, although most people prefer to get it over with in one go."
+     },
+     {
+      "s": "B",
+      "t": "Does that include materials, or do I have to buy my own?"
+     },
+     {
+      "s": "A",
+      "t": "Glazes and firing are charged separately at the end, depending on how much you've made. The teaching and all your clay are covered."
+     },
+     {
+      "s": "B",
+      "t": "I see. And what about tools?"
+     },
+     {
+      "s": "A",
+      "t": "There are plenty of tools in the studio, so don't go out and buy any. The one thing you do need to bring is an apron. It gets very messy. We provide towels for drying your hands, but not anything to protect your clothes."
+     },
+     {
+      "s": "B",
+      "t": "Right, I've made a note of that. Where exactly is the class held? Is it in the main building?"
+     },
+     {
+      "s": "A",
+      "t": "Not any more. It was next to the theatre until the summer, but it's moved. If you go past the main entrance and round the side, you'll find the studio directly behind the library."
+     },
+     {
+      "s": "B",
+      "t": "I'll find it. Is there somewhere to park?"
+     },
+     {
+      "s": "A",
+      "t": "Our own car park is locked at eight in the evening, so please don't use it or you'll be stuck. There's a free one in Mill Street, about two minutes' walk away."
+     },
+     {
+      "s": "B",
+      "t": "Mill Street, got it. One other question. When can I take home the things I make?"
+     },
+     {
+      "s": "A",
+      "t": "Everything has to dry and then go through the kiln, so it isn't instant. People often expect to collect after a week, but you should allow about three weeks."
+     },
+     {
+      "s": "B",
+      "t": "That's no problem. I'm not in any hurry."
+     },
+     {
+      "s": "A",
+      "t": "Good. We'll send you a message when they're on the collection shelf. Now, just for our records, how did you hear about the course? Was it through our website, or from a friend?"
+     },
+     {
+      "s": "B",
+      "t": "I did look at the website afterwards, but the first I heard of it was from a poster in my dentist's waiting room."
+     },
+     {
+      "s": "A",
+      "t": "It's good to know those are working. Would you like to pay now over the phone, or on the first evening?"
+     },
+     {
+      "s": "B",
+      "t": "I'll pay now, if that secures the place."
+     },
+     {
+      "s": "A",
+      "t": "It does. I'll just bring up the payment screen. While that's loading, is there anything else you'd like to ask?"
+     },
+     {
+      "s": "B",
+      "t": "No, I think you've covered everything. I'm really looking forward to it. I haven't touched clay since I was at school."
+     },
+     {
+      "s": "A",
+      "t": "You'll be in good company. Most of the group are complete beginners, and the tutor is very patient."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Enrolment form: evening pottery",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "fairclough"
+        ],
+        "why": "He spells it: F, A, I, R, C, L, O, U, G, H."
+       },
+       {
+        "n": 2,
+        "before": "Class day:",
+        "after": "",
+        "answers": [
+         "thursday"
+        ],
+        "why": "The receptionist says 'It's only Thursday that has places'; Tuesday is full."
+       },
+       {
+        "n": 3,
+        "before": "Start time:",
+        "after": "pm",
+        "answers": [
+         "7",
+         "seven"
+        ],
+        "why": "'It now begins at seven o'clock'; six was last year's time."
+       },
+       {
+        "n": 4,
+        "before": "Length of course:",
+        "after": "weeks",
+        "answers": [
+         "10",
+         "ten"
+        ],
+        "why": "It \"was eight weeks until last spring\", but \"it's been extended to ten\"."
+       },
+       {
+        "n": 5,
+        "before": "Fee this student will pay: £",
+        "after": "",
+        "answers": [
+         "165"
+        ],
+        "why": "The full price is \"165 pounds\"; 130 is only for students and retired people, and he is neither."
+       },
+       {
+        "n": 6,
+        "before": "Material included in the fee:",
+        "after": "",
+        "answers": [
+         "clay"
+        ],
+        "why": "\"The teaching and all your clay are covered\"; glazes and firing cost extra."
+       },
+       {
+        "n": 7,
+        "before": "Student must bring:",
+        "after": "",
+        "answers": [
+         "apron"
+        ],
+        "why": "\"The one thing you do need to bring is an apron\"; tools and towels are provided."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Other information",
+      "items": [
+       {
+        "n": 8,
+        "before": "Present location of the studio: behind the",
+        "after": "",
+        "answers": [
+         "library"
+        ],
+        "why": "It was next to the theatre, but now \"you'll find the studio directly behind the library\"."
+       },
+       {
+        "n": 9,
+        "before": "Time to allow before collecting finished pieces: about",
+        "after": "weeks",
+        "answers": [
+         "3",
+         "three"
+        ],
+        "why": "'You should allow about three weeks'; one week is what people expect."
+       },
+       {
+        "n": 10,
+        "before": "How Daniel found out about the course: from a",
+        "after": "",
+        "answers": [
+         "poster"
+        ],
+        "why": "'The first I heard of it was from a poster in my dentist's waiting room.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a guide welcoming a group of visitors to a coastal nature reserve.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, everyone, and welcome to Saltmarsh Point. My name's Kerry and I'm one of the wardens here. Before you head off, I'll tell you a bit about the place, and then I'll show you where everything is."
+     },
+     {
+      "s": "A",
+      "t": "I can see some of you have brought binoculars, which is excellent, and for those who haven't, we have a few pairs to lend at the desk."
+     },
+     {
+      "s": "A",
+      "t": "Looking around today, it's hard to believe that this was ever anything but wild. In fact, for well over a century people made salt here. Seawater was let into shallow pans and left to evaporate in the sun. You may have heard that it was a military training ground, but that was the headland further down the coast, not this one. Nor was it ever much use for farming, because the soil is far too salty."
+     },
+     {
+      "s": "A",
+      "t": "The salt works closed in the nineteen sixties and the land sat idle for years. Then a company put forward a plan to build a holiday park on it. That was what really stirred things up. Local residents organised a campaign, collected thousands of signatures and raised enough money to buy the site. So although the government now contributes to our running costs, it was the community that saved it."
+     },
+     {
+      "s": "A",
+      "t": "You can still see some of the old stone walls of the pans at low water, if you know where to look."
+     },
+     {
+      "s": "A",
+      "t": "People often ask what makes us special. We do get seals offshore in winter, and we have some very handsome butterflies in summer. But the thing that brings experts here from all over the country is our colony of little terns. They're small seabirds that nest directly on the shingle, and there are very few safe places left for them."
+     },
+     {
+      "s": "A",
+      "t": "Which brings me to the rules. You're welcome to take photographs, and you can bring a dog as long as it stays on a lead. What we do ask is that, between April and August, you don't walk on the shingle beach itself. The eggs look exactly like pebbles and it's extremely easy to tread on them."
+     },
+     {
+      "s": "A",
+      "t": "One last thing before the map. If you enjoy your visit, we're always looking for volunteers. Our guided walks are fully covered at the moment, and the shop has a waiting list. Where we're really short of people is for the monthly bird counts. You don't need to be an expert, because we'll train you."
+     },
+     {
+      "s": "A",
+      "t": "Right, let's look at the plan. We're standing in the visitor centre, at the bottom, and the sea runs right along the top. In the middle is the lagoon, which you'll see as soon as you set off north."
+     },
+     {
+      "s": "A",
+      "t": "Most of you will want the bird hide. Follow the main path up to the lagoon and then turn right. The hide is on the eastern bank. It used to be on the western side, but the afternoon sun made it impossible to see anything, so we moved it."
+     },
+     {
+      "s": "A",
+      "t": "If you've brought children, they'll love the rock pools. They're a bit of a trek. You go north from the car park and keep going until you can't get any further, where the headland meets the sea. Please check the tide times before you go."
+     },
+     {
+      "s": "A",
+      "t": "Now, the picnic area. A lot of maps you'll find online show it beside the car park, but it isn't there any longer. You'll now find it immediately to the east of this building, so it's very handy for the toilets."
+     },
+     {
+      "s": "A",
+      "t": "In spring and early summer, don't miss the wildflower meadow. It's on the western side, just north of the car park, before you get as far as the lagoon. Stick to the mown paths so that you don't flatten the plants."
+     },
+     {
+      "s": "A",
+      "t": "And finally, the lookout tower. From the top you can see the whole reserve and, on a clear day, the islands. It's up by the sea too, but at the opposite end from the rock pools. There are forty two steps, so take your time."
+     },
+     {
+      "s": "A",
+      "t": "The centre closes at five, although the paths stay open until dusk. Enjoy your morning, and do come and find me if you have any questions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "In the past, the land was mainly used for",
+        "options": [
+         "A military training.",
+         "B an industry that relied on seawater.",
+         "C growing crops."
+        ],
+        "answer": "B",
+        "why": "'For well over a century people made salt here'; the training ground was a different headland."
+       },
+       {
+        "n": 12,
+        "q": "The land became a reserve mainly because of",
+        "options": [
+         "A a decision by the government.",
+         "B the generosity of a company.",
+         "C the efforts of people living nearby."
+        ],
+        "answer": "C",
+        "why": "Local residents campaigned and \"raised enough money to buy the site\"; \"it was the community that saved it\"."
+       },
+       {
+        "n": 13,
+        "q": "Experts visit the reserve chiefly to see its",
+        "options": [
+         "A little terns.",
+         "B seals.",
+         "C butterflies."
+        ],
+        "answer": "A",
+        "why": "'The thing that brings experts here from all over the country is our colony of little terns.'"
+       },
+       {
+        "n": 14,
+        "q": "From April to August, visitors are asked not to",
+        "options": [
+         "A use cameras.",
+         "B bring dogs.",
+         "C enter one part of the site."
+        ],
+        "answer": "C",
+        "why": "'Between April and August, you don't walk on the shingle beach itself.'"
+       },
+       {
+        "n": 15,
+        "q": "Where does the reserve most need more volunteers?",
+        "options": [
+         "A showing visitors around",
+         "B recording wildlife",
+         "C serving customers"
+        ],
+        "answer": "B",
+        "why": "\"Where we're really short of people is for the monthly bird counts\"; the walks are covered and the shop has a waiting list."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Write the correct letter, A-H, next to Questions 16-20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Saltmarsh Point nature reserve (north at top)",
+       "shapes": [
+        {
+         "x": 0,
+         "y": 0,
+         "w": 100,
+         "h": 6,
+         "name": "Sea"
+        },
+        {
+         "x": 38,
+         "y": 28,
+         "w": 24,
+         "h": 16,
+         "name": "Lagoon"
+        },
+        {
+         "x": 42,
+         "y": 58,
+         "w": 16,
+         "h": 9,
+         "name": "Visitor centre"
+        },
+        {
+         "x": 6,
+         "y": 58,
+         "w": 18,
+         "h": 9,
+         "name": "Car park"
+        },
+        {
+         "x": 5,
+         "y": 9,
+         "w": 12,
+         "h": 8,
+         "label": "A"
+        },
+        {
+         "x": 44,
+         "y": 12,
+         "w": 12,
+         "h": 8,
+         "label": "B"
+        },
+        {
+         "x": 83,
+         "y": 9,
+         "w": 12,
+         "h": 8,
+         "label": "C"
+        },
+        {
+         "x": 20,
+         "y": 32,
+         "w": 12,
+         "h": 8,
+         "label": "D"
+        },
+        {
+         "x": 66,
+         "y": 32,
+         "w": 12,
+         "h": 8,
+         "label": "E"
+        },
+        {
+         "x": 84,
+         "y": 47,
+         "w": 12,
+         "h": 8,
+         "label": "F"
+        },
+        {
+         "x": 9,
+         "y": 45,
+         "w": 12,
+         "h": 8,
+         "label": "G"
+        },
+        {
+         "x": 64,
+         "y": 58,
+         "w": 12,
+         "h": 9,
+         "label": "H"
+        }
+       ],
+       "notes": "entrance at bottom"
+      },
+      "items": [
+       {
+        "n": 16,
+        "q": "Bird hide",
+        "answer": "E",
+        "why": "'The hide is on the eastern bank' of the lagoon."
+       },
+       {
+        "n": 17,
+        "q": "Rock pools",
+        "answer": "A",
+        "why": "They are north of the car park, as far as you can go, \"where the headland meets the sea\", which is the top left corner."
+       },
+       {
+        "n": 18,
+        "q": "Picnic area",
+        "answer": "H",
+        "why": "'Immediately to the east of this building.'"
+       },
+       {
+        "n": 19,
+        "q": "Wildflower meadow",
+        "answer": "G",
+        "why": "'On the western side, just north of the car park, before you get as far as the lagoon.'"
+       },
+       {
+        "n": 20,
+        "q": "Lookout tower",
+        "answer": "C",
+        "why": "It is \"up by the sea too, but at the opposite end from the rock pools\", so it is in the top right corner."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two business students, Priya and Marcus, discussing their tutor's feedback on a marketing case study.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Priya",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Marcus",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "So, Marcus, have you had a chance to read the comments on our bakery case study?"
+     },
+     {
+      "s": "B",
+      "t": "The ones she typed at the end, or all the little notes in the margins, Priya?"
+     },
+     {
+      "s": "A",
+      "t": "Both. I printed it out so we can go through it properly."
+     },
+     {
+      "s": "B",
+      "t": "I read them on the bus. It's better than I expected, to be honest. I thought she'd tear apart our writing style."
+     },
+     {
+      "s": "A",
+      "t": "She didn't say much about the writing either way. What she did like was our interviews with customers. She said very few groups had gone out and collected anything first hand."
+     },
+     {
+      "s": "B",
+      "t": "Yes, that was worth the two Saturdays. And the other thing she praised was the way we compared the subscription box with what the competitors were offering."
+     },
+     {
+      "s": "A",
+      "t": "Right. She said the comparison was thorough. I was hoping she'd mention the financial forecast, after all the hours I put in."
+     },
+     {
+      "s": "B",
+      "t": "Sorry. That's one of the things she wants us to work on."
+     },
+     {
+      "s": "A",
+      "t": "I noticed. Still, what did you think was her biggest criticism, Marcus?"
+     },
+     {
+      "s": "B",
+      "t": "At first I assumed it was the length, since we went over the word limit. But she only mentioned that in passing. Her main point was that we describe what the bakery did without ever asking why it did it."
+     },
+     {
+      "s": "A",
+      "t": "That's fair. It reads like a diary. First they did this, then they did that."
+     },
+     {
+      "s": "B",
+      "t": "And she suggested a framework for fixing it."
+     },
+     {
+      "s": "A",
+      "t": "The one from week three, about customer segments. I'd been avoiding it, because I didn't think a small bakery had segments."
+     },
+     {
+      "s": "B",
+      "t": "But it clearly does, Priya. The office workers who want lunch are completely different from the families at weekends. I think I didn't use it because I hadn't really understood it until the seminar last week, and by then we'd handed in."
+     },
+     {
+      "s": "A",
+      "t": "Well, I understood it, I just thought it was too formal for such a tiny company. I was wrong. What about the survey? She raised something there."
+     },
+     {
+      "s": "B",
+      "t": "She said thirty responses is small, but acceptable for a student project. The problem is that we handed it out inside the shop."
+     },
+     {
+      "s": "A",
+      "t": "So we only heard from people who already buy there."
+     },
+     {
+      "s": "B",
+      "t": "Exactly. We can't say anything about why other people stay away."
+     },
+     {
+      "s": "A",
+      "t": "Which is a pity, because that's probably what the owner would most like to know."
+     },
+     {
+      "s": "A",
+      "t": "I'm not sure we have time to run a new one. Shall we just admit it openly as a limitation?"
+     },
+     {
+      "s": "B",
+      "t": "I think that's the honest option. Now, how should we revise it? Do we divide it up and each rewrite half?"
+     },
+     {
+      "s": "A",
+      "t": "Last time that gave us two different styles. I'd rather we sat together and did the analysis first, and only then split the editing."
+     },
+     {
+      "s": "B",
+      "t": "Fine by me. Let's go through it section by section. The introduction?"
+     },
+     {
+      "s": "A",
+      "t": "It's far too long. We spend a page on the history of bread. If we cut it to a paragraph, that solves some of our word count."
+     },
+     {
+      "s": "B",
+      "t": "Agreed, shorten it. Then the market overview. She wrote unsupported in the margin three times."
+     },
+     {
+      "s": "A",
+      "t": "The claims are probably right, but we need figures and sources behind them. I've got an industry report we can use."
+     },
+     {
+      "s": "B",
+      "t": "Good. Next, the description of the subscription box. She said it's clear but hard to picture, with all those options in one long sentence."
+     },
+     {
+      "s": "A",
+      "t": "What if we turned it into a diagram? Three box sizes, two delivery frequencies. It'd take up half the space."
+     },
+     {
+      "s": "B",
+      "t": "Perfect. And then the competitor comparison."
+     },
+     {
+      "s": "A",
+      "t": "Well, she praised that, and I can't see anything that needs doing. Let's not touch it."
+     },
+     {
+      "s": "B",
+      "t": "Suits me. That leaves the financial forecast."
+     },
+     {
+      "s": "A",
+      "t": "Which I'm not looking forward to. She says the assumptions don't make sense, especially that sales grow every single month."
+     },
+     {
+      "s": "B",
+      "t": "So do we tweak the numbers?"
+     },
+     {
+      "s": "A",
+      "t": "Tweaking won't do it. The whole thing rests on that growth assumption, so we'll have to start it again from scratch."
+     },
+     {
+      "s": "B",
+      "t": "All right. I'll help with that one, so you're not on your own. Are you free on Friday afternoon?"
+     },
+     {
+      "s": "A",
+      "t": "After two, yes. Let's book a room in the library."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A-E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO things did the tutor praise?",
+        "options": [
+         "A the customer interviews",
+         "B the writing style",
+         "C the financial forecast",
+         "D the introduction",
+         "E the comparison with competitors"
+        ],
+        "answers": [
+         "A",
+         "E"
+        ],
+        "why": "She liked 'our interviews with customers' and 'the way we compared the subscription box with what the competitors were offering'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "According to Marcus, the tutor's main criticism was that the case study",
+        "options": [
+         "A was too long.",
+         "B failed to explain the reasons for events.",
+         "C used too few sources."
+        ],
+        "answer": "B",
+        "why": "'We describe what the bakery did without ever asking why it did it.'"
+       },
+       {
+        "n": 24,
+        "q": "Why did Priya not use the framework about customer segments?",
+        "options": [
+         "A She had found it hard to understand.",
+         "B She had missed the seminar on it.",
+         "C She thought it unsuitable for a small business."
+        ],
+        "answer": "C",
+        "why": "Priya says \"I understood it, I just thought it was too formal for such a tiny company\"; not understanding it was Marcus's reason."
+       },
+       {
+        "n": 25,
+        "q": "What was the problem with their survey?",
+        "options": [
+         "A It did not reach the full range of people.",
+         "B Too few people responded to be useful.",
+         "C Some of the questions were unclear."
+        ],
+        "answer": "A",
+        "why": "'We only heard from people who already buy there'; thirty responses was called acceptable."
+       },
+       {
+        "n": 26,
+        "q": "How will they approach the revision?",
+        "options": [
+         "A by completing one stage together and sharing out the next",
+         "B by each taking responsibility for one half",
+         "C by asking the tutor to check a new plan"
+        ],
+        "answer": "A",
+        "why": "'I'd rather we sat together and did the analysis first, and only then split the editing.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What will the students do with each section? Choose your answers from the box and write the correct letter, A-F, next to Questions 27-30.",
+      "options": [
+       {
+        "key": "A",
+        "text": "rewrite it completely"
+       },
+       {
+        "key": "B",
+        "text": "shorten it"
+       },
+       {
+        "key": "C",
+        "text": "add supporting data"
+       },
+       {
+        "key": "D",
+        "text": "present it visually"
+       },
+       {
+        "key": "E",
+        "text": "leave it unchanged"
+       },
+       {
+        "key": "F",
+        "text": "move it to an appendix"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Market overview",
+        "answer": "C",
+        "why": "'We need figures and sources behind them.'"
+       },
+       {
+        "n": 28,
+        "q": "Description of the subscription box",
+        "answer": "D",
+        "why": "'What if we turned it into a diagram?'"
+       },
+       {
+        "n": 29,
+        "q": "Competitor comparison",
+        "answer": "E",
+        "why": "'Let's not touch it.'"
+       },
+       {
+        "n": 30,
+        "q": "Financial forecast",
+        "answer": "A",
+        "why": "'We'll have to start it again from scratch.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture about how concrete changed architecture.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today I want to look at a material so common that we hardly notice it, and that is concrete. My argument is that it didn't simply make building cheaper. It changed what architects were able to imagine."
+     },
+     {
+      "s": "A",
+      "t": "Let's begin with the Romans. They weren't the first to use a binding mortar, but they made a remarkably good one by mixing lime with volcanic ash. That ingredient allowed their concrete to set even under water, which made it ideal for harbours. The most famous example of what they could do is the dome of the Pantheon in Rome. The builders were clever about weight. Near the base they used heavy stone in the mix, but towards the top they switched to pumice, a rock so light that some pieces will float. The result is a dome that's still standing after nearly two thousand years."
+     },
+     {
+      "s": "A",
+      "t": "After the fall of the western empire, this knowledge was largely neglected. Builders went back to stone, brick and timber for many centuries. Interest revived in the eighteenth century, when an English engineer who was building a lighthouse in the 1750s experimented to find a lime that would harden in seawater. The real turning point, though, came in 1824, when a bricklayer from Leeds took out a patent for what he called Portland cement. He chose the name because he thought the finished product resembled a fine building stone quarried at Portland."
+     },
+     {
+      "s": "A",
+      "t": "Cement on its own, however, wasn't enough. The next step came from an unexpected direction. In France, a gardener who was tired of his clay containers cracking began making large plant pots out of concrete with an iron mesh inside. He later applied the same idea to water tanks and bridges. We now call it reinforced concrete."
+     },
+     {
+      "s": "A",
+      "t": "Why does it work so well? Concrete is very strong when you squeeze it, that is, in compression. But pull it, and it cracks easily. In engineering terms it's weak in tension. Steel is just the opposite, or at least it's superb at resisting being pulled. Put the two together and each makes up for what the other lacks. There's also a happy coincidence. The two materials expand at almost exactly the same rate when heated, so changes in temperature don't tear them apart."
+     },
+     {
+      "s": "A",
+      "t": "Now, what did this mean for design? In a traditional stone building, the outer walls hold everything up, so they have to be thick, and any opening weakens them. With a frame of reinforced concrete, the columns and floors do that job. The walls no longer carry the building, and architects in the early twentieth century realised that they could fill them with enormous windows, running in long bands right across the front. Interiors changed too, because rooms didn't have to be stacked directly on top of one another."
+     },
+     {
+      "s": "A",
+      "t": "Engineers then found they could go further by stretching the steel before loading the structure, a method known as prestressing. This made very long bridges possible. Others explored form instead of strength, creating thin curved roofs, sometimes only a few centimetres thick, that cover sports halls and markets without a single internal support. Their strength comes from their shape, much as an eggshell's does."
+     },
+     {
+      "s": "A",
+      "t": "Of course, not everyone was delighted. In the decades after the Second World War, concrete was used quickly and in huge quantities, often with the surface left bare. In sunny climates this can look dramatic. In wetter ones, rain leaves dark stains, and many people came to associate the material with neglected estates and grey car parks."
+     },
+     {
+      "s": "A",
+      "t": "The more serious objection today is environmental. Making cement requires very high temperatures, and the chemical reaction itself releases carbon dioxide. The industry is responsible for something like eight per cent of global emissions. Researchers are therefore testing several alternatives. One of the most intriguing is so called self healing concrete, which contains bacteria that lie dormant until water enters a crack. They then produce limestone, which seals the gap. If that can be made affordable, structures might last far longer and need much less repair. Next week we'll look at timber, which some people see as concrete's great rival."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "table",
+      "title": "Concrete and architecture",
+      "table": {
+       "headers": [
+        "Development",
+        "Material or feature",
+        "Result or comment"
+       ],
+       "rows": [
+        [
+         "Roman concrete",
+         "lime combined with {31} from volcanoes",
+         "could set under water"
+        ],
+        [
+         "Pantheon",
+         "upper part of the dome contains {32}",
+         "to reduce weight"
+        ],
+        [
+         "Portland cement",
+         "legally protected in the year {33}",
+         "named after a building stone"
+        ],
+        [
+         "Reinforcement",
+         "a French gardener used iron mesh",
+         "to make stronger plant {34}"
+        ],
+        [
+         "Steel and concrete together",
+         "concrete copes with being squeezed; its weakness is {35}",
+         "the two expand at a similar rate when {36}"
+        ],
+        [
+         "Frame construction",
+         "columns and floors hold up the building",
+         "outer walls could consist largely of {37}"
+        ],
+        [
+         "Curved forms",
+         "{38} that resemble an eggshell",
+         "could span large spaces with no internal support"
+        ],
+        [
+         "Bare concrete",
+         "surface left uncovered",
+         "disliked in places where {39} discolours the surface"
+        ],
+        [
+         "Self-healing concrete",
+         "mixed with {40} that become active when water gets in",
+         "these produce limestone in cracks"
+        ]
+       ]
+      },
+      "items": [
+       {
+        "n": 31,
+        "answers": [
+         "ash"
+        ],
+        "why": "'By mixing lime with volcanic ash.'"
+       },
+       {
+        "n": 32,
+        "answers": [
+         "pumice"
+        ],
+        "why": "'Towards the top they switched to pumice.'"
+       },
+       {
+        "n": 33,
+        "answers": [
+         "1824"
+        ],
+        "why": "The patent was taken out \"in 1824\"; the 1750s was when an earlier engineer was experimenting."
+       },
+       {
+        "n": 34,
+        "answers": [
+         "pots"
+        ],
+        "why": "'Making large plant pots out of concrete with an iron mesh inside.'"
+       },
+       {
+        "n": 35,
+        "answers": [
+         "tension"
+        ],
+        "why": "'In engineering terms it's weak in tension.'"
+       },
+       {
+        "n": 36,
+        "answers": [
+         "heated"
+        ],
+        "why": "'Expand at almost exactly the same rate when heated.'"
+       },
+       {
+        "n": 37,
+        "answers": [
+         "windows"
+        ],
+        "why": "'They could fill them with enormous windows.'"
+       },
+       {
+        "n": 38,
+        "answers": [
+         "roofs"
+        ],
+        "why": "'Creating thin curved roofs ... without a single internal support.'"
+       },
+       {
+        "n": 39,
+        "answers": [
+         "rain"
+        ],
+        "why": "'In wetter ones, rain leaves dark stains.'"
+       },
+       {
+        "n": 40,
+        "answers": [
+         "bacteria"
+        ],
+        "why": "'Contains bacteria that lie dormant until water enters a crack.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "The machine that set people moving",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few inventions look as inevitable as the bicycle. Two wheels, a frame, a saddle and a chain seem such an obvious arrangement that it is surprising to learn how long it took to arrive. The first widely recognised ancestor appeared in 1817, when a German official named Karl von Drais built a wooden 'running machine'. The rider sat astride it and pushed against the ground with each foot in turn. It had a steerable front wheel but no pedals. On a firm, level road it could travel considerably faster than a person on foot, and for a short while it became a fashionable amusement. The craze soon faded. Road surfaces were poor, riders often took to the pavements, and several cities responded by banning the machines. Historians still disagree about what prompted the experiment. One suggestion is that a failed harvest had made horses expensive to feed, but von Drais left no clear statement of his motive."
+     },
+     {
+      "label": "B",
+      "text": "Half a century passed before the idea advanced significantly. In the 1860s, workshops in France began fitting cranks and pedals directly to the front wheel. The new 'velocipede' allowed riders to keep their feet off the ground, but it was heavy, and wheels with iron rims transmitted every bump to the body, which earned it the nickname 'boneshaker'. Because one turn of the pedals produced exactly one turn of the wheel, the only way to go faster without pedalling furiously was to make that wheel larger. Even so, the machines attracted enthusiasts. Riding schools opened so that beginners could practise indoors on smooth floors, and the first organised races drew curious crowds to public parks."
+     },
+     {
+      "label": "C",
+      "text": "The logical result was the high-wheeler of the 1870s, later known as the penny-farthing, with an enormous front wheel and a tiny rear one. It was fast and, thanks to wire spokes and solid rubber tyres, far more comfortable than the boneshaker. It was also dangerous. The rider sat almost directly above the front axle, and a stone or rut could throw him head first over the handlebars. Unsurprisingly, its users were mostly athletic young men with money to spare, who often formed clubs with uniforms and strict rules. To most other people, cycling remained something to watch rather than to do."
+     },
+     {
+      "label": "D",
+      "text": "What opened it to everyone else was the so-called safety bicycle, of which the Rover, produced in England by John Kemp Starley from 1885, was the most influential. Its two wheels were of similar size, the rider sat between them, and a chain drove the rear wheel, so that gearing, not sheer diameter, determined speed. Three years later, John Boyd Dunlop, a veterinary surgeon living in Belfast, patented an air-filled tyre, initially to give his son a smoother ride. Within a few years the safety bicycle on air-filled tyres had all but replaced its rivals, and its basic shape has changed remarkably little since. Early advertisements stressed exactly what the high-wheeler had lacked: the rider could put a foot on the ground when stopping, and a sudden obstacle was far less likely to send him flying."
+     },
+     {
+      "label": "E",
+      "text": "The boom that followed in the 1890s had consequences well beyond sport. A bicycle, unlike a horse, needed no food or stable, and as mass production and a second-hand market developed, prices fell far enough for many clerks and factory workers to afford one. Labourers could live further from their workplaces, and families could spend a Sunday in countryside that had previously been out of reach. Shop assistants who had rarely travelled beyond their own district now set out with a packed lunch and a folding map, and country inns that had declined since the arrival of the railways found customers at their doors again. Some geneticists have since argued that by widening the area in which young people could find a partner, the bicycle had a measurable effect on the mixing of rural populations."
+     },
+     {
+      "label": "F",
+      "text": "For many women the change was especially striking. A woman on a bicycle could travel without a chaperone and without asking anyone to harness a carriage. Long, heavy skirts were awkward and could catch in the moving parts, and some riders adopted divided garments or loose trousers gathered at the knee. These outfits provoked ridicule in newspapers and occasionally open hostility in the street. Campaigners for dress reform, who had made limited progress for decades, suddenly had a practical argument that was hard to dismiss. A costume that allowed a woman to pedal safely could hardly be called a mere whim."
+     },
+     {
+      "label": "G",
+      "text": "The bicycle also prepared the ground, quite literally, for the motor age. Cyclists' organisations in several countries lobbied for better-surfaced roads, published maps and put up warning signs. Manufacturers learned to produce ball bearings, steel tubing and interchangeable parts in large quantities. Many early makers of cars and motorcycles began as bicycle firms, and the American brothers who built the first successful powered aeroplane ran a bicycle shop. It is ironic that the car, which owed so much to the bicycle, went on to push it to the margins of the very roads that cyclists had campaigned to improve."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information given in Reading Passage 1? Write TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The running machine of 1817 was propelled by the rider's feet touching the ground.",
+        "answer": "TRUE",
+        "why": "Paragraph A says the rider 'pushed against the ground with each foot in turn'."
+       },
+       {
+        "n": 2,
+        "q": "Von Drais made a large profit from selling his invention.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph A describes the craze but says nothing about sales profits or his income."
+       },
+       {
+        "n": 3,
+        "q": "The velocipede was more comfortable than the high-wheeler.",
+        "answer": "FALSE",
+        "why": "Paragraph C says the high-wheeler was 'far more comfortable than the boneshaker'."
+       },
+       {
+        "n": 4,
+        "q": "Dunlop first developed his tyre as a commercial product.",
+        "answer": "FALSE",
+        "why": "Paragraph D says it was 'initially to give his son a smoother ride'."
+       },
+       {
+        "n": 5,
+        "q": "Some female cyclists met with public disapproval because of what they wore.",
+        "answer": "TRUE",
+        "why": "Paragraph F mentions ridicule 'and occasionally open hostility in the street'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Reading Passage 1 has seven paragraphs, A-G. Which paragraph contains the following information? Write the correct letter, A-G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 6,
+        "q": "a reference to official prohibition of an early machine",
+        "answer": "A",
+        "why": "Paragraph A: 'several cities responded by banning the machines'."
+       },
+       {
+        "n": 7,
+        "q": "an explanation of why wheel size once limited speed",
+        "answer": "B",
+        "why": "Paragraph B: one turn of the pedals gave one turn of the wheel, so a larger wheel was needed."
+       },
+       {
+        "n": 8,
+        "q": "a possible biological effect of increased mobility",
+        "answer": "E",
+        "why": "Paragraph E reports geneticists' argument about the mixing of rural populations."
+       },
+       {
+        "n": 9,
+        "q": "mention of a later technology that reduced the bicycle's importance",
+        "answer": "G",
+        "why": "Paragraph G says the car 'went on to push it to the margins'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Developments in bicycle design",
+      "items": [
+       {
+        "n": 10,
+        "before": "Velocipede: uncomfortable to ride because the wheels were edged with",
+        "after": "",
+        "answers": [
+         "iron"
+        ],
+        "why": "Paragraph B: 'wheels with iron rims transmitted every bump'."
+       },
+       {
+        "n": 11,
+        "before": "High-wheeler: a smoother ride resulted from rubber tyres and from",
+        "after": "made of wire",
+        "answers": [
+         "spokes"
+        ],
+        "why": "Paragraph C: 'thanks to wire spokes and solid rubber tyres'."
+       },
+       {
+        "n": 12,
+        "before": "Safety bicycle: power reached the back wheel by means of a",
+        "after": "",
+        "answers": [
+         "chain"
+        ],
+        "why": "Paragraph D: 'a chain drove the rear wheel'."
+       },
+       {
+        "n": 13,
+        "before": "Safety bicycle: speed depended on",
+        "after": "rather than the size of the wheel",
+        "answers": [
+         "gearing"
+        ],
+        "why": "Paragraph D: 'gearing, not sheer diameter, determined speed'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "When languages fall silent",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Around seven thousand languages are spoken in the world today, but they are very unevenly shared out. A couple of dozen of them account for roughly half of humanity, while thousands are used by communities smaller than a modest town. Linguists widely expect that a large proportion of the total, by some estimates nearly half, will have disappeared or be close to disappearing by the end of this century. Languages have always come and gone. What is unusual about the present is the speed: losses that might once have been spread over many centuries are being compressed into a few generations. Some regions are especially exposed. Parts of the Pacific, the Amazon basin and northern Australia contain many languages that are each spoken by only a handful of elderly people."
+     },
+     {
+      "label": "B",
+      "text": "It might be assumed that a language dies when its speakers do. This does happen, as a result of epidemics, natural disasters or violence, but it is not the usual story. Far more often the people survive and their children simply grow up speaking something else. The process, known as language shift, typically passes through a recognisable sequence. One generation speaks the ancestral language at home and learns a more powerful one for dealing with outsiders. The next is comfortably bilingual but favours the outside language. Their children understand their grandparents, more or less, but answer in the newcomer. By the time anyone notices that something is wrong, there may be no young speakers left at all. The change is rarely announced, and within any single family it can feel like nothing more than a series of small conveniences."
+     },
+     {
+      "label": "C",
+      "text": "Economic pressure is perhaps the strongest force behind this shift. When secure jobs are found in cities, and when those jobs require a national or international language, parents make what seems to them a sensible choice. A mother who was held back by her poor command of the official language may be determined that her daughter will not suffer in the same way. She need not feel any contempt for her own tongue. She may love it, and still judge that it will not put food on the table. Improved roads, television and the internet add to the pressure by bringing the dominant language into homes that it seldom reached before. A village that was once linguistically self-contained can find that its evenings are now filled with voices from the capital."
+     },
+     {
+      "label": "D",
+      "text": "Choice, however, has not always come into it. Many governments have treated linguistic variety as a threat to national unity. In numerous countries during the nineteenth and twentieth centuries, children were punished for speaking their home language in the school yard, and some were sent to boarding schools far from their families for the express purpose of breaking the chain of transmission. Even where such policies have been abandoned, their effects linger. Adults who were shamed as children often hesitate to pass on the language that brought them trouble. In some families, grandchildren discover only late in life that a grandparent had been fluent in a language nobody had ever heard him use."
+     },
+     {
+      "label": "E",
+      "text": "Why should anyone outside the affected community care? Some argue that fewer languages would mean easier communication. Yet bilingualism already allows people to join wider conversations without giving up narrower ones. Meanwhile, much is at risk. Languages that have never been written down hold detailed knowledge of local plants, tides and weather, organised in categories that may have no neat equivalent elsewhere. They also contain sounds and grammatical patterns that show researchers what the human mind is capable of producing. When the last speaker dies, any of this that has not been recorded is gone. There is also the matter of identity. Many people describe their ancestral language as the thing that connects them to a place and to those who lived there before them, and they experience its disappearance as a personal loss."
+     },
+     {
+      "label": "F",
+      "text": "Documentation is one response. Researchers record conversations, stories and songs, and compile dictionaries and grammars. This work is valuable, but an archive is not a living language. A collection of recordings on a university server can no more keep a language alive than a pressed flower can produce seeds. Survival depends on children using it, and that requires reasons for them to do so. Recordings nevertheless have their uses, since later generations who wish to relearn a language may have little else to work from."
+     },
+     {
+      "label": "G",
+      "text": "Some communities have managed to supply those reasons. In New Zealand, preschools known as 'language nests', where fluent elders speak only Maori to young children, helped to reverse a steep decline. Welsh has been supported by schooling, broadcasting and its use in public services. Hebrew, long used mainly for worship and writing, became once more an everyday spoken language. None of these cases was quick or cheap, and each relied on determined local people as much as on official backing. They suggest that decline is not irreversible, provided action is taken while there are still speakers from whom others can learn."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Reading Passage 2 has seven paragraphs, A-G. Choose the correct heading for each paragraph from the list of headings below. Write the correct number, i-ix.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Proof that the trend can be turned round"
+       },
+       {
+        "key": "ii",
+        "text": "Silence imposed from above"
+       },
+       {
+        "key": "iii",
+        "text": "A loss happening unusually fast"
+       },
+       {
+        "key": "iv",
+        "text": "Why recording is not enough"
+       },
+       {
+        "key": "v",
+        "text": "Practical decisions made by families"
+       },
+       {
+        "key": "vi",
+        "text": "A gradual handover across generations"
+       },
+       {
+        "key": "vii",
+        "text": "What disappears along with a language"
+       },
+       {
+        "key": "viii",
+        "text": "The advantages of speaking two languages"
+       },
+       {
+        "key": "ix",
+        "text": "Disease as the main cause"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "why": "Paragraph A stresses that 'what is unusual about the present is the speed'."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "vi",
+        "why": "Paragraph B sets out language shift from one generation to the next."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "v",
+        "why": "Paragraph C describes parents choosing the language that leads to jobs."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "why": "Paragraph D concerns government policies of punishment and forced schooling."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vii",
+        "why": "Paragraph E lists the knowledge and grammatical patterns that are lost."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "iv",
+        "why": "Paragraph F argues that an archive cannot keep a language alive."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "i",
+        "why": "Paragraph G gives examples of communities that reversed decline."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 21,
+        "before": "When a community survives but its children grow up using a different tongue, the change is called language",
+        "after": ".",
+        "answers": [
+         "shift"
+        ],
+        "why": "Paragraph B: 'The process, known as language shift'."
+       },
+       {
+        "n": 22,
+        "before": "The prospect of steady employment in",
+        "after": "can persuade parents to raise their children in another language.",
+        "answers": [
+         "cities"
+        ],
+        "why": "Paragraph C: 'When secure jobs are found in cities'."
+       },
+       {
+        "n": 23,
+        "before": "Officials often feared that linguistic variety would weaken a country's",
+        "after": ".",
+        "answers": [
+         "unity"
+        ],
+        "why": "Paragraph D: 'a threat to national unity'."
+       },
+       {
+        "n": 24,
+        "before": "The writer points out that",
+        "after": "lets people take part in wider communication while keeping their own language.",
+        "answers": [
+         "bilingualism"
+        ],
+        "why": "Paragraph E: 'bilingualism already allows people to join wider conversations'."
+       },
+       {
+        "n": 25,
+        "before": "To show that recordings alone cannot give a language new life, the writer compares them to a",
+        "after": "that has been pressed.",
+        "answers": [
+         "flower"
+        ],
+        "why": "Paragraph F: 'no more ... than a pressed flower can produce seeds'."
+       },
+       {
+        "n": 26,
+        "before": "The recovery of Maori has relied on",
+        "after": "who use no other language with infants.",
+        "answers": [
+         "elders"
+        ],
+        "why": "Paragraph G: 'where fluent elders speak only Maori to young children'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In praise of doing nothing? Boredom and creativity",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Boredom has had a remarkable change of reputation. Once regarded as a mark of an idle mind, it is now promoted in newspaper columns and parenting guides as a secret source of creativity. Leave a child with nothing to do, we are told, and imagination will rush in to fill the gap; put your phone away on the train, and your best idea of the year may arrive. I understand the appeal of this story. It offers something for nothing, and it flatters those of us who spend a fair amount of time staring out of windows. The trouble is that the evidence for it is a good deal thinner than its popularity would suggest. That matters, because advice built on it is now being offered to parents, teachers and managers with considerable confidence."
+     },
+     {
+      "label": "B",
+      "text": "The case usually rests on a type of experiment that is easy to describe. Participants are first given a dull task, such as copying numbers out of a telephone directory, while a comparison group does something neutral. Both then attempt a creative exercise, typically listing as many uses as they can for an everyday object. In several such studies the bored group has produced more answers. This is an interesting result, and I see no reason to doubt that it occurred. But larger repetitions have often found weaker effects or none at all, and the creative exercise itself is a narrow one. Thinking of thirty things to do with a plastic cup is not the same as writing a novel or designing a bridge. Nor does a burst of answers in a laboratory tell us whether any of them were worth having, or whether the effect lasts beyond a few minutes. A finding can be perfectly genuine and still be far too slight to support a philosophy of childhood."
+     },
+     {
+      "label": "C",
+      "text": "There is also a confusion about what boredom is. Psychologists generally describe it as the uncomfortable state of wanting to be engaged in something satisfying and being unable to manage it. It is therefore quite different from rest, reflection or daydreaming, all of which can be thoroughly absorbing. A person walking slowly home, turning over a problem, is not bored, even though an observer might say that nothing is happening. Much of what is praised under the name of boredom is, I suspect, simply uninterrupted thought. That is well worth defending, but it deserves to be called by its proper name. The distinction is more than a quibble over words. If we believe that the discomfort itself does the creative work, we will try to produce discomfort; if the work is done by free attention, we will try to produce something quite different."
+     },
+     {
+      "label": "D",
+      "text": "What, then, does real boredom do? The most persuasive accounts treat it as a signal. Like hunger, it tells us that something is missing and pushes us to look for it. This helps to explain why the research findings are so mixed. A signal to change course does not specify which course to take. One bored teenager learns the guitar; another scrolls through videos for three hours; a third kicks a hole in a fence. In one much-discussed set of experiments, some volunteers left alone in a bare room chose to give themselves mild electric shocks rather than sit with their thoughts. It would take a generous observer to call that creativity. Boredom may get us moving, but it is indifferent to the direction. Surveys that link a tendency to boredom with careless spending and risk-taking point the same way. To praise the feeling as such is to notice only the cases that turned out well."
+     },
+     {
+      "label": "E",
+      "text": "The more useful question is what turns the signal into something productive. Here the answer seems to lie in the surroundings and in the person. A child who has paints, cardboard or a patch of garden, and some earlier experience of making things, has somewhere for restlessness to go. A child with none of these may simply be miserable. Advising parents to let their children be bored, without mentioning this, is rather like advising them to let their children be hungry in an empty kitchen and expecting them to become cooks. The same applies to adults. An office worker with an unfinished project and a notebook may use a slack afternoon well. Someone trapped at a checkout, forbidden to sit, read or talk, gains nothing from the empty hours except a wish for them to end. Freedom to act on the signal is as important as the signal itself."
+     },
+     {
+      "label": "F",
+      "text": "None of this is an argument for filling every spare minute. I share the worry that a screen within arm's reach allows us to silence the signal before we have properly heard it. The half-formed thought that might have developed during a dull quarter of an hour never gets the chance. But the remedy is not to seek out tedium, still less to impose it on others. It is to protect stretches of time in which attention is free and materials are close at hand. Schools could do this by leaving some periods unplanned, and employers by not treating every quiet desk as a problem. Whether the hour that follows feels boring is beside the point. What matters is whether anyone is in a position to do something with it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Newspaper columns have done more than parenting guides to spread the idea that boredom aids creativity.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph A says the idea appears in both newspaper columns and parenting guides, but does not say which has had more influence."
+       },
+       {
+        "n": 28,
+        "q": "It is unlikely that the bored groups really did better in the early experiments.",
+        "answer": "NO",
+        "why": "Paragraph B: 'I see no reason to doubt that it occurred'."
+       },
+       {
+        "n": 29,
+        "q": "Listing uses for an object is a limited measure of creativity.",
+        "answer": "YES",
+        "why": "Paragraph B calls the creative exercise 'a narrow one'."
+       },
+       {
+        "n": 30,
+        "q": "Daydreaming should be regarded as a form of boredom.",
+        "answer": "NO",
+        "why": "Paragraph C says boredom 'is therefore quite different from rest, reflection or daydreaming'."
+       },
+       {
+        "n": 31,
+        "q": "Adults experience boredom less often than children do.",
+        "answer": "NOT GIVEN",
+        "why": "The writer never compares how often adults and children are bored."
+       },
+       {
+        "n": 32,
+        "q": "Screens can stop people from developing ideas that were beginning to form.",
+        "answer": "YES",
+        "why": "Paragraph F says the half-formed thought 'never gets the chance'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "In paragraph C, the writer suggests that much of what people praise as boredom is really",
+        "options": [
+         "A a need to rest after demanding work.",
+         "B a chance to think without distraction.",
+         "C an uncomfortable wish for something satisfying.",
+         "D a lack of interest in solving problems."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: 'simply uninterrupted thought'."
+       },
+       {
+        "n": 34,
+        "q": "Why does the writer compare boredom to hunger?",
+        "options": [
+         "A to show that it prompts action without deciding what the action will be",
+         "B to suggest that it is harmful to health",
+         "C to argue that children need it in regular amounts",
+         "D to explain why it is stronger in some people"
+        ],
+        "answer": "A",
+        "why": "Paragraph D: it pushes us to look, but 'does not specify which course to take'."
+       },
+       {
+        "n": 35,
+        "q": "The volunteers who gave themselves electric shocks are mentioned to show that",
+        "options": [
+         "A experiments on boredom are often unethical.",
+         "B people enjoy taking risks in empty rooms.",
+         "C responses to boredom are not necessarily creative.",
+         "D sitting quietly improves concentration."
+        ],
+        "answer": "C",
+        "why": "Paragraph D: 'It would take a generous observer to call that creativity'."
+       },
+       {
+        "n": 36,
+        "q": "What is the writer's main conclusion?",
+        "options": [
+         "A Parents should deliberately create dull situations for children.",
+         "B Every spare minute ought to be filled with useful activity.",
+         "C Research on boredom should be abandoned.",
+         "D People need free time combined with the means to use it."
+        ],
+        "answer": "D",
+        "why": "Paragraph F: protect time 'in which attention is free and materials are close at hand'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Turning boredom to good use",
+      "items": [
+       {
+        "n": 37,
+        "before": "The writer likens boredom to hunger, treating it as a",
+        "after": "that something is lacking.",
+        "answers": [
+         "signal"
+        ],
+        "why": "Paragraph D: 'treat it as a signal'."
+       },
+       {
+        "n": 38,
+        "before": "Whether it leads anywhere useful depends on the person and on the",
+        "after": ".",
+        "answers": [
+         "surroundings"
+        ],
+        "why": "Paragraph E: 'in the surroundings and in the person'."
+       },
+       {
+        "n": 39,
+        "before": "For a child without materials or practice, the only result of boredom may be to feel",
+        "after": ".",
+        "answers": [
+         "miserable"
+        ],
+        "why": "Paragraph E: 'may simply be miserable'."
+       },
+       {
+        "n": 40,
+        "before": "The writer adds that schools should not fill every period, and that employers need not be alarmed by a",
+        "after": "where little seems to be happening.",
+        "answers": [
+         "desk"
+        ],
+        "why": "Paragraph F: 'employers by not treating every quiet desk as a problem'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "You should spend about 20 minutes on this task.\n\nThe table below shows the percentage of electricity generated from three types of source in five countries in 2000 and 2020.\n\nSummarise the information by selecting and reporting the main features, and make comparisons where relevant.\n\nWrite at least 150 words.",
+   "chart": {
+    "type": "table",
+    "title": "Share of electricity generation by source",
+    "xLabel": "Country",
+    "yLabel": "Share of electricity",
+    "unit": "%",
+    "categories": [
+     "Norland",
+     "Verrin",
+     "Castellia",
+     "Ostara",
+     "Meru"
+    ],
+    "series": [
+     {
+      "name": "Fossil fuels 2000",
+      "values": [
+       40,
+       75,
+       20,
+       90,
+       65
+      ]
+     },
+     {
+      "name": "Fossil fuels 2020",
+      "values": [
+       20,
+       50,
+       15,
+       70,
+       70
+      ]
+     },
+     {
+      "name": "Nuclear 2000",
+      "values": [
+       10,
+       20,
+       70,
+       0,
+       5
+      ]
+     },
+     {
+      "name": "Nuclear 2020",
+      "values": [
+       5,
+       20,
+       65,
+       0,
+       5
+      ]
+     },
+     {
+      "name": "Renewables 2000",
+      "values": [
+       50,
+       5,
+       10,
+       10,
+       30
+      ]
+     },
+     {
+      "name": "Renewables 2020",
+      "values": [
+       75,
+       30,
+       20,
+       30,
+       25
+      ]
+     }
+    ]
+   },
+   "model": "The table compares how five countries generated their electricity from fossil fuels, nuclear power and renewable sources in 2000 and 2020.\n\nOverall, renewable energy became more important in four of the five nations, while reliance on fossil fuels generally declined. Meru was the only exception to both trends, and the role of nuclear power changed very little.\n\nThe most striking growth in renewables occurred in Norland and Verrin, where the share rose by 25 percentage points, to 75% and 30% respectively. In Ostara it tripled from 10% to 30%, and in Castellia it doubled to 20%. By contrast, Meru's figure slipped from 30% to 25%.\n\nOstara remained heavily dependent on fossil fuels, although their contribution fell from 90% to 70%. Verrin saw a similarly large drop, from three quarters to half, and Norland's share halved to just 20%. Meru, however, recorded a slight increase from 65% to 70%.\n\nCastellia stood out for its use of nuclear power, which supplied 70% of its electricity in 2000 and 65% two decades later. Elsewhere, nuclear energy accounted for no more than a fifth, and Ostara used none at all.",
+   "modelNotes": [
+    "Task Achievement: a clear overview states the main trends and the one exception before any detail.",
+    "Task Achievement: key figures are selected and compared instead of every cell being listed.",
+    "Coherence and Cohesion: each body paragraph deals with one energy source, so comparisons are easy to follow.",
+    "Lexical Resource: varied language of change such as slipped, tripled, halved and recorded a slight increase.",
+    "Grammatical Range and Accuracy: relative clauses and contrast structures are used accurately."
+   ]
+  },
+  "task2": {
+   "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\nPlastic waste is a growing problem in many parts of the world. What problems does it cause, and what measures could be taken to solve them?\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+   "model": "Plastic is cheap, light and durable, and these very qualities have made its disposal one of the most stubborn environmental difficulties of our time. This essay will outline the main problems it creates and suggest how governments and individuals might respond.\n\nThe most visible harm is to wildlife. Because most plastic does not biodegrade, discarded bags and bottles accumulate in rivers and oceans, where turtles, seabirds and fish become entangled in them or mistake them for food. Over time, larger items also break into tiny fragments that enter the food chain, and although the effects on human health are not yet fully understood, this is clearly a cause for concern. In addition, litter blocks drains, which can worsen flooding in crowded cities, and damages the tourist industry on which some coastal communities depend.\n\nTackling these problems requires action at several levels. The most effective step is to reduce the quantity of plastic produced in the first place. Governments can ban unnecessary single-use items or place a charge on them; where shoppers have had to pay for bags, many have quickly learned to bring their own. Manufacturers could also be made responsible for the cost of collecting their packaging, which would give them a strong incentive to design it so that it can be reused. At the same time, councils need to provide reliable collection and recycling services, since even well-intentioned citizens cannot recycle if there is nowhere to take their waste.\n\nIn conclusion, plastic waste threatens wildlife, public health and local economies. I believe that it can be brought under control, but only if laws that limit production are combined with practical facilities that make responsible behaviour easy.",
+   "modelNotes": [
+    "Task Response: both parts of the question are answered fully, with problems and solutions developed in turn.",
+    "Task Response: ideas are supported with specific examples such as bag charges and blocked drains.",
+    "Coherence and Cohesion: a clear four-part structure with linking phrases such as in addition and at the same time.",
+    "Lexical Resource: precise topic vocabulary including biodegrade, food chain, single-use and incentive.",
+    "Grammatical Range and Accuracy: a mix of conditional, passive and relative structures with few errors."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you work or are you a student?",
+    "sample": "I work at the moment. I'm an assistant in an accounts office, although I'm hoping to go back to study next year, which is partly why I'm taking this test."
+   },
+   {
+    "q": "What do you enjoy most about your work or studies?",
+    "sample": "Probably the people, to be honest. The tasks can be quite repetitive, but my team's really friendly and we help each other out when it gets busy."
+   },
+   {
+    "q": "Is there anything you would like to change about it?",
+    "sample": "I'd change the hours a bit. Starting at eight is tough for me, and I'm sure I'd get more done if I could begin later."
+   },
+   {
+    "q": "What did you want to do when you were a child?",
+    "sample": "For ages I wanted to be a vet, mainly because we had a dog I adored. Then I found out how much science was involved and quietly changed my mind."
+   },
+   {
+    "q": "How do you usually get to work or college?",
+    "sample": "I take the train and then walk for about ten minutes. It's not the quickest way, but I can read on the journey, so I don't mind."
+   },
+   {
+    "q": "Is public transport good where you live?",
+    "sample": "It's reasonable in the centre, with buses every few minutes. Out in the suburbs it's another story, and you can easily wait half an hour."
+   },
+   {
+    "q": "Do you prefer travelling by bus or by train?",
+    "sample": "By train, definitely. There's more room and you don't get stuck in traffic, whereas buses always seem to make me feel a bit sick."
+   },
+   {
+    "q": "How might transport in your town be improved?",
+    "sample": "I think proper cycle lanes would make a huge difference. Lots of people would ride if they didn't have to share the road with lorries."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a book or film that changed how you think.",
+   "points": [
+    "what it was",
+    "when you first read or watched it",
+    "what it was about",
+    "and explain how it changed the way you think"
+   ],
+   "sample": "I'd like to talk about a documentary film I watched about three years ago. It followed an elderly woman who kept bees on a hillside, a long way from the nearest town. I came across it completely by chance one evening when I was ill and couldn't be bothered to choose anything, so I just let it play.\n\nOn the surface, very little happens. You see her climbing up to the hives, collecting honey, cooking, and looking after her mother. The thing that really stuck with me was her rule about the honey: she only ever took half and left the rest for the bees. Later, some new neighbours arrive who want to take as much as they can sell, and everything starts to go wrong, for them and for her.\n\nBefore watching it, I'd always thought of environmental problems as something huge and distant, to do with governments and factories. The film made me see that it's also about small, ordinary decisions, like how much you actually need. I started noticing how often I bought things just because they were on offer and then threw half of them away.\n\nI wouldn't claim I've become a completely different person, but I do plan my shopping now, and I've tried to mend things instead of replacing them. What impressed me most is that the film never lectures you. It simply shows you a way of living and lets you draw your own conclusions, which I think is far more persuasive.",
+   "notes": [
+    "All four points are covered, with most time on the final part, explaining how it changed the speaker.",
+    "A clear story shape: how it was found, what happens, then the change in thinking.",
+    "Natural spoken phrases such as couldn't be bothered and the thing that really stuck with me.",
+    "Contrast between before and after gives a chance to use past perfect and present perfect accurately."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Do people read less than they used to?",
+    "sample": "I don't think they read less, they just read differently. Most of us spend hours a day looking at words on a screen, whether it's messages or news. What has probably declined is long, uninterrupted reading. It takes a bit of effort to sit with a novel when your phone keeps buzzing."
+   },
+   {
+    "q": "Why is it considered important for children to read for pleasure?",
+    "sample": "Partly because it builds vocabulary without it feeling like work. A child who enjoys stories picks up all sorts of words and sentence patterns. I also think it helps them imagine how other people feel, since you spend a long time inside someone else's head. That's hard to get from a short video."
+   },
+   {
+    "q": "Can films teach people as much as books?",
+    "sample": "In some ways they can. A good film can make you understand a place or a situation very quickly, because you see and hear it. Books are probably better for detail and for explaining complicated arguments, though. I'd say it depends on what you're trying to learn and how actively you're watching."
+   },
+   {
+    "q": "How has the way people get their news changed?",
+    "sample": "It's changed enormously. My grandparents waited for the evening bulletin or the morning paper, whereas now news arrives all day, often through social media. That's convenient, but it means people tend to see headlines without the background. It can also be harder to tell which sources are reliable."
+   },
+   {
+    "q": "Should governments support public libraries?",
+    "sample": "Yes, I believe they should. Libraries aren't only about borrowing books any more, they give people free internet access and a quiet place to study. For someone without much money or space at home, that can make a real difference. If they close, it's usually those people who suffer."
+   }
+  ]
+ },
+ "bands": {
+  "listening": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    37,
+    8
+   ],
+   [
+    35,
+    7.5
+   ],
+   [
+    33,
+    7
+   ],
+   [
+    29,
+    6.5
+   ],
+   [
+    26,
+    6
+   ],
+   [
+    22,
+    5.5
+   ],
+   [
+    19,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ],
+  "reading": [
+   [
+    39,
+    9
+   ],
+   [
+    38,
+    8.5
+   ],
+   [
+    36,
+    8
+   ],
+   [
+    34,
+    7.5
+   ],
+   [
+    32,
+    7
+   ],
+   [
+    28,
+    6.5
+   ],
+   [
+    25,
+    6
+   ],
+   [
+    21,
+    5.5
+   ],
+   [
+    17,
+    5
+   ],
+   [
+    15,
+    4.5
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    9,
+    3.5
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    2.5
+   ],
+   [
+    1,
+    2
+   ]
+  ]
+ }
 }
