@@ -1016,7 +1016,7 @@
    "options": [
     "do",
     "have",
-    "make",
+    "pay",
     "give"
    ],
    "answer": 1,
@@ -1184,7 +1184,7 @@
    "options": [
     "create",
     "invent",
-    "grow",
+    "invite",
     "compose"
    ],
    "answer": 0,
@@ -1197,7 +1197,7 @@
    "q": "Choose the word that completes the sentence: She wants to ___ a career in medicine.",
    "options": [
     "hunt",
-    "chase",
+    "perform",
     "follow up",
     "pursue"
    ],
@@ -1210,7 +1210,7 @@
    "level": 1,
    "q": "Choose the word that completes the sentence: It is hard to ___ a balance between work and family.",
    "options": [
-    "hit",
+    "tie",
     "strike",
     "knock",
     "beat"
@@ -1227,7 +1227,7 @@
     "walk",
     "come",
     "arrive",
-    "go"
+    "run"
    ],
    "answer": 1,
    "why": "The natural combination gives: The new law will come into force in May."
@@ -1309,7 +1309,7 @@
    "q": "Choose the word that completes the sentence: Researchers ___ an experiment with two groups.",
    "options": [
     "conducted",
-    "led",
+    "carried",
     "delivered",
     "drove"
    ],
@@ -1628,7 +1628,7 @@
    "id": "c-047",
    "cat": "collocation",
    "level": 3,
-   "q": "Choose the word that completes the sentence: The drug is still in its ___ stages of testing.",
+   "q": "Choose the word that completes the sentence: The drug is still in the ___ stages of testing.",
    "options": [
     "early",
     "fresh",
@@ -1636,7 +1636,7 @@
     "young"
    ],
    "answer": 0,
-   "why": "The natural combination gives: The drug is still in its early stages of testing."
+   "why": "The natural combination gives: The drug is still in the early stages of testing."
   },
   {
    "id": "c-048",
@@ -1770,7 +1770,7 @@
    "level": 3,
    "q": "Choose the word that completes the sentence: She raised a ___ point about funding.",
    "options": [
-    "worthy",
+    "wealthy",
     "valid",
     "costly",
     "sound out"
@@ -2344,7 +2344,7 @@
    "level": 2,
    "q": "Which sentence means the same as: Demand is expected to double.",
    "options": [
-    "It is predicted that twice as much will be wanted.",
+    "Demand is predicted to become twice as high.",
     "Demand has already doubled.",
     "Demand is expected to halve.",
     "Two kinds of demand are expected."
@@ -2415,12 +2415,12 @@
    "q": "Which sentence means the same as: Had funding continued, the work would have succeeded.",
    "options": [
     "The money continued and the work succeeded.",
-    "The work failed partly because the money stopped.",
+    "The work did not succeed, because the money stopped.",
     "The work will succeed if money arrives.",
     "The work succeeded without money."
    ],
    "answer": 1,
-   "why": "The inverted conditional describes an unreal past: funding did not continue."
+   "why": "The inverted conditional describes an unreal past: funding did not continue, so the work did not succeed."
   },
   {
    "id": "p-044",
@@ -2598,7 +2598,7 @@
    "options": [
     "The plan turned out to be cheap.",
     "The plan could have been anything.",
-    "The plan turned out to be very far from inexpensive.",
+    "The plan turned out to be expensive.",
     "The plan cost nothing."
    ],
    "answer": 2,
@@ -3493,9 +3493,9 @@
    "q": "Which sentence contains a grammatical error?",
    "options": [
     "If fares fall, more people will travel.",
-    "If the council would invest more, traffic would improve.",
+    "If the roads would be safer, more people would cycle.",
     "If I had known, I would have helped.",
-    "If the council invested more, traffic would improve."
+    "If the roads were safer, more people would cycle."
    ],
    "answer": 1,
    "why": "Would is not used in the if clause of this conditional."

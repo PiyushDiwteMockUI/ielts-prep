@@ -18,11 +18,11 @@
      "items": [
       {
        "label": "Listening",
-       "note": "4 parts, 40 questions, about 30 minutes. Each recording is played once."
+       "note": "4 parts with 10 questions each, about 30 minutes. Each recording is played once."
       },
       {
        "label": "Reading",
-       "note": "3 passages, 40 questions, 60 minutes. No extra time to transfer answers."
+       "note": "3 passages, 40 questions, 60 minutes in total. No extra time to transfer answers."
       },
       {
        "label": "Writing",
@@ -30,7 +30,7 @@
       },
       {
        "label": "Speaking",
-       "note": "An interview with an examiner, 11 to 14 minutes in three parts."
+       "note": "A recorded, face to face interview with an examiner, 11 to 14 minutes in three parts."
       }
      ]
     },
@@ -98,7 +98,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "The graph shows about sales. Sales is going up a lot.",
@@ -116,8 +116,8 @@
      "items": [
       "Task 2 is worth twice as much as Task 1 in your Writing band, so never let Task 1 take its time.",
       "Answer every Listening and Reading question. A guess costs nothing.",
-      "On paper, Listening gives transfer time at the end. On computer, you get 2 minutes to check.",
-      "Reading gives no transfer time, so write answers on the answer sheet as you go.",
+      "On the paper version, Listening gives 10 minutes at the end to transfer your answers. The Academic test is now normally taken on computer, where you enter answers as you listen. A short checking time, often said to be 2 minutes, may follow, but do not rely on it: follow the instructions on screen.",
+      "Reading gives no transfer time on paper or computer, so enter each answer as you go.",
       "Examiners reward what you show them. A safe, narrow answer limits your band even if it has no mistakes.",
       "Check your test centre's rules before the day, including what identification to bring."
      ]
@@ -133,7 +133,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Most candidates who miss their target band do not run out of English. They run out of time, usually on the third reading passage or on Writing Task 2. Decide your timings before the test and keep to them."
+     "text": "Good English is not enough if you run out of time, and the third reading passage and Writing Task 2 are the easiest places for that to happen. Decide your timings before the test and keep to them."
     },
     {
      "type": "infographic",
@@ -148,7 +148,7 @@
       {
        "label": "Passage 2",
        "value": 20,
-       "note": "More detail and matching tasks."
+       "note": "More detail, and often a matching task."
       },
       {
        "label": "Passage 3",
@@ -176,7 +176,7 @@
     },
     {
      "type": "p",
-     "text": "In Listening you cannot control the clock, but you can control your attention. Use every pause to read ahead, mark key words and predict the kind of answer. In Speaking the examiner keeps time, so your job is to give answers of a sensible length."
+     "text": "In Listening you cannot control the clock, but you can control your attention. Whenever you are given time to look at the questions, read ahead, note key words and predict the kind of answer. In Speaking the examiner keeps time, so your job is to give answers of a sensible length."
     },
     {
      "type": "example",
@@ -196,15 +196,15 @@
       "The 17, 20 and 23 minute split is advice, not a rule. Adjust it after timed practice.",
       "If passage 1 takes 14 minutes, carry the spare time forward to passage 3.",
       "Write Task 2 first if you tend to run out of time, but put each answer in the correct place.",
-      "Know what 250 words looks like in your own handwriting, so you do not count word by word.",
+      "Learn what 250 words looks like, on screen or in your own handwriting, so you do not count word by word.",
       "An unfinished essay loses more than an essay with a few small errors. Always write a conclusion.",
-      "Do not rub out in Writing. A single line through a mistake is faster."
+      "If you write on paper, do not rub out. A single line through a mistake is faster."
      ]
     },
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "In the last minutes, I am rewriting my introduction to make it perfect.",
@@ -221,13 +221,13 @@
   {
    "id": "l-form",
    "skill": "listening",
-   "title": "Form and note completion",
-   "minutes": 15,
-   "summary": "Part 1 technique: predicting answers, catching corrections, and writing spellings and numbers correctly.",
+   "title": "Form, note and table completion",
+   "minutes": 20,
+   "summary": "Part 1 technique: predicting answers, catching corrections, writing spellings and numbers correctly, and reading a table.",
    "blocks": [
     {
      "type": "p",
-     "text": "Part 1 is usually a conversation in an everyday setting, such as a booking or an enquiry, and you complete a form or a set of notes. The language is simple. Marks are lost through spelling, numbers, word limits and missed corrections."
+     "text": "Part 1 is a conversation between two people in an everyday setting, such as a booking or an enquiry, and you complete a form or a set of notes. The language is simple. Marks are lost through spelling, numbers, word limits and missed corrections."
     },
     {
      "type": "infographic",
@@ -264,7 +264,7 @@
       "You predict a day of the week or a date.",
       "You hear: We could bring it on Tuesday. Oh, sorry, the van is full then, so it will be Thursday.",
       "Tuesday is the distractor, because it is withdrawn. The answer is Thursday.",
-      "Write it with a capital letter and check the spelling."
+      "Check the spelling of Thursday before you move on."
      ]
     },
     {
@@ -297,7 +297,7 @@
      "groups": [
       {
        "type": "gap",
-       "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+       "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
        "wordLimit": "ONE WORD AND/OR A NUMBER",
        "layout": "notes",
        "title": "Evening class booking",
@@ -341,12 +341,12 @@
         },
         {
          "n": 5,
-         "before": "Total fee: £",
+         "before": "Amount to pay after discount: £",
          "after": "",
          "answers": [
           "85"
          ],
-         "why": "The fee was 95, but with the discount: you pay 85 pounds."
+         "why": "The full fee is 95, but with the resident discount you hear: you pay 85 pounds."
         },
         {
          "n": 6,
@@ -381,6 +381,153 @@
       "Answers come in the order of the questions. If you hear the answer to question 5, leave question 4 and move on.",
       "British and American spellings are both accepted, but be consistent and accurate."
      ]
+    },
+    {
+     "type": "h",
+     "text": "Table completion"
+    },
+    {
+     "type": "p",
+     "text": "A table puts information into rows and columns. The column heading tells you what kind of answer you need, and the first cell of the row tells you what the speaker is talking about. Tables may hold everyday details like the ones below or, in Part 4, the main points of a lecture. The numbered gaps follow the order of the recording."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method for tables",
+     "items": [
+      {
+       "label": "Read the headings",
+       "note": "They tell you the kind of answer: a price, a place, an object."
+      },
+      {
+       "label": "Read across each row",
+       "note": "The first cell is your signal that the row is starting."
+      },
+      {
+       "label": "Use the filled cells",
+       "note": "They show how far the speaker has got and how short the answers are."
+      },
+      {
+       "label": "Follow the numbers",
+       "note": "Usually along one row, then on to the next."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Placing an answer in the right cell",
+     "passage": "Columns: Room, Maximum number of people, Equipment.\n\nRow 1: Garden Room, 20, a screen.\n\nRow 2: Tower Room, ______, a piano.",
+     "steps": [
+      "The gap is under Maximum number of people, so you need a number.",
+      "The row is Tower Room, so wait until you hear that name.",
+      "You hear: The Garden Room seats twenty and has a screen. If you'd like a piano, there's the Tower Room, which is set out for thirty at the moment, but it can hold fifty.",
+      "Twenty belongs to the other row. Thirty is only the present arrangement, not the maximum.",
+      "Can hold matches the word maximum in the heading, so the answer is 50."
+     ]
+    },
+    {
+     "type": "practice",
+     "accent": "en-US",
+     "script": "Hello, this is Mill Lake Boat Hire, with the information you asked for. I'll start with the rowing boats. The old ones held four people, but we replaced them in the spring, and the new ones take five. They cost 12 pounds an hour. We don't ask for any money in advance, but we do need you to leave your passport at the desk until you come back. Next, the canoes. A canoe is for two people. The hourly rate was 10 pounds last summer, and I'm afraid it has now gone up to 14. We provide life jackets for everyone. What we can't provide is a hat, so please bring one with you, because there's no shade at all on the water. Then there are the pedal boats, which are popular with families. They take four people and cost 15 pounds an hour. You're welcome to stop at the island, which is lovely for a picnic, but please keep well away from the bridge, because the water there is too shallow. Last of all, the sailing boats. These take three people and cost 20 pounds an hour. You don't have to be an expert, but we will ask to see your certificate before you go out, so please don't leave it at home. We look forward to seeing you.",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the table below. Write ONE WORD AND/OR A NUMBER for each answer.",
+       "wordLimit": "ONE WORD AND/OR A NUMBER",
+       "layout": "table",
+       "title": "Mill Lake Boat Hire",
+       "table": {
+        "headers": [
+         "Type of boat",
+         "Maximum number of people",
+         "Cost per hour",
+         "Notes"
+        ],
+        "rows": [
+         [
+          "Rowing boat",
+          "{1}",
+          "£12",
+          "leave a {2} at the desk"
+         ],
+         [
+          "Canoe",
+          "2",
+          "£{3}",
+          "bring your own {4}"
+         ],
+         [
+          "Pedal boat",
+          "4",
+          "£15",
+          "do not go near the {5}"
+         ],
+         [
+          "Sailing boat",
+          "3",
+          "£20",
+          "you must show a {6}"
+         ]
+        ]
+       },
+       "items": [
+        {
+         "n": 1,
+         "answers": [
+          "5",
+          "five"
+         ],
+         "why": "The old boats held four, but you hear: the new ones take five."
+        },
+        {
+         "n": 2,
+         "answers": [
+          "passport"
+         ],
+         "why": "No money is needed in advance, but you hear: leave your passport at the desk."
+        },
+        {
+         "n": 3,
+         "answers": [
+          "14",
+          "fourteen"
+         ],
+         "why": "Ten pounds was last summer's rate. You hear: it has now gone up to 14."
+        },
+        {
+         "n": 4,
+         "answers": [
+          "hat"
+         ],
+         "why": "Life jackets are provided. You hear: What we can't provide is a hat, so please bring one with you."
+        },
+        {
+         "n": 5,
+         "answers": [
+          "bridge"
+         ],
+         "why": "You may stop at the island, but you hear: please keep well away from the bridge."
+        },
+        {
+         "n": 6,
+         "answers": [
+          "certificate"
+         ],
+         "why": "You hear: we will ask to see your certificate before you go out."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips for tables",
+     "items": [
+      "Before the recording, say what each gap is in a few words, such as canoe, price.",
+      "A number may be mentioned that belongs to another row or to last year. Check the row and the time.",
+      "Do not repeat a word or symbol already printed in the cell. If £ is there, write only the number.",
+      "If you miss a gap, listen for the name in the next row and start again from there."
+     ]
     }
    ]
   },
@@ -393,7 +540,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "In listening multiple choice, you usually hear all the options mentioned. Hearing a word from an option proves nothing. The right answer is the option whose meaning matches what the speaker finally says, often in different words."
+     "text": "In listening multiple choice, most or all of the options are usually mentioned. Hearing a word from an option proves nothing. The right answer is the option whose meaning matches what the speaker finally says, often in different words."
     },
     {
      "type": "infographic",
@@ -446,9 +593,9 @@
      "title": "Eliminating by meaning",
      "steps": [
       "Question: Why did the club move? A higher rent, B more members, C poor transport.",
-      "You hear: People assume it was the money, but the rent was actually reasonable. We simply couldn't fit everyone in any more.",
+      "You hear: People assume it was the money, but the rent was actually reasonable, and the buses were fine. We simply couldn't fit everyone in any more.",
       "A is mentioned and then denied.",
-      "C is not mentioned at all.",
+      "C is suggested by the word buses, but the speaker says they were fine.",
       "B matches in other words: could not fit everyone in means more members. The answer is B."
      ]
     },
@@ -481,7 +628,7 @@
           "C the lake."
          ],
          "answer": "B",
-         "why": "They used to meet at the main gate, but this year the walks set off from the glasshouse."
+         "why": "They used to meet at the main gate, but this year the walks set off from the glasshouse. The lake is where they finish."
         },
         {
          "n": 3,
@@ -492,7 +639,7 @@
           "C pick up seeds."
          ],
          "answer": "C",
-         "why": "Photographs and picnics are welcome, but please leave seeds on the ground."
+         "why": "Photographs and picnics are welcome, but the speaker asks that visitors leave seeds where they find them."
         },
         {
          "n": 4,
@@ -524,11 +671,11 @@
      "type": "tips",
      "title": "Tips and tricks",
      "items": [
-      "Words copied exactly from an option are more often a trap than an answer. Expect the right one to be paraphrased.",
+      "Hearing the exact words of an option is not proof. The right option is often paraphrased, so check the meaning.",
       "Watch for reversals: but, however, in the end, as it turns out.",
       "People assume, you might think and originally usually introduce something false.",
       "If you miss one, choose quickly and listen for the next question. One lost mark is better than three.",
-      "In choose TWO questions, both letters are needed for both marks, and the order does not matter."
+      "A choose TWO task counts as two questions. Each correct letter earns one mark, and the order does not matter."
      ]
     }
    ]
@@ -542,7 +689,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "In a labelling task you see a plan with some places named and others marked with letters, and a speaker guides you round it. Before the recording starts, find the entrance, note which way is north or which side is left, and name the fixed places. They are your landmarks."
+     "text": "In a labelling task you see a plan with some places named and others marked with letters, and a speaker guides you round it. In another version the plan has numbers and you choose each place from a list. The method is the same. Before the recording starts, find the entrance, note which way is north or which side is left, and name the fixed places. They are your landmarks."
     },
     {
      "type": "infographic",
@@ -558,8 +705,8 @@
        "note": "The speaker will use them to reach the lettered places."
       },
       {
-       "label": "Move your pencil",
-       "note": "Keep it on the plan and follow the route."
+       "label": "Follow the route",
+       "note": "Move your pencil or the cursor along the plan as the speaker talks."
       },
       {
        "label": "Think as the walker",
@@ -615,7 +762,7 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Label the plan. Write the correct letter, A to G. You will not need every letter.",
+       "instructions": "Label the plan below. Write the correct letter, A-G, next to Questions 1-5. There are more letters than you need.",
        "options": [
         {
          "key": "A",
@@ -764,8 +911,8 @@
      "type": "tips",
      "title": "Tips and tricks",
      "items": [
-      "Never label from a letter's position in the alphabet. Letters are placed in a mixed order.",
-      "Turn the paper if it helps you follow left and right, as long as you turn it back to write.",
+      "The order of the letters on the plan tells you nothing about the order of the answers. The questions, not the letters, follow the recording.",
+      "On paper, turn the plan if it helps you follow left and right, as long as you turn it back to write.",
       "If you get lost, wait for a landmark you know, such as the stairs, and restart from there.",
       "Cross off letters as you use them.",
       "Pay attention to used to be and will be. Only the present position counts unless the question says otherwise."
@@ -782,7 +929,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Part 3 is a discussion between two or three people, often students and a tutor, about study. Matching questions give you a list of items, such as books or tasks, and a list of options, such as opinions or people. The items come in order, but the options do not."
+     "text": "Part 3 is a discussion between two main speakers in an educational or training situation, for example two students, perhaps guided by a tutor. Matching questions give you a list of items, such as books or tasks, and a list of options, such as opinions or people. The items come in order, but the options do not."
     },
     {
      "type": "infographic",
@@ -848,7 +995,7 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "What did the students decide about each part of their project? Choose A to G. You may use each letter once only.",
+       "instructions": "What did the students decide about each part of their project? Choose your answers from the box and write the correct letter, A-G, next to Questions 1-6.",
        "options": [
         {
          "key": "A",
@@ -884,13 +1031,13 @@
          "n": 1,
          "q": "Introduction",
          "answer": "A",
-         "why": "They agreed to cut it to half its length."
+         "why": "You hear: we agreed to cut it to about half its length."
         },
         {
          "n": 2,
          "q": "Literature review",
          "answer": "F",
-         "why": "Dev wanted changes, but they decided it works as it is."
+         "why": "Dev wanted to add articles, but they decided: we're not going to touch it."
         },
         {
          "n": 3,
@@ -902,19 +1049,19 @@
          "n": 4,
          "q": "Interview data",
          "answer": "B",
-         "why": "Three interviews are not enough, so they will do more."
+         "why": "Three interviews were too few, so you hear: we're going to do four more interviews next week."
         },
         {
          "n": 5,
          "q": "Charts",
          "answer": "D",
-         "why": "Lena is passing the charts to Dev."
+         "why": "Lena says of Dev: he's taking them over."
         },
         {
          "n": 6,
          "q": "Appendix",
          "answer": "E",
-         "why": "They agreed to take it out altogether."
+         "why": "They thought of checking with the tutor, but you hear: we're taking it out altogether."
         }
        ]
       }
@@ -937,12 +1084,12 @@
    "id": "l-lecture",
    "skill": "listening",
    "title": "Following a Part 4 lecture",
-   "minutes": 15,
-   "summary": "Use signposting to keep your place and complete notes from a single speaker with no break.",
+   "minutes": 20,
+   "summary": "Use signposting to keep your place, and complete notes and flow-charts from a single speaker.",
    "blocks": [
     {
      "type": "p",
-     "text": "Part 4 is an academic talk by one speaker, usually with note completion, and there is normally no pause in the middle. The notes on the page are a map of the lecture. Their headings tell you what is coming, and the speaker's signposting tells you when to move on."
+     "text": "Part 4 is an academic talk by one speaker. Completion tasks (notes, a table or a flow-chart) suit it well. Be ready to follow all ten questions without a break. The notes on the page are a map of the lecture. Their headings tell you what is coming, and the speaker's signposting tells you when to move on."
     },
     {
      "type": "infographic",
@@ -1011,7 +1158,7 @@
      "groups": [
       {
        "type": "gap",
-       "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+       "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
        "wordLimit": "ONE WORD ONLY",
        "layout": "notes",
        "title": "A short history of keeping things cold",
@@ -1059,7 +1206,7 @@
          "answers": [
           "expensive"
          ],
-         "why": "Noise was tolerated, but they were far too expensive."
+         "why": "Noise was not the main obstacle. You hear: they were simply far too expensive for most families."
         },
         {
          "n": 6,
@@ -1068,7 +1215,7 @@
          "answers": [
           "diet"
          ],
-         "why": "The speaker says the biggest effect was on diet."
+         "why": "The speaker rejects convenience and says the greatest effect was on diet."
         }
        ]
       }
@@ -1083,6 +1230,102 @@
       "If you are lost, look for the next heading and jump to it.",
       "Check that the finished sentence is grammatical. It helps you catch a missing plural.",
       "Keep your eyes on two or three questions ahead, not on the one you have just answered."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Flow-chart completion"
+    },
+    {
+     "type": "p",
+     "text": "A flow-chart shows a process or a series of events as boxes joined by arrows. It suits Part 4, where a speaker may explain how something is made or how it developed. The boxes come in the order you hear them, so each sequence phrase, such as once that is done or the next stage, tells you to move to the next box."
+    },
+    {
+     "type": "example",
+     "title": "Moving from box to box",
+     "passage": "Box 1: Herbs are cut by hand.\n\nBox 2: Herbs are hung up to lose ______.\n\nBox 3: Herbs are crushed.",
+     "steps": [
+      "Box 2 needs a noun: something that herbs lose when they are hung up.",
+      "Box 3 is your warning. If you hear about crushing, the answer has gone.",
+      "You hear: After cutting, the herbs are left hanging for a week. They keep their scent, but a good deal of moisture goes. Only then are they crushed.",
+      "After cutting takes you to box 2. The scent is kept, so it is the distractor.",
+      "Moisture goes means they lose it. The answer is moisture."
+     ]
+    },
+    {
+     "type": "practice",
+     "accent": "en-GB",
+     "script": "Now I'd like to take you through how a sheep's fleece becomes yarn that you can knit with. The first step is sorting. You might expect this to be done by colour, but colour can easily be changed later on. What matters is the length of the fibres, because short ones and long ones need different machines. Once that's done, the wool goes into a large metal drum. As this turns, most of the dust and seeds fall out through holes in the sides. After that, the wool is washed. By this point the dust has gone, but the grease hasn't, and that's why the water has to be hot. The next stage surprises people. When the wool is dry, the fibres snap easily, so a small amount of oil is sprayed over them before anything else happens. Then comes combing. The wool passes between rollers that pull the fibres until they all lie in the same direction. In the past these rollers were covered with the dried heads of a plant, but these days they're covered with wire, which lasts far longer. Finally, the wool is spun. The fibres are drawn out and twisted. The twist isn't there to make the yarn look attractive. It's what gives it strength, and without it the yarn would simply pull apart in your hands.",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the flow-chart below. Write ONE WORD ONLY for each answer.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "flow",
+       "title": "From fleece to yarn",
+       "steps": [
+        "Wool is sorted according to the {1} of its fibres",
+        "Dust and seeds are shaken out in a {2}",
+        "Wool is washed in hot water because it still contains {3}",
+        "Dry fibres are sprayed with {4} so that they do not break",
+        "Rollers covered with {5} make the fibres lie in one direction",
+        "Fibres are twisted to give the yarn {6}"
+       ],
+       "items": [
+        {
+         "n": 1,
+         "answers": [
+          "length"
+         ],
+         "why": "Colour can be changed later. You hear: What matters is the length of the fibres."
+        },
+        {
+         "n": 2,
+         "answers": [
+          "drum"
+         ],
+         "why": "You hear: the wool goes into a large metal drum, and the dust and seeds fall out as it turns."
+        },
+        {
+         "n": 3,
+         "answers": [
+          "grease"
+         ],
+         "why": "You hear: the dust has gone, but the grease hasn't, and that's why the water has to be hot."
+        },
+        {
+         "n": 4,
+         "answers": [
+          "oil"
+         ],
+         "why": "You hear: the fibres snap easily, so a small amount of oil is sprayed over them."
+        },
+        {
+         "n": 5,
+         "answers": [
+          "wire"
+         ],
+         "why": "A plant was used in the past, but you hear: these days they're covered with wire."
+        },
+        {
+         "n": 6,
+         "answers": [
+          "strength"
+         ],
+         "why": "The twist is not for appearance. You hear: It's what gives it strength."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips for flow-charts",
+     "items": [
+      "Read all the boxes first. They give you the whole process before you hear it.",
+      "Listen for sequence phrases: once that is done, after that, the next stage, finally.",
+      "Boxes with no gap still help. They tell you where the speaker is.",
+      "The boxes are often short notes, but the words around a gap still show whether you need a noun, a verb or a plural."
      ]
     }
    ]
@@ -1161,7 +1404,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "I read every word twice before I look at the questions.",
@@ -1179,7 +1422,7 @@
      "groups": [
       {
        "type": "gap",
-       "instructions": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+       "instructions": "Complete the sentences below. Choose ONE WORD AND/OR A NUMBER from the passage for each answer.",
        "wordLimit": "ONE WORD AND/OR A NUMBER",
        "layout": "sentences",
        "items": [
@@ -1212,7 +1455,7 @@
         },
         {
          "n": 4,
-         "before": "Some committee members feared an increase in",
+         "before": "Some committee members feared there would be more cases of",
          "after": ".",
          "answers": [
           "theft"
@@ -1247,9 +1490,9 @@
      "title": "Tips and tricks",
      "items": [
       "Do not try to understand every word. An unknown word often does not affect any question.",
-      "Questions in completion and True or False tasks usually follow the order of the passage. Matching tasks usually do not.",
-      "Run your finger or pen down the margin when scanning. It stops you reading.",
-      "Write three word labels beside paragraphs. They save time later.",
+      "Multiple choice, sentence completion, sentence endings and short answers follow the order of the passage, and True or False statements usually do too. Summary, note, table and diagram answers may be out of order, but usually come from one part of the text. Do not expect matching headings, information or features to follow it.",
+      "When scanning, move your finger, pen or cursor quickly down the text. It stops you reading every word.",
+      "Give each paragraph a label of about three words, in your notes or in your head. Labels save time later.",
       "If a passage has headings or labelled paragraphs, use them as your map."
      ]
     }
@@ -1325,7 +1568,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "The text does not say it is true, so it is false.",
@@ -1343,7 +1586,7 @@
      "groups": [
       {
        "type": "tfng",
-       "instructions": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+       "instructions": "Do the following statements agree with the information given in the passage? Choose TRUE, FALSE or NOT GIVEN.",
        "items": [
         {
          "n": 1,
@@ -1389,7 +1632,7 @@
      "type": "tips",
      "title": "Tips and tricks",
      "items": [
-      "Statements follow the order of the passage. If question 3 is Not Given, look between the answers to 2 and 4.",
+      "Statements usually follow the order of the passage. If question 3 is Not Given, look between the answers to 2 and 4.",
       "Spend no more than about a minute on one statement. Hunting for something that is not there wastes time.",
       "Read the whole statement. One small word, such as only, can change the answer.",
       "Do not use outside knowledge.",
@@ -1468,7 +1711,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "The passage mentions this opinion, so the writer agrees.",
@@ -1486,7 +1729,7 @@
      "groups": [
       {
        "type": "ynng",
-       "instructions": "Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+       "instructions": "Do the following statements agree with the views of the writer in the passage? Choose YES, NO or NOT GIVEN.",
        "items": [
         {
          "n": 1,
@@ -1550,7 +1793,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "You match a list of headings to paragraphs. There are more headings than paragraphs. The correct heading states the main point. Wrong ones usually pick up a word or a minor detail."
+     "text": "You match a list of headings to paragraphs. There are always more headings than paragraphs, and no heading is used twice. The correct heading states the main point. Wrong ones usually pick up a word or a minor detail."
     },
     {
      "type": "infographic",
@@ -1611,7 +1854,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "The heading has the word winter, so it matches.",
@@ -1629,7 +1872,7 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Choose the correct heading for paragraphs A to E from the list. There are more headings than you need.",
+       "instructions": "The passage has five paragraphs, A-E. Choose the correct heading for each paragraph from the list of headings below.",
        "options": [
         {
          "key": "i",
@@ -1687,7 +1930,7 @@
          "n": 4,
          "q": "Paragraph D",
          "answer": "i",
-         "why": "D: switching lamps off saved turtles but left walkers in the dark."
+         "why": "Paragraph D: switching the lamps off saved the turtles, but people could no longer walk home safely."
         },
         {
          "n": 5,
@@ -1705,7 +1948,7 @@
      "items": [
       "Cross out headings only when you are confident. A wrong early choice can ruin a later one.",
       "If an example heading is given, cross it off first.",
-      "Headings are numbered with Roman numerals. Copy them carefully: iv and vi are easy to confuse.",
+      "On paper, headings have Roman numerals. Copy them carefully: iv and vi are easy to confuse. On computer you move the heading into the gap.",
       "The first sentence is not always the topic sentence. A paragraph that opens with a common belief often goes on to reject it.",
       "If two headings both fit, one is probably narrower. Choose the one that covers more."
      ]
@@ -1721,7 +1964,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Matching information asks which paragraph contains something such as an example, a reason or a comparison. Matching features asks you to link statements to a list, often of people. Neither follows the order of the passage, so organise your search."
+     "text": "Matching information asks which paragraph contains something such as an example, a reason or a comparison. Matching features asks you to link statements to a list, often of people. Do not expect either to follow the order of the passage, so organise your search."
     },
     {
      "type": "infographic",
@@ -1742,7 +1985,7 @@
       },
       {
        "label": "Check reuse",
-       "note": "Some letters may be used twice, others not at all."
+       "note": "If a letter can be used more than once, the instructions say so."
       }
      ]
     },
@@ -1782,7 +2025,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "I read the whole passage again for each statement.",
@@ -1800,7 +2043,7 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Match each statement with the correct researcher, A, B or C. You may use any letter more than once.",
+       "instructions": "Look at the following statements and the list of researchers below. Match each statement with the correct researcher, A, B or C. NB You may use any letter more than once.",
        "options": [
         {
          "key": "A",
@@ -1819,9 +2062,9 @@
        "items": [
         {
          "n": 1,
-         "q": "Short breaks help people return to a task with better attention.",
+         "q": "People who paused at regular intervals did better than people who worked without stopping.",
          "answer": "A",
-         "why": "Dr Ferreira found that attention recovered after brief pauses."
+         "why": "The group in the experiment by Dr Ferreira that stopped every half hour performed noticeably better at the end."
         },
         {
          "n": 2,
@@ -1867,9 +2110,9 @@
   {
    "id": "r-summary",
    "skill": "reading",
-   "title": "Summary and sentence completion",
-   "minutes": 15,
-   "summary": "Predict the missing word, find the matching part of the passage and copy exactly.",
+   "title": "Summary, sentence, table and flow-chart completion",
+   "minutes": 25,
+   "summary": "Predict the missing word, find the matching part of the passage and copy exactly, whatever shape the task takes.",
    "blocks": [
     {
      "type": "p",
@@ -1934,7 +2177,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "I write the word I would use in that sentence.",
@@ -1952,18 +2195,18 @@
      "groups": [
       {
        "type": "gap",
-       "instructions": "Complete the summary. Write ONE WORD ONLY from the passage for each answer.",
+       "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
        "wordLimit": "ONE WORD ONLY",
        "layout": "summary",
        "items": [
         {
          "n": 1,
-         "before": "Paper was once produced mainly from old",
+         "before": "For several centuries the main raw material for paper was",
          "after": ", which became scarce as demand grew.",
          "answers": [
           "rags"
          ],
-         "why": "Paragraph A: rags were the chief raw material and ran short."
+         "why": "Paragraph A: paper was made chiefly from rags, and rags ran short."
         },
         {
          "n": 2,
@@ -1972,7 +2215,7 @@
          "answers": [
           "wasps"
          ],
-         "why": "Paragraph B mentions wasps."
+         "why": "Paragraph B: the observer pointed out that wasps make nests from a material very like paper."
         },
         {
          "n": 3,
@@ -1982,7 +2225,7 @@
           "wood",
           "timber"
          ],
-         "why": "Paragraph B: wood, or timber, became the answer."
+         "why": "Paragraph B: wood became the answer to the shortage. Timber, from the sentence before, is also accepted."
         },
         {
          "n": 4,
@@ -2000,7 +2243,7 @@
          "answers": [
           "lignin"
          ],
-         "why": "Paragraph C: chemical pulping removes lignin."
+         "why": "Paragraph C: later processes used chemicals to dissolve the lignin."
         },
         {
          "n": 6,
@@ -2019,11 +2262,192 @@
      "type": "tips",
      "title": "Tips and tricks",
      "items": [
-      "Answers usually appear in the passage in the same order as the gaps, though not always. Stay close to the last answer you found.",
+      "Sentence completion follows the order of the passage. Summary answers may be out of order, but they usually come from one part of the text, so stay close to the last answer you found.",
       "Spelling must be exactly as in the passage.",
       "If two words could fit, reread the words around the gap. One will not match the meaning.",
       "For summaries with a list of words to choose from, you write the letter, and the list words may not be in the passage.",
       "Never leave a gap. Choose the most likely noun near the right sentence."
+     ]
+    },
+    {
+     "type": "h",
+     "text": "Table and flow-chart completion"
+    },
+    {
+     "type": "p",
+     "text": "The same skill works when the gaps are in a table or a flow-chart. You still copy words from the passage within the word limit. Only the layout changes: a table compares several things under headings, and a flow-chart follows the stages of a process or a history. The answers may not be in passage order, but they usually come from one part of the text."
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Table (left) and flow-chart (right)",
+     "items": [
+      {
+       "label": "Row and column headings tell you what is missing",
+       "note": "The boxes before and after tell you what is missing"
+      },
+      {
+       "label": "Scan for the name that starts the row",
+       "note": "Scan for the stage: first, then, after this, finally"
+      },
+      {
+       "label": "Often fits a passage about types, people or uses",
+       "note": "Often fits a passage about how something is made or developed"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "One table row, one flow-chart box",
+     "passage": "Early lamps burned animal fat, which filled a room with smoke. Lamp oil, once it had been filtered through cloth and left to settle, gave a cleaner flame.",
+     "steps": [
+      "Task: NO MORE THAN TWO WORDS. Table row: Early lamps; Fuel: ______; Disadvantage: smoke.",
+      "The heading Fuel asks for a substance, and the row sends you to the first sentence. The answer is animal fat, which is two words, so it is allowed.",
+      "Flow-chart box: Oil is passed through ______. Next box: Oil is allowed to stand.",
+      "Passed through means filtered through, and allowed to stand means left to settle. The answer comes just before that: cloth."
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. Coir is the rough brown fibre found between the hard shell of a coconut and its outer skin. Sailors valued it for ropes, because it does not rot in sea water as many other plant fibres do. Householders bought it woven into mats, since the stiff fibres scrape mud from shoes. Furniture makers packed it into mattresses, where its natural spring gave support to the sleeper. Today gardeners are among the main buyers. They fill pots with the dust left over from processing, which holds moisture for days.\n\nB. Producing coir is slow work. The husk is first split from the nut on a fixed metal spike, a job that a skilled worker can do in seconds. The husks are then left to soak for several months, often in a lagoon, while bacteria loosen the fibres. Once soft, they are beaten with wooden mallets or, more often now, by machine.\n\nC. The loose fibre is washed and spread in the sun to dry. After this it is combed, which takes out any short pieces that would weaken the finished product. What remains is spun into yarn. Before it is sold, the yarn is graded, chiefly by its colour, with a pale gold fetching the highest price.",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the table below. Choose ONE WORD ONLY from the passage for each answer.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "table",
+       "title": "Uses of coir",
+       "table": {
+        "headers": [
+         "Users",
+         "Product",
+         "Useful quality of coir"
+        ],
+        "rows": [
+         [
+          "Sailors",
+          "{1}",
+          "is not damaged by the sea"
+         ],
+         [
+          "Householders",
+          "mats",
+          "removes {2} from footwear"
+         ],
+         [
+          "Furniture makers",
+          "{3}",
+          "supports the body"
+         ],
+         [
+          "Gardeners",
+          "filling for {4}",
+          "stores {5}"
+         ]
+        ]
+       },
+       "items": [
+        {
+         "n": 1,
+         "answers": [
+          "ropes"
+         ],
+         "why": "Paragraph A: sailors valued it for ropes, because it does not rot in sea water."
+        },
+        {
+         "n": 2,
+         "answers": [
+          "mud"
+         ],
+         "why": "Paragraph A: the stiff fibres scrape mud from shoes."
+        },
+        {
+         "n": 3,
+         "answers": [
+          "mattresses"
+         ],
+         "why": "Paragraph A: furniture makers packed it into mattresses, where it gave support."
+        },
+        {
+         "n": 4,
+         "answers": [
+          "pots"
+         ],
+         "why": "Paragraph A: gardeners fill pots with the dust."
+        },
+        {
+         "n": 5,
+         "answers": [
+          "moisture"
+         ],
+         "why": "Paragraph A: the dust holds moisture for days, and stores matches holds."
+        }
+       ]
+      },
+      {
+       "type": "gap",
+       "instructions": "Complete the flow-chart below. Choose ONE WORD ONLY from the passage for each answer.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "flow",
+       "title": "How coir yarn is produced",
+       "steps": [
+        "The husk is removed from the nut with a metal {6}",
+        "Husks lie in water for months while {7} make the fibres looser",
+        "Husks are beaten by hand or by machine",
+        "Fibre is washed, then dried in the {8}",
+        "Fibre is {9} to remove short pieces",
+        "Fibre is spun into yarn",
+        "Yarn is sorted, mainly according to its {10}"
+       ],
+       "items": [
+        {
+         "n": 6,
+         "answers": [
+          "spike"
+         ],
+         "why": "Paragraph B: the husk is split from the nut on a fixed metal spike."
+        },
+        {
+         "n": 7,
+         "answers": [
+          "bacteria"
+         ],
+         "why": "Paragraph B: the husks soak while bacteria loosen the fibres."
+        },
+        {
+         "n": 8,
+         "answers": [
+          "sun"
+         ],
+         "why": "Paragraph C: the fibre is spread in the sun to dry."
+        },
+        {
+         "n": 9,
+         "answers": [
+          "combed"
+         ],
+         "why": "Paragraph C: it is combed, which takes out any short pieces. The gap needs a past participle after is."
+        },
+        {
+         "n": 10,
+         "answers": [
+          "colour"
+         ],
+         "why": "Paragraph C: the yarn is graded, chiefly by its colour."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips for tables and flow-charts",
+     "items": [
+      "Read the title and headings first. They show which part of the passage to use.",
+      "Find one easy answer, often beside a name, and look for the others near it.",
+      "In a flow-chart, check that your answer belongs to that stage and not to the one before or after.",
+      "Copy the exact form in the passage, including a final s.",
+      "Table cells and boxes are written as notes, so small words such as a and the may be left out. Do not add them to your answer."
      ]
     }
    ]
@@ -2037,7 +2461,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Reading multiple choice asks about a detail, the purpose of a paragraph or the writer's main argument. Each question has one correct option. The others are often true statements from the passage that do not answer this question."
+     "text": "Reading multiple choice asks about a detail, the purpose of a paragraph or the writer's main argument. Each question has four options and one correct answer. In choose TWO questions there are more options and you select two. The others are often true statements from the passage that do not answer this question."
     },
     {
      "type": "infographic",
@@ -2050,7 +2474,7 @@
       },
       {
        "label": "Find the place",
-       "note": "Questions generally follow the passage order."
+       "note": "Questions follow the order of the passage."
       },
       {
        "label": "Answer in your head",
@@ -2093,16 +2517,16 @@
      "type": "example",
      "title": "Testing options",
      "steps": [
-      "Stem: Why did the farmers change crops? A to earn more, B because the climate became drier, C on government advice.",
+      "Stem: Why did the farmers change crops? A to earn more, B because the climate became drier, C on government advice, D to save labour.",
       "Passage: Officials recommended millet, but farmers ignored them until three years of poor rain left them little choice.",
-      "A is not mentioned. C is reversed, since they ignored the advice.",
+      "A and D are not mentioned. C is contradicted: the advice existed, but the farmers ignored it.",
       "B matches poor rain. The answer is B."
      ]
     },
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "This option sounds sensible, so it is probably right.",
@@ -2156,7 +2580,7 @@
           "D the arrival of railways"
          ],
          "answer": "D",
-         "why": "Paragraph B: it mattered little until trains had to run to a timetable."
+         "why": "Paragraph B: it began to matter a great deal when railways arrived."
         },
         {
          "n": 4,
@@ -2168,7 +2592,7 @@
           "D They did not notice it."
          ],
          "answer": "A",
-         "why": "Paragraph C: some saw it as an intrusion and kept two sets of hands."
+         "why": "Paragraph C: it was not universally welcomed, and some citizens regarded it as an intrusion."
         },
         {
          "n": 5,
@@ -2208,7 +2632,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Task 1 asks you to summarise information and make comparisons. It does not ask for every figure or for your opinion. The overview is a short paragraph giving the main trends or differences, usually without numbers. A response with no clear overview is unlikely to reach band 7 for Task Achievement."
+     "text": "Task 1 asks you to summarise the information by selecting the main features, and to make comparisons where relevant. It does not ask for every figure or for your opinion. The overview is a short paragraph giving the main trends or differences, usually without numbers. A response with no clear overview is unlikely to reach band 7 for Task Achievement."
     },
     {
      "type": "infographic",
@@ -2269,7 +2693,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Overall, there are many changes in the graph.",
@@ -2444,7 +2868,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "The number of students increased to 50 per cent.",
@@ -2475,12 +2899,12 @@
        "items": [
         {
          "n": 1,
-         "before": "Rents rose",
-         "after": "20 per cent, from 500 to 600 pounds.",
+         "before": "Rents rose from 500 to 600 pounds, an increase",
+         "after": "20 per cent.",
          "answers": [
-          "by"
+          "of"
          ],
-         "why": "By gives the size of the change."
+         "why": "After the noun increase, use of for the amount. After the verb you would use by: rents rose by 20 per cent."
         },
         {
          "n": 2,
@@ -2503,12 +2927,12 @@
         {
          "n": 4,
          "before": "Attendance",
-         "after": "at 8,000 in July before declining.",
+         "after": "at 8,000 in July, its highest level, before declining.",
          "answers": [
           "peaked",
           "stood"
          ],
-         "why": "Peaked at means reached its highest point; stood at also fits."
+         "why": "Peaked at means reached its highest point. Stood at also fits."
         },
         {
          "n": 5,
@@ -2558,7 +2982,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Not every Task 1 is a graph. Maps usually show how a place changed, processes show how something is made or happens, and tables give exact figures. Each still needs an introduction, an overview and grouped detail."
+     "text": "Not every Task 1 is a graph. You may be given a table, or a diagram of an object, a device, a process or an event. Maps and plans are worth practising too. Maps usually show how a place changed, processes show how something is made or happens, and tables give exact figures. Each still needs an introduction, an overview and grouped detail."
     },
     {
      "type": "infographic",
@@ -2619,7 +3043,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Then they put the leaves in machine and it is dry.",
@@ -2640,68 +3064,68 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Match each sentence opening or phrase to the job it does. Use each letter once.",
+       "instructions": "Match each sentence with the job it does, A-F. Use each letter once.",
        "options": [
         {
          "key": "A",
-         "text": "a stage that happens after another is complete"
-        },
-        {
-         "key": "B",
-         "text": "something removed and replaced on a map"
-        },
-        {
-         "key": "C",
-         "text": "describing a repeating process"
-        },
-        {
-         "key": "D",
          "text": "giving a location on a map"
         },
         {
-         "key": "E",
+         "key": "B",
+         "text": "a passive describing a manufacturing step"
+        },
+        {
+         "key": "C",
+         "text": "a stage that happens after another is complete"
+        },
+        {
+         "key": "D",
          "text": "comparing figures in a table"
         },
         {
+         "key": "E",
+         "text": "describing a repeating process"
+        },
+        {
          "key": "F",
-         "text": "a passive describing a manufacturing step"
+         "text": "something removed and replaced on a map"
         }
        ],
        "items": [
         {
          "n": 1,
          "q": "Once the young insects have hatched, they crawl to the nearest leaf.",
-         "answer": "A",
+         "answer": "C",
          "why": "Once introduces a step that follows a completed one."
         },
         {
          "n": 2,
          "q": "The orchard made way for a supermarket.",
-         "answer": "B",
+         "answer": "F",
          "why": "Made way for means was removed so that something else could take its place."
         },
         {
          "n": 3,
          "q": "The cycle then begins again.",
-         "answer": "C",
+         "answer": "E",
          "why": "This signals that the process repeats."
         },
         {
          "n": 4,
          "q": "In the north-west corner, next to the station, stands a hotel.",
-         "answer": "D",
+         "answer": "A",
          "why": "It fixes a position using direction and proximity."
         },
         {
          "n": 5,
          "q": "Spain recorded almost three times as many visitors as Norway.",
-         "answer": "E",
+         "answer": "D",
          "why": "It compares two figures."
         },
         {
          "n": 6,
          "q": "The juice is filtered to remove any seeds.",
-         "answer": "F",
+         "answer": "B",
          "why": "Is filtered is a present passive."
         }
        ]
@@ -2730,7 +3154,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Task 2 asks for an essay of at least 250 words. Read the question twice and find every part. An essay that answers only half of it is limited for Task Response, however good the English."
+     "text": "Task 2 asks for an essay of at least 250 words. Read the question twice and find every part. An essay that answers only half of it is limited for Task Response, however good the English. Task 2 counts twice as much as Task 1."
     },
     {
      "type": "infographic",
@@ -2796,7 +3220,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "There are many opinions about this topic. I will discuss it in this essay.",
@@ -2964,7 +3388,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Cars are bad. They make pollution. Pollution is bad for people.",
@@ -2985,68 +3409,68 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Each sentence plays one role in a paragraph about working from home. Match them. Use each letter once.",
+       "instructions": "Each sentence plays one role in a paragraph about working from home. Match each sentence with its role, A-F. Use each letter once.",
        "options": [
         {
          "key": "A",
-         "text": "point"
-        },
-        {
-         "key": "B",
-         "text": "explanation"
-        },
-        {
-         "key": "C",
          "text": "example"
         },
         {
-         "key": "D",
-         "text": "link back to the question"
-        },
-        {
-         "key": "E",
+         "key": "B",
          "text": "concession"
         },
         {
+         "key": "C",
+         "text": "point"
+        },
+        {
+         "key": "D",
+         "text": "reply to the concession"
+        },
+        {
+         "key": "E",
+         "text": "explanation"
+        },
+        {
          "key": "F",
-         "text": "result of the concession being answered"
+         "text": "link back to the question"
         }
        ],
        "items": [
         {
          "n": 1,
          "q": "The strongest benefit of home working is the time it returns to employees.",
-         "answer": "A",
+         "answer": "C",
          "why": "It states the single idea of the paragraph."
         },
         {
          "n": 2,
          "q": "Without a daily journey, hours once lost to traffic can be spent on sleep or family.",
-         "answer": "B",
+         "answer": "E",
          "why": "It explains how the benefit arises."
         },
         {
          "n": 3,
          "q": "A parent who used to travel an hour each way can now collect a child from school.",
-         "answer": "C",
+         "answer": "A",
          "why": "It is a specific case."
         },
         {
          "n": 4,
          "q": "It is for this reason that I believe the change is largely positive.",
-         "answer": "D",
+         "answer": "F",
          "why": "It ties the idea to the writer's position."
         },
         {
          "n": 5,
          "q": "Admittedly, some people find it harder to stop working at night.",
-         "answer": "E",
+         "answer": "B",
          "why": "Admittedly grants an opposing point."
         },
         {
          "n": 6,
          "q": "Clear working hours, however, can remove much of this difficulty.",
-         "answer": "F",
+         "answer": "D",
          "why": "It answers the concession so the argument stands."
         }
        ]
@@ -3140,7 +3564,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Firstly, parks are good. Moreover, people walk. Furthermore, it is healthy.",
@@ -3161,7 +3585,7 @@
      "groups": [
       {
        "type": "gap",
-       "instructions": "Complete each sentence with ONE WORD ONLY.",
+       "instructions": "Complete each sentence with ONE WORD ONLY. Use a linking or reference word.",
        "wordLimit": "ONE WORD ONLY",
        "layout": "sentences",
        "items": [
@@ -3204,13 +3628,13 @@
         {
          "n": 4,
          "before": "Water is scarce;",
-         "after": "farmers are changing their crops.",
+         "after": ", farmers are changing their crops.",
          "answers": [
           "therefore",
           "consequently",
-          "hence",
-          "so",
-          "thus"
+          "accordingly",
+          "thus",
+          "hence"
          ],
          "why": "The second clause is a result of the first."
         },
@@ -3327,7 +3751,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "People who lives in cities they have more choice.",
@@ -3354,12 +3778,12 @@
          "n": 1,
          "q": "Which is correct?",
          "options": [
-          "A The number of cars has increased.",
-          "B The number of cars have increased.",
-          "C The number of car has increased.",
+          "A The number of cars have increased.",
+          "B The number of car has increased.",
+          "C The number of cars has increased.",
           "D Number of cars has increase."
          ],
-         "answer": "A",
+         "answer": "C",
          "why": "The subject is number, which is singular."
         },
         {
@@ -3390,24 +3814,24 @@
          "n": 4,
          "q": "Which is correct?",
          "options": [
-          "A Although he was tired, but he continued.",
-          "B Despite he was tired, he continued.",
-          "C He was tired, he continued.",
-          "D Although he was tired, he continued."
+          "A Although he was tired, he continued.",
+          "B Although he was tired, but he continued.",
+          "C Despite he was tired, he continued.",
+          "D He was tired, he continued."
          ],
-         "answer": "D",
-         "why": "One linker is enough, and despite cannot take a clause like this."
+         "answer": "A",
+         "why": "One linker is enough, despite cannot take a clause like this, and a comma alone cannot join two sentences."
         },
         {
          "n": 5,
          "q": "Which is correct?",
          "options": [
-          "A Information is available online.",
-          "B An information is available online.",
-          "C Information are available online.",
-          "D The informations is available online."
+          "A An information is available online.",
+          "B Information are available online.",
+          "C The informations is available online.",
+          "D Information is available online."
          ],
-         "answer": "A",
+         "answer": "D",
          "why": "Information is uncountable."
         }
        ]
@@ -3421,7 +3845,7 @@
       "Know your three most frequent errors and check for them specifically.",
       "Which refers to things, who to people. That cannot follow a comma in a relative clause.",
       "After despite use a noun or an -ing form. After although use a clause.",
-      "Do not use would in the if clause.",
+      "Do not use will or would in the if clause of these conditionals.",
       "Read sentences backwards from the last one when proofreading; it stops you reading what you meant."
      ]
     }
@@ -3436,7 +3860,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Part 1 lasts a few minutes and asks about familiar topics: your home, studies, work and interests. The examiner wants natural answers of two or three sentences. One word answers give nothing to assess, and long speeches will be interrupted."
+     "text": "Part 1 lasts 4 to 5 minutes and asks about familiar topics such as your home, family, work, studies and interests. Two or three natural sentences are a good length. One word answers give very little to assess, and a long speech may be interrupted."
     },
     {
      "type": "infographic",
@@ -3493,7 +3917,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Yes, I like my town. It is nice. It is good.",
@@ -3586,7 +4010,7 @@
      "items": [
       "Match the tense of the question: Did you asks for the past; Would you like asks for a conditional or a hope.",
       "Contractions such as I'm and it's sound natural.",
-      "Do not memorise answers. Examiners can tell, and will move you on.",
+      "Do not memorise answers. They sound unnatural and often do not fit the question asked.",
       "Vary openings: actually, to be honest, not really, it depends.",
       "Record yourself answering five questions and listen for long pauses and repeated words."
      ]
@@ -3602,7 +4026,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "In Part 2 you receive a card with a topic and points to cover. You have one minute to prepare, with paper and pencil, and then speak for one to two minutes. The points are a helpful frame, not a cage."
+     "text": "In Part 2 you receive a card with a topic and points to cover. You have one minute to prepare, when you can make notes, and then talk for up to 2 minutes. The examiner may ask one or two short questions afterwards. The whole part takes 3 to 4 minutes. The last line of the card asks you to explain something, so leave time for it."
     },
     {
      "type": "infographic",
@@ -3662,7 +4086,7 @@
      "type": "example",
      "title": "Planning a card",
      "steps": [
-      "Card: Describe a journey you remember. Say where you went, how you travelled, what happened and why you remember it.",
+      "Card: Describe a journey you remember. You should say: where you went, how you travelled, what happened, and explain why you remember it.",
       "Notes: coast; night bus; broke down 3am; stars; first time away alone.",
       "Opening: I'd like to tell you about a bus journey I took when I was nineteen.",
       "The breakdown provides the story, and first time alone answers why."
@@ -3671,7 +4095,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "I will talk about a journey. The journey was to a beach. The beach was nice.",
@@ -3692,19 +4116,19 @@
      "groups": [
       {
        "type": "match",
-       "instructions": "Match each phrase to what it helps you do. Use each letter once.",
+       "instructions": "Match each phrase with what it helps you do, A-F. Use each letter once.",
        "options": [
         {
          "key": "A",
-         "text": "open the talk"
+         "text": "explain why it matters"
         },
         {
          "key": "B",
-         "text": "move on in a story"
+         "text": "buy a moment to think"
         },
         {
          "key": "C",
-         "text": "buy a moment to think"
+         "text": "open the talk"
         },
         {
          "key": "D",
@@ -3712,30 +4136,30 @@
         },
         {
          "key": "E",
-         "text": "explain why it matters"
+         "text": "close the talk"
         },
         {
          "key": "F",
-         "text": "close the talk"
+         "text": "move on in a story"
         }
        ],
        "items": [
         {
          "n": 1,
          "q": "The person I'd like to tell you about is my first manager.",
-         "answer": "A",
+         "answer": "C",
          "why": "It introduces the subject."
         },
         {
          "n": 2,
          "q": "A few days later, something unexpected happened.",
-         "answer": "B",
+         "answer": "F",
          "why": "It moves the story forward in time."
         },
         {
          "n": 3,
          "q": "How can I put it?",
-         "answer": "C",
+         "answer": "B",
          "why": "A natural filler that gives thinking time."
         },
         {
@@ -3747,13 +4171,13 @@
         {
          "n": 5,
          "q": "The reason it has stayed with me is that it changed my plans.",
-         "answer": "E",
+         "answer": "A",
          "why": "It gives significance."
         },
         {
          "n": 6,
-         "q": "So that's why I still think of it today.",
-         "answer": "F",
+         "q": "So, all in all, that's the person who taught me how to manage a team.",
+         "answer": "E",
          "why": "It signals the end."
         }
        ]
@@ -3782,7 +4206,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Part 3 is a discussion linked to your Part 2 topic. The questions move from you to society: why, how, what if. Give an opinion, explain it and, when useful, compare or speculate. There is no correct opinion."
+     "text": "Part 3 is a discussion of 4 to 5 minutes linked to your Part 2 topic. The questions move from you to society: why, how, what if. Give an opinion, explain it and, when useful, compare or speculate. There is no correct opinion."
     },
     {
      "type": "infographic",
@@ -3848,7 +4272,7 @@
     {
      "type": "infographic",
      "kind": "compare",
-     "title": "Band 6 (left) compared with band 7 (right)",
+     "title": "Weaker (left) and stronger (right)",
      "items": [
       {
        "label": "Yes, because technology. Technology is very good for society.",
