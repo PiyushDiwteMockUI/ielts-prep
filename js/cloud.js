@@ -72,7 +72,7 @@
     const sets = L.completeSets(await readRows(k.id), k.id);
     // the saved time inside the scrambled copy decides which is newest, never the label on the row; a time in the future is not believed
     let best = null; const limit = Date.now() + 86400000;
-    for (const s of sets.slice(0, 8)) { try { const c = await unpack(s.payload, k.key, k.id); if (c.savedAt <= limit && (!best || c.savedAt > best.savedAt)) best = c; } catch (e) { /* damaged or not ours: skipped */ } }
+    for (const s of sets) { try { const c = await unpack(s.payload, k.key, k.id); if (c.savedAt <= limit && (!best || c.savedAt > best.savedAt)) best = c; } catch (e) { /* damaged or not ours: skipped */ } }
     if (sets.length && !best) throw new Error('no copy could be opened'); // never treated as "no backup", which would allow overwriting it
     return best;
   }

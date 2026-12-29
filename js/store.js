@@ -64,7 +64,7 @@ window.App = window.App || {};
       if (b) b.hidden = store.canSave;
     },
     replace(s) { store.state = clean(s); store.save(); },
-    reset() { store.state = fresh(); store.save(); },
+    reset() { try { localStorage.removeItem(KEY + '-before-load'); } catch (e) { /* nothing stored */ } store.state = fresh(); store.save(); },
     exportCode() {
       const bytes = new TextEncoder().encode(JSON.stringify(store.state)); let bin = '';
       for (let i = 0; i < bytes.length; i += 8192) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + 8192));
