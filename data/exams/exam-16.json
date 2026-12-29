@@ -1,0 +1,1734 @@
+{
+ "id": "exam-16",
+ "title": "Exam 16",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman telephoning to enrol her son in a school holiday club.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Organiser",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Parent",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Banksia Holiday Club, Sam speaking."
+     },
+     {
+      "s": "B",
+      "t": "Oh, hi. I'm ringing about the club for the winter break. I'd like to put my son's name down, if there's still room."
+     },
+     {
+      "s": "A",
+      "t": "There is at the moment, though it does fill up."
+     },
+     {
+      "s": "A",
+      "t": "Just quickly, has he been to one of our clubs before?"
+     },
+     {
+      "s": "B",
+      "t": "No, this is the first time. A neighbour's daughter came in the summer and really enjoyed it."
+     },
+     {
+      "s": "A",
+      "t": "Shall I take his details? We can do the whole thing over the phone."
+     },
+     {
+      "s": "B",
+      "t": "That'd be great."
+     },
+     {
+      "s": "A",
+      "t": "So, what's his name?"
+     },
+     {
+      "s": "B",
+      "t": "His first name's Toby, and the surname is Fairweather."
+     },
+     {
+      "s": "A",
+      "t": "Could you spell that for me?"
+     },
+     {
+      "s": "B",
+      "t": "Sure. F-A-I-R-W-E-A-T-H-E-R."
+     },
+     {
+      "s": "A",
+      "t": "Fairweather. Lovely. And how old is Toby?"
+     },
+     {
+      "s": "B",
+      "t": "He's eight at the moment. Actually, no, I keep forgetting, he had his birthday on the weekend, so he's 9."
+     },
+     {
+      "s": "A",
+      "t": "Happy birthday to him. That puts him in our middle group, which we call the Explorers. And which school does he go to? We ask because some schools finish a day earlier than others."
+     },
+     {
+      "s": "B",
+      "t": "He was at Greenfield until last year, but we've moved, so now he's at Hillcrest Primary."
+     },
+     {
+      "s": "A",
+      "t": "Hillcrest, right. Now, the club runs for two weeks. Which days would you like?"
+     },
+     {
+      "s": "B",
+      "t": "I work Monday to Wednesday, so I was thinking those three days in the first week. My mum's looking after him after that."
+     },
+     {
+      "s": "A",
+      "t": "Three days it is. The normal day is nine till three, but we do offer early drop off from half past seven and late pick up until six."
+     },
+     {
+      "s": "B",
+      "t": "I start work at eight, so I'll need the early drop off. I should be able to collect him by three, though, because I finish at lunchtime."
+     },
+     {
+      "s": "A",
+      "t": "Early drop off only, then. The standard day is 55 dollars, and early drop off adds 8 dollars each morning."
+     },
+     {
+      "s": "B",
+      "t": "I saw something about a discount."
+     },
+     {
+      "s": "A",
+      "t": "There is. If you book three days or more, the daily rate comes down to 48 dollars. That doesn't apply to the early drop off charge."
+     },
+     {
+      "s": "B",
+      "t": "So 48 a day. That's good."
+     },
+     {
+      "s": "A",
+      "t": "Now, does Toby have any allergies or medical conditions we should know about?"
+     },
+     {
+      "s": "B",
+      "t": "He's not allergic to any foods, as far as we know. He used to have a bit of trouble with dairy, but he's grown out of that. But he does react badly to bee stings."
+     },
+     {
+      "s": "A",
+      "t": "Bee stings. Does he carry any medication?"
+     },
+     {
+      "s": "B",
+      "t": "No, the doctor said it's not serious enough for that. It just swells up a lot."
+     },
+     {
+      "s": "A",
+      "t": "I'll make a note so the staff can keep an eye on him. And who should we ring in an emergency, if we can't reach you?"
+     },
+     {
+      "s": "B",
+      "t": "His grandmother. Her name's Joan, J-O-A-N."
+     },
+     {
+      "s": "A",
+      "t": "And what's the best number for her?"
+     },
+     {
+      "s": "B",
+      "t": "It's oh four two one, double six three, oh nine five."
+     },
+     {
+      "s": "A",
+      "t": "Got it. Now, a few things about what to bring. Lunch isn't provided, so please pack one, and a water bottle."
+     },
+     {
+      "s": "B",
+      "t": "What about snacks?"
+     },
+     {
+      "s": "A",
+      "t": "We give them fruit in the morning, so no need. But he will need a hat, even in winter. The sun can be quite strong when we're outside."
+     },
+     {
+      "s": "B",
+      "t": "A hat. Okay. Anything else?"
+     },
+     {
+      "s": "A",
+      "t": "On Wednesdays we go to the pool, the indoor one, so he'll need his swimming things and a towel."
+     },
+     {
+      "s": "B",
+      "t": "He'll love that. Is there anything special happening that week?"
+     },
+     {
+      "s": "A",
+      "t": "On the Monday we've got a science show, and on Tuesday there's a cooking session, where they make their own pizzas. Some parents ask whether it costs extra, but it's all included."
+     },
+     {
+      "s": "B",
+      "t": "Oh, he'll enjoy the cooking."
+     },
+     {
+      "s": "A",
+      "t": "We just ask that children wear closed shoes for that, so no sandals."
+     },
+     {
+      "s": "B",
+      "t": "Sure. And how do I pay?"
+     },
+     {
+      "s": "A",
+      "t": "I'll send you an invoice by email, and you can pay by bank transfer. We need the money by Friday to hold the place."
+     },
+     {
+      "s": "B",
+      "t": "By Friday. No problem. Where do I drop him off, the main gate?"
+     },
+     {
+      "s": "A",
+      "t": "The main gate's locked during the holidays. Come round to the side entrance, next to the library, and ring the bell."
+     },
+     {
+      "s": "B",
+      "t": "The side entrance, by the library. Perfect. Thanks so much."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome. We'll look forward to meeting Toby."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+       {
+        "n": 1,
+        "before": "Child's surname:",
+        "after": "",
+        "answers": [
+         "fairweather"
+        ],
+        "why": "She spells it: \"F-A-I-R-W-E-A-T-H-E-R\"."
+       },
+       {
+        "n": 2,
+        "before": "Age:",
+        "after": "years",
+        "answers": [
+         "9",
+         "nine"
+        ],
+        "why": "He had his birthday at the weekend, \"so he's 9\", not eight."
+       },
+       {
+        "n": 3,
+        "before": "School:",
+        "after": "Primary",
+        "answers": [
+         "hillcrest"
+        ],
+        "why": "Greenfield was his old school; \"now he's at Hillcrest Primary\"."
+       },
+       {
+        "n": 4,
+        "before": "Cost per day with discount:",
+        "after": "dollars",
+        "answers": [
+         "48"
+        ],
+        "why": "Booking three days brings the rate \"down to 48 dollars\"."
+       },
+       {
+        "n": 5,
+        "before": "Medical: reacts badly to",
+        "after": "stings",
+        "answers": [
+         "bee"
+        ],
+        "why": "\"He does react badly to bee stings\"; the dairy problem has gone."
+       },
+       {
+        "n": 6,
+        "before": "Emergency contact: his grandmother,",
+        "after": "",
+        "answers": [
+         "joan"
+        ],
+        "why": "\"His grandmother. Her name's Joan.\""
+       }
+      ],
+      "title": "Holiday club enrolment"
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 7,
+        "before": "Even in winter, Toby will need to bring a",
+        "after": "",
+        "answers": [
+         "hat"
+        ],
+        "why": "\"He will need a hat, even in winter.\""
+       },
+       {
+        "n": 8,
+        "before": "On Tuesday the children will make their own",
+        "after": "",
+        "answers": [
+         "pizzas"
+        ],
+        "why": "There is a cooking session \"where they make their own pizzas\"."
+       },
+       {
+        "n": 9,
+        "before": "An invoice will be sent and can be paid by bank",
+        "after": "",
+        "answers": [
+         "transfer"
+        ],
+        "why": "\"You can pay by bank transfer.\""
+       },
+       {
+        "n": 10,
+        "before": "The side entrance is next to the",
+        "after": "",
+        "answers": [
+         "library"
+        ],
+        "why": "\"Come round to the side entrance, next to the library.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a guide introducing a walk around the old part of a town.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, everybody, and welcome to Ashcombe. I'm your guide for the next hour and a half. Before we set off, let me tell you a little about the town and how the walk will work."
+     },
+     {
+      "s": "A",
+      "t": "I've lived here for over thirty years and I still find things I hadn't noticed, so please don't feel shy about asking questions. If I don't know the answer, I'll say so, and then I'll probably find out from somebody over a cup of tea. We're a small group today, which is nice, because everyone should be able to hear me, even beside the road."
+     },
+     {
+      "s": "A",
+      "t": "People often assume Ashcombe grew up around its castle. There was a castle, but it came later. Others point to the wool trade, which certainly made the town rich for a while. The reason there was a settlement here at all, though, was the river. This was the one place for many miles where you could walk across it safely, and where travellers stopped, people soon began selling them things."
+     },
+     {
+      "s": "A",
+      "t": "A lot of visitors ask why the buildings in the centre look so similar. There was a great fire in 1704 which destroyed most of the timber houses, and afterwards the owner of the estate insisted that everything be rebuilt in the same local stone. It wasn't that wood had become expensive, and there was no law from the national government. It was one man's decision."
+     },
+     {
+      "s": "A",
+      "t": "You'll notice that the stone is a warm yellow colour. It came from a quarry only two miles away, which closed a long time ago and is now full of water. When buildings need repairs today, the builders have to search quite hard for a good match, and you can sometimes spot the newer blocks because they're paler."
+     },
+     {
+      "s": "A",
+      "t": "Now, about the walk itself. We'll finish not back here but at the old railway station, which has a very good tea room. The route is mostly flat, but the cobbles can be slippery, so do watch your step. You're welcome to take photographs everywhere except inside the chapel."
+     },
+     {
+      "s": "A",
+      "t": "There are public toilets behind the square, and I'd suggest using them now, as we won't pass any others until the far end. If anyone needs to leave early, just give me a wave so that I don't send out a search party."
+     },
+     {
+      "s": "A",
+      "t": "If you want to know more afterwards, the town museum is excellent. It's free on the first Sunday of the month, but today is a Wednesday, so there is a small charge. Your ticket for this walk, however, gets you half price entry until the end of the week."
+     },
+     {
+      "s": "A",
+      "t": "One more thing. The walk is run entirely by volunteers. Whatever we collect in donations goes towards repairing the clock tower. It used to support the museum, but that now has funding of its own."
+     },
+     {
+      "s": "A",
+      "t": "Right, let me run through the main places we'll stop at, and I'll say a word about what each one is used for today, which often isn't what you'd expect."
+     },
+     {
+      "s": "A",
+      "t": "First, the Corn Hall, that large building with the columns. Farmers once sold grain there. It was a cinema for a few decades, but since the cinema closed it has been used as an indoor market, and on Saturdays it's packed."
+     },
+     {
+      "s": "A",
+      "t": "Next we'll walk down to the Old Prison. It did house prisoners until about 1880. People expect it to be a museum now, but in fact it's been turned into a small hotel, and you can sleep in one of the cells if you fancy it."
+     },
+     {
+      "s": "A",
+      "t": "From there we go to Fuller's Mill, beside the river. There was talk of making it into flats, but local people objected, and today it's an arts centre with studios where painters and potters work."
+     },
+     {
+      "s": "A",
+      "t": "Then up the hill to the Merchant's House, the oldest building that survived the fire. It was a private home until quite recently. It's now where the town council has its offices, so we can only see the entrance hall."
+     },
+     {
+      "s": "A",
+      "t": "The entrance hall is worth a few minutes, though. There's a carved wooden staircase, and above it a painted ceiling which was hidden under plaster for generations and only discovered when a pipe burst."
+     },
+     {
+      "s": "A",
+      "t": "And finally, before the station, the Chapel of Saint Anne. Services stopped there many years ago. It has excellent acoustics, which explains its present use as a concert venue. If you're here on Friday evening, there's a string quartet playing."
+     },
+     {
+      "s": "A",
+      "t": "So, if everyone's ready, and you've all got sensible shoes, we'll begin by crossing the square. Please stay on the pavement until we've passed the bus stop."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why did a settlement first develop at Ashcombe?",
+        "options": [
+         "A A castle offered protection.",
+         "B The river could be crossed there.",
+         "C There was a trade in wool."
+        ],
+        "answer": "B",
+        "why": "\"The reason there was a settlement here at all, though, was the river.\""
+       },
+       {
+        "n": 12,
+        "q": "Why are the buildings in the centre similar?",
+        "options": [
+         "A Wood had become too expensive.",
+         "B A national law required stone.",
+         "C The estate owner demanded one material."
+        ],
+        "answer": "C",
+        "why": "\"The owner of the estate insisted that everything be rebuilt in the same local stone.\""
+       },
+       {
+        "n": 13,
+        "q": "Where will the walk end?",
+        "options": [
+         "A at the starting point",
+         "B at the old railway station",
+         "C inside the chapel"
+        ],
+        "answer": "B",
+        "why": "\"We'll finish not back here but at the old railway station.\""
+       },
+       {
+        "n": 14,
+        "q": "What can people on the walk get this week?",
+        "options": [
+         "A free entry to the museum",
+         "B reduced entry to the museum",
+         "C a free drink at the tea room"
+        ],
+        "answer": "B",
+        "why": "The ticket \"gets you half price entry until the end of the week\"."
+       },
+       {
+        "n": 15,
+        "q": "Donations from the walk are now used for",
+        "options": [
+         "A the museum",
+         "B the clock tower",
+         "C training volunteers"
+        ],
+        "answer": "B",
+        "why": "Donations \"go towards repairing the clock tower\"; the museum used to benefit."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What is each building used for today? Choose the correct letter, A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "a hotel"
+       },
+       {
+        "key": "B",
+        "text": "a market"
+       },
+       {
+        "key": "C",
+        "text": "a museum"
+       },
+       {
+        "key": "D",
+        "text": "an arts centre"
+       },
+       {
+        "key": "E",
+        "text": "council offices"
+       },
+       {
+        "key": "F",
+        "text": "a concert venue"
+       },
+       {
+        "key": "G",
+        "text": "flats"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Corn Hall",
+        "answer": "B",
+        "why": "It \"has been used as an indoor market\" since the cinema closed."
+       },
+       {
+        "n": 17,
+        "q": "Old Prison",
+        "answer": "A",
+        "why": "\"It's been turned into a small hotel.\""
+       },
+       {
+        "n": 18,
+        "q": "Fuller's Mill",
+        "answer": "D",
+        "why": "The plan for flats was rejected; \"today it's an arts centre\"."
+       },
+       {
+        "n": 19,
+        "q": "Merchant's House",
+        "answer": "E",
+        "why": "\"It's now where the town council has its offices.\""
+       },
+       {
+        "n": 20,
+        "q": "Chapel of Saint Anne",
+        "answer": "F",
+        "why": "Its acoustics explain \"its present use as a concert venue\"."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Leah and Marcus, discussing their fieldwork on coastal erosion with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Leah",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Marcus",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Come in, both of you. So, you've been out measuring the cliffs at Gull Point. How did it go?"
+     },
+     {
+      "s": "B",
+      "t": "Mostly well. The weather was kinder than we expected."
+     },
+     {
+      "s": "C",
+      "t": "We had one very wet afternoon, but we spent it indoors going through our notes, so nothing was really lost. The people at the farm next to the point were helpful too. They let us leave our equipment in a shed overnight."
+     },
+     {
+      "s": "A",
+      "t": "That was generous. Did you remember to thank them?"
+     },
+     {
+      "s": "B",
+      "t": "We've sent a card, and we promised them a copy of the report."
+     },
+     {
+      "s": "A",
+      "t": "Good. They'll probably be interested, since it's their fields that are disappearing."
+     },
+     {
+      "s": "A",
+      "t": "And remind me why you chose that stretch of coast. It isn't the fastest eroding one in the area."
+     },
+     {
+      "s": "C",
+      "t": "No, Sandby is eroding much faster. And Gull Point isn't any easier to get to, if anything it's harder. What decided it was that there's a set of photographs of it going back to the nineteen fifties, taken from the lighthouse keeper's cottage, so we have something to compare with."
+     },
+     {
+      "s": "A",
+      "t": "Very wise. What was your method?"
+     },
+     {
+      "s": "B",
+      "t": "We'd planned to use a drone, but we couldn't get permission because of the nesting birds. So we fixed pegs at a set distance back from the cliff edge and measured from each peg to the edge with a tape."
+     },
+     {
+      "s": "A",
+      "t": "How many pegs?"
+     },
+     {
+      "s": "C",
+      "t": "Twenty. We wanted thirty, but the ground was too rocky at the northern end."
+     },
+     {
+      "s": "A",
+      "t": "And how often did you measure?"
+     },
+     {
+      "s": "B",
+      "t": "Every morning for five days, though to be honest we didn't expect any change in that time. It was more to check that two different people would get the same figure from the same peg."
+     },
+     {
+      "s": "A",
+      "t": "And did you?"
+     },
+     {
+      "s": "C",
+      "t": "Usually within a few centimetres. Where we didn't, we measured a third time together and talked about why."
+     },
+     {
+      "s": "A",
+      "t": "And any difficulties?"
+     },
+     {
+      "s": "B",
+      "t": "I'd worried about the tide, but that wasn't an issue, since we were working on the top. The hard part was deciding where the edge actually is. Where it's grassy, it slopes away gradually."
+     },
+     {
+      "s": "C",
+      "t": "We ended up agreeing a rule: the edge is where the vegetation stops."
+     },
+     {
+      "s": "A",
+      "t": "Good, as long as you state it in your report. What surprised you?"
+     },
+     {
+      "s": "C",
+      "t": "I knew the erosion wouldn't be perfectly even along the cliff. What I really didn't expect, though, was that the section below the car park had lost far more than anywhere else."
+     },
+     {
+      "s": "A",
+      "t": "And why do you think that was?"
+     },
+     {
+      "s": "B",
+      "t": "At first we blamed the waves. But the beach there is quite wide, so the waves rarely reach the foot of the cliff. We now think rainwater running off the car park is soaking into the clay and weakening it."
+     },
+     {
+      "s": "A",
+      "t": "That's a nice piece of reasoning."
+     },
+     {
+      "s": "C",
+      "t": "We can't prove it yet. But there are patches on the cliff face where water is visibly seeping out, and they're all in that section."
+     },
+     {
+      "s": "A",
+      "t": "Then describe them, and include a photograph. Just be careful to call it a likely explanation rather than a fact. An examiner will notice the difference."
+     },
+     {
+      "s": "A",
+      "t": "Now, let's talk about the sections of the report. Where are you with each? Start with the introduction."
+     },
+     {
+      "s": "C",
+      "t": "That's written. I did it last week."
+     },
+     {
+      "s": "B",
+      "t": "I read it, and it's fine, apart from being a bit long. You need to cut about two hundred words."
+     },
+     {
+      "s": "C",
+      "t": "All right. So it needs shortening."
+     },
+     {
+      "s": "A",
+      "t": "And the literature review?"
+     },
+     {
+      "s": "B",
+      "t": "I haven't started. I've collected the articles, but I wanted to see our results first."
+     },
+     {
+      "s": "A",
+      "t": "Don't leave it too long. Methodology?"
+     },
+     {
+      "s": "C",
+      "t": "We've got a draft, but since the drone plan was dropped, half of it is wrong. It has to be rewritten from scratch."
+     },
+     {
+      "s": "A",
+      "t": "Yes, I'd agree. And your results?"
+     },
+     {
+      "s": "B",
+      "t": "We have the figures, but they're just in a notebook. I want to put them into graphs. Marcus thinks a table is enough."
+     },
+     {
+      "s": "C",
+      "t": "I did, but I've come round. Graphs would show the difference below the car park much more clearly. So the job there is to add graphs."
+     },
+     {
+      "s": "A",
+      "t": "And the discussion?"
+     },
+     {
+      "s": "C",
+      "t": "We wondered about including something on coastal defences, but it isn't really our topic."
+     },
+     {
+      "s": "A",
+      "t": "I think a short paragraph on drainage would be relevant, given what you found. Beyond that, I'd wait. The discussion depends on the historical photographs, so don't write anything until you've analysed them."
+     },
+     {
+      "s": "B",
+      "t": "Okay. So that one's on hold."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the appendices. Put your peg measurements there, with a map."
+     },
+     {
+      "s": "C",
+      "t": "I've already made the map, and the measurements are typed up, so that section's finished."
+     },
+     {
+      "s": "A",
+      "t": "Excellent. Let's meet again in a fortnight."
+     },
+     {
+      "s": "B",
+      "t": "Could we make it the Thursday? I've got a presentation for another module on the Wednesday."
+     },
+     {
+      "s": "A",
+      "t": "Thursday at ten, then. Bring whatever you have, even if it's rough. It's far easier to comment on a poor draft than on a blank page."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students choose Gull Point?",
+        "options": [
+         "A It is eroding faster than other places.",
+         "B It is easy to reach.",
+         "C There are old photographs of it."
+        ],
+        "answer": "C",
+        "why": "Marcus says photographs from the nineteen fifties decided it."
+       },
+       {
+        "n": 22,
+        "q": "Why did they not use a drone?",
+        "options": [
+         "A They could not get permission.",
+         "B The weather was unsuitable.",
+         "C They could not afford one."
+        ],
+        "answer": "A",
+        "why": "\"We couldn't get permission because of the nesting birds.\""
+       },
+       {
+        "n": 23,
+        "q": "What did Leah find most difficult?",
+        "options": [
+         "A working around the tides",
+         "B deciding where the cliff edge was",
+         "C fixing pegs in rocky ground"
+        ],
+        "answer": "B",
+        "why": "\"The hard part was deciding where the edge actually is.\""
+       },
+       {
+        "n": 24,
+        "q": "What surprised Marcus?",
+        "options": [
+         "A One section had lost much more land than others.",
+         "B The erosion was even along the cliff.",
+         "C The beach was very narrow."
+        ],
+        "answer": "A",
+        "why": "The section below the car park \"had lost far more than anywhere else\"."
+       },
+       {
+        "n": 25,
+        "q": "What do the students now think is causing the greatest loss?",
+        "options": [
+         "A wave action",
+         "B water draining from the car park",
+         "C damage by walkers"
+        ],
+        "answer": "B",
+        "why": "\"Rainwater running off the car park is soaking into the clay.\""
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What must be done with each section of the report? Choose the correct letter, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "shorten it"
+       },
+       {
+        "key": "B",
+        "text": "start writing it"
+       },
+       {
+        "key": "C",
+        "text": "rewrite it completely"
+       },
+       {
+        "key": "D",
+        "text": "add graphs"
+       },
+       {
+        "key": "E",
+        "text": "wait before writing it"
+       },
+       {
+        "key": "F",
+        "text": "nothing more, it is complete"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "introduction",
+        "answer": "A",
+        "why": "Marcus agrees: \"So it needs shortening.\""
+       },
+       {
+        "n": 27,
+        "q": "literature review",
+        "answer": "B",
+        "why": "Leah says \"I haven't started\" and the tutor says not to leave it long."
+       },
+       {
+        "n": 28,
+        "q": "methodology",
+        "answer": "C",
+        "why": "\"It has to be rewritten from scratch.\""
+       },
+       {
+        "n": 29,
+        "q": "results",
+        "answer": "D",
+        "why": "\"So the job there is to add graphs.\""
+       },
+       {
+        "n": 30,
+        "q": "discussion",
+        "answer": "E",
+        "why": "\"Don't write anything until you've analysed them.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a geography lecture about glaciers as records of the past.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today I want to persuade you that a glacier is something more than a large, slow river of ice. It is also an archive, probably one of the most detailed records we have of what the world's climate and atmosphere were like in the past."
+     },
+     {
+      "s": "A",
+      "t": "I'll deal with three things this morning. How the ice comes to be there, what is trapped inside it, and what a glacier leaves behind on the ground once it has gone."
+     },
+     {
+      "s": "A",
+      "t": "First, how does the ice form? It begins as snow. In places where summer warmth is too weak to melt all of the winter's snowfall, each year's layer is buried by the next. The weight above squeezes out the spaces, and the fluffy crystals turn first into a grainy material and eventually into solid ice. Where snowfall is heavy, this may take a few decades, and where it is light, thousands of years."
+     },
+     {
+      "s": "A",
+      "t": "Because the layers are laid down in order, the deepest ice is generally the oldest. To read it, scientists drill out long cylinders, known as cores. The work is demanding. The cores must be kept frozen all the way to the laboratory, and even a brief rise in temperature can damage them, so they are often transported in insulated boxes."
+     },
+     {
+      "s": "A",
+      "t": "A team may spend several weeks camped on the ice, often at high altitude, raising the core one short section at a time. Each section is labelled so that its position and which way up it goes can never be confused, because a single piece put in the wrong order would upset the whole sequence."
+     },
+     {
+      "s": "A",
+      "t": "Near the surface, individual years can often be counted, rather like the rings of a tree, because summer and winter snow differ in appearance and chemistry. Deeper down the layers become too thin, and dates have to be estimated using models of how the ice flows."
+     },
+     {
+      "s": "A",
+      "t": "What can we learn? The most celebrated evidence comes from bubbles. As snow is compressed, small pockets of air are sealed inside the ice. These are genuine samples of the ancient atmosphere, and we can measure the gases in them directly. This is how we know that levels of carbon dioxide are now far higher than at any time in the several hundred thousand years covered by the longest cores."
+     },
+     {
+      "s": "A",
+      "t": "I should add one complication. The air is sealed off only when the snow has been compressed enough, so a bubble is somewhat younger than the ice around it, and researchers have to allow for that difference when they match the two."
+     },
+     {
+      "s": "A",
+      "t": "The ice itself also tells us about temperature. Water molecules contain different forms of oxygen, some slightly heavier than others, and the proportion of heavy ones in the snow changes with how cold it is when it forms."
+     },
+     {
+      "s": "A",
+      "t": "Then there are the impurities. Layers containing ash allow us to identify volcanic eruptions, and since some eruptions are known from written history, they provide fixed points for dating. Dust tells a different story. A great deal of dust suggests that conditions were dry and windy, with less vegetation holding the soil down. Researchers have even found pollen, which shows what plants were growing downwind, and traces of metal pollution which increase at times when metals were being smelted in ancient Europe."
+     },
+     {
+      "s": "A",
+      "t": "Glaciers record the past on the landscape too, not just within the ice. As a glacier advances, it pushes rock and earth ahead of it, and when it retreats, this material is left behind as ridges called moraines. By dating them, we can map how far the ice once reached. Rocks dragged along beneath a glacier also leave scratches on the ground, which show the direction of flow. And large boulders are sometimes found far from any rock of the same type. For a long time people explained these by floods. We now recognise that ice carried them there."
+     },
+     {
+      "s": "A",
+      "t": "The shape of a valley is another clue. A river tends to cut a narrow valley with sides that meet in a point, whereas a glacier grinds out a broad one with a rounded floor. Once you know this, you can see where ice has been in places that haven't had any for ten thousand years."
+     },
+     {
+      "s": "A",
+      "t": "There is an urgency to all this. Many mountain glaciers, especially those in the tropics, are shrinking rapidly. When the surface melts, water trickles down through the layers and blurs the signal, so that the record is spoilt before the ice has even disappeared. That is why one international project is now collecting cores from threatened glaciers and storing them in a snow cave in Antarctica, where natural temperatures are low enough to preserve them without any need for electricity."
+     },
+     {
+      "s": "A",
+      "t": "Think about what that means. Scientists are saving material now so that people not yet born, with better instruments than ours, can ask it questions we haven't thought of."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 31,
+        "before": "Long cylinders of ice drilled out are called",
+        "after": "",
+        "answers": [
+         "cores"
+        ],
+        "why": "Scientists \"drill out long cylinders, known as cores\"."
+       },
+       {
+        "n": 32,
+        "before": "Near the surface, years can be counted like the",
+        "after": "of a tree",
+        "answers": [
+         "rings"
+        ],
+        "why": "Years can be counted \"rather like the rings of a tree\"."
+       },
+       {
+        "n": 33,
+        "before": "Ancient air is preserved in small",
+        "after": "inside the ice",
+        "answers": [
+         "bubbles",
+         "pockets"
+        ],
+        "why": "Evidence comes from \"bubbles\", small pockets of air sealed in the ice."
+       },
+       {
+        "n": 34,
+        "before": "The proportion of heavy oxygen indicates past",
+        "after": "",
+        "answers": [
+         "temperature",
+         "temperatures"
+        ],
+        "why": "\"The ice itself also tells us about temperature.\""
+       },
+       {
+        "n": 35,
+        "before": "Volcanic eruptions can be identified from",
+        "after": "",
+        "answers": [
+         "ash"
+        ],
+        "why": "\"Layers containing ash allow us to identify volcanic eruptions.\""
+       },
+       {
+        "n": 36,
+        "before": "Much",
+        "after": "suggests a dry, windy period",
+        "answers": [
+         "dust"
+        ],
+        "why": "\"A great deal of dust suggests that conditions were dry and windy.\""
+       },
+       {
+        "n": 37,
+        "before": "Grains of",
+        "after": "show which plants were growing downwind",
+        "answers": [
+         "pollen"
+        ],
+        "why": "\"Researchers have even found pollen, which shows what plants were growing downwind.\""
+       },
+       {
+        "n": 38,
+        "before": "Ridges left by retreating ice are called",
+        "after": "",
+        "answers": [
+         "moraines"
+        ],
+        "why": "The material is \"left behind as ridges called moraines\"."
+       },
+       {
+        "n": 39,
+        "before": "Rocks dragged beneath the ice leave",
+        "after": "on the ground, showing the direction of flow",
+        "answers": [
+         "scratches"
+        ],
+        "why": "Rocks leave \"scratches on the ground, which show the direction of flow\"."
+       },
+       {
+        "n": 40,
+        "before": "Threatened cores are being stored in a snow cave in",
+        "after": "",
+        "answers": [
+         "antarctica"
+        ],
+        "why": "They are stored \"in a snow cave in Antarctica\"."
+       }
+      ],
+      "title": "Glaciers as archives"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Cork: harvesting a living bark",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Cork is one of the few materials that can be taken from a living tree again and again without harming it. It is the outer bark of the cork oak, an evergreen that grows around the western Mediterranean, with the largest forests in Portugal and Spain. Most trees would die if their bark were removed, but the cork oak has a second living layer beneath the cork, which survives the operation and begins to build a new covering. A healthy tree may live for two hundred years or more and be stripped over a dozen times. This ability to renew itself is what makes the material unusual, and it explains why a cork forest is managed with a view to many decades ahead rather than a single season."
+     },
+     {
+      "label": "B",
+      "text": "The harvest is slow and skilled. A young tree is not touched until its trunk reaches a certain size, usually when it is about twenty-five years old. The first cork it gives, known as virgin cork, is hard and irregular, and is mainly ground up for other purposes. The second stripping is better, but it is normally only from the third, when the tree is over forty, that the material is smooth enough for high-quality bottle stoppers. After each harvest at least nine years must pass. Workers cut the bark with axes in summer, when it comes away most easily, and paint a number on the trunk to show the year. Experienced cutters judge by sound and touch how deep to strike, since a careless blow that damages the inner layer can leave a permanent scar and spoil later harvests. The slabs are then left outdoors for several months before being boiled."
+     },
+     {
+      "label": "C",
+      "text": "The useful properties of cork come from its structure. It consists of millions of tiny sealed cells filled with air, roughly forty million in each cubic centimetre. As a result it is very light and floats well. When squeezed, it shortens without bulging much at the sides, and it then springs back, which allows a stopper to be pushed into the neck of a bottle and to press firmly against the glass. The cell walls contain a waxy substance that resists water. Trapped air also makes cork a poor conductor of heat and a good absorber of vibration. No artificial material has yet matched all of these qualities at once, although many can equal one or two of them."
+     },
+     {
+      "label": "D",
+      "text": "People recognised some of these qualities in antiquity. Greeks and Romans used cork for fishing floats, the soles of sandals and lids for jars. It became far more important from the seventeenth century, when the production of strong glass bottles created a demand for reliable stoppers. Makers of sparkling wine in particular needed something that would hold against pressure, and cork replaced the wooden plugs wrapped in cloth that had been used before. An industry grew up around the forests, with workshops that cut stoppers by hand and later by machine. Good stoppers were expensive to make, and a skilled cutter might produce only a few hundred in a long working day."
+     },
+     {
+      "label": "E",
+      "text": "Stoppers still account for most of the value of the trade, but they are far from its only product. Granules left over from cutting are pressed into floor tiles, wall panels and notice boards. Because it insulates well and can withstand heat, cork is used in the protective layers of some spacecraft. It appears in the centres of cricket balls, in gaskets for engines, and increasingly in bags and shoes sold as an alternative to leather. Very little of the raw bark is wasted, since even the dust can be burnt to supply energy to the factories. Designers have also taken an interest in it for furniture and lighting, attracted by its warm appearance and the fact that it comes from a renewable source."
+     },
+     {
+      "label": "F",
+      "text": "In the late twentieth century the industry faced a serious challenge. Some bottles of wine developed a musty smell, which was traced to a chemical that could form in cork. Many producers switched to plastic stoppers or metal screw caps. Cork manufacturers responded by changing how the bark is stored and cleaned, and by testing batches more carefully, and the problem has become much less common. They also pointed out that cork can be recycled and that its harvest does not require a tree to be felled, arguments which have appealed to some wine makers and their customers."
+     },
+     {
+      "label": "G",
+      "text": "The fate of the forests is linked to this market. Cork oak woodland in Iberia is usually an open landscape in which trees are spaced apart, with cereals or grazing animals beneath them. It supports a remarkable variety of wildlife, including rare eagles and, in some areas, the endangered Iberian lynx. Where cork earns a good income, landowners have a reason to maintain this system. Conservationists therefore argue that falling demand could lead to the woods being neglected, so that scrub takes over and fire spreads more easily, or cleared for more profitable crops. Rural jobs are also at stake, since the harvest provides well-paid seasonal work in areas where there is little other employment."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The cork oak can survive the removal of its cork because of a living layer underneath.",
+        "answer": "TRUE",
+        "why": "Paragraph A describes a second living layer that survives stripping."
+       },
+       {
+        "n": 2,
+        "q": "Portugal has planted new cork forests in recent years.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph A says where the largest forests are but nothing about new planting."
+       },
+       {
+        "n": 3,
+        "q": "The cork from a tree's first harvest is the most highly valued.",
+        "answer": "FALSE",
+        "why": "Paragraph B says virgin cork is hard, irregular and mainly ground up."
+       },
+       {
+        "n": 4,
+        "q": "Cork is removed in summer because it separates more easily then.",
+        "answer": "TRUE",
+        "why": "Paragraph B says it comes away most easily in summer."
+       },
+       {
+        "n": 5,
+        "q": "Romans used cork to close jars.",
+        "answer": "TRUE",
+        "why": "Paragraph D lists lids for jars among ancient uses."
+       },
+       {
+        "n": 6,
+        "q": "Makers of sparkling wine preferred wooden plugs to cork.",
+        "answer": "FALSE",
+        "why": "Paragraph D says cork replaced the wooden plugs."
+       },
+       {
+        "n": 7,
+        "q": "Screw caps are cheaper to produce than cork stoppers.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F mentions screw caps but gives no costs."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 8,
+        "before": "The cell walls of cork contain a",
+        "after": "substance which keeps water out.",
+        "answers": [
+         "waxy"
+        ],
+        "why": "Paragraph C: a waxy substance that resists water."
+       },
+       {
+        "n": 9,
+        "before": "The air trapped in cork makes it good at absorbing",
+        "after": "",
+        "answers": [
+         "vibration"
+        ],
+        "why": "Paragraph C: a good absorber of vibration."
+       },
+       {
+        "n": 10,
+        "before": "Left over",
+        "after": "are pressed into floor tiles and wall panels.",
+        "answers": [
+         "granules"
+        ],
+        "why": "Paragraph E: granules are pressed into floor tiles and panels."
+       },
+       {
+        "n": 11,
+        "before": "Bags and shoes made of cork are sold as a substitute for",
+        "after": "",
+        "answers": [
+         "leather"
+        ],
+        "why": "Paragraph E: bags and shoes sold as an alternative to leather."
+       },
+       {
+        "n": 12,
+        "before": "Even the",
+        "after": "from cork can be burnt to give factories energy.",
+        "answers": [
+         "dust"
+        ],
+        "why": "Paragraph E: even the dust can be burnt."
+       },
+       {
+        "n": 13,
+        "before": "Without an income from cork, the woods might be neglected and taken over by",
+        "after": "",
+        "answers": [
+         "scrub"
+        ],
+        "why": "Paragraph G: scrub takes over and fire spreads more easily."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "How octopuses solve problems",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "An octopus in a laboratory tank is presented with a glass jar containing a crab. It wraps its arms around the jar, turns it over, probes the lid and, after some minutes, unscrews it. On later attempts it usually succeeds more quickly. Demonstrations of this kind have made the octopus a favourite example of animal intelligence, and they are striking partly because the animal is so unlike other problem solvers. Its closest relatives include snails and clams. Its last common ancestor with humans was probably a small worm-like creature that lived more than five hundred million years ago. It is this combination of obvious skill and great strangeness that interests researchers, because it suggests that there may be more than one way to build a mind."
+     },
+     {
+      "label": "B",
+      "text": "The layout of its nervous system is equally unusual. A common octopus has around five hundred million neurons, comparable to a dog, but only about a third are in the central brain. Most of the rest are distributed through the eight arms. Each sucker carries thousands of receptors that can taste as well as touch, and an arm that has been separated from the body will still respond to stimuli for a time. The brain appears to issue general instructions, such as reaching in a particular direction, while the arm works out many of the details for itself. Much research therefore asks how these two levels of control share the work, and how the animal keeps track of eight flexible limbs that can bend at almost any point."
+     },
+     {
+      "label": "C",
+      "text": "This arrangement has led some to describe the octopus as nine minds in one body. A neuroscientist at a Spanish marine institute thinks the phrase is misleading. In her experiments, octopuses were required to guide a single arm through a transparent maze to reach food. The arm could not rely on smell alone, because the correct path led out of the water, so the animal had to watch what the arm was doing. Most learned to complete the task, which suggests that central control can take over when a problem demands it. Success came more slowly than in the jar task, and a few animals never managed it, a reminder that individuals differ considerably in both ability and temperament."
+     },
+     {
+      "label": "D",
+      "text": "Learning from experience is well documented. Octopuses can be trained to choose between shapes, and they remember the choice for weeks. Whether they learn by watching one another is far more contentious. A widely reported study in the 1990s claimed that an octopus which observed a trained individual picked the same object. A researcher who has spent years studying behaviour in captivity points out that later attempts have produced inconsistent results. Since most species live alone and receive no care from their parents, he argues, there would be little reason for such an ability to evolve. He accepts that octopuses notice what others are doing, but says that noticing is not the same as copying a solution."
+     },
+     {
+      "label": "E",
+      "text": "Observations in the sea have added to the picture. In Indonesia, divers have filmed veined octopuses collecting discarded coconut shells, carrying them awkwardly across open ground and later assembling them into a shelter. One field biologist regards this as significant because the animal accepts a cost, moving slowly and exposed, for a benefit that comes only later. Others are more cautious about calling it tool use, noting that hermit crabs also carry their homes. The shells are of little use while being moved, since they cannot protect the animal until they are put together."
+     },
+     {
+      "label": "F",
+      "text": "A specialist in the evolution of behaviour has proposed an explanation for why such abilities arose. When the ancestors of the octopus lost their protective shell, they became soft and vulnerable, but also able to squeeze into crevices and hunt a wide range of prey. Each kind of prey requires a different approach: one is prised open, another drilled, a third ambushed. An animal in that position, he suggests, is rewarded for flexibility. The difficulty with the idea is that most species live only a year or two, which leaves little time to benefit from what has been learned. He suggests that a short life may nonetheless reward rapid learning, because there is no parent to show a young animal what is safe to eat."
+     },
+     {
+      "label": "G",
+      "text": "Captive octopuses have acquired a reputation for mischief: blocking drains, squirting water at lamps, escaping from tanks. Keepers often interpret this as boredom or dislike of particular people. Some of these accounts may be accurate, but anecdotes are easily shaped by what the observer expects. Controlled experiments are difficult, partly because an octopus that is uninterested will simply not take part. What can be said with confidence is that intelligence has appeared at least twice along very separate branches of life, and that studying the second case may show which features of our own minds are necessary and which are merely one way of doing things. Such knowledge may also prove practical, since engineers designing soft robots have begun to study how an arm can act sensibly without waiting for instructions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs A to F from the list below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A nervous system spread through the body"
+       },
+       {
+        "key": "ii",
+        "text": "An animal far removed from other clever species"
+       },
+       {
+        "key": "iii",
+        "text": "The difficulty of training octopuses in the wild"
+       },
+       {
+        "key": "iv",
+        "text": "Evidence that the brain can direct an individual limb"
+       },
+       {
+        "key": "v",
+        "text": "Doubts about learning by observation"
+       },
+       {
+        "key": "vi",
+        "text": "Carrying materials for future use"
+       },
+       {
+        "key": "vii",
+        "text": "A possible reason why flexibility developed"
+       },
+       {
+        "key": "viii",
+        "text": "How octopuses communicate with each other"
+       },
+       {
+        "key": "ix",
+        "text": "The problem of interpreting stories about behaviour"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "ii",
+        "why": "It stresses how distant the octopus is from other problem solvers."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "i",
+        "why": "It describes neurons distributed through the arms."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iv",
+        "why": "The maze experiment shows central control of one arm."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "v",
+        "why": "It questions whether octopuses learn by watching."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "why": "It describes carrying coconut shells for later shelter."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "why": "It offers an explanation linked to losing the shell."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "a comparison of the number of nerve cells in an octopus and in another animal",
+        "answer": "B",
+        "why": "Paragraph B: around five hundred million neurons, comparable to a dog."
+       },
+       {
+        "n": 21,
+        "q": "an indication of how long ago octopuses and humans had a shared ancestor",
+        "answer": "A",
+        "why": "Paragraph A: more than five hundred million years ago."
+       },
+       {
+        "n": 22,
+        "q": "a weakness in a theory about why the animal's abilities developed",
+        "answer": "F",
+        "why": "Paragraph F: most species live only a year or two."
+       },
+       {
+        "n": 23,
+        "q": "a possible practical use for knowledge about octopuses",
+        "answer": "G",
+        "why": "Paragraph G: engineers designing soft robots."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "summary",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 24,
+        "before": "Octopuses in captivity have a name for",
+        "after": "such as blocking drains.",
+        "answers": [
+         "mischief"
+        ],
+        "why": "Paragraph G: a reputation for mischief."
+       },
+       {
+        "n": 25,
+        "before": "Staff often explain this as",
+        "after": "or hostility to certain people,",
+        "answers": [
+         "boredom"
+        ],
+        "why": "Paragraph G: keepers interpret it as boredom or dislike."
+       },
+       {
+        "n": 26,
+        "before": "but such stories, or",
+        "after": ", are easily shaped by what the observer expects.",
+        "answers": [
+         "anecdotes"
+        ],
+        "why": "Paragraph G: anecdotes are easily shaped by what the observer expects."
+       }
+      ],
+      "title": "Behaviour and its limits"
+     }
+    ]
+   },
+   {
+    "title": "Should governments tax sugary drinks?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few proposals in public health provoke as much irritation as a tax on sugary drinks. Opponents call it an intrusion, a punishment of the poor or a way of raising money while pretending to care. Some of those complaints deserve an answer. My own view is that such a tax is justified, but only if governments are honest about what it can do and careful about how it is designed. It is possible to think the policy worthwhile and still to dislike the way it is sometimes defended, and that is roughly where I find myself."
+     },
+     {
+      "label": "B",
+      "text": "The case begins with the product. A single can of a typical soft drink contains about as much added sugar as some health authorities advise an adult to consume in a whole day, and it does little to satisfy hunger. Unlike a cake, it is easy to consume without noticing. Regular consumption is associated with tooth decay, weight gain and type 2 diabetes. In countries with publicly funded health care, the cost of treating these conditions is shared by everyone, which weakens the argument that what a person drinks is nobody else's business. Children and teenagers are among the heaviest consumers, and habits formed early tend to persist. A product with these features seems to me a reasonable place for a government to begin."
+     },
+     {
+      "label": "C",
+      "text": "Does a tax change behaviour? The evidence from places that have introduced one is encouraging but often overstated. Purchases of taxed drinks generally fall, especially when the price rise is passed on to shoppers. It is much harder to show a change in the nation's waistline. Obesity has many causes and develops over years, and people who buy less lemonade may buy more biscuits. Campaigners who promise slimmer populations within a parliament are inviting disappointment, and they give their opponents an easy victory when it does not happen. None of this shows that the tax has failed. A measure can reduce the amount of sugar people buy without transforming the health of a country on its own, in the same way that seat belts reduce injuries without ending road deaths."
+     },
+     {
+      "label": "D",
+      "text": "In my view the more impressive results come from the effect on manufacturers. Where the tax is set in bands according to sugar content, companies have a reason to change their recipes so that products fall below the threshold. In the United Kingdom, many did so before the levy had even come into force. This reduces the sugar people consume without requiring them to make any decision at all. A flat tax on each litre, whatever its contents, gives no such incentive, and I cannot see a good reason to prefer it. The change attracted little complaint from customers, many of whom did not notice it. That is perhaps the strongest point in its favour, because policies which depend on millions of people exercising willpower every day rarely succeed."
+     },
+     {
+      "label": "E",
+      "text": "The objection that troubles me most concerns fairness. Poorer households spend a larger share of their income on food and drink, so a tax of this kind takes proportionately more from them. Defenders reply that these households also suffer more from diet-related illness and stand to gain the most. Both statements can be true, and the second does not cancel the first. A government that means what it says should spend the revenue where it will be felt by those who paid it, for example on free school breakfasts or on drinking fountains and sports facilities in neighbourhoods that lack them. Too often the money simply disappears into general spending, and the public then concludes, not unreasonably, that health was never the point."
+     },
+     {
+      "label": "F",
+      "text": "Some argue that education would be better than taxation. I have nothing against teaching children about food, but information campaigns have a modest record. They tend to influence most those who are already inclined to listen, and they compete against advertising budgets many times their size. To present education as an alternative is often, I suspect, a way of choosing to do nothing while appearing reasonable. I would happily see more cooking lessons in schools, but alongside a levy and not instead of it. The two address different things, one the knowledge a person has and the other the price and contents of what is on the shelf."
+     },
+     {
+      "label": "G",
+      "text": "There are limits. If drinks are taxed, why not sweets, pastries or salt? The logic does extend, and those who support the first tax should say where they would stop. I would stop roughly here, for now. Soft drinks are unusual in supplying much sugar and almost nothing else, and they have obvious substitutes, including water. Foods are more complicated, and a tax that is difficult to explain will not survive. A sugary drinks levy is a useful, limited instrument. It is not a health policy by itself, and it should not be sold as one. Governments would do well to say so plainly, to measure what happens and to be prepared to change the thresholds if the evidence turns out differently from what was hoped."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "In the first paragraph, the writer says that a tax on sugary drinks",
+        "options": [
+         "A is mainly a way of raising money",
+         "B is justified under certain conditions",
+         "C should be rejected as intrusive",
+         "D raises no reasonable objections"
+        ],
+        "answer": "B",
+        "why": "Paragraph A: justified, but only if honestly presented and carefully designed."
+       },
+       {
+        "n": 28,
+        "q": "Why does the writer mention publicly funded health care?",
+        "options": [
+         "A to show that the costs of illness affect other people",
+         "B to argue that treatment should be limited",
+         "C to explain why drinks are cheap",
+         "D to compare different countries"
+        ],
+        "answer": "A",
+        "why": "Paragraph B: the shared cost weakens the argument that it is private."
+       },
+       {
+        "n": 29,
+        "q": "What does the writer say about campaigners who promise quick falls in obesity?",
+        "options": [
+         "A They are usually proved right.",
+         "B They help manufacturers.",
+         "C They make it easier to attack the policy.",
+         "D They ignore tooth decay."
+        ],
+        "answer": "C",
+        "why": "Paragraph C: they give opponents an easy victory."
+       },
+       {
+        "n": 30,
+        "q": "What advantage does a banded tax have over a flat tax?",
+        "options": [
+         "A It is easier to collect.",
+         "B It encourages firms to reduce sugar.",
+         "C It raises more money.",
+         "D It affects only imported drinks."
+        ],
+        "answer": "B",
+        "why": "Paragraph D: companies have a reason to change recipes."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 31,
+        "q": "Some supporters of the tax expect it to reduce obesity faster than is realistic.",
+        "answer": "YES",
+        "why": "Paragraph C: campaigners who promise slimmer populations within a parliament invite disappointment."
+       },
+       {
+        "n": 32,
+        "q": "The health benefit to poorer families removes any concern about fairness.",
+        "answer": "NO",
+        "why": "Paragraph E: the second statement does not cancel the first."
+       },
+       {
+        "n": 33,
+        "q": "Revenue from the tax should be used to benefit the communities that pay most.",
+        "answer": "YES",
+        "why": "Paragraph E: spend it where it will be felt by those who paid."
+       },
+       {
+        "n": 34,
+        "q": "Advertising of soft drinks to children should be banned.",
+        "answer": "NOT GIVEN",
+        "why": "Advertising budgets are mentioned but no ban is discussed."
+       },
+       {
+        "n": 35,
+        "q": "Education campaigns are a sufficient substitute for taxation.",
+        "answer": "NO",
+        "why": "Paragraph F: their record is modest and the alternative often means doing nothing."
+       },
+       {
+        "n": 36,
+        "q": "A tax on salt would be more popular than one on drinks.",
+        "answer": "NOT GIVEN",
+        "why": "Salt is mentioned in a question, but popularity is not compared."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "because it supplies little apart from sugar."
+       },
+       {
+        "key": "B",
+        "text": "if people simply switch to other sweet foods."
+       },
+       {
+        "key": "C",
+        "text": "because a tax that is hard to explain is unlikely to last."
+       },
+       {
+        "key": "D",
+        "text": "even before the law took effect."
+       },
+       {
+        "key": "E",
+        "text": "when shoppers do not notice the price."
+       },
+       {
+        "key": "F",
+        "text": "only among those already willing to listen."
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "A fall in soft drink sales may not improve health",
+        "answer": "B",
+        "why": "Paragraph C: people may buy more biscuits."
+       },
+       {
+        "n": 38,
+        "q": "Many British manufacturers altered their recipes",
+        "answer": "D",
+        "why": "Paragraph D: before the levy had come into force."
+       },
+       {
+        "n": 39,
+        "q": "The writer would not yet extend the tax to foods, partly",
+        "answer": "C",
+        "why": "Paragraph G: a tax difficult to explain will not survive."
+       },
+       {
+        "n": 40,
+        "q": "A soft drink is a suitable target",
+        "answer": "A",
+        "why": "Paragraph G: much sugar and almost nothing else."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The table below shows how four public libraries in one city were used in 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "table",
+    "title": "Use of four city libraries in 2023",
+    "xLabel": "Library",
+    "yLabel": "Use",
+    "unit": "thousands",
+    "categories": [
+     "Central",
+     "Northside",
+     "Harbour",
+     "Westfield"
+    ],
+    "series": [
+     {
+      "name": "Visits",
+      "values": [
+       620,
+       240,
+       180,
+       310
+      ]
+     },
+     {
+      "name": "Books borrowed",
+      "values": [
+       410,
+       265,
+       90,
+       205
+      ]
+     },
+     {
+      "name": "Computer sessions",
+      "values": [
+       85,
+       30,
+       62,
+       48
+      ]
+     },
+     {
+      "name": "Event attendances",
+      "values": [
+       40,
+       12,
+       9,
+       36
+      ]
+     }
+    ]
+   },
+   "model": "The table compares four libraries in one city in terms of visits, book loans, computer use and attendance at events during 2023. Figures are given in thousands.\n\nOverall, the Central library was by far the busiest, leading in every category. However, the other three differed considerably in what people mainly used them for.\n\nCentral received 620,000 visits, twice as many as Westfield, which came second with 310,000. It also lent the most books, at 410,000, and recorded 85,000 computer sessions and 40,000 event attendances.\n\nAmong the smaller branches, Northside was notable for borrowing: its 265,000 loans exceeded its 240,000 visits. By contrast, Harbour, the least visited library with 180,000, lent only 90,000 books, yet its 62,000 computer sessions were second only to Central's and about double Northside's figure.\n\nWestfield stood out for its events. Attendance there reached 36,000, almost as high as at Central and at least three times the number at either Northside or Harbour.",
+   "modelNotes": [
+    "Task Achievement: the overview names the leader and the key difference between branches.",
+    "Task Achievement: figures are selected rather than listed, with useful comparisons.",
+    "Coherence and Cohesion: the largest library is treated first, then distinctive features of the others.",
+    "Lexical Resource: expressions such as second only to and stood out for add variety.",
+    "Grammatical Range and Accuracy: relative clauses, comparatives and linking with yet are accurate."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people believe that children learn better in single-sex schools. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Whether boys and girls should be educated separately is a question that parents still argue about. Although single-sex schools can help some pupils, I largely disagree that children learn better in them.\n\nSupporters make two reasonable points. First, some teenagers are self-conscious around the opposite sex, and may contribute more freely to lessons without that audience. A girl who hesitates to ask a question in a physics class, for instance, might feel braver among other girls. Second, separate schools may weaken stereotypes about which subjects belong to whom, since somebody has to lead the chemistry club or sing in the choir regardless of gender.\n\nHowever, I am not convinced that these benefits come mainly from separation. Many single-sex schools are private or selective, so their strong examination results often reflect the backgrounds of their pupils and the money available to teachers. When schools with similar intakes are compared, the advantage tends to shrink considerably. Good teaching, manageable class sizes and a culture in which questions are welcomed seem to matter far more, and all of these can be provided in a mixed school.\n\nThere is also a social cost to consider. School is where young people learn to cooperate with others, and most will later work in teams that include both men and women. Those who have rarely worked alongside the other sex may find this unfamiliar, and they may hold simpler ideas about how different groups think and behave.\n\nIn conclusion, I accept that a minority of children may be more confident in a single-sex setting, and families should be free to choose one. As a general rule, though, I believe the quality of a school matters much more than who attends it.",
+   "modelNotes": [
+    "Task Response: a clear degree of disagreement is stated and kept throughout.",
+    "Task Response: the opposing view is addressed with a concrete example before being challenged.",
+    "Coherence and Cohesion: each paragraph has one job and linking words are unforced.",
+    "Lexical Resource: selective, intakes, self-conscious and stereotypes are used precisely.",
+    "Grammatical Range and Accuracy: a mix of complex sentences with relative and concessive clauses."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you work or are you studying at the moment?",
+    "sample": "I'm working. I've been with a logistics company for about three years, mainly dealing with schedules and customer queries."
+   },
+   {
+    "q": "What do you enjoy about your job?",
+    "sample": "I like the fact that no two days are quite the same. There's usually some problem to sort out, and it's satisfying when it works."
+   },
+   {
+    "q": "Would you like to change your job in the future?",
+    "sample": "Probably, at some point. I'd like to move into training new staff, because I seem to enjoy explaining things."
+   },
+   {
+    "q": "Do you live near the sea?",
+    "sample": "Not really, it's about two hours away by car. That's close enough for a day trip, but not for an evening stroll."
+   },
+   {
+    "q": "What do people do at the sea in your country?",
+    "sample": "In summer they swim and have picnics, and families often stay for a week or so. Out of season it's mostly people walking their dogs."
+   },
+   {
+    "q": "Do you prefer the sea in summer or winter?",
+    "sample": "Oddly enough, winter. It's wild and empty, and you can actually hear the waves instead of other people's music."
+   },
+   {
+    "q": "Did you visit the coast as a child?",
+    "sample": "Yes, nearly every August. I remember spending hours looking in rock pools and coming home with pockets full of shells."
+   },
+   {
+    "q": "Is there anything about the sea that worries you?",
+    "sample": "The amount of rubbish, mainly. You can't walk far along some beaches without finding bits of plastic."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a party that you enjoyed.",
+   "points": [
+    "what the party was for",
+    "where it was held",
+    "what people did there",
+    "and explain why you enjoyed it"
+   ],
+   "sample": "I'd like to tell you about a party we held for my grandfather when he turned eighty, which was about two years ago now, and I still think about it.\n\nIt wasn't anywhere grand. My aunt has a long, narrow garden behind her house, and we decided that would do. The weather forecast was dreadful, so my cousins and I borrowed a huge tent from a neighbour and spent the whole morning trying to put it up, with very little success to begin with.\n\nThere must have been about forty people, ranging from a baby of a few months to my grandfather's old workmates. Everyone brought a dish, so there was far too much food. After we'd eaten, my sister showed some photographs she'd collected from different relatives, and people started telling the stories behind them. Later on somebody found a guitar, and my grandfather, who's normally quite reserved, sang a song none of us had ever heard.\n\nI think I enjoyed it so much because nothing was polished. It did rain, the tent leaked in one corner and the cake leaned to one side, but nobody cared. It was also one of the rare occasions when the whole family was in one place without anybody rushing off. I remember looking round and thinking that I ought to make more effort to see these people.",
+   "notes": [
+    "Opens directly and gives a time, place and purpose within a few sentences.",
+    "Narrative tenses are varied and natural.",
+    "Small details such as the leaking tent and leaning cake make it vivid.",
+    "Ends with a reflection that answers why it was enjoyable."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why are celebrations important to people?",
+    "sample": "I think they give us a reason to stop and notice each other. Normal weeks blur together, but a birthday or a festival marks a point in time. They're also how families pass on stories and habits. Without them, I suspect a lot of relatives would simply lose touch."
+   },
+   {
+    "q": "Have the ways people celebrate changed in your country?",
+    "sample": "Quite a bit. People used to celebrate at home with food they'd made themselves, whereas now it's common to book a restaurant. Social media has played a part too, because events sometimes seem designed to be photographed. That said, the basic idea of getting together hasn't really changed."
+   },
+   {
+    "q": "Do you think some celebrations have become too commercial?",
+    "sample": "Definitely some have. Shops start advertising months in advance, and people feel they're judged by how much they spend. But it's still possible to opt out. My friends and I set a small limit for presents, and nobody has complained."
+   },
+   {
+    "q": "Should public holidays celebrate historical events?",
+    "sample": "On balance, yes, provided people are allowed to discuss what those events meant. A holiday can keep history alive in a way that textbooks don't. The difficulty is that one group's victory may be another group's loss, so governments need to be sensitive."
+   },
+   {
+    "q": "Is it important for workplaces to celebrate achievements?",
+    "sample": "I'd say so, though it needn't be a big affair. A sincere thank you in front of colleagues goes a long way. What doesn't work is a compulsory party at the end of a long week, which can feel like more work."
+   }
+  ]
+ }
+}

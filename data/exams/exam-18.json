@@ -1,0 +1,1731 @@
+{
+ "id": "exam-18",
+ "title": "Exam 18",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man telephoning a company to book parking at an airport.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Booking agent",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Skyway Airport Parking, you're speaking to Jenny. How can I help?"
+     },
+     {
+      "s": "B",
+      "t": "Hello. I'd like to book a space for a holiday we're taking in the spring. I tried your website, but it kept freezing on the payment page."
+     },
+     {
+      "s": "A",
+      "t": "Sorry about that, we've had a few people say the same. I can do it all over the phone. Can I start with your surname?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, it's Ashworthy. That's A, S, H, W, O, R, T, H, Y."
+     },
+     {
+      "s": "A",
+      "t": "A, S, H, W, O, R, T, H, Y. Lovely. And which airport terminal will you be flying from?"
+     },
+     {
+      "s": "B",
+      "t": "I think the tickets say Terminal two. Hang on, let me look. No, sorry, that's where we come back into. We fly out from Terminal three."
+     },
+     {
+      "s": "A",
+      "t": "Terminal three for departure. Good thing you checked. And what date would you like to drop the car off?"
+     },
+     {
+      "s": "B",
+      "t": "Our flight is on the fifteenth of April, but it leaves very early, so I was thinking we'd park the night before. Actually, my wife has pointed out that we live only half an hour away, so let's just make it the fifteenth."
+     },
+     {
+      "s": "A",
+      "t": "The fifteenth of April it is. And when are you back?"
+     },
+     {
+      "s": "B",
+      "t": "The twenty-third."
+     },
+     {
+      "s": "A",
+      "t": "So the fifteenth to the twenty-third, that's nine days of parking. Now, we have three options. There's the Short Stay, which is right beside the terminals, the Long Stay, which has a shuttle bus, and our Meet and Greet service, where a driver takes your car from you at the door."
+     },
+     {
+      "s": "B",
+      "t": "What would you suggest for nine days?"
+     },
+     {
+      "s": "A",
+      "t": "Short Stay gets very expensive after about three days. Meet and Greet is popular, but it's one hundred and thirty pounds for that period. Long Stay comes to seventy-two pounds."
+     },
+     {
+      "s": "B",
+      "t": "Meet and Greet sounds nice, but I think we'll take the Long Stay and save the money."
+     },
+     {
+      "s": "A",
+      "t": "Right. The shuttle from the Long Stay car park runs every twelve minutes during the day."
+     },
+     {
+      "s": "B",
+      "t": "And what about early in the morning? We'll be arriving at about half past four."
+     },
+     {
+      "s": "A",
+      "t": "Before six it's every twenty minutes, so allow a bit of extra time."
+     },
+     {
+      "s": "B",
+      "t": "Every twenty minutes. Fine."
+     },
+     {
+      "s": "A",
+      "t": "Could I have the car's details? What make is it?"
+     },
+     {
+      "s": "B",
+      "t": "It's a Skoda estate. Silver. Well, the registration document says grey, but everyone calls it silver."
+     },
+     {
+      "s": "A",
+      "t": "I'll put what's on the document, then, so grey. And the registration number?"
+     },
+     {
+      "s": "B",
+      "t": "It's L, M, six, eight, R, T, V."
+     },
+     {
+      "s": "A",
+      "t": "L, M, six, eight, R, T, V. Thank you. How many passengers will be using the shuttle?"
+     },
+     {
+      "s": "B",
+      "t": "There'll be four of us. No, five, because my mother-in-law has decided to come after all."
+     },
+     {
+      "s": "A",
+      "t": "Five passengers. Any large items? Golf clubs, skis, that sort of thing?"
+     },
+     {
+      "s": "B",
+      "t": "No skis in April. But we will have a pushchair for the little one."
+     },
+     {
+      "s": "A",
+      "t": "That's no problem, the buses have space for a pushchair. Just fold it before you get on. Now, would you like to add anything? We offer a car wash while you're away, or electric vehicle charging, or cancellation cover."
+     },
+     {
+      "s": "B",
+      "t": "It's not electric. The car wash is tempting, but we'd only get it dirty again on the drive home. What does the cancellation cover cost?"
+     },
+     {
+      "s": "A",
+      "t": "It's four pounds, and you get a full refund if you cancel up to twenty-four hours before."
+     },
+     {
+      "s": "B",
+      "t": "With small children and an elderly relative, I think we'd better have the cancellation cover."
+     },
+     {
+      "s": "A",
+      "t": "Very sensible. So the total is seventy-six pounds. How would you like to pay?"
+     },
+     {
+      "s": "B",
+      "t": "By credit card, please."
+     },
+     {
+      "s": "A",
+      "t": "Before we do that, can I take an email address for the confirmation?"
+     },
+     {
+      "s": "B",
+      "t": "It's the one you probably have from my attempt on the website, but use my work one instead."
+     },
+     {
+      "s": "A",
+      "t": "Fine, I'll take that in a moment. Now, when you arrive at the car park, there's no need to print anything. The camera at the barrier reads your number plate and lets you in."
+     },
+     {
+      "s": "B",
+      "t": "Oh, that's handy. And do we need to leave the keys with anyone?"
+     },
+     {
+      "s": "A",
+      "t": "No, keep your keys with you. That's only for Meet and Greet. The one thing you must do is take a photograph of the sign in your row, because people often forget where they've parked. Each row is named after a bird."
+     },
+     {
+      "s": "B",
+      "t": "A bird? I'll remember that. Thank you."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Skyway Airport Parking: booking",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "ashworthy"
+        ],
+        "why": "He spells it: 'A, S, H, W, O, R, T, H, Y'."
+       },
+       {
+        "n": 2,
+        "before": "Departure terminal:",
+        "after": "",
+        "answers": [
+         "3",
+         "three"
+        ],
+        "why": "'We fly out from Terminal three'; Terminal two is where they return."
+       },
+       {
+        "n": 3,
+        "before": "Date of arrival at car park:",
+        "after": "April",
+        "answers": [
+         "15",
+         "15th",
+         "fifteenth"
+        ],
+        "why": "'Let's just make it the fifteenth', not the night before."
+       },
+       {
+        "n": 4,
+        "before": "Car park chosen:",
+        "after": "Stay",
+        "answers": [
+         "long"
+        ],
+        "why": "'I think we'll take the Long Stay and save the money.'"
+       },
+       {
+        "n": 5,
+        "before": "Shuttle before 6 a.m. runs every",
+        "after": "minutes",
+        "answers": [
+         "20",
+         "twenty"
+        ],
+        "why": "'Before six it's every twenty minutes'; twelve minutes is the daytime figure."
+       },
+       {
+        "n": 6,
+        "before": "Colour of car:",
+        "after": "",
+        "answers": [
+         "grey",
+         "gray"
+        ],
+        "why": "'I'll put what's on the document, then, so grey.'"
+       },
+       {
+        "n": 7,
+        "before": "Number of passengers:",
+        "after": "",
+        "answers": [
+         "5",
+         "five"
+        ],
+        "why": "'There'll be four of us. No, five.'"
+       },
+       {
+        "n": 8,
+        "before": "Large item: a",
+        "after": "",
+        "answers": [
+         "pushchair"
+        ],
+        "why": "'We will have a pushchair for the little one.'"
+       },
+       {
+        "n": 9,
+        "before": "Extra service added:",
+        "after": "cover",
+        "answers": [
+         "cancellation"
+        ],
+        "why": "'I think we'd better have the cancellation cover.'"
+       },
+       {
+        "n": 10,
+        "before": "Rows in the car park are each named after a",
+        "after": "",
+        "answers": [
+         "bird"
+        ],
+        "why": "'Each row is named after a bird.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a staff member at a science centre talking to teachers who are planning school visits.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Education officer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, everyone, and thanks for giving up part of your Saturday. My name's Darren, and I look after school groups here at the Curiosity Dome. I want to tell you how a visit works, so that yours runs smoothly, and then I'll take you through the floor plan."
+     },
+     {
+      "s": "A",
+      "t": "First, booking. Plenty of teachers assume the busiest time for us is the last week of the year, but in fact it's Term three, when National Science Week falls. If you want a date then, please book at least a whole term ahead."
+     },
+     {
+      "s": "A",
+      "t": "Now, supervision. We used to ask for one adult for every fifteen students. That's changed this year for primary classes, where we now need one adult for every ten. Secondary groups stay at fifteen. Parents are very welcome to make up the numbers, and they don't pay."
+     },
+     {
+      "s": "A",
+      "t": "About lunch. There's a cafe, but it can't cope with a whole class, and we'd rather you didn't send students there in a queue of thirty. We used to let groups eat in the foyer, which was chaos. So now every booked school gets a time slot in the picnic shelter in the garden. If it's raining, we'll move you into the workshop."
+     },
+     {
+      "s": "A",
+      "t": "The thing teachers tell us they value most is the live show. It runs for twenty-five minutes. The one with the liquid nitrogen is famous, but it isn't suitable for children under eight, so for the little ones we run a show about sound instead. You choose when you book."
+     },
+     {
+      "s": "A",
+      "t": "There are also free worksheets on our website, but my honest advice is not to hand them out during the visit. Students end up staring at paper instead of the exhibits. Use them back in class."
+     },
+     {
+      "s": "A",
+      "t": "One more thing before the plan. When you arrive, don't bring the whole group up to the front desk. Have one adult come in to sign the register while everyone else waits under the big sundial, and we'll come out and collect you."
+     },
+     {
+      "s": "A",
+      "t": "Right, if you look at your sheets, you've got the ground floor. The main entrance is at the bottom of the plan, and the front desk is just inside it, in the middle."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with the planetarium, because it's the hardest to miss. It's the round room in the top left-hand corner. Sessions start on the hour, and nobody can go in late, so keep an eye on the clock."
+     },
+     {
+      "s": "A",
+      "t": "Next, the bag store. You might expect it to be next to the front desk, and it was until last month. It's now in the small room immediately to the left of the main entrance, in the bottom left corner. Please get students to drop their backpacks there before they touch anything."
+     },
+     {
+      "s": "A",
+      "t": "The water play area, which the younger ones adore, is on the right-hand side of the building, halfway up, between the shop and the room in the top right corner. Bring spare socks. I'm serious."
+     },
+     {
+      "s": "A",
+      "t": "Speaking of the top right corner, that's our workshop, where the hands-on building sessions happen, and it's also the wet weather lunch room."
+     },
+     {
+      "s": "A",
+      "t": "The first aid room is in the middle of the left-hand wall, between the planetarium and the bag store. A trained person is there all day."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the quiet room. We added this for children who find the noise too much. It's the small space right in the centre of the top wall, between the planetarium and the workshop. Anyone can use it, but please send an adult along too."
+     },
+     {
+      "s": "A",
+      "t": "And the shop is where it's always been, in the bottom right corner, which I'm afraid means your students will walk past it on the way out. Some teachers ask us to close it for their group, which we're happy to do if you let us know in advance."
+     },
+     {
+      "s": "A",
+      "t": "After your visit, you'll get a short online survey. We do read them. Last year's comments are the reason we built the quiet room."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "When is the centre busiest with school groups?",
+        "options": [
+         "A at the end of the school year",
+         "B in the first weeks of Term one",
+         "C during Term three"
+        ],
+        "answer": "C",
+        "why": "'In fact it's Term three, when National Science Week falls.'"
+       },
+       {
+        "n": 12,
+        "q": "How many adults are now needed for a group of thirty primary students?",
+        "options": [
+         "A two",
+         "B three",
+         "C four"
+        ],
+        "answer": "B",
+        "why": "'We now need one adult for every ten' in primary classes."
+       },
+       {
+        "n": 13,
+        "q": "In fine weather, where do booked school groups eat lunch?",
+        "options": [
+         "A in the picnic shelter",
+         "B in the cafe",
+         "C in the foyer"
+        ],
+        "answer": "A",
+        "why": "'Every booked school gets a time slot in the picnic shelter in the garden.'"
+       },
+       {
+        "n": 14,
+        "q": "What does Darren advise teachers about the worksheets?",
+        "options": [
+         "A use them after the visit",
+         "B give them out on arrival",
+         "C ask parents to complete them"
+        ],
+        "answer": "A",
+        "why": "'My honest advice is not to hand them out during the visit ... Use them back in class.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Write the correct letter, A to H, next to questions 15 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Curiosity Dome: ground floor",
+       "notes": "entrance at bottom",
+       "shapes": [
+        {
+         "x": 2,
+         "y": 2,
+         "w": 26,
+         "h": 20,
+         "label": "A"
+        },
+        {
+         "x": 38,
+         "y": 2,
+         "w": 24,
+         "h": 14,
+         "label": "B"
+        },
+        {
+         "x": 72,
+         "y": 2,
+         "w": 26,
+         "h": 20,
+         "label": "C"
+        },
+        {
+         "x": 76,
+         "y": 26,
+         "w": 22,
+         "h": 18,
+         "label": "D"
+        },
+        {
+         "x": 2,
+         "y": 26,
+         "w": 22,
+         "h": 18,
+         "label": "E"
+        },
+        {
+         "x": 2,
+         "y": 50,
+         "w": 22,
+         "h": 18,
+         "label": "F"
+        },
+        {
+         "x": 32,
+         "y": 24,
+         "w": 36,
+         "h": 18,
+         "label": "G"
+        },
+        {
+         "x": 63,
+         "y": 54,
+         "w": 10,
+         "h": 12,
+         "label": "H"
+        },
+        {
+         "x": 39,
+         "y": 50,
+         "w": 22,
+         "h": 10,
+         "name": "Front desk"
+        },
+        {
+         "x": 76,
+         "y": 50,
+         "w": 22,
+         "h": 18,
+         "name": "Shop"
+        },
+        {
+         "x": 42,
+         "y": 66,
+         "w": 16,
+         "h": 4,
+         "name": "Entrance"
+        }
+       ]
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "planetarium",
+        "answer": "A",
+        "why": "'It's the round room in the top left-hand corner.'"
+       },
+       {
+        "n": 16,
+        "q": "bag store",
+        "answer": "F",
+        "why": "'The small room immediately to the left of the main entrance, in the bottom left corner.'"
+       },
+       {
+        "n": 17,
+        "q": "water play area",
+        "answer": "D",
+        "why": "'On the right-hand side of the building, halfway up.'"
+       },
+       {
+        "n": 18,
+        "q": "workshop",
+        "answer": "C",
+        "why": "'The top right corner, that's our workshop.'"
+       },
+       {
+        "n": 19,
+        "q": "first aid room",
+        "answer": "E",
+        "why": "'In the middle of the left-hand wall.'"
+       },
+       {
+        "n": 20,
+        "q": "quiet room",
+        "answer": "B",
+        "why": "'Right in the centre of the top wall, between the planetarium and the workshop.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Nadia and Owen, discussing with their tutor two research papers on bilingualism.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Dr Reyes",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Nadia",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Owen",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "So, you two have been comparing the two papers on bilingualism and attention. Where do you want to start, Nadia?"
+     },
+     {
+      "s": "B",
+      "t": "With the participants, I think. The first paper, by the team in Canada, tested older adults. The second tested children of about seven. I'd assumed the problem would be that the second group was too small, but actually both had around eighty people."
+     },
+     {
+      "s": "C",
+      "t": "What worried me about the children's study was that the two groups weren't matched. The bilingual children mostly came from families with more years of education."
+     },
+     {
+      "s": "A",
+      "t": "And why does that matter?"
+     },
+     {
+      "s": "C",
+      "t": "Because any advantage might be due to home background and nothing to do with the languages."
+     },
+     {
+      "s": "A",
+      "t": "Good. And the authors, to be fair, admit it."
+     },
+     {
+      "s": "B",
+      "t": "They say so near the end, but in one sentence, and then carry on as if it didn't matter."
+     },
+     {
+      "s": "A",
+      "t": "That's a fair criticism, and you can make it in your own words. Just be careful with your tone. You're assessing the work, not attacking the people who did it."
+     },
+     {
+      "s": "C",
+      "t": "Sure. I don't think anyone was trying to mislead. Finding two groups of children who are alike in every other way must be really hard."
+     },
+     {
+      "s": "B",
+      "t": "As for the tasks, both papers used a test where you respond to the color of a shape and ignore where it appears on the screen. The first paper added a second task, sorting cards, and the second didn't. I don't think that's a weakness in itself, but it meant the second study had only one measure to lean on."
+     },
+     {
+      "s": "C",
+      "t": "What surprised me was the result in the older group. They weren't more accurate than the monolinguals. They were quicker."
+     },
+     {
+      "s": "B",
+      "t": "Yes, I'd expected the opposite."
+     },
+     {
+      "s": "A",
+      "t": "And how did each paper define bilingual?"
+     },
+     {
+      "s": "C",
+      "t": "That's where they really differ. The first required people to have used both languages every day since before the age of ten. The second simply asked the parents whether their child spoke another language."
+     },
+     {
+      "s": "B",
+      "t": "Which could mean almost anything, from fluent conversation to a few words with a grandparent."
+     },
+     {
+      "s": "A",
+      "t": "Exactly. So which paper do you find more convincing?"
+     },
+     {
+      "s": "C",
+      "t": "I had to read both of them three times before I could answer that, especially the statistics."
+     },
+     {
+      "s": "B",
+      "t": "Same here. I got my flatmate to explain one of the tables to me."
+     },
+     {
+      "s": "C",
+      "t": "The first, on balance. Not because the findings are more exciting, but because they describe exactly what they did, so someone else could repeat it."
+     },
+     {
+      "s": "B",
+      "t": "I agree. Though I preferred the writing in the second."
+     },
+     {
+      "s": "A",
+      "t": "Clear writing is worth a great deal, so you can certainly mention it. It just isn't evidence that the conclusions are right."
+     },
+     {
+      "s": "B",
+      "t": "No, I get that. I think it's partly why I believed it on the first reading."
+     },
+     {
+      "s": "A",
+      "t": "Now, your presentation. You've got fifteen minutes. How are you splitting it up? Let's go through the sections."
+     },
+     {
+      "s": "B",
+      "t": "I'll do the introduction. I've already read the background."
+     },
+     {
+      "s": "C",
+      "t": "And I'll do the method comparison, since I made the table."
+     },
+     {
+      "s": "A",
+      "t": "And the results?"
+     },
+     {
+      "s": "C",
+      "t": "I could do those too."
+     },
+     {
+      "s": "B",
+      "t": "No, that's too much for one person. We'll do the results together. I'll present the graphs and you comment."
+     },
+     {
+      "s": "A",
+      "t": "That works. What about the limitations section?"
+     },
+     {
+      "s": "B",
+      "t": "Owen should take that. He's the one who spotted the matching problem."
+     },
+     {
+      "s": "C",
+      "t": "Fine by me."
+     },
+     {
+      "s": "A",
+      "t": "And the discussion with the class at the end?"
+     },
+     {
+      "s": "C",
+      "t": "Could you lead that, Dr Reyes?"
+     },
+     {
+      "s": "A",
+      "t": "I'm afraid not. It's assessed, so it has to be one of you."
+     },
+     {
+      "s": "B",
+      "t": "Then I'll do it."
+     },
+     {
+      "s": "A",
+      "t": "Any final thoughts on what you'd change if you were running a study yourselves?"
+     },
+     {
+      "s": "C",
+      "t": "I'd want to follow the same people over several years. A single snapshot can't tell you which came first, the languages or the attention skills."
+     },
+     {
+      "s": "B",
+      "t": "I'd add interviews, so we'd know how people actually use their languages from one day to the next."
+     },
+     {
+      "s": "A",
+      "t": "Both sensible, but for your level I wouldn't propose anything requiring years. In your final slide, suggest two things a student project could realistically do. One would be to use a short questionnaire about language use. The other would be to record reaction times as well as errors."
+     },
+     {
+      "s": "B",
+      "t": "We could also mention publication bias. There was that review suggesting studies which find no advantage are less likely to appear in print."
+     },
+     {
+      "s": "A",
+      "t": "You can, but briefly, and check the original source rather than quoting someone else's summary of it. When are you sending me the slides?"
+     },
+     {
+      "s": "C",
+      "t": "By Friday?"
+     },
+     {
+      "s": "A",
+      "t": "Make it Wednesday, so I've got time to send comments before the weekend."
+     },
+     {
+      "s": "B",
+      "t": "Wednesday it is."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What concerned Owen about the study of children?",
+        "options": [
+         "A the small number of participants",
+         "B the difference in family background between groups",
+         "C the age of the children"
+        ],
+        "answer": "B",
+        "why": "'The two groups weren't matched ... families with more years of education.'"
+       },
+       {
+        "n": 22,
+        "q": "What did the older bilingual adults do better than monolinguals?",
+        "options": [
+         "A respond more quickly",
+         "B make fewer mistakes",
+         "C remember more items"
+        ],
+        "answer": "A",
+        "why": "'They weren't more accurate than the monolinguals. They were quicker.'"
+       },
+       {
+        "n": 23,
+        "q": "Why does Owen find the first paper more convincing?",
+        "options": [
+         "A Its results are more striking.",
+         "B It is better written.",
+         "C Its method could be repeated."
+        ],
+        "answer": "C",
+        "why": "'They describe exactly what they did, so someone else could repeat it.'"
+       },
+       {
+        "n": 24,
+        "q": "What does the tutor say about the clear writing in the second paper?",
+        "options": [
+         "A It is not worth mentioning.",
+         "B It does not show that the conclusions are correct.",
+         "C It hides weaknesses in the results."
+        ],
+        "answer": "B",
+        "why": "'It just isn't evidence that the conclusions are right.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will be responsible for each part of the presentation? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Nadia"
+       },
+       {
+        "key": "B",
+        "text": "Owen"
+       },
+       {
+        "key": "C",
+        "text": "Nadia and Owen together"
+       }
+      ],
+      "items": [
+       {
+        "n": 25,
+        "q": "introduction",
+        "answer": "A",
+        "why": "Nadia: 'I'll do the introduction.'"
+       },
+       {
+        "n": 26,
+        "q": "comparison of methods",
+        "answer": "B",
+        "why": "Owen: 'I'll do the method comparison.'"
+       },
+       {
+        "n": 27,
+        "q": "results",
+        "answer": "C",
+        "why": "Nadia: 'We'll do the results together.'"
+       },
+       {
+        "n": 28,
+        "q": "limitations",
+        "answer": "B",
+        "why": "Nadia: 'Owen should take that.' Owen agrees."
+       },
+       {
+        "n": 29,
+        "q": "class discussion",
+        "answer": "A",
+        "why": "Nadia: 'Then I'll do it.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 30,
+        "q": "Which does the tutor recommend suggesting for a future student project?",
+        "options": [
+         "A following people for several years",
+         "B interviewing families",
+         "C using a questionnaire on language use"
+        ],
+        "answer": "C",
+        "why": "'One would be to use a short questionnaire about language use.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture about the invention and spread of printing.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today I want to look at printing, not as a single invention that appeared out of nowhere, but as a series of solutions to practical problems, and then at what happened once those solutions came together."
+     },
+     {
+      "s": "A",
+      "t": "The earliest printing we know of was done in East Asia, using carved blocks. A craftsman wrote a page on thin paper, pasted it face down on a block of wood, and cut away everything except the characters. The block was inked, a sheet was laid on top, and the back was brushed. It sounds laborious, and carving a block was slow, but once it existed it could produce thousands of copies, and it could be stored and used again years later. Some of the oldest surviving examples are Buddhist texts, printed because copying sacred words many times was considered to bring merit."
+     },
+     {
+      "s": "A",
+      "t": "Movable type, where each character is a separate piece, was first tried in China in the eleventh century using baked clay. Later, in Korea, printers cast type in metal, and the oldest surviving book printed this way dates from the late fourteenth century. So why didn't movable type sweep away block printing there? The main reason is the writing system. With thousands of different characters, a printer needed an enormous stock of type, and sorting it was a huge task. For many jobs, a carved block was simply cheaper."
+     },
+     {
+      "s": "A",
+      "t": "Now move to Europe in the middle of the fifteenth century, to the German city of Mainz and to Johannes Gutenberg. His background was in metalworking, and that mattered. An alphabet needs only a few dozen letters, plus punctuation, but a printer needs many identical copies of each. Gutenberg's answer was a hand-held mould, which let a worker cast letters one after another, all exactly the same height. He used an alloy based on lead, which melts at a low temperature and hardens quickly."
+     },
+     {
+      "s": "A",
+      "t": "Metal type created a second problem: the water-based ink used for block printing formed droplets on it instead of spreading. So a new ink was made using oil, rather like the paint that artists were beginning to use. The third element was the press itself, adapted from the screw presses used for making wine, which applied firm, even pressure. And all of this depended on paper. Without a reasonably cheap supply of paper, there would have been little point, since printing on animal skin was very costly."
+     },
+     {
+      "s": "A",
+      "t": "The spread was astonishingly fast. By fifteen hundred, presses were operating in more than two hundred European towns. Venice became the leading centre, largely because it was a great port with merchants who could finance printing and ship books abroad. Printing was a risky business, though. A printer had to pay for paper and wages long before a single copy was sold, and many went bankrupt. Some survived by printing small, quick jobs, such as calendars, which brought in money while the larger books were being prepared."
+     },
+     {
+      "s": "A",
+      "t": "What were the consequences? The obvious one is that books became cheaper. But I'd ask you to think about something less obvious, which is uniformity. Two readers in different cities could now look at the same page, with the same diagram, and refer to it by the same page number. For scholars working on astronomy or anatomy, that was transformative, because errors could be identified and corrected in later editions. Of course, a mistake could also be reproduced hundreds of times."
+     },
+     {
+      "s": "A",
+      "t": "Printing also affected language. Publishers wanted to sell to as wide a market as possible, so they tended to choose one variety of a language over others, and over time that helped to fix spelling. And authorities quickly grew nervous. Licensing systems were introduced, under which nothing could legally be printed without permission. These were never wholly effective, because type and presses could be moved, and forbidden books were often smuggled across borders."
+     },
+     {
+      "s": "A",
+      "t": "Finally, one caution. It's tempting to say that printing created mass literacy. It didn't, at least not quickly. In most places, the majority of people still couldn't read three hundred years later. What printing did was make reading worth learning, which is a slower sort of change."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The invention and spread of printing",
+      "items": [
+       {
+        "n": 31,
+        "before": "East Asia: pages were carved into blocks of",
+        "after": "",
+        "answers": [
+         "wood"
+        ],
+        "why": "'Pasted it face down on a block of wood.'"
+       },
+       {
+        "n": 32,
+        "before": "Early movable type in China was made of baked",
+        "after": "",
+        "answers": [
+         "clay"
+        ],
+        "why": "'Using baked clay.'"
+       },
+       {
+        "n": 33,
+        "before": "Korea: type was cast in",
+        "after": "",
+        "answers": [
+         "metal"
+        ],
+        "why": "'Printers cast type in metal.'"
+       },
+       {
+        "n": 34,
+        "before": "Gutenberg used a hand-held",
+        "after": "to cast identical letters",
+        "answers": [
+         "mould",
+         "mold"
+        ],
+        "why": "'Gutenberg's answer was a hand-held mould.'"
+       },
+       {
+        "n": 35,
+        "before": "A new ink was made using",
+        "after": "",
+        "answers": [
+         "oil"
+        ],
+        "why": "'So a new ink was made using oil.'"
+       },
+       {
+        "n": 36,
+        "before": "The press was adapted from those used to make",
+        "after": "",
+        "answers": [
+         "wine"
+        ],
+        "why": "'Adapted from the screw presses used for making wine.'"
+       },
+       {
+        "n": 37,
+        "before": "Venice led partly because it was a major",
+        "after": "",
+        "answers": [
+         "port"
+        ],
+        "why": "'It was a great port with merchants who could finance printing.'"
+       },
+       {
+        "n": 38,
+        "before": "Some printers earned money from short jobs such as",
+        "after": "",
+        "answers": [
+         "calendars"
+        ],
+        "why": "'Small, quick jobs, such as calendars.'"
+       },
+       {
+        "n": 39,
+        "before": "Publishers' choice of one variety of a language helped to fix",
+        "after": "",
+        "answers": [
+         "spelling"
+        ],
+        "why": "'Over time that helped to fix spelling.'"
+       },
+       {
+        "n": 40,
+        "before": "Forbidden books were often",
+        "after": "across borders",
+        "answers": [
+         "smuggled"
+        ],
+        "why": "'Forbidden books were often smuggled across borders.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "From bitter drink to chocolate bar",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The tree from which chocolate comes, Theobroma cacao, is a fussy plant. It grows only in the warm, wet band close to the equator, prefers the shade of taller trees, and produces its large pods directly from the trunk and main branches rather than from the tips of twigs. Each pod holds between thirty and fifty seeds, known as beans, surrounded by a sweet white pulp. Residue found in ancient pottery shows that people in South America were making use of the plant more than five thousand years ago, probably at first for the pulp, which can be fermented into an alcoholic drink. The tree is also vulnerable to pests and fungal diseases, which can destroy a large share of a harvest in a bad year, and a young tree usually takes several years to bear fruit at all. These demands help to explain why cacao has never been an easy crop to grow, and why early farmers who did succeed with it had something that others were prepared to trade for."
+     },
+     {
+      "label": "B",
+      "text": "It was further north, in Central America, that the beans themselves became important. The Maya, and later the Aztecs, ground roasted beans into a paste and mixed it with water, often adding chilli or maize. The result was a bitter, frothy drink, quite unlike anything sold as chocolate today. The froth was especially prized, and was produced by pouring the liquid from one vessel into another from a height. Among the Aztecs, the drink was largely reserved for rulers, merchants and warriors. The beans also served as money: a small number would buy a piece of fruit, while a larger quantity could buy a turkey. Because they had value, counterfeit beans were sometimes made by filling empty husks with earth."
+     },
+     {
+      "label": "C",
+      "text": "Spanish invaders carried cacao back to Europe in the sixteenth century. At first they found the drink unpleasant, but it became fashionable once it was served hot and sweetened with cane sugar, sometimes with cinnamon. For several decades it remained a largely Spanish habit, before spreading through royal marriages and travellers to the courts of France and Italy. By the second half of the seventeenth century, London had chocolate houses where those who could afford it met to drink, gamble and discuss politics. Heavy taxes on the imported beans helped to keep the drink expensive. Recipes varied from one country to another. Some cooks added almonds or orange flower water, while others whisked in eggs to make the liquid thicker. Religious authorities argued for years about whether drinking it broke a fast, a question which mattered a good deal to devout consumers. Doctors disagreed too, some recommending it for weak patients and others warning that it overheated the body."
+     },
+     {
+      "label": "D",
+      "text": "The transformation of chocolate from a drink for the wealthy into a cheap solid food was mainly a nineteenth-century achievement. Cacao beans are rich in a fat called cocoa butter, which made early chocolate drinks greasy and heavy. In 1828 a Dutch maker patented a press that squeezed much of this fat out, leaving a cake that could be ground into a fine powder. He also treated the powder with alkaline salts, which made it mix more easily with water and gave it a darker colour and a milder taste."
+     },
+     {
+      "label": "E",
+      "text": "The press had an unexpected consequence. It left manufacturers with large amounts of surplus cocoa butter, and in the 1840s an English firm found that by mixing some of it back into ground cacao and sugar, they could make a paste that could be poured into a mould and would set hard. This was the first widely sold eating chocolate. It was coarse and brittle by modern standards, but it was popular. Milk chocolate followed in the 1870s in Switzerland. Fresh milk could not be used, since water causes chocolate to become thick and grainy, so the makers used powdered milk. A few years later another Swiss manufacturer developed a machine which stirred and ground the mixture for as long as three days. This process, called conching, reduced the size of the particles and drove off sour flavours, producing the smooth texture that consumers now expect. Demand grew further as factories improved their machinery, transport became cheaper and import duties were reduced, so that by the end of the century a small bar was within the reach of many working families. Manufacturers were quick to promote it, selling assortments in decorated boxes and presenting cocoa as a wholesome alternative to alcohol."
+     },
+     {
+      "label": "F",
+      "text": "As demand soared, so did the need for beans. Production shifted from the Americas to West Africa, which today supplies most of the world's cacao. Much of it is grown on small family farms, where the pods are cut by hand. The beans are left to ferment for several days, a stage essential to the development of flavour, and are then dried in the sun before being shipped. Farmers typically receive only a small fraction of the price of a finished bar, and concerns about low incomes, the use of child labour and the clearing of forests have led to certification schemes, whose effectiveness is still debated."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Cacao pods grow mainly at the ends of thin branches.",
+        "answer": "FALSE",
+        "why": "Paragraph A: pods grow 'directly from the trunk and main branches rather than from the tips of twigs'."
+       },
+       {
+        "n": 2,
+        "q": "The first people to use the cacao plant were probably interested in the pulp.",
+        "answer": "TRUE",
+        "why": "Paragraph A: they used it 'probably at first for the pulp'."
+       },
+       {
+        "n": 3,
+        "q": "Aztec women were forbidden to drink chocolate.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph B says the drink was largely reserved for rulers, merchants and warriors but says nothing about a ban on women."
+       },
+       {
+        "n": 4,
+        "q": "Cacao beans were valuable enough for people to fake them.",
+        "answer": "TRUE",
+        "why": "Paragraph B: 'counterfeit beans were sometimes made'."
+       },
+       {
+        "n": 5,
+        "q": "Spaniards enjoyed the Aztec version of the drink as soon as they tasted it.",
+        "answer": "FALSE",
+        "why": "Paragraph C: 'At first they found the drink unpleasant'."
+       },
+       {
+        "n": 6,
+        "q": "London chocolate houses were more numerous than its coffee houses.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C mentions chocolate houses but makes no comparison with coffee houses."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Developments in chocolate making",
+      "items": [
+       {
+        "n": 7,
+        "before": "1828: a",
+        "after": "removed much of the cocoa butter",
+        "answers": [
+         "press"
+        ],
+        "why": "Paragraph D: 'patented a press that squeezed much of this fat out'."
+       },
+       {
+        "n": 8,
+        "before": "Alkaline salts gave the powder a milder taste and a darker",
+        "after": "",
+        "answers": [
+         "colour",
+         "color"
+        ],
+        "why": "Paragraph D: 'gave it a darker colour'."
+       },
+       {
+        "n": 9,
+        "before": "1840s: a paste was made that set hard in a",
+        "after": "",
+        "answers": [
+         "mould",
+         "mold"
+        ],
+        "why": "Paragraph E: 'could be poured into a mould'."
+       },
+       {
+        "n": 10,
+        "before": "1870s: milk chocolate was made with milk in",
+        "after": "form",
+        "answers": [
+         "powdered",
+         "powder"
+        ],
+        "why": "Paragraph E: 'the makers used powdered milk'."
+       },
+       {
+        "n": 11,
+        "before": "Conching removed",
+        "after": "flavours",
+        "answers": [
+         "sour"
+        ],
+        "why": "Paragraph E: 'drove off sour flavours'."
+       },
+       {
+        "n": 12,
+        "before": "Today beans must",
+        "after": "to develop their flavour",
+        "answers": [
+         "ferment"
+        ],
+        "why": "Paragraph F: 'left to ferment for several days'."
+       },
+       {
+        "n": 13,
+        "before": "The beans are then dried in the",
+        "after": "",
+        "answers": [
+         "sun"
+        ],
+        "why": "Paragraph F: 'dried in the sun'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Seeing with sound: how bats echolocate",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In the 1790s an Italian scientist noticed that a blinded bat could still fly around a room without striking obstacles, and a Swiss colleague then found that a bat with its ears blocked could not. The conclusion, that bats somehow navigate by hearing, was so strange that it was widely ridiculed, not least because the animals appeared to be silent. The puzzle was not solved until the late 1930s, when a student at an American university took some bats to a physicist who had built a detector for very high sounds. The apparatus revealed that the creatures were producing a stream of cries far above the upper limit of human hearing."
+     },
+     {
+      "label": "B",
+      "text": "The principle is simple to state. A bat emits a pulse of sound, usually from the mouth, though some species send it through the nose, and listens for the echo. The delay between call and return indicates how far away an object is, since sound travels through air at a known speed. Differences between what reaches the left ear and the right give the direction, while changes in the strength and quality of the echo provide clues to size and texture. Some bats can distinguish delays of less than a millionth of a second, a feat which still puzzles those who study the nervous system."
+     },
+     {
+      "label": "C",
+      "text": "High frequencies are used because small targets reflect them well. A sound wave tends to pass around an object much smaller than its own length, so a low note would hardly bounce off a midge. The price is that high-pitched sound fades quickly in air. A bat hunting insects may therefore detect its prey only a few metres away, leaving a fraction of a second in which to react. To compensate, many species call extraordinarily loudly: at close range some would be as noisy as a smoke alarm, if only we could hear them. To avoid deafening itself, the bat contracts a tiny muscle in its middle ear each time it calls, and relaxes it in time to catch the echo."
+     },
+     {
+      "label": "D",
+      "text": "The rate of calling changes as a hunt proceeds. While searching, a bat may produce around ten pulses a second, often timing them to its wingbeats, since the muscles that drive the wings also help to push air from the lungs, and so the call costs little extra energy. Once an insect has been located, the pulses come faster. In the final moment before capture they merge into a rapid buzz of up to two hundred a second, giving the hunter a continually updated picture of a target that may be swerving to escape."
+     },
+     {
+      "label": "E",
+      "text": "Not all calls are alike. Some bats sweep rapidly from a high frequency to a lower one, which gives precise information about distance and detail and suits hunting among leaves. Others hold a single tone for much longer. A constant tone is poor at measuring distance, but it is excellent for detecting movement: when the sound strikes a fluttering wing, the echo returns with tiny, rhythmic shifts in pitch that stand out clearly against the unchanging background of vegetation. The horseshoe bats go further still, lowering the pitch of their own calls as they fly so that returning echoes always arrive at the frequency to which their ears are most sensitive."
+     },
+     {
+      "label": "F",
+      "text": "Their prey has not stood idly by. Many moths possess simple ears, sometimes consisting of just a few sensory cells, that are tuned to bat calls. A moth that hears a distant bat turns away; one that hears a bat close by may fold its wings and drop. Certain tiger moths produce clicks of their own, which appear to interfere with the bat's judgement of distance, while others advertise that they taste unpleasant. Some large silk moths, which cannot hear at all, have long trailing extensions on their hind wings that reflect sound and tempt the attacker to strike at a part the insect can afford to lose."
+     },
+     {
+      "label": "G",
+      "text": "Engineers have taken an interest. Sensors that help vehicles to park work on the same basic principle, and several research groups have built experimental walking canes that convert echoes into vibrations for people with limited sight. Yet artificial systems remain crude by comparison. A bat weighing less than a coin can fly through a cluttered forest in complete darkness, surrounded by other bats calling at the same time, and still pick out its own echoes. How it manages this is one of the questions that researchers have yet to answer fully."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list of headings.",
+      "options": [
+       {
+        "key": "i",
+        "text": "How the hunted fight back"
+       },
+       {
+        "key": "ii",
+        "text": "A changing tempo during the chase"
+       },
+       {
+        "key": "iii",
+        "text": "Why some bats have lost the ability"
+       },
+       {
+        "key": "iv",
+        "text": "Extracting information from an echo"
+       },
+       {
+        "key": "v",
+        "text": "The social meaning of bat calls"
+       },
+       {
+        "key": "vi",
+        "text": "Human imitations that fall short"
+       },
+       {
+        "key": "vii",
+        "text": "The benefits and costs of a high pitch"
+       },
+       {
+        "key": "viii",
+        "text": "Different calls for different tasks"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "iv",
+        "why": "Paragraph B explains how delay and differences between ears reveal distance, direction and size."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "why": "Paragraph C explains why high pitch is needed and the problems it brings."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "why": "Paragraph D describes how calls speed up from searching to capture."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "viii",
+        "why": "Paragraph E compares sweeping calls with constant tones."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "i",
+        "why": "Paragraph F lists the moths' defences."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "vi",
+        "why": "Paragraph G covers parking sensors, canes and their limits."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 20,
+        "q": "Why was the idea that bats navigate by hearing at first mocked?",
+        "options": [
+         "A The experiments had been badly designed.",
+         "B Bats did not seem to be making any sound.",
+         "C Bats were believed to have very good eyesight.",
+         "D The two scientists disagreed with each other."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: ridiculed 'not least because the animals appeared to be silent'."
+       },
+       {
+        "n": 21,
+        "q": "How does a bat protect its hearing while calling?",
+        "options": [
+         "A by folding its ears flat",
+         "B by calling more quietly near prey",
+         "C by tightening a muscle in its ear",
+         "D by sending the sound through its nose"
+        ],
+        "answer": "C",
+        "why": "Paragraph C: it 'contracts a tiny muscle in its middle ear each time it calls'."
+       },
+       {
+        "n": 22,
+        "q": "Why is calling in time with the wingbeats useful?",
+        "options": [
+         "A It requires little additional energy.",
+         "B It hides the sound from moths.",
+         "C It improves the estimate of distance.",
+         "D It keeps the bat flying level."
+        ],
+        "answer": "A",
+        "why": "Paragraph D: 'so the call costs little extra energy'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "layout": "sentences",
+      "title": "",
+      "items": [
+       {
+        "n": 23,
+        "before": "Bats using a single tone can easily detect",
+        "after": "because the echo's pitch changes.",
+        "answers": [
+         "movement"
+        ],
+        "why": "Paragraph E: a constant tone 'is excellent for detecting movement'."
+       },
+       {
+        "n": 24,
+        "before": "Horseshoe bats alter their calls so that echoes reach them at the pitch their",
+        "after": "detect best.",
+        "answers": [
+         "ears"
+        ],
+        "why": "Paragraph E: the frequency 'to which their ears are most sensitive'."
+       },
+       {
+        "n": 25,
+        "before": "Some tiger moths make",
+        "after": "that seem to confuse bats about distance.",
+        "answers": [
+         "clicks"
+        ],
+        "why": "Paragraph F: they 'produce clicks of their own'."
+       },
+       {
+        "n": 26,
+        "before": "Experimental canes turn echoes into",
+        "after": "that users can feel.",
+        "answers": [
+         "vibrations"
+        ],
+        "why": "Paragraph G: canes 'convert echoes into vibrations'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Should voting be compulsory?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In a number of democracies, among them Australia and Belgium, citizens are required by law to take part in elections. Elsewhere the suggestion that people should be made to vote tends to provoke indignation, as though it were obviously incompatible with freedom. I think the indignation is misplaced, although the case for compulsion is weaker than some of its admirers suppose, and it rests on different grounds from those usually offered. The question deserves a calmer discussion than it usually receives, because the arrangements people happen to have grown up with tend to seem natural, and everything else a strange intrusion. It is worth asking what such a law actually demands, what it might achieve and what it could not."
+     },
+     {
+      "label": "B",
+      "text": "The usual argument starts with turnout. Where voting is voluntary, participation in national elections has drifted downwards in many countries, and the people who stay at home are not a random sample. They are disproportionately young, poor and recently arrived in the area where they live. Politicians are not fools: they direct their promises towards those who are likely to use their votes. A compulsory system, which routinely brings out around nine voters in ten where it is enforced, removes much of this distortion. It also spares parties the expense of persuading their own supporters to turn up, freeing them, at least in principle, to argue with everyone else. This second benefit is often claimed with more confidence than the evidence allows, since campaigns under compulsion can be just as negative as campaigns without it."
+     },
+     {
+      "label": "C",
+      "text": "The most familiar objection is that a right to vote implies a right not to. Many rights work this way; nobody is obliged to publish a newspaper or join a march. But we do accept that certain modest duties come with membership of a political community, such as serving on a jury, which is far more burdensome than a visit to a polling station every few years. Nor does any such law require a citizen to support anyone. What is compulsory, in practice, is attendance. A voter who finds every candidate unworthy may leave the paper blank or spoil it, and the secrecy of the ballot means that no official will ever know."
+     },
+     {
+      "label": "D",
+      "text": "A better objection concerns the quality of the votes. If people who care nothing about politics are driven to the polls by the threat of a fine, will they not simply tick the first box they see? Such \"donkey voting\" does occur, and it matters in close contests, although rotating the order of names on ballot papers deals with much of the difficulty. The deeper worry is that reluctant voters will be ill-informed. Here the evidence is mixed. Some studies find that people obliged to vote go on to read and talk more about politics; others find no change at all. My own view is that the hope of turning indifferent citizens into keen ones should not be the basis of the case, because it may well be disappointed. Besides, we do not ask voluntary voters to pass a knowledge test, and it is not clear why the reluctant should be held to a higher standard than the enthusiastic. Much of the disagreement arises because it is hard to separate the effect of the law from everything else that distinguishes one country from another, such as its schools, its newspapers and the way its parties are organised. Comparisons across borders can suggest possibilities, but they rarely settle the matter."
+     },
+     {
+      "label": "E",
+      "text": "What, then, is the strongest reason? It seems to me to be that compulsion changes the obligations of the state as much as those of the citizen. A government that requires people to vote can hardly make voting difficult. In practice, countries with such laws tend to hold elections at weekends, to provide many polling places, and to allow postal or early voting with little fuss. The long queues and obscure registration rules that discourage people in some voluntary systems would become a scandal if attendance were a legal duty."
+     },
+     {
+      "label": "F",
+      "text": "None of this means that compulsion can be introduced anywhere with good results. The law works best where it enjoys broad public support and where penalties are small but real, typically a fine that can be waived for any reasonable excuse. A law that is never enforced soon becomes a dead letter, while one enforced harshly would punish precisely the disadvantaged people it was meant to include. In a country where trust in institutions is very low, forcing people to the polls might only deepen resentment. Reformers in such places would do better to begin by removing the practical obstacles to voting, and to consider compulsion, if at all, once that has been done. The question is less whether compulsory voting is legitimate, which I believe it can be, than whether a particular society is ready for it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "What is the writer's purpose in paragraph A?",
+        "options": [
+         "A to describe how elections work in two countries",
+         "B to show that most democracies reject compulsion",
+         "C to signal qualified support for compulsory voting",
+         "D to attack those who favour compulsion"
+        ],
+        "answer": "C",
+        "why": "Paragraph A: the indignation is 'misplaced', although the case 'is weaker than some of its admirers suppose'."
+       },
+       {
+        "n": 28,
+        "q": "According to paragraph B, low turnout matters mainly because",
+        "options": [
+         "A non-voters differ in kind from voters.",
+         "B elections become more expensive to run.",
+         "C governments lose their legal authority.",
+         "D campaigns become more negative."
+        ],
+        "answer": "A",
+        "why": "Paragraph B: those who stay at home 'are not a random sample', so promises target others."
+       },
+       {
+        "n": 29,
+        "q": "Why does the writer mention jury service?",
+        "options": [
+         "A to give an example of a heavier duty that is accepted",
+         "B to argue that juries should be voluntary",
+         "C to show that courts and elections are run alike",
+         "D to suggest jurors should be drawn from voters"
+        ],
+        "answer": "A",
+        "why": "Paragraph C: jury duty is 'far more burdensome' yet accepted."
+       },
+       {
+        "n": 30,
+        "q": "What does the writer say about donkey voting?",
+        "options": [
+         "A It is a myth invented by opponents.",
+         "B It is more common than blank papers.",
+         "C It can be largely countered by changing the order of names.",
+         "D It has no effect on results."
+        ],
+        "answer": "C",
+        "why": "Paragraph D: rotating names 'deals with much of the difficulty'."
+       },
+       {
+        "n": 31,
+        "q": "What does the writer consider the best argument for compulsion?",
+        "options": [
+         "A It makes citizens better informed.",
+         "B It reduces spending by parties.",
+         "C It obliges the state to make voting easy.",
+         "D It produces fairer candidates."
+        ],
+        "answer": "C",
+        "why": "Paragraph E: it 'changes the obligations of the state'."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 32,
+        "q": "Campaigns are clearly more positive where voting is compulsory.",
+        "answer": "NO",
+        "why": "Paragraph B: campaigns under compulsion 'can be just as negative'."
+       },
+       {
+        "n": 33,
+        "q": "Compulsory voting laws force people to choose a candidate.",
+        "answer": "NO",
+        "why": "Paragraph C: 'Nor does any such law require a citizen to support anyone'."
+       },
+       {
+        "n": 34,
+        "q": "Fines for not voting should increase for repeat offenders.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F discusses small fines but says nothing about repeat offences."
+       },
+       {
+        "n": 35,
+        "q": "Supporters should not rely on the idea that compulsion will make people interested in politics.",
+        "answer": "YES",
+        "why": "Paragraph D: that hope 'should not be the basis of the case'."
+       },
+       {
+        "n": 36,
+        "q": "Compulsory voting would lead to better economic policies.",
+        "answer": "NOT GIVEN",
+        "why": "No paragraph discusses economic policy."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Conditions for success",
+      "items": [
+       {
+        "n": 37,
+        "before": "The writer says compulsion works best with wide public",
+        "after": "and modest penalties.",
+        "answers": [
+         "support"
+        ],
+        "why": "Paragraph F: 'broad public support'."
+       },
+       {
+        "n": 38,
+        "before": "A fine should be waived when there is a reasonable",
+        "after": ", and the law must be applied neither too weakly nor too severely.",
+        "answers": [
+         "excuse"
+        ],
+        "why": "Paragraph F: 'waived for any reasonable excuse'."
+       },
+       {
+        "n": 39,
+        "before": "Where",
+        "after": "in institutions is very low, forcing people to vote could increase anger,",
+        "answers": [
+         "trust"
+        ],
+        "why": "Paragraph F: 'where trust in institutions is very low'."
+       },
+       {
+        "n": 40,
+        "before": "so reformers should first remove practical",
+        "after": "to voting.",
+        "answers": [
+         "obstacles"
+        ],
+        "why": "Paragraph F: 'removing the practical obstacles to voting'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The graph below shows average annual carbon dioxide emissions per person in four countries between 1990 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Carbon dioxide emissions per person, 1990 to 2020",
+    "xLabel": "Year",
+    "yLabel": "Tonnes per person",
+    "unit": "tonnes",
+    "categories": [
+     "1990",
+     "2000",
+     "2010",
+     "2020"
+    ],
+    "series": [
+     {
+      "name": "Australia",
+      "values": [
+       16.0,
+       17.5,
+       18.0,
+       15.0
+      ]
+     },
+     {
+      "name": "United Kingdom",
+      "values": [
+       10.0,
+       9.0,
+       8.0,
+       5.0
+      ]
+     },
+     {
+      "name": "China",
+      "values": [
+       2.0,
+       3.0,
+       6.5,
+       7.5
+      ]
+     },
+     {
+      "name": "Brazil",
+      "values": [
+       1.5,
+       2.0,
+       2.2,
+       2.0
+      ]
+     }
+    ]
+   },
+   "model": "The line graph compares the amount of carbon dioxide released per person each year in Australia, the United Kingdom, China and Brazil over a thirty-year period from 1990.\n\nOverall, Australia had by far the highest figure throughout, while Brazil consistently had the lowest. The most striking changes were the steep rise in China and the marked fall in the United Kingdom, which meant that these two countries swapped positions.\n\nIn 1990, the average Australian was responsible for 16 tonnes of emissions. This climbed to a peak of 18 tonnes in 2010 before dropping to 15 tonnes by 2020. The British figure, by contrast, declined continuously, from 10 tonnes to 8 tonnes over the first twenty years and then more sharply to just 5 tonnes.\n\nChina began at only 2 tonnes per person, one fifth of the British level. Its emissions then grew, particularly between 2000 and 2010, when they more than doubled, and reached 7.5 tonnes in 2020. Brazil, meanwhile, saw little change, with its figure fluctuating narrowly between 1.5 and 2.2 tonnes.",
+   "modelNotes": [
+    "Task Achievement: a clear overview names the highest, the lowest and the two main changes.",
+    "Task Achievement: figures support each trend without listing every point.",
+    "Coherence and Cohesion: countries are grouped logically and contrasted with 'by contrast' and 'meanwhile'.",
+    "Lexical Resource: trend language varies, for example 'climbed to a peak', 'declined continuously' and 'fluctuating narrowly'.",
+    "Grammatical Range and Accuracy: relative clauses and comparisons such as 'one fifth of the British level' are used accurately."
+   ]
+  },
+  "task2": {
+   "prompt": "In many countries, traditional skills such as weaving, woodcarving and building with local materials are disappearing. What problems does this cause, and what could be done to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Across the world, crafts that were once passed from parents to children, such as weaving or building with local stone, are now practised by only a few elderly people. This trend creates several difficulties, but there are realistic ways of addressing them.\n\nThe most obvious problem is the loss of knowledge that cannot easily be recovered. Much craft technique is learnt by watching and repeating, not by reading, so when the last skilled person dies, the method often dies too. This has practical consequences. Old buildings, for instance, may be repaired with modern cement, which traps moisture and damages them, simply because nobody nearby knows how to use traditional lime. There is also an economic and social cost: rural communities lose a source of income and part of their identity, and young people have one more reason to leave for the city.\n\nTo reverse this decline, governments could fund paid apprenticeships in which young people train alongside experienced craftworkers. Payment matters, because few can afford to spend three years learning for nothing. Schools and colleges could also invite local makers to run workshops, so that children see these skills as something living rather than as museum exhibits. Finally, craftspeople need customers. Public bodies could require traditional methods in the restoration of historic sites, and online marketplaces could help weavers or carvers sell directly to buyers abroad who are willing to pay a fair price.\n\nIn conclusion, the disappearance of traditional skills damages both cultural heritage and local livelihoods. Preserving them by recording techniques alone is unlikely to succeed; what is needed is a new generation who can earn a reasonable living from this work.",
+   "modelNotes": [
+    "Task Response: both parts, problems and solutions, are answered fully with developed examples.",
+    "Coherence and Cohesion: one paragraph for problems and one for solutions, each with a clear topic sentence.",
+    "Lexical Resource: topic vocabulary such as 'apprenticeships', 'restoration' and 'livelihoods' is used naturally.",
+    "Grammatical Range and Accuracy: a mix of conditional-like modals, relative clauses and concise short sentences.",
+    "Task Response: the conclusion gives a clear judgement rather than only repeating points."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you enjoy walking?",
+    "sample": "Yes, I do, more than I used to. I started walking after dinner a couple of years ago and now I really miss it if I skip a day."
+   },
+   {
+    "q": "Where do you usually go for a walk?",
+    "sample": "Mostly along the canal near my flat. It's flat and fairly quiet, and there's no traffic to worry about."
+   },
+   {
+    "q": "Did you walk much when you were a child?",
+    "sample": "Quite a lot, actually. My school was about twenty minutes away, and my sister and I walked there whatever the weather."
+   },
+   {
+    "q": "Do you prefer walking alone or with other people?",
+    "sample": "It depends on my mood. If I've had a busy day I like going alone, but at weekends it's a good way to catch up with a friend."
+   },
+   {
+    "q": "Is your town a good place for walking?",
+    "sample": "The centre is, because part of it is closed to cars. The outer areas aren't great, though, since some streets don't even have a pavement."
+   },
+   {
+    "q": "Do people in your country walk less than in the past?",
+    "sample": "I'd say so. Most families have at least one car or scooter now, so even short trips are often done on wheels."
+   },
+   {
+    "q": "What might encourage people to walk more?",
+    "sample": "Shade, honestly. Where I live it gets very hot, so planting trees along the main roads would make a huge difference."
+   },
+   {
+    "q": "Would you like to do a long walking holiday one day?",
+    "sample": "I'd love to try one, maybe four or five days along a coast. I'd want someone else to carry my bags, though."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a quiet place that you like to go to.",
+   "points": [
+    "where it is",
+    "how you first found it",
+    "what you do there",
+    "and explain why you like going there"
+   ],
+   "sample": "I'd like to talk about a small reading room on the top floor of an old public building near where I work. It isn't the main library, which can be surprisingly noisy, but a separate room that hardly anyone seems to know about. I came across it completely by accident. About a year ago I went there to pay a bill, took the wrong staircase, and found this door with a handwritten sign asking people to keep their voices down. Inside there are four long wooden tables, some rather uncomfortable chairs, and tall windows looking out over the rooftops. There's usually an elderly man reading the newspaper and maybe a student or two, and that's about it. I tend to go on my lunch break, about twice a week. Sometimes I read, but quite often I just sit and write a list of things I need to sort out, or look out of the window and do nothing at all. The reason I like it so much is that nothing is expected of me there. At the office my phone buzzes all day, and at home there's always some job waiting to be done. In that room I switch my phone off, and the only sounds are pages turning and the odd bird outside. I find that even half an hour there puts me in a much better frame of mind for the afternoon.",
+   "notes": [
+    "It answers all four points in a natural order.",
+    "A small story about taking the wrong staircase makes it memorable.",
+    "Concrete details such as the tables and windows show range of vocabulary.",
+    "The final part explains feelings with a clear contrast between the room, the office and home."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why is art often displayed in public places?",
+    "sample": "I think it's partly to make ordinary spaces more pleasant, and partly to say something about the identity of a town. A statue or a mural gives people a landmark. It also reaches people who'd never set foot in a gallery."
+   },
+   {
+    "q": "Should governments spend money on public art?",
+    "sample": "Within reason, yes. Roads and hospitals obviously come first, but a city with nothing to look at is a rather dull place to live. I'd just like residents to have some say in what gets chosen."
+   },
+   {
+    "q": "Why do some public artworks cause arguments?",
+    "sample": "Usually because people didn't ask for them and have to walk past them every day. If it's in a museum you can avoid it, but a huge sculpture in the main square is hard to ignore. Cost is another common complaint."
+   },
+   {
+    "q": "Is street art a genuine form of art?",
+    "sample": "Some of it certainly is. There are murals that take real skill and planning, and they can transform a grim wall. Scribbled names on a shop shutter are a different matter, though, especially if the owner didn't agree."
+   },
+   {
+    "q": "Do quiet public spaces matter in cities?",
+    "sample": "Very much so. Many people live in small or crowded homes, so a calm garden or reading room may be their only chance to think. It's the kind of thing you only value once it's gone."
+   },
+   {
+    "q": "How might public spaces change in the future?",
+    "sample": "I imagine there'll be more greenery, because cities are getting hotter. I also hope planners will deliberately include places with no screens or advertising, although I'm not sure that's likely."
+   }
+  ]
+ }
+}

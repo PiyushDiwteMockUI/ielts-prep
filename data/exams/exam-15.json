@@ -1,0 +1,1791 @@
+{
+ "id": "exam-15",
+ "title": "Exam 15",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man phoning an internet company to arrange a home broadband installation.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Adviser",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, Linkway Broadband, you're through to the new connections team. How can I help?"
+     },
+     {
+      "s": "B",
+      "t": "Hi there. I'm moving into a house next week and I'd like to get the internet set up."
+     },
+     {
+      "s": "B",
+      "t": "Before we start, can I just check that you actually cover the area? A friend of mine nearby couldn't get a connection with another company."
+     },
+     {
+      "s": "A",
+      "t": "Very sensible. Once I have the address I can check that for you, and if there's any problem I'll tell you straight away."
+     },
+     {
+      "s": "A",
+      "t": "Now, I'll need to take a few details. Could I have your name, please?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, it's Martin Hartwell."
+     },
+     {
+      "s": "A",
+      "t": "Is that Hartwell spelt the usual way?"
+     },
+     {
+      "s": "B",
+      "t": "I think so. H-A-R-T-W-E-L-L."
+     },
+     {
+      "s": "A",
+      "t": "Lovely, thank you. And the address you're moving to?"
+     },
+     {
+      "s": "B",
+      "t": "It's number 46, Juniper Close, in Ashby."
+     },
+     {
+      "s": "A",
+      "t": "Juniper, like the bush?"
+     },
+     {
+      "s": "B",
+      "t": "That's the one. J-U-N-I-P-E-R. People often write Jupiter by mistake."
+     },
+     {
+      "s": "A",
+      "t": "Got it, Juniper Close, and yes, we do cover that street. Has there been a broadband connection there before, do you know?"
+     },
+     {
+      "s": "B",
+      "t": "The previous owners had one, so the cable should already be in place."
+     },
+     {
+      "s": "A",
+      "t": "That makes life easier."
+     },
+     {
+      "s": "B",
+      "t": "So it shouldn't take long, then?"
+     },
+     {
+      "s": "A",
+      "t": "Usually about an hour, sometimes less. If the engineer has to run a new line from the street, it can be nearer three, but I doubt that'll be necessary here."
+     },
+     {
+      "s": "A",
+      "t": "Now, what will you mainly be using it for? That helps me suggest a package."
+     },
+     {
+      "s": "B",
+      "t": "Well, my daughter likes playing games online, but the main thing is that I work from home, so I'm on video calls for most of the day."
+     },
+     {
+      "s": "A",
+      "t": "Right. For video calls with a few other people in the house, I'd recommend our middle package. It gives you an average speed of 150 megabits a second."
+     },
+     {
+      "s": "B",
+      "t": "I was looking at your website, and there was one with 80."
+     },
+     {
+      "s": "A",
+      "t": "That's the basic one. It would cope, but you might find it struggles in the evenings if everyone's online. There's also a 500, which is more than most households need."
+     },
+     {
+      "s": "B",
+      "t": "I'll take the 150, then. How much is that?"
+     },
+     {
+      "s": "A",
+      "t": "It's normally 38 pounds a month, but there's an offer for new customers at the moment, so it would be 32 pounds."
+     },
+     {
+      "s": "B",
+      "t": "32. Is that fixed for the whole contract?"
+     },
+     {
+      "s": "A",
+      "t": "It is. The contract runs for 18 months. We used to offer 12, but that option was withdrawn earlier this year."
+     },
+     {
+      "s": "B",
+      "t": "18 months is fine. Are there any costs at the start?"
+     },
+     {
+      "s": "A",
+      "t": "There's a one-off setup fee of 20 pounds. The router itself is free, though we do ask for it back if you leave."
+     },
+     {
+      "s": "B",
+      "t": "And what about a home phone? Do I have to have one?"
+     },
+     {
+      "s": "A",
+      "t": "Not at all. You can add calls for a few pounds extra, but most of our new customers don't bother."
+     },
+     {
+      "s": "B",
+      "t": "No, we all use our mobiles. I'll leave it."
+     },
+     {
+      "s": "A",
+      "t": "That's noted. I should also mention that if you decide to cancel within the first fourteen days, there's no charge at all."
+     },
+     {
+      "s": "B",
+      "t": "Okay. And where does the router have to go? The old owners had it in the hallway, I believe."
+     },
+     {
+      "s": "A",
+      "t": "It can go wherever there's a socket, or the engineer can fit a new one. Where do you do your video calls?"
+     },
+     {
+      "s": "B",
+      "t": "In the small bedroom upstairs, which I'm turning into a study. But then my daughter's room is at the other end of the house."
+     },
+     {
+      "s": "A",
+      "t": "In that case I'd put it on the landing. It's central, so the signal reaches both ends."
+     },
+     {
+      "s": "B",
+      "t": "The landing. Yes, that makes sense."
+     },
+     {
+      "s": "B",
+      "t": "Will there be a power point up there?"
+     },
+     {
+      "s": "A",
+      "t": "There needs to be, yes. If there isn't one nearby, you'd want to get an electrician in beforehand, because our engineers aren't allowed to fit them."
+     },
+     {
+      "s": "B",
+      "t": "There is one, I noticed it when we looked round."
+     },
+     {
+      "s": "A",
+      "t": "Now, installation. The earliest I have is Tuesday the 9th."
+     },
+     {
+      "s": "B",
+      "t": "Tuesday's difficult, because the removal firm are coming that day and it'll be chaos."
+     },
+     {
+      "s": "A",
+      "t": "How about Thursday the 11th?"
+     },
+     {
+      "s": "B",
+      "t": "Thursday works."
+     },
+     {
+      "s": "A",
+      "t": "Morning or afternoon? Mornings are eight to one, afternoons are one to six."
+     },
+     {
+      "s": "B",
+      "t": "I've got a meeting first thing, but I can move it. No, actually, let's say afternoon. That'll save any trouble."
+     },
+     {
+      "s": "A",
+      "t": "Thursday afternoon it is. The engineer will need to be able to get into the loft, because that's often where the old cabling runs."
+     },
+     {
+      "s": "B",
+      "t": "The loft. I'll make sure nothing's stacked under the hatch."
+     },
+     {
+      "s": "A",
+      "t": "Perfect. We'll send a reminder the day before. Would you like that by email or by text message?"
+     },
+     {
+      "s": "B",
+      "t": "Text, please. I won't have my computer set up."
+     },
+     {
+      "s": "A",
+      "t": "That's fine. And one last thing. When the engineer arrives, he'll ask to see some identification, so please have your driving licence ready."
+     },
+     {
+      "s": "B",
+      "t": "Will do. Thanks very much for your help."
+     },
+     {
+      "s": "A",
+      "t": "You're very welcome, Mr Hartwell. Enjoy your new home."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "New broadband connection",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "hartwell"
+        ],
+        "why": "The caller spells it: \"H-A-R-T-W-E-L-L\"."
+       },
+       {
+        "n": 2,
+        "before": "Address: 46",
+        "after": "Close, Ashby",
+        "answers": [
+         "juniper"
+        ],
+        "why": "He says \"Juniper Close\" and spells Juniper, noting it is often mistaken for Jupiter."
+       },
+       {
+        "n": 3,
+        "before": "Package speed:",
+        "after": "megabits per second",
+        "answers": [
+         "150"
+        ],
+        "why": "He says \"I'll take the 150\"; 80 and 500 are the other packages."
+       },
+       {
+        "n": 4,
+        "before": "Monthly price: £",
+        "after": "",
+        "answers": [
+         "32"
+        ],
+        "why": "With the new customer offer \"it would be 32 pounds\", not the normal 38."
+       },
+       {
+        "n": 5,
+        "before": "Length of contract:",
+        "after": "months",
+        "answers": [
+         "18",
+         "eighteen"
+        ],
+        "why": "\"The contract runs for 18 months\"; the 12 month option was withdrawn."
+       },
+       {
+        "n": 6,
+        "before": "Router to be placed on the",
+        "after": "",
+        "answers": [
+         "landing"
+        ],
+        "why": "The adviser says \"I'd put it on the landing\" and he agrees."
+       },
+       {
+        "n": 7,
+        "before": "Installation day:",
+        "after": "the 11th",
+        "answers": [
+         "thursday"
+        ],
+        "why": "Tuesday is difficult, so they agree on \"Thursday the 11th\"."
+       },
+       {
+        "n": 8,
+        "before": "Engineer needs access to the",
+        "after": "",
+        "answers": [
+         "loft"
+        ],
+        "why": "\"The engineer will need to be able to get into the loft.\""
+       },
+       {
+        "n": 9,
+        "before": "Reminder to be sent by",
+        "after": "",
+        "answers": [
+         "text"
+        ],
+        "why": "He says \"Text, please\"."
+       },
+       {
+        "n": 10,
+        "before": "Identification to show: driving",
+        "after": "",
+        "answers": [
+         "licence",
+         "license"
+        ],
+        "why": "\"Please have your driving licence ready.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a volunteer coordinator showing visitors the plan of a new hospital wing.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Coordinator",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, everyone, and thank you for coming to this preview of the new east wing. Before we walk round, I'd like to give you a bit of background and then talk you through the plan on the screen."
+     },
+     {
+      "s": "A",
+      "t": "People often assume we built the wing because the town's population has grown. It has, a little, but that wasn't the deciding factor. Nor was it the age of the old building, which could have been repaired. What really drove the project was that outpatients were having to travel to the city, sometimes more than an hour each way, for routine tests. From now on most of those tests can be done here."
+     },
+     {
+      "s": "A",
+      "t": "You may have read in the local paper that the wing would open in March. That was the original date. The building work actually finished on time, but some of the scanning equipment arrived late, so the first patients will be seen in May. The official ceremony will follow in June."
+     },
+     {
+      "s": "A",
+      "t": "A word about visiting. In the main hospital, visiting is from two until eight. In the new wing there are no inpatient beds, so there are no visiting hours as such, but we do ask that each patient brings no more than one companion. The waiting areas simply aren't designed for large family groups."
+     },
+     {
+      "s": "A",
+      "t": "Parking is the question I get asked most. We haven't built a new car park, I'm afraid, and charges haven't gone down. What has changed is that there's now a drop-off bay right outside the wing, where you can stop for up to fifteen minutes without paying. Please tell your friends and neighbours, because many people don't realise."
+     },
+     {
+      "s": "A",
+      "t": "Right, let's look at the plan. You'll see the entrance at the bottom, with one long corridor running straight up the middle, and a garden courtyard at the far end. The information desk is just to the right as you come in, and it's marked for you."
+     },
+     {
+      "s": "A",
+      "t": "The first thing many people look for is the café. As you come through the doors, it's the large room immediately on your left. It's open to the public, not just patients, and all the profits go back into the hospital."
+     },
+     {
+      "s": "A",
+      "t": "Next, the pharmacy. An early drawing put it in the little room in the bottom right corner, but that was far too small, and it's now used for coats and wheelchairs. The pharmacy is on the right hand side of the corridor, just beyond the information desk, between the desk and the lifts."
+     },
+     {
+      "s": "A",
+      "t": "Blood tests are on the left of the corridor. Don't go into the middle room on that side, which is for staff only. Carry on to the one after it, the third room up from the entrance, and that's where you'll have your blood taken."
+     },
+     {
+      "s": "A",
+      "t": "X-ray is on the opposite side. Walk up the corridor, go past the lifts, and it's the next large room on your right. You'll notice the walls there are much thicker than elsewhere."
+     },
+     {
+      "s": "A",
+      "t": "We've also made room for something our patients asked for, a family lounge where people can wait with young children. It's in the top left corner of the plan, right next to the courtyard, so children can look out at the garden."
+     },
+     {
+      "s": "A",
+      "t": "And finally the quiet room, for anyone who has received difficult news or simply needs a moment. We wanted it well away from the noise of the entrance, so it's in the top right hand corner, on the other side of the courtyard from the family lounge."
+     },
+     {
+      "s": "A",
+      "t": "The courtyard itself has been planted by volunteers, several of whom are here today, and it will be maintained entirely by donations. There are benches, a small water feature and a path wide enough for wheelchairs."
+     },
+     {
+      "s": "A",
+      "t": "If you're thinking of volunteering in the new wing, we particularly need people to greet visitors and help them find their way. Shifts are three hours long, and you'll be given training before you start. Forms are available at the information desk. Now, if you'd like to follow me, we'll begin the tour."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What was the main reason for building the new wing?",
+        "options": [
+         "A The local population had increased.",
+         "B Patients were travelling far for routine tests.",
+         "C The old building could not be repaired."
+        ],
+        "answer": "B",
+        "why": "\"What really drove the project was that outpatients were having to travel to the city.\""
+       },
+       {
+        "n": 12,
+        "q": "When will the first patients be seen in the wing?",
+        "options": [
+         "A March",
+         "B May",
+         "C June"
+        ],
+        "answer": "B",
+        "why": "\"The first patients will be seen in May\"; March was the original date and June is the ceremony."
+       },
+       {
+        "n": 13,
+        "q": "What does the speaker say about visitors to the new wing?",
+        "options": [
+         "A They may only come between two and eight.",
+         "B They are not allowed in the waiting areas.",
+         "C Only one person should accompany each patient."
+        ],
+        "answer": "C",
+        "why": "\"We do ask that each patient brings no more than one companion.\""
+       },
+       {
+        "n": 14,
+        "q": "What is new about parking?",
+        "options": [
+         "A There is a free short-stay drop-off area.",
+         "B There is an additional car park.",
+         "C Parking charges have been reduced."
+        ],
+        "answer": "A",
+        "why": "\"There's now a drop-off bay right outside the wing\" where you can stop without paying."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "Café",
+        "answer": "A",
+        "why": "It is \"immediately on your left\" as you come through the doors."
+       },
+       {
+        "n": 16,
+        "q": "Pharmacy",
+        "answer": "E",
+        "why": "It is on the right, \"just beyond the information desk, between the desk and the lifts\"."
+       },
+       {
+        "n": 17,
+        "q": "Blood tests",
+        "answer": "C",
+        "why": "It is \"the third room up from the entrance\" on the left; the middle one is for staff."
+       },
+       {
+        "n": 18,
+        "q": "X-ray",
+        "answer": "F",
+        "why": "\"Go past the lifts, and it's the next large room on your right.\""
+       },
+       {
+        "n": 19,
+        "q": "Family lounge",
+        "answer": "D",
+        "why": "It is \"in the top left corner of the plan, right next to the courtyard\"."
+       },
+       {
+        "n": 20,
+        "q": "Quiet room",
+        "answer": "G",
+        "why": "It is \"in the top right hand corner, on the other side of the courtyard\"."
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 100,
+       "title": "East wing",
+       "notes": "Entrance at the bottom. A corridor runs from the entrance up to the courtyard.",
+       "shapes": [
+        {
+         "x": 4,
+         "y": 74,
+         "w": 36,
+         "h": 18,
+         "label": "A"
+        },
+        {
+         "x": 4,
+         "y": 50,
+         "w": 36,
+         "h": 18,
+         "label": "B"
+        },
+        {
+         "x": 4,
+         "y": 26,
+         "w": 36,
+         "h": 18,
+         "label": "C"
+        },
+        {
+         "x": 4,
+         "y": 4,
+         "w": 24,
+         "h": 17,
+         "label": "D"
+        },
+        {
+         "x": 32,
+         "y": 4,
+         "w": 36,
+         "h": 15,
+         "name": "Courtyard"
+        },
+        {
+         "x": 72,
+         "y": 4,
+         "w": 24,
+         "h": 17,
+         "label": "G"
+        },
+        {
+         "x": 60,
+         "y": 26,
+         "w": 36,
+         "h": 18,
+         "label": "F"
+        },
+        {
+         "x": 60,
+         "y": 48,
+         "w": 36,
+         "h": 10,
+         "name": "Lifts"
+        },
+        {
+         "x": 60,
+         "y": 62,
+         "w": 36,
+         "h": 15,
+         "label": "E"
+        },
+        {
+         "x": 60,
+         "y": 81,
+         "w": 20,
+         "h": 11,
+         "name": "Info desk"
+        },
+        {
+         "x": 84,
+         "y": 81,
+         "w": 12,
+         "h": 11,
+         "label": "H"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two business students, Nadia and Owen, discussing a case study of a failed product launch with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Nadia",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Owen",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "So, Nadia, Owen, how's the case study coming along? You chose the smart water bottle, I think."
+     },
+     {
+      "s": "B",
+      "t": "Yes, the Sipwell bottle. It lit up to remind you to drink, and recorded how much you'd had on your phone."
+     },
+     {
+      "s": "A",
+      "t": "And what drew you to it?"
+     },
+     {
+      "s": "C",
+      "t": "I have to admit, at first it was because I thought there'd be masses of material. There isn't, really. What kept us interested was that the company had done almost everything a textbook tells you to. They ran surveys, they tested a prototype, and it still flopped."
+     },
+     {
+      "s": "B",
+      "t": "Right. It's not a story about people being careless."
+     },
+     {
+      "s": "A",
+      "t": "That's worth saying clearly at the start of your report, because readers tend to assume that any failure must be somebody's fault. Show them the decisions looked reasonable at the time."
+     },
+     {
+      "s": "C",
+      "t": "We'd thought of opening with a short timeline, from the first idea to the day it was withdrawn."
+     },
+     {
+      "s": "A",
+      "t": "Good. So what did their early research actually show?"
+     },
+     {
+      "s": "B",
+      "t": "About seventy per cent of people surveyed said they'd like to drink more water. The company read that as demand for the bottle."
+     },
+     {
+      "s": "C",
+      "t": "But nobody was asked what they'd pay. Well, they were asked whether they'd buy it, and lots said yes, but no price was mentioned."
+     },
+     {
+      "s": "A",
+      "t": "That's the crucial gap, isn't it? And the prototype testing?"
+     },
+     {
+      "s": "B",
+      "t": "They gave it to their own staff and their families. The feedback was very positive, which isn't surprising."
+     },
+     {
+      "s": "C",
+      "t": "I'd also thought the two weeks of testing was too short, but other firms in the sector often do less."
+     },
+     {
+      "s": "B",
+      "t": "So the real issue is who they picked, not how long it ran."
+     },
+     {
+      "s": "A",
+      "t": "And the launch itself?"
+     },
+     {
+      "s": "C",
+      "t": "They launched in January, to catch people making new year resolutions. I think that was actually sensible. The problem was that they went straight into large department stores across the country, before they knew whether it would sell."
+     },
+     {
+      "s": "B",
+      "t": "I'd have started online. It's cheaper to correct mistakes."
+     },
+     {
+      "s": "A",
+      "t": "Have you agreed on the main reasons for the failure?"
+     },
+     {
+      "s": "B",
+      "t": "We've argued about it a lot. Owen wanted to say the battery was the problem."
+     },
+     {
+      "s": "C",
+      "t": "It did need charging every three days, and people complained. But when we looked at the dates, sales had already collapsed before most of those complaints appeared."
+     },
+     {
+      "s": "B",
+      "t": "The price was definitely one. It cost six times as much as an ordinary bottle."
+     },
+     {
+      "s": "C",
+      "t": "Agreed. And the other big one is that people stopped seeing any need for the reminder after a few weeks. They'd either formed the habit or given up."
+     },
+     {
+      "s": "A",
+      "t": "What about competitors? There were cheap phone apps doing the same job."
+     },
+     {
+      "s": "B",
+      "t": "There were, but we couldn't find any sign that people were choosing them instead."
+     },
+     {
+      "s": "C",
+      "t": "And the advertising was actually well liked. So we're saying price, and the fact that the usefulness wore off."
+     },
+     {
+      "s": "A",
+      "t": "Fine. Now let's talk about your sources. What have you got?"
+     },
+     {
+      "s": "B",
+      "t": "First, online customer reviews. There are hundreds."
+     },
+     {
+      "s": "A",
+      "t": "Treat those as your main evidence?"
+     },
+     {
+      "s": "C",
+      "t": "We'd like to, but people who write reviews tend to be either delighted or furious. So we'll quote them, but we'll say clearly that they may not be typical."
+     },
+     {
+      "s": "B",
+      "t": "Then there's the company's own press release announcing that the product was being withdrawn."
+     },
+     {
+      "s": "C",
+      "t": "It blames supply problems, which nothing else supports. I'd leave it out."
+     },
+     {
+      "s": "B",
+      "t": "I disagree. It's useful precisely because it shows how they wanted to present the failure."
+     },
+     {
+      "s": "C",
+      "t": "Okay, but not as evidence of what happened."
+     },
+     {
+      "s": "B",
+      "t": "No. We'll put it in the section on how the company communicated."
+     },
+     {
+      "s": "A",
+      "t": "That's a reasonable use. What else?"
+     },
+     {
+      "s": "C",
+      "t": "A long article in a retail trade magazine. The journalist interviewed two store managers and a former designer."
+     },
+     {
+      "s": "A",
+      "t": "That's promising."
+     },
+     {
+      "s": "B",
+      "t": "We think it's the strongest thing we have, so we're going to build the analysis around it."
+     },
+     {
+      "s": "A",
+      "t": "And sales figures?"
+     },
+     {
+      "s": "C",
+      "t": "There's a chart on a business website, but it doesn't say where the numbers came from."
+     },
+     {
+      "s": "B",
+      "t": "I've emailed the site to ask. Until they reply, we don't know whether we can use it."
+     },
+     {
+      "s": "A",
+      "t": "Sensible. Don't put it in unless you hear back. Now, your deadline is the twentieth, so send me a draft of the introduction by Friday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students remain interested in the Sipwell bottle?",
+        "options": [
+         "A There was a large amount of material about it.",
+         "B The company had followed standard advice and still failed.",
+         "C The company had obviously been careless."
+        ],
+        "answer": "B",
+        "why": "Owen says the company \"had done almost everything a textbook tells you to\" and it still flopped."
+       },
+       {
+        "n": 22,
+        "q": "What was missing from the company's survey?",
+        "options": [
+         "A a question about drinking habits",
+         "B any mention of the price",
+         "C a question about whether people would buy it"
+        ],
+        "answer": "B",
+        "why": "\"Nobody was asked what they'd pay\"; no price was mentioned."
+       },
+       {
+        "n": 23,
+        "q": "What was wrong with the prototype testing, according to Nadia?",
+        "options": [
+         "A It did not last long enough.",
+         "B The wrong people took part.",
+         "C The feedback was ignored."
+        ],
+        "answer": "B",
+        "why": "She says \"the real issue is who they picked, not how long it ran\"."
+       },
+       {
+        "n": 24,
+        "q": "What does Owen criticise about the launch?",
+        "options": [
+         "A the month chosen",
+         "B selling only online",
+         "C going into many large shops too soon"
+        ],
+        "answer": "C",
+        "why": "January was sensible; \"the problem was that they went straight into large department stores\"."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO reasons for the failure do the students agree on?",
+        "options": [
+         "A the short battery life",
+         "B the high price",
+         "C competition from phone apps",
+         "D the product soon stopped seeming useful",
+         "E poor advertising"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "They conclude \"we're saying price, and the fact that the usefulness wore off\"."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What do the students decide to do with each source? Choose the correct letter, A to E.",
+      "options": [
+       {
+        "key": "A",
+        "text": "use it as the basis of the analysis"
+       },
+       {
+        "key": "B",
+        "text": "use it but warn that it may be unrepresentative"
+       },
+       {
+        "key": "C",
+        "text": "use it only to show how the company explained events"
+       },
+       {
+        "key": "D",
+        "text": "wait for more information before deciding"
+       },
+       {
+        "key": "E",
+        "text": "leave it out completely"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "customer reviews",
+        "answer": "B",
+        "why": "\"We'll quote them, but we'll say clearly that they may not be typical.\""
+       },
+       {
+        "n": 28,
+        "q": "the company's press release",
+        "answer": "C",
+        "why": "It goes \"in the section on how the company communicated\", not as evidence of events."
+       },
+       {
+        "n": 29,
+        "q": "the trade magazine article",
+        "answer": "A",
+        "why": "\"We're going to build the analysis around it.\""
+       },
+       {
+        "n": 30,
+        "q": "the sales chart",
+        "answer": "D",
+        "why": "\"Until they reply, we don't know whether we can use it.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a history lecture about the trade in spices.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "This week we're looking at a group of goods that now sit quietly in kitchen cupboards but once shaped the politics of half the world, namely spices. By spices I mean mainly pepper, cinnamon, cloves and nutmeg, all of which came originally from Asia."
+     },
+     {
+      "s": "A",
+      "t": "I want to follow them roughly in order of time, and as we go, keep asking two questions: who controlled the supply, and how did they manage to hold on to it?"
+     },
+     {
+      "s": "A",
+      "t": "There's an old idea that Europeans wanted spices to disguise the taste of rotten meat. Historians largely reject this. Anyone rich enough to buy pepper could certainly afford fresh meat. Spices were wanted for flavour, for medicine and, above all, as a display of status."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with pepper, which grew on the south west coast of India. Ships could cross the Indian Ocean far more quickly once sailors understood the monsoon, the seasonal wind that blows one way in summer and the other in winter. A merchant could sail out, trade, and be carried home by the same system a few months later."
+     },
+     {
+      "s": "A",
+      "t": "The Romans were enthusiastic customers. The difficulty was that they had few products that Indian traders particularly wanted, so much of what they bought had to be paid for in silver. Some Roman writers complained that the empire's wealth was draining eastwards."
+     },
+     {
+      "s": "A",
+      "t": "For centuries afterwards, the goods passed through many hands, and Arab merchants controlled important stages of the journey. It was in their interest that buyers should not know where spices came from. One story, repeated by ancient authors, held that cinnamon sticks could only be collected from the nests of enormous birds. Whether anyone really believed it is another matter, but it certainly helped to justify high prices."
+     },
+     {
+      "s": "A",
+      "t": "In medieval Europe, the great winner was Venice. Venetian ships collected spices from ports in the eastern Mediterranean and distributed them across the continent. The profits paid for many of the buildings visitors admire there today."
+     },
+     {
+      "s": "A",
+      "t": "It's worth stressing that Venice didn't grow any of these things itself. Its wealth came from standing in the middle, between the producer and the customer, and from having the ships and the agreements to stay there."
+     },
+     {
+      "s": "A",
+      "t": "Other states resented this, and Portugal set out to find its own route. In 1498 Vasco da Gama reached India by sailing round Africa. The Portuguese did not simply trade, however. They built a chain of forts along the coasts and tried to force other shippers to buy permits from them. In practice they never managed to control the whole ocean."
+     },
+     {
+      "s": "A",
+      "t": "The Dutch were more ruthless. In the early seventeenth century their East India Company set its sights on nutmeg, which at that time grew only on the tiny Banda Islands, in what is now Indonesia. The company seized the islands, with appalling consequences for the people who lived there. To keep prices high, it also cut down trees on islands it could not guard, and it sometimes even burned stock in warehouses."
+     },
+     {
+      "s": "A",
+      "t": "Monopolies of this kind are hard to maintain. In the later eighteenth century a French administrator arranged for young plants to be smuggled out. These seedlings, mainly of cloves and nutmeg, were grown on the island of Mauritius, and from there cultivation spread to other parts of the tropics."
+     },
+     {
+      "s": "A",
+      "t": "Once spices were being produced in many places, prices fell, and something that everyone can afford is no longer much use for showing off. Tastes changed too. Fashionable French cooks began to favour herbs, such as parsley and thyme, and food that tasted of its main ingredient. Heavy spicing came to seem old fashioned."
+     },
+     {
+      "s": "A",
+      "t": "None of this means spices stopped mattering. The world trade today is larger than it has ever been, and one spice still commands a remarkable price. Saffron, which comes from the flower of a crocus, has to be picked by hand, and by weight it remains the most expensive spice of all."
+     },
+     {
+      "s": "A",
+      "t": "For next week, please read the chapter on sugar, and think about how its story differs from the one I've just told."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "The trade in spices",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 31,
+        "before": "Main reason for wanting spices: to show",
+        "after": "",
+        "answers": [
+         "status"
+        ],
+        "why": "Spices were wanted \"above all, as a display of status\"."
+       },
+       {
+        "n": 32,
+        "before": "Sailors relied on a wind system called the",
+        "after": "to cross the Indian Ocean",
+        "answers": [
+         "monsoon"
+        ],
+        "why": "Ships crossed faster once sailors understood \"the monsoon, the seasonal wind\"."
+       },
+       {
+        "n": 33,
+        "before": "Romans often had to pay in",
+        "after": "",
+        "answers": [
+         "silver"
+        ],
+        "why": "Much of what they bought \"had to be paid for in silver\"."
+       },
+       {
+        "n": 34,
+        "before": "Story: cinnamon came from the nests of huge",
+        "after": "",
+        "answers": [
+         "birds"
+        ],
+        "why": "Cinnamon was said to be collected \"from the nests of enormous birds\"."
+       },
+       {
+        "n": 35,
+        "before": "The city of",
+        "after": "dominated distribution in medieval Europe",
+        "answers": [
+         "venice"
+        ],
+        "why": "\"In medieval Europe, the great winner was Venice.\""
+       },
+       {
+        "n": 36,
+        "before": "The Portuguese built a chain of",
+        "after": "along the coasts",
+        "answers": [
+         "forts"
+        ],
+        "why": "\"They built a chain of forts along the coasts.\""
+       },
+       {
+        "n": 37,
+        "before": "The Dutch seized the Banda Islands to control",
+        "after": "",
+        "answers": [
+         "nutmeg"
+        ],
+        "why": "The company \"set its sights on nutmeg\", which grew only there."
+       },
+       {
+        "n": 38,
+        "before": "Young plants, or",
+        "after": ", were smuggled out and grown in Mauritius",
+        "answers": [
+         "seedlings"
+        ],
+        "why": "\"These seedlings, mainly of cloves and nutmeg, were grown on the island of Mauritius.\""
+       },
+       {
+        "n": 39,
+        "before": "French cooks began to prefer",
+        "after": "",
+        "answers": [
+         "herbs"
+        ],
+        "why": "\"Fashionable French cooks began to favour herbs.\""
+       },
+       {
+        "n": 40,
+        "before": "The most expensive spice by weight today:",
+        "after": "",
+        "answers": [
+         "saffron"
+        ],
+        "why": "\"By weight it remains the most expensive spice of all.\""
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "A little shade: the history of the umbrella",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few household objects are as familiar as the umbrella, yet its early history has little to do with keeping dry. The first umbrellas of which we have clear evidence appear in carvings and paintings from ancient Egypt, Assyria and China, and they were designed to provide shade. In many of these images the person beneath the canopy does not hold it. A servant carries it, and the size and decoration of the object announce the importance of the person being protected. The word itself preserves this original purpose, since it comes from a Latin term meaning a little shadow. Umbrellas of this kind can also be seen in processions, held high so that the ruler could be picked out from a distance by people who would never come close to him."
+     },
+     {
+      "label": "B",
+      "text": "The association with rank proved remarkably long-lasting. In several parts of Asia, the number of tiers on a ceremonial parasol indicated the position of its owner, and rulers were sometimes described by titles that referred to it. In China, craftsmen made folding frames of bamboo and cane, and covered them with silk for the wealthy or with paper for others. By treating the paper with oil, they produced a surface that shed rain, and so the same basic device could serve in two kinds of weather. The frames, with their many thin ribs meeting a sliding ring on a central pole, would be recognisable to anyone who opens an umbrella today. Some painted examples were admired as works of art in their own right."
+     },
+     {
+      "label": "C",
+      "text": "In Europe the story was interrupted. Greeks and Romans used sunshades, chiefly as accessories for women, but the habit largely disappeared in the western part of the continent after the fall of Rome, surviving mainly in religious ceremonies. It returned in the sixteenth century through Italy and spread to France, where lighter versions became fashionable at court. These were still heavy by modern standards. Ribs were made of wood or whalebone, which lost its shape when wet, and the covering was often oiled cloth that was stiff and unpleasant to carry. A large one could weigh several kilograms, and holding it in a wind required real effort, which may explain why those who could afford it still preferred to have a servant or to take a carriage."
+     },
+     {
+      "label": "D",
+      "text": "In Britain, the use of an umbrella against rain was for a long time regarded as something for women. The man usually credited with changing this attitude is Jonas Hanway, a merchant and charity worker who carried one through the streets of London from the middle of the eighteenth century. He was jeered at, and the drivers of hired carriages were particularly hostile, since rain was good for their business and an umbrella offered people a free alternative. Hanway persisted for about thirty years, and by the time of his death the sight of a man with an umbrella had ceased to be remarkable. Men of his class were expected to travel by carriage or simply to wear a heavy coat and get wet, and carrying such an object suggested that a person could not afford transport. Some also thought it a foreign affectation."
+     },
+     {
+      "label": "E",
+      "text": "The decisive technical advance came in the following century. In 1852 Samuel Fox, a manufacturer in the north of England, patented a frame with ribs of steel shaped like a narrow U in cross-section. The design was far stronger for its weight than solid wood or cane, and it allowed a folded umbrella to be much slimmer. Fox is sometimes said to have developed it partly to use up stocks of steel wire intended for another product, though historians have not established this. Whatever the truth, the frame was so successful that its essential features are still in use. Makers elsewhere soon adopted similar designs, and a craft that had relied on skilled hand work gradually became an industry producing large numbers at modest prices."
+     },
+     {
+      "label": "F",
+      "text": "The twentieth century brought two further changes. In the 1920s a German engineer, Hans Haupt, designed a telescopic handle that allowed an umbrella to be shortened enough to fit into a bag. Later, synthetic fabrics such as nylon replaced silk and cotton. They dried quickly, resisted rot and were cheap to produce. Together these developments turned a valued possession, which people had repaired again and again, into an item frequently bought in a hurry and left behind on a train. Repair shops, once common in large towns, gradually closed. The change was not only practical. An object that had once displayed wealth was now something that almost anybody could own, and colour and pattern, rather than the mere fact of having one, became the way to express taste."
+     },
+     {
+      "label": "G",
+      "text": "This cheapness has a cost. A typical low-priced umbrella combines metal, plastic and coated fabric that are fixed together and difficult to separate, so broken ones are rarely recycled. Some designers have responded with frames that bend and recover in strong wind instead of snapping, or with models made almost entirely from a single material. Others have set up sharing schemes, in which an umbrella is borrowed from a stand at a station and returned at another. Such schemes have had mixed results, partly because users often forget to bring the umbrellas back, and several operators have had to replace a large share of their stock within months. Researchers interested in waste point out that the problem is less the umbrella itself than the expectation that it will not last, which leaves little reason either to make it well or to look after it."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 1,
+        "before": "The earliest umbrellas for which there is good evidence were intended to give",
+        "after": "",
+        "answers": [
+         "shade"
+        ],
+        "why": "Paragraph A says they \"were designed to provide shade\"."
+       },
+       {
+        "n": 2,
+        "before": "Chinese craftsmen made paper covers resist rain by applying",
+        "after": "to them",
+        "answers": [
+         "oil"
+        ],
+        "why": "Paragraph B: \"By treating the paper with oil\"."
+       },
+       {
+        "n": 3,
+        "before": "Early European umbrella ribs made of wood or",
+        "after": "became misshapen in the wet",
+        "answers": [
+         "whalebone"
+        ],
+        "why": "Paragraph C: ribs of wood or whalebone lost their shape when wet."
+       },
+       {
+        "n": 4,
+        "before": "Samuel Fox's frame used ribs made of",
+        "after": "",
+        "answers": [
+         "steel"
+        ],
+        "why": "Paragraph E: \"ribs of steel\"."
+       },
+       {
+        "n": 5,
+        "before": "Hans Haupt's handle meant an umbrella could be carried inside a",
+        "after": "",
+        "answers": [
+         "bag"
+        ],
+        "why": "Paragraph F: shortened enough \"to fit into a bag\"."
+       },
+       {
+        "n": 6,
+        "before": "Some sharing schemes place umbrella stands at a",
+        "after": "",
+        "answers": [
+         "station"
+        ],
+        "why": "Paragraph G: borrowed \"from a stand at a station\"."
+       }
+      ]
+     },
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 7,
+        "q": "In many ancient pictures, the person being sheltered is not the one holding the umbrella.",
+        "answer": "TRUE",
+        "why": "Paragraph A says a servant carries it."
+       },
+       {
+        "n": 8,
+        "q": "In China, silk coverings were available to people of every income.",
+        "answer": "FALSE",
+        "why": "Paragraph B says silk was for the wealthy and paper for others."
+       },
+       {
+        "n": 9,
+        "q": "Sunshades became common again in France before they did in Italy.",
+        "answer": "FALSE",
+        "why": "Paragraph C says the habit returned through Italy and then spread to France."
+       },
+       {
+        "n": 10,
+        "q": "Carriage drivers objected to Hanway's umbrella because it threatened their income.",
+        "answer": "TRUE",
+        "why": "Paragraph D: rain was good for their business and umbrellas offered a free alternative."
+       },
+       {
+        "n": 11,
+        "q": "Hanway imported his umbrella from abroad.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D says nothing about where his umbrella came from."
+       },
+       {
+        "n": 12,
+        "q": "Historians have confirmed that Fox designed his frame to use up surplus wire.",
+        "answer": "FALSE",
+        "why": "Paragraph E says historians have not established this."
+       },
+       {
+        "n": 13,
+        "q": "Haupt became wealthy from his telescopic design.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F describes the design but not his earnings."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Measuring earthquakes and protecting buildings",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Every day the ground moves in thousands of places, almost always too slightly for anyone to notice. When rock that has been under strain suddenly slips along a fault, energy travels outwards in the form of waves. Some pass through the body of the planet: the fastest compress and stretch the rock in the direction of travel, while a slower type shakes it from side to side. Other waves move along the surface. These arrive last, but because they die away more gradually with distance, they are often responsible for much of the damage. The point underground where the slip begins is called the focus, and the place on the surface directly above it is known as the epicentre."
+     },
+     {
+      "label": "B",
+      "text": "The instrument that records this motion is the seismometer. Its principle is that a heavy mass, suspended so that it can move independently of its frame, tends to stay still when the frame is shaken. The relative movement between the two is recorded. Modern instruments hold the mass in place electronically and measure the force needed to do so, which allows them to detect movements smaller than the width of an atom. Because the faster waves outrun the slower ones, the delay between their arrivals indicates how far away the earthquake was, and readings from at least three stations fix its location. Dense networks of these instruments now send their data continuously to computers, which can produce a first estimate within seconds. In some countries this is enough to warn distant towns shortly before the strongest shaking reaches them, giving time to stop trains or open the doors of fire stations."
+     },
+     {
+      "label": "C",
+      "text": "Describing the size of an earthquake is less straightforward than the public often supposes. In the 1930s Charles Richter devised a scale for southern California based on the height of the tracing made by a particular type of instrument. It is logarithmic: each whole step represents a tenfold increase in the recorded movement. The method works poorly for very large events, however, because the measurement stops increasing even as the earthquake grows. Seismologists therefore now prefer moment magnitude, which is calculated from the area of the fault that slipped, the distance it moved and the stiffness of the rock. Because the calculation reflects the physical size of the rupture, it continues to rise for the very largest earthquakes. News reports often still refer to the Richter scale, although the figure quoted is usually a moment magnitude."
+     },
+     {
+      "label": "D",
+      "text": "Magnitude describes the event at its source, but it says little about what people experience. That is the job of intensity scales, which assign a value to each place according to observed effects, such as whether sleepers were woken, chimneys fell or bridges collapsed. A single earthquake has one magnitude but many intensities. A moderate shock close to the surface, beneath a town of weak buildings, may be far more destructive than a much larger one occurring deep underground in an empty region. Intensity values are gathered from field visits and, increasingly, from members of the public who answer short questionnaires online. They also make it possible to estimate the size of historical earthquakes that struck before any instruments existed, using letters, diaries and church records."
+     },
+     {
+      "label": "E",
+      "text": "Ground conditions matter enormously. Soft sediments, such as those filling old lake beds, can amplify shaking and prolong it, so that districts a few hundred metres apart suffer very differently. In sandy soil saturated with water, strong vibration may cause the grains to lose contact with one another, and the ground behaves briefly like a liquid. Buildings that are themselves undamaged can then sink or tilt. Planners in many cities now draw up maps showing where these effects are likely, although the maps are not always reflected in what is permitted to be built. Land reclaimed from the sea is particularly exposed, because it often consists of loose fill that has had little time to settle."
+     },
+     {
+      "label": "F",
+      "text": "Engineers cannot prevent the ground from moving, but they can influence how a structure responds. The aim in most building codes is not to avoid all damage but to prevent collapse. This is achieved through ductility, the ability of materials and joints to bend considerably before they break. Steel reinforcement, properly tied into concrete, allows a frame to absorb energy. Walls that resist sideways forces are arranged symmetrically, so that the building does not twist. A ground floor left open for parking or shops is a common weakness. Existing buildings can sometimes be strengthened by adding diagonal braces, or by fixing walls firmly to their foundations so that they do not slide off."
+     },
+     {
+      "label": "G",
+      "text": "More ambitious techniques separate a building from the shaking. In base isolation, the structure rests on large pads of layered rubber and steel, which deform while the floors above move slowly and almost as a single block. Hospitals, which must continue working after a disaster, are frequent candidates. Very tall towers may instead carry a tuned damper, a heavy weight near the top that swings against the motion. Neither method is cheap, and in much of the world the more urgent need is simply for ordinary houses to be built according to sound rules, with builders who have been trained to follow them. Simple measures inside the home, such as fixing tall furniture to walls, also prevent many injuries at very little expense."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A measure based on what happens at each location"
+       },
+       {
+        "key": "ii",
+        "text": "How the movement is detected and located"
+       },
+       {
+        "key": "iii",
+        "text": "The cost of rebuilding after a disaster"
+       },
+       {
+        "key": "iv",
+        "text": "Why the nature of the soil changes the outcome"
+       },
+       {
+        "key": "v",
+        "text": "The types of wave released by a slipping fault"
+       },
+       {
+        "key": "vi",
+        "text": "Attempts to predict when the next shock will come"
+       },
+       {
+        "key": "vii",
+        "text": "Problems with an early way of expressing size"
+       },
+       {
+        "key": "viii",
+        "text": "Designing structures that bend without falling"
+       },
+       {
+        "key": "ix",
+        "text": "Devices that reduce how much a building is shaken"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "It explains the seismometer and how readings fix the location."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "why": "It describes Richter's scale and why it fails for very large events."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "i",
+        "why": "It explains intensity, which is assigned to each place by observed effects."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "iv",
+        "why": "It shows how soft or saturated ground changes what happens."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "viii",
+        "why": "It is about ductility and preventing collapse."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "ix",
+        "why": "It describes base isolation and tuned dampers."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G. You may use any letter more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "the reason why the last waves to arrive often cause great harm",
+        "answer": "A",
+        "why": "Paragraph A: surface waves die away more gradually with distance."
+       },
+       {
+        "n": 21,
+        "q": "an example of a feature that makes a building vulnerable",
+        "answer": "F",
+        "why": "Paragraph F: an open ground floor is a common weakness."
+       },
+       {
+        "n": 22,
+        "q": "a reference to ground that temporarily acts like a fluid",
+        "answer": "E",
+        "why": "Paragraph E: the ground behaves briefly like a liquid."
+       },
+       {
+        "n": 23,
+        "q": "a type of building that needs to stay in use after an earthquake",
+        "answer": "G",
+        "why": "Paragraph G: hospitals must continue working after a disaster."
+       }
+      ],
+      "reuse": true
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 24,
+        "before": "Modern seismometers can detect movements smaller than the width of an",
+        "after": "",
+        "answers": [
+         "atom"
+        ],
+        "why": "Paragraph B: movements smaller than the width of an atom."
+       },
+       {
+        "n": 25,
+        "before": "Moment magnitude takes into account the",
+        "after": "of the rock.",
+        "answers": [
+         "stiffness"
+        ],
+        "why": "Paragraph C: the stiffness of the rock."
+       },
+       {
+        "n": 26,
+        "before": "Most building codes aim above all to prevent",
+        "after": "rather than all damage.",
+        "answers": [
+         "collapse"
+        ],
+        "why": "Paragraph F: the aim is not to avoid all damage but to prevent collapse."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Is competition good for children?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Ask a group of parents whether competition is good for children and the answers tend to arrive quickly and with some heat. One side holds that life is competitive and that children had better get used to it; the other that ranking the young against one another teaches most of them that they are not good enough. Both positions treat competition as a single thing that is either healthy or harmful. I believe this is the wrong question. What matters is the conditions under which children compete, and these are largely in the hands of adults. Schools and sports clubs, caught between the two camps, often swing from one policy to the other, introducing league tables one year and abandoning sports day the next."
+     },
+     {
+      "label": "B",
+      "text": "It is worth admitting what can be said against it. Studies of classrooms have repeatedly suggested that when rewards are limited, so that one pupil's success requires another's failure, some children stop trying. They conclude, quite rationally, that effort will not be enough. Others avoid difficult tasks in order to protect their position. A child who is praised mainly for winning has every reason to choose opponents who are easy to beat. These are serious effects, and those who dismiss them as softness have not looked closely. It matters too that the children most affected are often those who had least confidence to begin with, so that a system meant to motivate everyone may in practice motivate mainly the few who already expect to succeed."
+     },
+     {
+      "label": "C",
+      "text": "Yet the case for abolishing contests is weaker than it first appears. Children invent competitions without any encouragement, racing to the end of the road or arguing over who can hold their breath longest. In doing so they discover something about their own abilities that cannot easily be learned alone. A well-matched opponent provides information, and a reason to persist, that practice in isolation does not. Schools that remove every score do not remove comparison; children know perfectly well who reads fastest. What disappears is the chance to talk openly about how one deals with coming second. A child who has never been beaten at anything may have no idea what to do the first time it happens, and it is surely better for that first experience to come when an adult is nearby and nothing important is at stake."
+     },
+     {
+      "label": "D",
+      "text": "The research that I find most persuasive distinguishes between two attitudes. Some competitors are chiefly concerned with improving, and treat a rival as a measure and a spur. Others are chiefly concerned with being seen to be superior. The first group generally report enjoying their activity and staying with it, even after losses. The second are more likely to become anxious, to bend rules and to give up. These attitudes are not fixed at birth. A coach who asks a player what she did better than last week is cultivating one of them; a parent whose first question in the car is \"Did you win?\" is cultivating the other. The words need not be elaborate. What counts is which question comes first, and how often, because children are quick to notice what the adults around them really care about. Praise for a brave attempt carries little weight if the face of the person giving it shows disappointment."
+     },
+     {
+      "label": "E",
+      "text": "Age also matters, although not in the way often claimed. It is sometimes said that children under eight should not compete at all because they cannot understand it. Young children are certainly inclined to believe that the winner must have tried hardest, and they struggle to separate effort from talent. This seems to me a reason to keep the stakes very low and the groups mixed, not a reason to forbid games with winners. A board game at the kitchen table, lost and then immediately played again, is an excellent place to learn that defeat is temporary. Adults can also help by pointing out, without fuss, that luck played a part, which children of this age find surprisingly comforting."
+     },
+     {
+      "label": "F",
+      "text": "Organised youth sport is where I am least comfortable. In many towns, children are sorted into ability squads at nine or ten, on the basis of differences that often reflect little more than which of them was born earlier in the school year. Those selected receive better coaching and so pull further ahead, which appears to confirm the wisdom of the choice. Those left out frequently stop playing. Whatever this is, it is not a fair contest. I would postpone such selection until well into the teenage years, and I suspect that clubs would end up with more good adult players, not fewer, although I cannot prove it. Defenders of early selection reply that talented children need strong opponents. That is true, but it can be arranged for an afternoon or a month without shutting the door on everyone else."
+     },
+     {
+      "label": "G",
+      "text": "Some schools have tried replacing contests between individuals with contests between teams whose membership changes every few weeks. This seems promising, since each child experiences winning and losing and has to cooperate with former opponents. Teachers who use the method report that arguments about fairness become less bitter after a few rounds, perhaps because nobody has to carry the label of loser for long. It is not a complete answer, because a weak player can still be made to feel responsible for a team's defeat. No arrangement removes the need for an adult who is paying attention. That, I would argue, is the real difficulty: designing a tournament takes an afternoon, whereas responding well to a child in tears takes patience every week for years."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "The usual argument between parents is framed in an unhelpful way.",
+        "answer": "YES",
+        "why": "Paragraph A: \"I believe this is the wrong question.\""
+       },
+       {
+        "n": 28,
+        "q": "Worries that limited rewards discourage some pupils can safely be ignored.",
+        "answer": "NO",
+        "why": "Paragraph B calls these serious effects."
+       },
+       {
+        "n": 29,
+        "q": "Removing scores stops children comparing themselves with each other.",
+        "answer": "NO",
+        "why": "Paragraph C says schools that remove scores do not remove comparison."
+       },
+       {
+        "n": 30,
+        "q": "Boys are more likely than girls to want to be seen as superior.",
+        "answer": "NOT GIVEN",
+        "why": "The writer describes two attitudes but never compares boys with girls."
+       },
+       {
+        "n": 31,
+        "q": "Selecting children for ability squads should be delayed until they are considerably older.",
+        "answer": "YES",
+        "why": "Paragraph F: the writer would postpone it until well into the teenage years."
+       },
+       {
+        "n": 32,
+        "q": "Schools with changing teams should give prizes to the winning side.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph G discusses changing teams but says nothing about prizes."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "What does the writer say children gain from a well-matched opponent?",
+        "options": [
+         "A a chance to practise alone",
+         "B a reason to keep going",
+         "C protection from comparison",
+         "D an easy way to win praise"
+        ],
+        "answer": "B",
+        "why": "Paragraph C: it provides information and a reason to persist."
+       },
+       {
+        "n": 34,
+        "q": "The examples of the coach and the parent are used to show that",
+        "options": [
+         "A adults help to shape a child's attitude to competing",
+         "B children's attitudes are decided at birth",
+         "C coaches understand children better than parents do",
+         "D losing should never be discussed"
+        ],
+        "answer": "A",
+        "why": "Paragraph D: the attitudes are not fixed and each adult cultivates one."
+       },
+       {
+        "n": 35,
+        "q": "Regarding children under eight, the writer believes that",
+        "options": [
+         "A they should be grouped by ability",
+         "B they understand talent better than effort",
+         "C they should not play games with winners",
+         "D games should carry little at stake"
+        ],
+        "answer": "D",
+        "why": "Paragraph E argues for very low stakes and mixed groups."
+       },
+       {
+        "n": 36,
+        "q": "In the final paragraph, the writer says the hardest part is",
+        "options": [
+         "A organising tournaments",
+         "B giving steady adult attention over a long period",
+         "C finding opponents of equal skill",
+         "D keeping teams the same size"
+        ],
+        "answer": "B",
+        "why": "Paragraph G: responding well takes patience every week for years."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "summary",
+      "title": "Youth sport",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 37,
+        "before": "In many towns, young players are divided into squads according to",
+        "after": "",
+        "answers": [
+         "ability"
+        ],
+        "why": "Paragraph F: \"sorted into ability squads\"."
+       },
+       {
+        "n": 38,
+        "before": "The differences used may mainly show who was born",
+        "after": "in the school year.",
+        "answers": [
+         "earlier"
+        ],
+        "why": "Paragraph F: which of them was born earlier."
+       },
+       {
+        "n": 39,
+        "before": "The chosen children get superior",
+        "after": "and improve further,",
+        "answers": [
+         "coaching"
+        ],
+        "why": "Paragraph F: those selected receive better coaching."
+       },
+       {
+        "n": 40,
+        "before": "while many of the others frequently stop",
+        "after": "altogether.",
+        "answers": [
+         "playing"
+        ],
+        "why": "Paragraph F: those left out frequently stop playing."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The pie charts below show the percentage of workers employed in six sectors in one region in 1980 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "pie",
+    "title": "Employment by sector, 1980 and 2020",
+    "xLabel": "Sector",
+    "yLabel": "Share of workers",
+    "unit": "%",
+    "categories": [
+     "Agriculture",
+     "Manufacturing",
+     "Construction",
+     "Retail and hospitality",
+     "Health and education",
+     "Business and finance"
+    ],
+    "series": [
+     {
+      "name": "1980",
+      "values": [
+       14,
+       31,
+       8,
+       20,
+       15,
+       12
+      ]
+     },
+     {
+      "name": "2020",
+      "values": [
+       4,
+       14,
+       7,
+       24,
+       28,
+       23
+      ]
+     }
+    ]
+   },
+   "model": "The two pie charts compare how the workforce of one region was divided among six sectors in 1980 and forty years later.\n\nOverall, there was a clear shift away from producing goods and towards services. Manufacturing was the largest employer at the start of the period, whereas health and education held this position by the end.\n\nIn 1980, almost a third of workers, 31%, were in manufacturing, followed by retail and hospitality with 20%. By 2020, however, the share in manufacturing had fallen to just 14%. Agriculture declined even more sharply in relative terms, from 14% to only 4%.\n\nIn contrast, two service sectors which had been relatively small grew substantially. The proportion employed in health and education rose from 15% to 28%, while business and finance almost doubled, from 12% to 23%. Retail and hospitality also expanded, although more modestly, to 24%. Construction was the most stable category, accounting for 8% of jobs in 1980 and 7% in 2020.",
+   "modelNotes": [
+    "Task Achievement: a clear overview states the move towards services and the change of leading sector.",
+    "Task Achievement: all six sectors are covered with accurate figures and direct comparisons.",
+    "Coherence and Cohesion: falling and rising sectors are grouped in separate paragraphs.",
+    "Lexical Resource: phrases such as in relative terms, almost doubled and accounting for avoid repetition.",
+    "Grammatical Range and Accuracy: comparative forms, whereas and past perfect are used accurately."
+   ]
+  },
+  "task2": {
+   "prompt": "In many countries, people are now expected to continue working until a much older age than in the past. What are the reasons for this? Is it a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "In a growing number of countries, the age at which people can stop work and receive a pension is being pushed upwards. This is mainly a response to population change, and in my view it is a mixed development which is only positive if it is introduced flexibly.\n\nThe principal reason is financial. People are living considerably longer than they did when many pension systems were designed, so a retirement that was once expected to last ten years may now last twenty-five. At the same time, families are having fewer children, which means that there are fewer employees paying the taxes that support each retired person. Governments therefore face a choice between raising taxes, reducing payments or asking people to work longer, and the last of these is often the least unpopular. A second factor is that some employers, particularly in health care and engineering, cannot replace experienced staff quickly enough.\n\nThere are certainly benefits. Many people in their sixties are healthy and capable, and continuing to work can give them company, purpose and a higher income. Younger colleagues may also learn a great deal from them. However, these advantages are not shared equally. An office manager might happily carry on until seventy, whereas a bricklayer or a care assistant may be physically exhausted long before then. Forcing such people to continue is likely to damage their health and could simply move the cost from pensions to sickness benefits.\n\nIn conclusion, later retirement is driven chiefly by longer lives and shrinking workforces. I regard it as reasonable, but not wholly positive unless those in demanding jobs are allowed to retire earlier or move into lighter roles.",
+   "modelNotes": [
+    "Task Response: both questions are answered directly and the position is clear from the introduction.",
+    "Task Response: ideas are developed with specific contrasts such as the office manager and the bricklayer.",
+    "Coherence and Cohesion: one paragraph for reasons, one for evaluation, with a consistent conclusion.",
+    "Lexical Resource: topic language such as pension systems, workforces and sickness benefits is natural.",
+    "Grammatical Range and Accuracy: relative clauses, modals and conditionals are used with good control."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you live in a house or a flat?",
+    "sample": "I live in a flat on the second floor of a fairly small block. It isn't very spacious, but it gets plenty of light and it's close to the shops."
+   },
+   {
+    "q": "What do you like most about your home?",
+    "sample": "Probably the kitchen, because there's a table by the window where I can sit with a coffee. It's the calmest spot in the whole place."
+   },
+   {
+    "q": "Is there anything you would change about it?",
+    "sample": "I'd add more storage if I could. I seem to have boxes under the bed and behind the sofa, which drives me a bit mad."
+   },
+   {
+    "q": "Do you enjoy reading?",
+    "sample": "I do, although I go through phases. When work is busy I might only manage a few pages before I fall asleep."
+   },
+   {
+    "q": "What kind of things do you usually read?",
+    "sample": "Mostly crime novels and the occasional biography. I like something with a strong story, because it helps me switch off."
+   },
+   {
+    "q": "Do you prefer paper books or reading on a screen?",
+    "sample": "Paper, if I have the choice. I stare at a screen all day, so holding an actual book feels like a proper break."
+   },
+   {
+    "q": "Did someone read to you when you were young?",
+    "sample": "Yes, my dad did most nights. He put on different voices for every character, and I used to beg him for one more chapter."
+   },
+   {
+    "q": "Do you think you will read more in the future?",
+    "sample": "I hope so. I've been meaning to join a reading group, which would probably force me to finish things."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a piece of technology that you find difficult to use.",
+   "points": [
+    "what it is",
+    "when you have to use it",
+    "what makes it difficult",
+    "and explain how you feel when you use it"
+   ],
+   "sample": "The thing I'd like to talk about is the heating control in my flat. It sounds ridiculously simple, but honestly, it defeats me every single autumn.\n\nIt's a small white panel on the wall in the hallway, with a tiny screen and four buttons. I suppose I only really have to deal with it when the weather changes, so roughly twice a year, and also whenever there's a power cut and it forgets everything.\n\nWhat makes it so awkward is that none of the buttons does just one thing. The same button can change the time, the temperature or the day, depending on how long you hold it down. The symbols are no help either. There's one that looks like a little house with a line through it, and I still have no idea what it means. I did have the instructions once, but they were printed in very small type and I think they went out with the recycling.\n\nSo when I use it, I start off feeling quite confident, and after about five minutes I'm muttering at the wall. More than anything I feel a bit foolish, because I use complicated software at work without any problem. In the end I usually ask my neighbour, who's in her seventies and sorts it out in seconds, which doesn't exactly help my pride. I really ought to replace it with something with a proper dial.",
+   "notes": [
+    "Chooses an ordinary object and gives it concrete detail, which keeps the talk fluent.",
+    "Covers all four points in order with clear signposting.",
+    "Uses natural spoken phrases such as it defeats me and doesn't exactly help my pride.",
+    "Mixes present habits with a past detail about the lost instructions."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do some older people find new technology hard to use?",
+    "sample": "I think a lot of it comes down to familiarity rather than ability. If you didn't grow up tapping screens, you don't know the unwritten rules, like what a particular icon means. There's also a fear of breaking something, so people hesitate to experiment. And designers tend to be young, so they don't always think about small text or fiddly buttons."
+   },
+   {
+    "q": "How can families help older relatives with technology?",
+    "sample": "Patience is the main thing. It's very tempting to grab the phone and do it for them, but then nothing is learned. I'd let them press the buttons themselves and write down the steps in their own words. Little and often probably works better than one long lesson."
+   },
+   {
+    "q": "Should companies be required to make products easier to use?",
+    "sample": "For essential services, I'd say yes. If banking or medical appointments move online, people shouldn't be shut out just because an app is confusing. For things like games, I don't think it matters so much. The market can sort that out."
+   },
+   {
+    "q": "Do you think older people will struggle less with technology in the future?",
+    "sample": "To some extent, because today's adults are used to learning new systems. But technology won't stand still, so I suspect my generation will be baffled by something we can't even imagine yet. The gap may just move rather than disappear."
+   },
+   {
+    "q": "Is it possible to rely too much on technology?",
+    "sample": "Definitely. When a payment system goes down, some shops can't sell anything at all, which shows how fragile it can be. On a personal level, I can't remember a single phone number any more. It's convenient, but it's sensible to have a backup."
+   }
+  ]
+ }
+}

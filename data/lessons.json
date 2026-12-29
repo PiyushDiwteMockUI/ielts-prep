@@ -1,0 +1,3953 @@
+{
+ "lessons": [
+  {
+   "id": "x-format",
+   "skill": "exam",
+   "title": "How the Academic test works",
+   "minutes": 10,
+   "summary": "The four sections, their timings and question counts, and how your band is decided.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "IELTS Academic has four sections: Listening, Reading, Writing and Speaking. You get a band for each, from 0 to 9, and an overall band that is the average of the four, reported in whole or half bands. To aim for 7 overall, you do not need 7 in everything, but a weak section pulls the average down."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "The four sections",
+     "items": [
+      {
+       "label": "Listening",
+       "note": "4 parts, 40 questions, about 30 minutes. Each recording is played once."
+      },
+      {
+       "label": "Reading",
+       "note": "3 passages, 40 questions, 60 minutes. No extra time to transfer answers."
+      },
+      {
+       "label": "Writing",
+       "note": "2 tasks, 60 minutes. Task 1 at least 150 words, Task 2 at least 250 words."
+      },
+      {
+       "label": "Speaking",
+       "note": "An interview with an examiner, 11 to 14 minutes in three parts."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Listening and Reading are marked by the number of correct answers out of 40, which is then converted to a band. No marks are taken away for a wrong answer. Writing and Speaking are marked by trained examiners against four criteria each, and each criterion counts equally."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "What examiners mark in Writing",
+     "items": [
+      {
+       "label": "Task Achievement (Task 1) or Task Response (Task 2)",
+       "note": "Did you do exactly what the task asked, fully and clearly?"
+      },
+      {
+       "label": "Coherence and Cohesion",
+       "note": "Is the answer logically organised and easy to follow?"
+      },
+      {
+       "label": "Lexical Resource",
+       "note": "Is your vocabulary varied, precise and correctly spelled?"
+      },
+      {
+       "label": "Grammatical Range and Accuracy",
+       "note": "Do you use a mix of structures with few errors?"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "What examiners mark in Speaking",
+     "items": [
+      {
+       "label": "Fluency and Coherence",
+       "note": "Can you keep going and link ideas without long pauses?"
+      },
+      {
+       "label": "Lexical Resource",
+       "note": "Can you find the words you need and rephrase when you cannot?"
+      },
+      {
+       "label": "Grammatical Range and Accuracy",
+       "note": "Do you vary your sentences and keep errors low?"
+      },
+      {
+       "label": "Pronunciation",
+       "note": "Are you easy to understand, with natural stress and rhythm?"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Working out an overall band",
+     "steps": [
+      "Suppose your section bands are Listening 7.5, Reading 7, Writing 6 and Speaking 6.5.",
+      "Add them: 7.5 + 7 + 6 + 6.5 = 27.",
+      "Divide by four: 27 / 4 = 6.75.",
+      "The overall band is reported to a whole or half band, and an average ending in .75 is rounded up, so this candidate receives 7.",
+      "Notice that Writing is the weakest section. Raising it to 6.5 would give a safer margin."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "The graph shows about sales. Sales is going up a lot.",
+       "note": "The graph illustrates sales figures, which rose sharply over the period."
+      },
+      {
+       "label": "I agree with this because it is good for people.",
+       "note": "I largely agree, mainly because the policy would widen access to healthcare."
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Task 2 is worth twice as much as Task 1 in your Writing band, so never let Task 1 take its time.",
+      "Answer every Listening and Reading question. A guess costs nothing.",
+      "On paper, Listening gives transfer time at the end. On computer, you get 2 minutes to check.",
+      "Reading gives no transfer time, so write answers on the answer sheet as you go.",
+      "Examiners reward what you show them. A safe, narrow answer limits your band even if it has no mistakes.",
+      "Check your test centre's rules before the day, including what identification to bring."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "x-timing",
+   "skill": "exam",
+   "title": "Time management across the test",
+   "minutes": 10,
+   "summary": "A plan for every minute of Reading and Writing, and what to do in the pauses in Listening and Speaking.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Most candidates who miss their target band do not run out of English. They run out of time, usually on the third reading passage or on Writing Task 2. Decide your timings before the test and keep to them."
+    },
+    {
+     "type": "infographic",
+     "kind": "split",
+     "title": "Reading: 60 minutes",
+     "items": [
+      {
+       "label": "Passage 1",
+       "value": 17,
+       "note": "The most direct passage. Bank these marks quickly."
+      },
+      {
+       "label": "Passage 2",
+       "value": 20,
+       "note": "More detail and matching tasks."
+      },
+      {
+       "label": "Passage 3",
+       "value": 23,
+       "note": "The densest argument. It needs the most time."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "split",
+     "title": "Writing: 60 minutes",
+     "items": [
+      {
+       "label": "Task 1",
+       "value": 20,
+       "note": "2 to 3 minutes planning, 15 writing, 2 checking."
+      },
+      {
+       "label": "Task 2",
+       "value": 40,
+       "note": "5 minutes planning, 30 writing, 5 checking."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In Listening you cannot control the clock, but you can control your attention. Use every pause to read ahead, mark key words and predict the kind of answer. In Speaking the examiner keeps time, so your job is to give answers of a sensible length."
+    },
+    {
+     "type": "example",
+     "title": "Rescuing a reading paper that is running late",
+     "steps": [
+      "You look at the clock: 40 minutes have gone and you have just started passage 3. You have 20 minutes, not 23.",
+      "Read the title and the first sentence of each paragraph, about 90 seconds in total.",
+      "Do the questions that have names, numbers or dates first, because you can scan for them.",
+      "Give any single question no more than about 90 seconds. Guess, mark it and move on.",
+      "With 1 minute left, fill every empty space."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "The 17, 20 and 23 minute split is advice, not a rule. Adjust it after timed practice.",
+      "If passage 1 takes 14 minutes, carry the spare time forward to passage 3.",
+      "Write Task 2 first if you tend to run out of time, but put each answer in the correct place.",
+      "Know what 250 words looks like in your own handwriting, so you do not count word by word.",
+      "An unfinished essay loses more than an essay with a few small errors. Always write a conclusion.",
+      "Do not rub out in Writing. A single line through a mistake is faster."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "In the last minutes, I am rewriting my introduction to make it perfect.",
+       "note": "In the last minutes, I am checking verb endings, articles and plurals."
+      },
+      {
+       "label": "I stay on a hard question until I am certain.",
+       "note": "I choose the most likely answer, mark it and return if time allows."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-form",
+   "skill": "listening",
+   "title": "Form and note completion",
+   "minutes": 15,
+   "summary": "Part 1 technique: predicting answers, catching corrections, and writing spellings and numbers correctly.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Part 1 is usually a conversation in an everyday setting, such as a booking or an enquiry, and you complete a form or a set of notes. The language is simple. Marks are lost through spelling, numbers, word limits and missed corrections."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Read the word limit",
+       "note": "Two words means two. A longer answer is marked wrong even if it contains the right one."
+      },
+      {
+       "label": "Predict each gap",
+       "note": "Decide whether you need a name, number, date, price or ordinary noun."
+      },
+      {
+       "label": "Listen for the paraphrase",
+       "note": "The form may say cost while the speaker says charge."
+      },
+      {
+       "label": "Wait for the final answer",
+       "note": "Speakers often correct themselves."
+      },
+      {
+       "label": "Check spelling and plurals",
+       "note": "Do this as soon as the part ends."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Catching a correction",
+     "steps": [
+      "The note reads: Delivery day: ______.",
+      "You predict a day of the week or a date.",
+      "You hear: We could bring it on Tuesday. Oh, sorry, the van is full then, so it will be Thursday.",
+      "Tuesday is the distractor, because it is withdrawn. The answer is Thursday.",
+      "Write it with a capital letter and check the spelling."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Do (left) and avoid (right)",
+     "items": [
+      {
+       "label": "Write 25",
+       "note": "Writing twenty five pounds when the pound sign is already printed"
+      },
+      {
+       "label": "Copy the spelling you hear letter by letter",
+       "note": "Guessing a surname from its sound"
+      },
+      {
+       "label": "Keep the plural s if you hear it",
+       "note": "Dropping final sounds"
+      },
+      {
+       "label": "Write 7.30 as digits",
+       "note": "Writing half past seven when a number is allowed"
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "script": "Hello, this is a message for Ms Pearce. Let me just check I have your name right. Pearce, that's P-E-A-R-C-E. It's Jordan from the arts centre, about your booking. You asked for the beginners' pottery course, not the painting one, and I'm pleased to say there is a place. You wanted Monday evenings, but that group is now full, so we have moved you to Wednesday. I hope that still suits you. A quick note about the time. The leaflet says 6, but that is last year's leaflet, I'm afraid. This term we start at 7 and finish at about 9. The full fee is 95 pounds. However, as you live in the town, you get a small discount, so you pay 85 pounds, and that includes clay and the use of the kiln. You don't need to buy any tools. We provide aprons too, but they only cover the front, so please bring an old shirt that you don't mind getting dirty. Finally, parking. The car park next to the centre closes at six, so the best place to park is behind the library. It's free in the evenings and only two minutes away. See you soon.",
+     "accent": "en-GB",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+       "wordLimit": "ONE WORD AND/OR A NUMBER",
+       "layout": "notes",
+       "title": "Evening class booking",
+       "items": [
+        {
+         "n": 1,
+         "before": "Customer surname:",
+         "after": "",
+         "answers": [
+          "pearce"
+         ],
+         "why": "The speaker says: Pearce, that's P-E-A-R-C-E."
+        },
+        {
+         "n": 2,
+         "before": "Course: beginners'",
+         "after": "",
+         "answers": [
+          "pottery"
+         ],
+         "why": "You hear: the beginners' pottery course, not the painting one."
+        },
+        {
+         "n": 3,
+         "before": "Day of classes:",
+         "after": "",
+         "answers": [
+          "wednesday"
+         ],
+         "why": "Monday is full, so the speaker says: we have moved you to Wednesday."
+        },
+        {
+         "n": 4,
+         "before": "Start time:",
+         "after": "pm",
+         "answers": [
+          "7",
+          "seven"
+         ],
+         "why": "You hear: we start at 7, not 6 as printed in the leaflet."
+        },
+        {
+         "n": 5,
+         "before": "Total fee: £",
+         "after": "",
+         "answers": [
+          "85"
+         ],
+         "why": "The fee was 95, but with the discount: you pay 85 pounds."
+        },
+        {
+         "n": 6,
+         "before": "Bring an old",
+         "after": "",
+         "answers": [
+          "shirt"
+         ],
+         "why": "You hear: please bring an old shirt. Aprons are provided."
+        },
+        {
+         "n": 7,
+         "before": "Park behind the",
+         "after": "",
+         "answers": [
+          "library"
+         ],
+         "why": "You hear: the best place to park is behind the library."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Say the alphabet and practise the pairs that sound alike: A and E, E and I, G and J, M and N.",
+      "Double letters and the word double are common: double T means TT.",
+      "Oh and zero both mean 0 in phone numbers and codes.",
+      "Listen for trigger phrases that signal a change: actually, sorry, I tell a lie, that was last year.",
+      "Answers come in the order of the questions. If you hear the answer to question 5, leave question 4 and move on.",
+      "British and American spellings are both accepted, but be consistent and accurate."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-mcq",
+   "skill": "listening",
+   "title": "Multiple choice and distractors",
+   "minutes": 15,
+   "summary": "How wrong options are built, and how to choose by meaning instead of matching words.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In listening multiple choice, you usually hear all the options mentioned. Hearing a word from an option proves nothing. The right answer is the option whose meaning matches what the speaker finally says, often in different words."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Three common kinds of distractor",
+     "items": [
+      {
+       "label": "Changed plan",
+       "note": "An option that was true before but is not now."
+      },
+      {
+       "label": "Wrong speaker or wrong time",
+       "note": "Something true of another person, place or year."
+      },
+      {
+       "label": "Half true",
+       "note": "Part of the option is right and one word such as all, only or first makes it wrong."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Read the question stem",
+       "note": "Underline what exactly is asked: the main reason, the first step, the present situation."
+      },
+      {
+       "label": "Reduce each option",
+       "note": "Give each one a two or three word label."
+      },
+      {
+       "label": "Listen to the whole point",
+       "note": "Do not answer on the first mention."
+      },
+      {
+       "label": "Eliminate",
+       "note": "Cross out options that are denied or replaced."
+      },
+      {
+       "label": "Commit and move on",
+       "note": "The next question starts at once."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Eliminating by meaning",
+     "steps": [
+      "Question: Why did the club move? A higher rent, B more members, C poor transport.",
+      "You hear: People assume it was the money, but the rent was actually reasonable. We simply couldn't fit everyone in any more.",
+      "A is mentioned and then denied.",
+      "C is not mentioned at all.",
+      "B matches in other words: could not fit everyone in means more members. The answer is B."
+     ]
+    },
+    {
+     "type": "practice",
+     "script": "Welcome, everyone, and thank you for volunteering at the botanical garden. First, a date for your diaries. We will be closed for most of January. People often think that's because of the frost, but cold weather has never stopped us. It's simply that the workers need an empty site so they can lay the paths again. Now, the guided walks. If you helped last year, you'll remember that we used to meet at the main gate. That caused queues, so this year the walks set off from the glasshouse, and they still finish down by the lake. When you lead a group, visitors will ask what they're allowed to do. They're welcome to take photographs, and picnics are fine on the grass. What we do ask is that they leave seeds where they find them, because we collect them ourselves in autumn. About courses. I expect the new bee keeping sessions to do well, and the plant drawing classes filled up slowly but surely. The one with a waiting list last year, though, was growing your own vegetables. Lastly, people will ask about membership. Courses aren't free for members, I'm afraid, and parking costs nothing for anyone, but members do pay less in the café.",
+     "accent": "en-AU",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the correct letter, A, B or C.",
+       "items": [
+        {
+         "n": 1,
+         "q": "The main reason the garden is closed in January is",
+         "options": [
+          "A repairs to the paths.",
+          "B cold weather.",
+          "C a shortage of staff."
+         ],
+         "answer": "A",
+         "why": "The speaker says frost is not the problem; the closure is so that workers can lay the paths again."
+        },
+        {
+         "n": 2,
+         "q": "This year, the guided walks begin at",
+         "options": [
+          "A the main gate.",
+          "B the glasshouse.",
+          "C the lake."
+         ],
+         "answer": "B",
+         "why": "They used to meet at the main gate, but this year the walks set off from the glasshouse."
+        },
+        {
+         "n": 3,
+         "q": "Visitors are asked not to",
+         "options": [
+          "A take photographs.",
+          "B bring food.",
+          "C pick up seeds."
+         ],
+         "answer": "C",
+         "why": "Photographs and picnics are welcome, but please leave seeds on the ground."
+        },
+        {
+         "n": 4,
+         "q": "The most popular course last year was about",
+         "options": [
+          "A growing vegetables.",
+          "B keeping bees.",
+          "C drawing plants."
+         ],
+         "answer": "A",
+         "why": "Bee keeping is new and drawing filled slowly; the vegetable course had a waiting list."
+        },
+        {
+         "n": 5,
+         "q": "Members get",
+         "options": [
+          "A free parking.",
+          "B a discount in the café.",
+          "C free entry to all courses."
+         ],
+         "answer": "B",
+         "why": "Courses are not free and parking is free for everyone; members pay less in the café."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Words copied exactly from an option are more often a trap than an answer. Expect the right one to be paraphrased.",
+      "Watch for reversals: but, however, in the end, as it turns out.",
+      "People assume, you might think and originally usually introduce something false.",
+      "If you miss one, choose quickly and listen for the next question. One lost mark is better than three.",
+      "In choose TWO questions, both letters are needed for both marks, and the order does not matter."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-map",
+   "skill": "listening",
+   "title": "Map and plan labelling",
+   "minutes": 15,
+   "summary": "Fix your starting point, follow direction language and place each location on the plan.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In a labelling task you see a plan with some places named and others marked with letters, and a speaker guides you round it. Before the recording starts, find the entrance, note which way is north or which side is left, and name the fixed places. They are your landmarks."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Find where you start",
+       "note": "Usually an entrance, gate or reception desk."
+      },
+      {
+       "label": "Say the landmarks to yourself",
+       "note": "The speaker will use them to reach the lettered places."
+      },
+      {
+       "label": "Move your pencil",
+       "note": "Keep it on the plan and follow the route."
+      },
+      {
+       "label": "Think as the walker",
+       "note": "Left and right change when you turn round."
+      },
+      {
+       "label": "Label and continue",
+       "note": "The next place is usually described from this one."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Phrase (left) and meaning (right)",
+     "items": [
+      {
+       "label": "opposite",
+       "note": "facing, on the other side"
+      },
+      {
+       "label": "next to, adjacent to",
+       "note": "directly beside"
+      },
+      {
+       "label": "at the far end",
+       "note": "as far from the start as possible"
+      },
+      {
+       "label": "bear left",
+       "note": "go slightly left"
+      },
+      {
+       "label": "beyond",
+       "note": "on the other side of, further on"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Following two steps",
+     "steps": [
+      "You start at the bottom of the plan, facing up.",
+      "You hear: Go straight ahead past the desk, and the first room on your right is the store.",
+      "Facing up the page, your right is the right of the page.",
+      "You then hear: Opposite the store is the office. So the office is on the left side, level with the store."
+     ]
+    },
+    {
+     "type": "practice",
+     "script": "Good morning, and welcome to the town library. I'll explain where everything is from here at the entrance, so look straight up the corridor. As you come in, the first room on your left is the café. We open it half an hour before the rest of the building, so feel free to use it early. Directly opposite the café, on your right, is the children's room. It can get lively in there on Saturdays, so if you want to work quietly, choose somewhere else. A good choice is the study area. To reach it, walk past the café and it's the next room on the left. Bags can stay with you, but please keep phones on silent. Now carry on up the corridor. You'll pass the toilets on your left and the stairs on your right. The stairs lead to the lending collection, which I'll show you later. Keep going to the far end. There, on the right-hand side, you'll find the computer room. You need a library card to log in, and sessions last one hour. Finally, facing the computer room, on the far left, is the local history room, with old maps and newspapers. It's only staffed in the afternoons.",
+     "accent": "en-GB",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Label the plan. Write the correct letter, A to G. You will not need every letter.",
+       "options": [
+        {
+         "key": "A",
+         "text": "Room A"
+        },
+        {
+         "key": "B",
+         "text": "Room B"
+        },
+        {
+         "key": "C",
+         "text": "Room C"
+        },
+        {
+         "key": "D",
+         "text": "Room D"
+        },
+        {
+         "key": "E",
+         "text": "Room E"
+        },
+        {
+         "key": "F",
+         "text": "Room F"
+        },
+        {
+         "key": "G",
+         "text": "Room G"
+        }
+       ],
+       "figure": {
+        "type": "plan",
+        "w": 100,
+        "h": 70,
+        "title": "Town library, ground floor",
+        "notes": "Entrance at bottom. Corridor runs from bottom to top.",
+        "shapes": [
+         {
+          "x": 5,
+          "y": 50,
+          "w": 30,
+          "h": 14,
+          "label": "B"
+         },
+         {
+          "x": 5,
+          "y": 34,
+          "w": 30,
+          "h": 14,
+          "label": "C"
+         },
+         {
+          "x": 5,
+          "y": 4,
+          "w": 30,
+          "h": 14,
+          "label": "D"
+         },
+         {
+          "x": 65,
+          "y": 50,
+          "w": 30,
+          "h": 14,
+          "label": "E"
+         },
+         {
+          "x": 65,
+          "y": 34,
+          "w": 30,
+          "h": 14,
+          "label": "F"
+         },
+         {
+          "x": 65,
+          "y": 4,
+          "w": 30,
+          "h": 14,
+          "label": "G"
+         },
+         {
+          "x": 38,
+          "y": 4,
+          "w": 24,
+          "h": 8,
+          "label": "A"
+         },
+         {
+          "x": 38,
+          "y": 65,
+          "w": 24,
+          "h": 5,
+          "name": "Entrance"
+         },
+         {
+          "x": 5,
+          "y": 19,
+          "w": 30,
+          "h": 12,
+          "name": "Toilets"
+         },
+         {
+          "x": 65,
+          "y": 19,
+          "w": 30,
+          "h": 12,
+          "name": "Stairs"
+         }
+        ]
+       },
+       "items": [
+        {
+         "n": 1,
+         "q": "Café",
+         "answer": "B",
+         "why": "You hear: as you come in, the café is the first room on your left."
+        },
+        {
+         "n": 2,
+         "q": "Children's room",
+         "answer": "E",
+         "why": "The children's room is directly opposite the café, on your right."
+        },
+        {
+         "n": 3,
+         "q": "Study area",
+         "answer": "C",
+         "why": "Past the café, the next room on the left is the study area."
+        },
+        {
+         "n": 4,
+         "q": "Computer room",
+         "answer": "G",
+         "why": "At the far end of the corridor, on the right-hand side, is the computer room."
+        },
+        {
+         "n": 5,
+         "q": "Local history room",
+         "answer": "D",
+         "why": "Facing the computer room, on the far left, is the local history room."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Never label from a letter's position in the alphabet. Letters are placed in a mixed order.",
+      "Turn the paper if it helps you follow left and right, as long as you turn it back to write.",
+      "If you get lost, wait for a landmark you know, such as the stairs, and restart from there.",
+      "Cross off letters as you use them.",
+      "Pay attention to used to be and will be. Only the present position counts unless the question says otherwise."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-match",
+   "skill": "listening",
+   "title": "Matching in Part 3 discussions",
+   "minutes": 15,
+   "summary": "Keep track of who thinks what, and match by idea when the words are different.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Part 3 is a discussion between two or three people, often students and a tutor, about study. Matching questions give you a list of items, such as books or tasks, and a list of options, such as opinions or people. The items come in order, but the options do not."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Read the options first",
+       "note": "They are what you must recognise. Paraphrase each one."
+      },
+      {
+       "label": "Note the items in order",
+       "note": "Each item name is your signal that its answer is coming."
+      },
+      {
+       "label": "Wait for agreement",
+       "note": "One speaker may suggest and the other reject."
+      },
+      {
+       "label": "Write the letter",
+       "note": "Only write the final shared or requested view."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Option wording (left) and what you may hear (right)",
+     "items": [
+      {
+       "label": "too difficult",
+       "note": "I was lost after the first chapter"
+      },
+      {
+       "label": "out of date",
+       "note": "things have moved on since that was written"
+      },
+      {
+       "label": "useful examples",
+       "note": "the case studies really helped"
+      },
+      {
+       "label": "too general",
+       "note": "it only skims the surface"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Waiting for the second speaker",
+     "steps": [
+      "Item: the survey. Options: keep, shorten, drop.",
+      "Speaker 1: I think we should drop the survey.",
+      "Speaker 2: We'd lose our only figures. Couldn't we just ask fewer questions?",
+      "Speaker 1: Yes, that would work.",
+      "The final decision is shorten, although drop was said first."
+     ]
+    },
+    {
+     "type": "practice",
+     "script": "Hi Dr Rahman, it's Lena. You asked for an update after my meeting with Dev, so here it is. We started with the introduction. We both felt it rambles, so we agreed to cut it to about half its length. Next, the literature review. Dev wanted to add two more articles, but when we read it through again, we decided it does the job, and we're not going to touch it. The method section was a bit of a puzzle. The content is fine, but readers meet it too late, so it will now come before the background section instead of after it. Then the interview data. We only spoke to three people, and you were right that it's thin. We thought about dropping it, but in the end we're going to do four more interviews next week. The charts have been my job so far. Honestly, I'm not much good at them, and Dev enjoys that sort of thing, so he's taking them over. Last, the appendix with all our emails to the volunteers. We wondered whether to check with you, but it really adds nothing, so we're taking it out altogether. See you on Friday.",
+     "accent": "en-US",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "What did the students decide about each part of their project? Choose A to G. You may use each letter once only.",
+       "options": [
+        {
+         "key": "A",
+         "text": "make it shorter"
+        },
+        {
+         "key": "B",
+         "text": "add more evidence"
+        },
+        {
+         "key": "C",
+         "text": "move it to a different place"
+        },
+        {
+         "key": "D",
+         "text": "give it to the other student"
+        },
+        {
+         "key": "E",
+         "text": "remove it"
+        },
+        {
+         "key": "F",
+         "text": "leave it unchanged"
+        },
+        {
+         "key": "G",
+         "text": "ask the tutor about it"
+        }
+       ],
+       "items": [
+        {
+         "n": 1,
+         "q": "Introduction",
+         "answer": "A",
+         "why": "They agreed to cut it to half its length."
+        },
+        {
+         "n": 2,
+         "q": "Literature review",
+         "answer": "F",
+         "why": "Dev wanted changes, but they decided it works as it is."
+        },
+        {
+         "n": 3,
+         "q": "Method",
+         "answer": "C",
+         "why": "Lena says it will now come before the background section."
+        },
+        {
+         "n": 4,
+         "q": "Interview data",
+         "answer": "B",
+         "why": "Three interviews are not enough, so they will do more."
+        },
+        {
+         "n": 5,
+         "q": "Charts",
+         "answer": "D",
+         "why": "Lena is passing the charts to Dev."
+        },
+        {
+         "n": 6,
+         "q": "Appendix",
+         "answer": "E",
+         "why": "They agreed to take it out altogether."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Agreement words matter: exactly, fair point, I suppose so. So do soft refusals: I'm not sure about that, yes but.",
+      "Intonation shows doubt. Well, maybe is often a no.",
+      "Check whether options can be used more than once. The instructions say so.",
+      "If two options seem close, ask what the speaker would actually do next.",
+      "Speakers are identified by names used in the talk and by their voices. Note who is who in the first few lines."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "l-lecture",
+   "skill": "listening",
+   "title": "Following a Part 4 lecture",
+   "minutes": 15,
+   "summary": "Use signposting to keep your place and complete notes from a single speaker with no break.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Part 4 is an academic talk by one speaker, usually with note completion, and there is normally no pause in the middle. The notes on the page are a map of the lecture. Their headings tell you what is coming, and the speaker's signposting tells you when to move on."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Signposting to listen for",
+     "items": [
+      {
+       "label": "Opening",
+       "note": "Today I want to look at, I'll begin with"
+      },
+      {
+       "label": "New point",
+       "note": "Turning to, another factor, this brings me to"
+      },
+      {
+       "label": "Example",
+       "note": "take, a good case is, to illustrate"
+      },
+      {
+       "label": "Contrast",
+       "note": "however, yet, that said"
+      },
+      {
+       "label": "Conclusion",
+       "note": "to sum up, what this suggests"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Skim the headings",
+       "note": "Know the route before the talk starts."
+      },
+      {
+       "label": "Predict word type",
+       "note": "Noun, plural, adjective or number."
+      },
+      {
+       "label": "Hold two questions at once",
+       "note": "If you hear the second, give up the first."
+      },
+      {
+       "label": "Write what you hear",
+       "note": "Do not change the word form to your own paraphrase."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Using the words around a gap",
+     "steps": [
+      "Note: Early bridges were often damaged by ______.",
+      "The gap follows damaged by, so you need a cause, probably a noun.",
+      "You hear: Fire was a risk, of course, but what destroyed most of these structures was flooding.",
+      "The note says often damaged by, and flooding destroyed most of them. The answer is flooding, not fire."
+     ]
+    },
+    {
+     "type": "practice",
+     "script": "Today I want to look at how people kept food cold before electricity, and why that changed. I'll begin in warm climates. In many early cities, households used porous pots made of clay. Water seeped slowly to the outer surface, evaporated, and drew heat away from whatever was inside. No metal and no fuel were needed. Turning to colder regions, the obvious resource was winter itself. Workers cut blocks from frozen lakes, rather than from rivers, where moving water made the ice thin and uneven. The blocks were carried into ice houses, often partly underground, and packed in straw, which slowed melting so well that some ice lasted into late summer. This eventually became a large business. That said, it did not last. As towns grew, customers began to worry that natural ice was taken from polluted water, and factories offered a cleaner product. This brings me to the home refrigerator. The first models were noisy, but noise was not the main obstacle. They were simply far too expensive for most families, and that only changed with mass production. To sum up, the greatest effect of cheap cooling was not convenience. It was on diet, because fresh produce could now be eaten all year round.",
+     "accent": "en-AU",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "notes",
+       "title": "A short history of keeping things cold",
+       "items": [
+        {
+         "n": 1,
+         "before": "Early cities cooled food using porous pots made of",
+         "after": "",
+         "answers": [
+          "clay"
+         ],
+         "why": "You hear: porous pots made of clay."
+        },
+        {
+         "n": 2,
+         "before": "Winter ice was cut from",
+         "after": "and stored.",
+         "answers": [
+          "lakes"
+         ],
+         "why": "Blocks were cut from frozen lakes, not from rivers."
+        },
+        {
+         "n": 3,
+         "before": "Ice houses were insulated with",
+         "after": "",
+         "answers": [
+          "straw"
+         ],
+         "why": "The blocks were packed in straw."
+        },
+        {
+         "n": 4,
+         "before": "The ice trade declined partly because of concern about",
+         "after": "water.",
+         "answers": [
+          "polluted"
+         ],
+         "why": "Customers worried that natural ice came from polluted water."
+        },
+        {
+         "n": 5,
+         "before": "Early home refrigerators were too",
+         "after": "for most families.",
+         "answers": [
+          "expensive"
+         ],
+         "why": "Noise was tolerated, but they were far too expensive."
+        },
+        {
+         "n": 6,
+         "before": "Refrigeration changed people's",
+         "after": "by making fresh produce available all year.",
+         "answers": [
+          "diet"
+         ],
+         "why": "The speaker says the biggest effect was on diet."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Answers are usually nouns that carry content, and they are often stressed by the speaker.",
+      "A contrast such as rather than or not convenience but is a favourite place for a distractor.",
+      "If you are lost, look for the next heading and jump to it.",
+      "Check that the finished sentence is grammatical. It helps you catch a missing plural.",
+      "Keep your eyes on two or three questions ahead, not on the one you have just answered."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-skim",
+   "skill": "reading",
+   "title": "Skimming and scanning",
+   "minutes": 12,
+   "summary": "Get the shape of a passage quickly, then go straight to the detail each question needs.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Skimming is reading fast for the general idea. Scanning is searching for one particular thing without reading the rest. Neither replaces careful reading: they tell you where to read carefully."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "A two minute approach to any passage",
+     "items": [
+      {
+       "label": "Title and subtitle",
+       "note": "Name the topic."
+      },
+      {
+       "label": "First one or two sentences of each paragraph",
+       "note": "Note each paragraph's job in a few words."
+      },
+      {
+       "label": "Questions",
+       "note": "Underline names, numbers, dates and technical terms."
+      },
+      {
+       "label": "Scan",
+       "note": "Find those words, or their paraphrase."
+      },
+      {
+       "label": "Read closely",
+       "note": "Read two or three sentences around the spot before answering."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Easy to scan for (left) and hard to scan for (right)",
+     "items": [
+      {
+       "label": "names and capital letters",
+       "note": "general ideas such as progress"
+      },
+      {
+       "label": "years and figures",
+       "note": "opinions"
+      },
+      {
+       "label": "unusual technical terms",
+       "note": "common words repeated everywhere"
+      },
+      {
+       "label": "words in italics or quotation marks",
+       "note": "ideas likely to be paraphrased"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Mapping paragraphs",
+     "steps": [
+      "Read only the opening sentence of each paragraph.",
+      "Paragraph A begins: For most of history, salt was difficult to obtain. Note: A, scarcity.",
+      "Paragraph B begins: Two methods of production gradually spread. Note: B, methods.",
+      "A later question about evaporation almost certainly belongs to B. Go there and read closely."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "I read every word twice before I look at the questions.",
+       "note": "I skim for structure, then read closely where the questions point."
+      },
+      {
+       "label": "I search only for the exact word in the question.",
+       "note": "I search for the word and for likely synonyms."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. When the town's first public library opened in 1874, it looked little like the libraries of today. Readers chose titles from a printed list and waited while an assistant fetched them. The books themselves stayed behind a counter, and the reading room was reserved for newspapers. Children under twelve were not admitted at all.\n\nB. The system survived for almost half a century. It was Mrs Okafor, appointed librarian in the 1920s, who proposed putting the books on open shelves where anyone could handle them. Several committee members objected, predicting that theft would rise and that the shelves would soon be in disorder. She persuaded them to try the idea for twelve months. A few volumes did disappear, but loans rose by 40 per cent within the year, and the experiment quietly became permanent.\n\nC. The building has changed its purpose more than once since then. The main hall still lends books, although fewer than it did. The old reading room, once the quietest place in town, is now a recording studio that local people can book by the hour.",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the sentences. Write ONE WORD AND/OR A NUMBER from the passage for each answer.",
+       "wordLimit": "ONE WORD AND/OR A NUMBER",
+       "layout": "sentences",
+       "items": [
+        {
+         "n": 1,
+         "before": "The first public library in the town opened in",
+         "after": ".",
+         "answers": [
+          "1874"
+         ],
+         "why": "Paragraph A: the library opened in 1874."
+        },
+        {
+         "n": 2,
+         "before": "At first, books were kept behind a",
+         "after": ".",
+         "answers": [
+          "counter"
+         ],
+         "why": "Paragraph A: readers could not reach them; books stayed behind a counter."
+        },
+        {
+         "n": 3,
+         "before": "The change to open shelves was led by a librarian called Mrs",
+         "after": ".",
+         "answers": [
+          "okafor"
+         ],
+         "why": "Paragraph B names Mrs Okafor."
+        },
+        {
+         "n": 4,
+         "before": "Some committee members feared an increase in",
+         "after": ".",
+         "answers": [
+          "theft"
+         ],
+         "why": "Paragraph B: they predicted that theft would rise."
+        },
+        {
+         "n": 5,
+         "before": "Within a year, the number of loans had risen by",
+         "after": "per cent.",
+         "answers": [
+          "40",
+          "forty"
+         ],
+         "why": "Paragraph B: loans rose by 40 per cent."
+        },
+        {
+         "n": 6,
+         "before": "Today the old reading room is used as a recording",
+         "after": ".",
+         "answers": [
+          "studio"
+         ],
+         "why": "Paragraph C: it has become a recording studio."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Do not try to understand every word. An unknown word often does not affect any question.",
+      "Questions in completion and True or False tasks usually follow the order of the passage. Matching tasks usually do not.",
+      "Run your finger or pen down the margin when scanning. It stops you reading.",
+      "Write three word labels beside paragraphs. They save time later.",
+      "If a passage has headings or labelled paragraphs, use them as your map."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-tfng",
+   "skill": "reading",
+   "title": "True, False, Not Given",
+   "minutes": 15,
+   "summary": "Separate what the passage contradicts from what it simply never says.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "These questions test factual information. TRUE means the passage says the same thing. FALSE means the passage says the opposite or something that cannot be true at the same time. NOT GIVEN means the passage does not tell you either way, even if the idea seems likely."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "The decision, in order",
+     "items": [
+      {
+       "label": "Does the passage discuss this exact point?",
+       "note": "If not, the answer is NOT GIVEN."
+      },
+      {
+       "label": "Does it agree with the statement?",
+       "note": "If yes, TRUE."
+      },
+      {
+       "label": "Does it make the statement impossible?",
+       "note": "If yes, FALSE."
+      },
+      {
+       "label": "Neither?",
+       "note": "NOT GIVEN."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Word in the statement (left) and what to check (right)",
+     "items": [
+      {
+       "label": "all, every, always",
+       "note": "is there any exception?"
+      },
+      {
+       "label": "only, solely",
+       "note": "is another cause or user mentioned?"
+      },
+      {
+       "label": "first, most, best",
+       "note": "is a comparison actually made?"
+      },
+      {
+       "label": "can, may",
+       "note": "do not treat a possibility as a certainty"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Telling False from Not Given",
+     "steps": [
+      "Passage: The museum, which opened in 1990, charges adults for entry.",
+      "Statement 1: Entry to the museum is free for adults. The passage says the opposite, so FALSE.",
+      "Statement 2: Children pay less than adults. Children are never mentioned, so NOT GIVEN.",
+      "Statement 2 sounds reasonable. That is not evidence."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "The text does not say it is true, so it is false.",
+       "note": "The text neither confirms nor contradicts it, so it is not given."
+      },
+      {
+       "label": "I know from experience that this is correct.",
+       "note": "I can point to the sentence that proves it."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. The roof garden on the Linden estate began with a refusal. In 2009 residents asked the city council to fund planting on the flat roof of their block, and the request was turned down. A group of them collected the money themselves. Their first beds were shallow, because a survey showed that the roof could not support a greater weight of wet soil.\n\nB. Shallow beds ruled out fruit trees, but herbs and salad leaves did well, and so, to general surprise, did tomatoes. Some gardeners also noticed visitors that nobody had planned for. Wild bees arrived of their own accord during the second summer and have nested near the water tank ever since.\n\nC. There were practical benefits as well. Temperature records kept by one resident showed that flats on the top floor were cooler in summer than before the planting, and slightly easier to heat in winter. The garden now receives regular visitors from other neighbourhoods, many of whom ask how the project was organised and what it cost.",
+     "groups": [
+      {
+       "type": "tfng",
+       "instructions": "Do the statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+       "items": [
+        {
+         "n": 1,
+         "q": "The first roof garden on the estate was paid for by the city council.",
+         "answer": "FALSE",
+         "why": "Paragraph A: residents paid for it themselves after the council turned down their request."
+        },
+        {
+         "n": 2,
+         "q": "Soil depth on the roof was limited by the strength of the building.",
+         "answer": "TRUE",
+         "why": "Paragraph A: the beds were shallow because the roof could not support more weight."
+        },
+        {
+         "n": 3,
+         "q": "Tomatoes were the most profitable crop.",
+         "answer": "NOT GIVEN",
+         "why": "Paragraph B says tomatoes grew well but gives no information about profit."
+        },
+        {
+         "n": 4,
+         "q": "Bees appeared on the roof without being introduced by residents.",
+         "answer": "TRUE",
+         "why": "Paragraph B: wild bees arrived of their own accord."
+        },
+        {
+         "n": 5,
+         "q": "The top-floor flats became warmer in summer after planting.",
+         "answer": "FALSE",
+         "why": "Paragraph C: they were cooler in summer."
+        },
+        {
+         "n": 6,
+         "q": "Other estates in the city have now built similar gardens.",
+         "answer": "NOT GIVEN",
+         "why": "Paragraph C mentions visitors and enquiries, not whether anyone else built one."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Statements follow the order of the passage. If question 3 is Not Given, look between the answers to 2 and 4.",
+      "Spend no more than about a minute on one statement. Hunting for something that is not there wastes time.",
+      "Read the whole statement. One small word, such as only, can change the answer.",
+      "Do not use outside knowledge.",
+      "Use the words the task gives you: TRUE, FALSE and NOT GIVEN for facts, YES, NO and NOT GIVEN for views."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-ynng",
+   "skill": "reading",
+   "title": "Yes, No, Not Given and the writer's views",
+   "minutes": 15,
+   "summary": "Identify what the writer thinks, as distinct from facts and from other people's opinions.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Yes, No, Not Given tasks ask about the writer's views or claims. YES means the statement agrees with them, NO means it contradicts them, and NOT GIVEN means the writer gives no view on that point. A passage may report an opinion only in order to reject it."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Whose view is it?",
+     "items": [
+      {
+       "label": "The writer's own",
+       "note": "I would argue, clearly, unfortunately, in fact"
+      },
+      {
+       "label": "Reported view",
+       "note": "critics claim, it is often said, supporters believe"
+      },
+      {
+       "label": "Rejected view",
+       "note": "yet this overlooks, but the evidence suggests otherwise"
+      },
+      {
+       "label": "Hedged view",
+       "note": "may, seems, is likely to"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Find the place",
+       "note": "Use the topic words."
+      },
+      {
+       "label": "Mark opinion language",
+       "note": "Adverbs and adjectives reveal attitude."
+      },
+      {
+       "label": "Restate the writer's position",
+       "note": "In your own words, before looking at the statement again."
+      },
+      {
+       "label": "Compare",
+       "note": "Agree, disagree or silent."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Reported view versus writer's view",
+     "steps": [
+      "Passage: Many people assume that longer school days raise results. The evidence for this is remarkably weak.",
+      "Statement: Extending the school day is a reliable way to improve results.",
+      "The first sentence reports what many people assume. The second is the writer's judgement.",
+      "The writer disagrees with the statement, so the answer is NO."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "The passage mentions this opinion, so the writer agrees.",
+       "note": "The writer reports this opinion and then challenges it."
+      },
+      {
+       "label": "The writer says it may help, so he is certain it works.",
+       "note": "The writer is cautious and presents it only as a possibility."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. It is often said that the printed map has had its day. A telephone can show our position to within a few metres, and few people miss wrestling with a large sheet of paper on a windy hillside. I understand the sentiment, but I believe the judgement is mistaken.\n\nB. Navigation software is an extraordinary piece of engineering, and I use it gratefully. Its weakness lies in what it asks of us, which is almost nothing. A driver who simply obeys a voice may arrive on time and yet have only the thinnest picture of where the town lies, what surrounds it or how to get home another way. A map demands that we relate one place to another, and in doing so we build that picture for ourselves.\n\nC. Some schools still teach children to read maps, which seems to me time well spent. The answer for adults is not to give up the software. It is to look at the whole route before setting off, on paper or on screen, so that the instructions make sense when they come.",
+     "groups": [
+      {
+       "type": "ynng",
+       "instructions": "Do the statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Printed maps are now of no practical use.",
+         "answer": "NO",
+         "why": "Paragraph A: the writer says this judgement is mistaken."
+        },
+        {
+         "n": 2,
+         "q": "Following spoken directions can weaken a traveller's sense of place.",
+         "answer": "YES",
+         "why": "Paragraph B: the writer argues that obeying a voice leaves only a thin picture of the area."
+        },
+        {
+         "n": 3,
+         "q": "Schools ought to make map reading compulsory.",
+         "answer": "NOT GIVEN",
+         "why": "Paragraph C praises teaching it but takes no position on making it compulsory."
+        },
+        {
+         "n": 4,
+         "q": "Navigation software is a remarkable achievement.",
+         "answer": "YES",
+         "why": "Paragraph B: the writer calls it an extraordinary piece of engineering."
+        },
+        {
+         "n": 5,
+         "q": "Older drivers are better navigators than younger ones.",
+         "answer": "NOT GIVEN",
+         "why": "No comparison between age groups appears in the passage."
+        },
+        {
+         "n": 6,
+         "q": "People should stop using navigation software.",
+         "answer": "NO",
+         "why": "Paragraph C: the writer says the answer is not to give it up."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Check the first sentence after however or but. The writer's position usually lives there.",
+      "Words such as sadly, rightly, merely and surprisingly carry judgement.",
+      "A statement much stronger than the passage is often No or Not Given, depending on whether the writer actually opposes it.",
+      "Not Given means no view, not a weak view.",
+      "Write YES, NO or NOT GIVEN exactly."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-headings",
+   "skill": "reading",
+   "title": "Matching headings",
+   "minutes": 15,
+   "summary": "Choose the heading that covers a whole paragraph, not one detail inside it.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "You match a list of headings to paragraphs. There are more headings than paragraphs. The correct heading states the main point. Wrong ones usually pick up a word or a minor detail."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Do this task first",
+       "note": "It gives you a map of the passage."
+      },
+      {
+       "label": "Read the paragraph before the list",
+       "note": "Summarise it in five words of your own."
+      },
+      {
+       "label": "Choose the closest heading",
+       "note": "Match meaning, not words."
+      },
+      {
+       "label": "Keep two if unsure",
+       "note": "Decide after doing the other paragraphs."
+      },
+      {
+       "label": "Check the last sentence",
+       "note": "The main point sometimes arrives late."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "A good heading (left) and a trap (right)",
+     "items": [
+      {
+       "label": "covers most of the paragraph",
+       "note": "fits one sentence only"
+      },
+      {
+       "label": "paraphrases the main idea",
+       "note": "repeats an eye-catching word"
+      },
+      {
+       "label": "matches the direction: problem, solution, cause",
+       "note": "has the right topic but the wrong direction"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Main idea, not detail",
+     "steps": [
+      "Paragraph: Volunteers count birds each January. Their records, though made by amateurs, now stretch over sixty years, and scientists could not have gathered them alone.",
+      "Heading A: The difficulty of counting in winter. Winter is implied by January, but difficulty is never discussed.",
+      "Heading B: The scientific value of amateur records. This covers the whole paragraph.",
+      "The answer is B."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "The heading has the word winter, so it matches.",
+       "note": "The heading expresses what the whole paragraph is arguing."
+      },
+      {
+       "label": "This sentence fits, so I choose it.",
+       "note": "Three of the four sentences support this heading."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. One August morning, a woman walking her dog in a small coastal town found dozens of young turtles on the road behind the beach. They should have been at sea. Over the following weeks other residents reported the same thing, and it became clear that this was no isolated accident.\n\nB. At first people blamed the traffic, supposing that its noise had confused the animals. Yet the turtles also strayed on nights when the road was closed, and from stretches of beach where no car could be heard.\n\nC. A student then noted the hour of each sighting. The turtles went astray only between dusk and midnight, when the lamps along the promenade were lit. Newly hatched turtles head for the brightest horizon, which in nature is the sea.\n\nD. The council switched the lamps off, and the turtles reached the water. Within days, however, complaints arrived from people who could no longer walk home safely along the front.\n\nE. Low amber lamps, shielded from the beach, eventually satisfied both sides. Towns elsewhere on the coast could do the same, provided they first find out exactly when and where their own animals are going wrong.",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Choose the correct heading for paragraphs A to E from the list. There are more headings than you need.",
+       "options": [
+        {
+         "key": "i",
+         "text": "A solution that created a new difficulty"
+        },
+        {
+         "key": "ii",
+         "text": "How the problem was first noticed"
+        },
+        {
+         "key": "iii",
+         "text": "Why an obvious explanation was wrong"
+        },
+        {
+         "key": "iv",
+         "text": "The cost of building a lighthouse"
+        },
+        {
+         "key": "v",
+         "text": "An answer found in the timing"
+        },
+        {
+         "key": "vi",
+         "text": "Lessons for other places"
+        },
+        {
+         "key": "vii",
+         "text": "The life cycle of sea turtles"
+        },
+        {
+         "key": "viii",
+         "text": "Public opposition to research"
+        }
+       ],
+       "items": [
+        {
+         "n": 1,
+         "q": "Paragraph A",
+         "answer": "ii",
+         "why": "A describes residents first seeing young turtles on the road."
+        },
+        {
+         "n": 2,
+         "q": "Paragraph B",
+         "answer": "iii",
+         "why": "B shows that the blame placed on traffic noise did not fit the facts."
+        },
+        {
+         "n": 3,
+         "q": "Paragraph C",
+         "answer": "v",
+         "why": "C finds that the losses followed the hours when the promenade lamps were on."
+        },
+        {
+         "n": 4,
+         "q": "Paragraph D",
+         "answer": "i",
+         "why": "D: switching lamps off saved turtles but left walkers in the dark."
+        },
+        {
+         "n": 5,
+         "q": "Paragraph E",
+         "answer": "vi",
+         "why": "E says other coastal towns can apply the approach."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Cross out headings only when you are confident. A wrong early choice can ruin a later one.",
+      "If an example heading is given, cross it off first.",
+      "Headings are numbered with Roman numerals. Copy them carefully: iv and vi are easy to confuse.",
+      "The first sentence is not always the topic sentence. A paragraph that opens with a common belief often goes on to reject it.",
+      "If two headings both fit, one is probably narrower. Choose the one that covers more."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-info",
+   "skill": "reading",
+   "title": "Matching information and features",
+   "minutes": 15,
+   "summary": "Find which paragraph holds a particular detail, or which person, place or period a statement belongs to.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Matching information asks which paragraph contains something such as an example, a reason or a comparison. Matching features asks you to link statements to a list, often of people. Neither follows the order of the passage, so organise your search."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method for features",
+     "items": [
+      {
+       "label": "Scan for every name",
+       "note": "Circle each one in the passage, including later mentions by surname or he and she."
+      },
+      {
+       "label": "Read what each says",
+       "note": "Note it in a few words."
+      },
+      {
+       "label": "Match statements to notes",
+       "note": "Look for the same idea in different words."
+      },
+      {
+       "label": "Check reuse",
+       "note": "Some letters may be used twice, others not at all."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Question wording (left) and what to find (right)",
+     "items": [
+      {
+       "label": "a reason for",
+       "note": "a cause: because, since, owing to"
+      },
+      {
+       "label": "an example of",
+       "note": "a specific case of a general point"
+      },
+      {
+       "label": "a comparison between",
+       "note": "two things weighed against each other"
+      },
+      {
+       "label": "a prediction",
+       "note": "will, is likely to, by 2050"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Matching information",
+     "steps": [
+      "Item: a mention of an unexpected benefit.",
+      "Do not look for the words unexpected benefit.",
+      "A paragraph says: The new path was meant for cyclists, but shopkeepers found that sales went up as well.",
+      "Meant for cyclists shows the plan; sales went up is a benefit nobody planned. This paragraph matches."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "I read the whole passage again for each statement.",
+       "note": "I mark the names once and then compare only those places."
+      },
+      {
+       "label": "The paragraph has the same word, so it matches.",
+       "note": "The paragraph performs the function asked for, such as giving a reason."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "Office workers have long been told to work through distraction, but several researchers now question this advice.\n\nDr Ferreira, a psychologist at a Portuguese university, gave two groups of volunteers a lengthy proofreading exercise. One group stopped for three minutes every half hour. On a test of concentration taken at the end, this group performed noticeably better, and Ferreira concluded that attention recovers during even brief pauses.\n\nProfessor Nwosu, who studies working habits, accepts the finding but thinks it incomplete. In her view, how a pause is spent is just as important as how long it lasts. Scrolling through messages, she points out, asks the brain to do more of precisely what it was already doing. A short walk or a conversation about something unrelated is far more restorative.\n\nDr Lindqvist has examined a different question. He followed staff in a busy call centre and compared pauses that employees chose with those forced on them by system failures or by managers. Only the former left people feeling refreshed. An unwanted interruption, he argues, is not a rest at all, since the unfinished task continues to occupy the mind.",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Match each statement with the correct researcher, A, B or C. You may use any letter more than once.",
+       "options": [
+        {
+         "key": "A",
+         "text": "Dr Ferreira"
+        },
+        {
+         "key": "B",
+         "text": "Professor Nwosu"
+        },
+        {
+         "key": "C",
+         "text": "Dr Lindqvist"
+        }
+       ],
+       "reuse": true,
+       "items": [
+        {
+         "n": 1,
+         "q": "Short breaks help people return to a task with better attention.",
+         "answer": "A",
+         "why": "Dr Ferreira found that attention recovered after brief pauses."
+        },
+        {
+         "n": 2,
+         "q": "What people do during a break matters as much as its length.",
+         "answer": "B",
+         "why": "Professor Nwosu argues that the activity is as important as the duration."
+        },
+        {
+         "n": 3,
+         "q": "Interruptions imposed by others do not have the same effect as chosen ones.",
+         "answer": "C",
+         "why": "Dr Lindqvist distinguishes breaks people choose from forced ones."
+        },
+        {
+         "n": 4,
+         "q": "Checking messages does not give the mind a rest.",
+         "answer": "B",
+         "why": "Professor Nwosu says reading messages is simply more of the same work."
+        },
+        {
+         "n": 5,
+         "q": "The benefit was measured using a test of concentration.",
+         "answer": "A",
+         "why": "Dr Ferreira's volunteers took a concentration test."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Leave matching information until you have done the other tasks for that passage. By then you know where things are.",
+      "A paragraph may answer more than one item, and some answer none. Read the instruction.",
+      "Names are easy to scan. Start with features if you are short of time.",
+      "Direct quotation and reported speech both count as a person's view.",
+      "Do not spend five minutes on one item. Guess and return."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-summary",
+   "skill": "reading",
+   "title": "Summary and sentence completion",
+   "minutes": 15,
+   "summary": "Predict the missing word, find the matching part of the passage and copy exactly.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "You complete sentences or a summary with words from the passage, within a word limit. The summary paraphrases the text. The missing words are copied from it unchanged."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Check the word limit",
+       "note": "A hyphenated word counts as one word in the test, but take care with longer answers."
+      },
+      {
+       "label": "Read the whole summary first",
+       "note": "Find out which part of the passage it covers."
+      },
+      {
+       "label": "Predict the grammar",
+       "note": "Noun, adjective, verb or number; singular or plural."
+      },
+      {
+       "label": "Locate by meaning",
+       "note": "Match the words around the gap with a paraphrase."
+      },
+      {
+       "label": "Copy and reread",
+       "note": "The finished sentence must be correct."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Do (left) and avoid (right)",
+     "items": [
+      {
+       "label": "Copy crops if the text says crops",
+       "note": "Writing crop because it sounds fine"
+      },
+      {
+       "label": "Stay within the limit",
+       "note": "Adding the, a or an extra adjective"
+      },
+      {
+       "label": "Use the passage word",
+       "note": "Using your own synonym"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Predicting before searching",
+     "steps": [
+      "Summary: The bridge was closed because engineers discovered ______ in one of its supports.",
+      "After discovered and before in, a noun is needed, probably a fault.",
+      "The passage says: An inspection revealed cracks in the northern pier.",
+      "Engineers discovered matches an inspection revealed; supports matches pier. The answer is cracks."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "I write the word I would use in that sentence.",
+       "note": "I write the passage word and check it fits the grammar."
+      },
+      {
+       "label": "I look for the same words as in the summary.",
+       "note": "I look for the idea expressed in other words."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. For several centuries European paper was made chiefly from rags. Worn garments were collected, sorted and beaten into a pulp. The system worked well while demand was modest, but as more people learned to read and newspapers multiplied, rags ran short and their price climbed.\n\nB. Inventors experimented with straw, moss and even potato skins. One observer had long before pointed out that wasps make nests from a material very like paper, produced by chewing fibres from timber. The hint was eventually taken up, and wood became the answer to the shortage.\n\nC. The first process simply pressed logs against a turning stone. It was cheap and wasted little, but the paper was weak and turned yellow within a short time. The cause was lignin, a natural substance that binds the fibres in a tree. Later processes used chemicals to dissolve the lignin and leave the fibres behind. This cost more and produced less pulp from each log, yet the paper was far more durable.",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete the summary. Write ONE WORD ONLY from the passage for each answer.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "summary",
+       "items": [
+        {
+         "n": 1,
+         "before": "Paper was once produced mainly from old",
+         "after": ", which became scarce as demand grew.",
+         "answers": [
+          "rags"
+         ],
+         "why": "Paragraph A: rags were the chief raw material and ran short."
+        },
+        {
+         "n": 2,
+         "before": "One observer had suggested that",
+         "after": ", which build nests from a paper-like material, showed another way.",
+         "answers": [
+          "wasps"
+         ],
+         "why": "Paragraph B mentions wasps."
+        },
+        {
+         "n": 3,
+         "before": "Eventually manufacturers turned to",
+         "after": ". ",
+         "answers": [
+          "wood",
+          "timber"
+         ],
+         "why": "Paragraph B: wood, or timber, became the answer."
+        },
+        {
+         "n": 4,
+         "before": "The first method ground it mechanically, giving paper that soon turned",
+         "after": ".",
+         "answers": [
+          "yellow"
+         ],
+         "why": "Paragraph C: such paper turned yellow."
+        },
+        {
+         "n": 5,
+         "before": "Later, chemicals were used to remove a substance called",
+         "after": ",",
+         "answers": [
+          "lignin"
+         ],
+         "why": "Paragraph C: chemical pulping removes lignin."
+        },
+        {
+         "n": 6,
+         "before": "which made the paper much more",
+         "after": ".",
+         "answers": [
+          "durable"
+         ],
+         "why": "Paragraph C: the result was far more durable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Answers usually appear in the passage in the same order as the gaps, though not always. Stay close to the last answer you found.",
+      "Spelling must be exactly as in the passage.",
+      "If two words could fit, reread the words around the gap. One will not match the meaning.",
+      "For summaries with a list of words to choose from, you write the letter, and the list words may not be in the passage.",
+      "Never leave a gap. Choose the most likely noun near the right sentence."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r-mcq",
+   "skill": "reading",
+   "title": "Multiple choice in Reading",
+   "minutes": 15,
+   "summary": "Answer from the text, test every option and recognise the usual traps.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Reading multiple choice asks about a detail, the purpose of a paragraph or the writer's main argument. Each question has one correct option. The others are often true statements from the passage that do not answer this question."
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Method",
+     "items": [
+      {
+       "label": "Read the stem only",
+       "note": "Know what you are looking for."
+      },
+      {
+       "label": "Find the place",
+       "note": "Questions generally follow the passage order."
+      },
+      {
+       "label": "Answer in your head",
+       "note": "Decide before the options influence you."
+      },
+      {
+       "label": "Test each option",
+       "note": "Right, wrong, or not mentioned."
+      },
+      {
+       "label": "Prove it",
+       "note": "Point to the words that support your choice."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Trap types",
+     "items": [
+      {
+       "label": "True but irrelevant",
+       "note": "Stated in the text but answers a different question."
+      },
+      {
+       "label": "Too strong",
+       "note": "Uses always, never or completely where the writer is cautious."
+      },
+      {
+       "label": "Reversed",
+       "note": "Swaps cause and effect or before and after."
+      },
+      {
+       "label": "Outside knowledge",
+       "note": "Sensible, but the text does not say it."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Testing options",
+     "steps": [
+      "Stem: Why did the farmers change crops? A to earn more, B because the climate became drier, C on government advice.",
+      "Passage: Officials recommended millet, but farmers ignored them until three years of poor rain left them little choice.",
+      "A is not mentioned. C is reversed, since they ignored the advice.",
+      "B matches poor rain. The answer is B."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "This option sounds sensible, so it is probably right.",
+       "note": "This option is supported by the third sentence of the paragraph."
+      },
+      {
+       "label": "The option uses the same words as the text.",
+       "note": "The option says the same thing as the text in other words."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "passage": "A. The first mechanical clocks on European towers were impressive but unreliable. Many had only an hour hand, and they could gain or lose a quarter of an hour in a day. Keepers reset them regularly, often by consulting a sundial.\n\nB. Even a perfect clock would not have agreed with its neighbours. Each town took noon to be the moment when the sun stood highest overhead, and so a place to the east ran a few minutes ahead of one to the west. For people who travelled on foot or by horse this hardly mattered. It began to matter a great deal when railways arrived, because a timetable built on dozens of local times confused passengers and, on a single track, could be dangerous.\n\nC. The remedy was a standard time shared across wide areas. It was not universally welcomed. Some citizens regarded it as an intrusion, and a few public clocks were fitted with two minute hands, one for the town and one for the railway. Today we rarely think about it, yet the time on our screens is a convention, adopted because it was useful rather than because the sun demands it.",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the correct letter, A, B, C or D.",
+       "items": [
+        {
+         "n": 1,
+         "q": "What does the writer say about the early clocks in the first paragraph?",
+         "options": [
+          "A They were accurate to the minute.",
+          "B They needed frequent correction.",
+          "C They were found in most homes.",
+          "D They had two hands."
+         ],
+         "answer": "B",
+         "why": "Paragraph A: they could drift a quarter of an hour a day and were reset using sundials."
+        },
+        {
+         "n": 2,
+         "q": "Why did towns keep different times?",
+         "options": [
+          "A Governments required it.",
+          "B Clock makers disagreed.",
+          "C Each set its clock by the local sun.",
+          "D Travellers preferred it."
+         ],
+         "answer": "C",
+         "why": "Paragraph B: each place took noon from the sun overhead."
+        },
+        {
+         "n": 3,
+         "q": "What made the difference in time a serious problem?",
+         "options": [
+          "A cheaper watches",
+          "B the spread of the telegraph",
+          "C longer working days",
+          "D the arrival of railways"
+         ],
+         "answer": "D",
+         "why": "Paragraph B: it mattered little until trains had to run to a timetable."
+        },
+        {
+         "n": 4,
+         "q": "How did some people react to standard time?",
+         "options": [
+          "A They resented it.",
+          "B They found it cheaper.",
+          "C They welcomed it at once.",
+          "D They did not notice it."
+         ],
+         "answer": "A",
+         "why": "Paragraph C: some saw it as an intrusion and kept two sets of hands."
+        },
+        {
+         "n": 5,
+         "q": "What is the writer's main point?",
+         "options": [
+          "A Railways were badly managed.",
+          "B Shared time is an agreement people made for practical reasons.",
+          "C Sundials should be restored.",
+          "D Modern clocks are too precise."
+         ],
+         "answer": "B",
+         "why": "Paragraph C ends by calling the time we share a convention adopted because it was useful."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "For a main idea question, do it last among that passage's questions, when you understand the whole.",
+      "Eliminate first. Two options can usually be removed quickly.",
+      "If two options look alike, find the one word that differs and check it in the text.",
+      "An option with a cautious word such as some or may is not automatically right, but check extreme options carefully.",
+      "Do not spend more than about 90 seconds on a single question."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t1-overview",
+   "skill": "writing",
+   "title": "Task 1: the overview and selecting key features",
+   "minutes": 15,
+   "summary": "Write the paragraph that states the big picture, and choose which figures deserve a mention.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Task 1 asks you to summarise information and make comparisons. It does not ask for every figure or for your opinion. The overview is a short paragraph giving the main trends or differences, usually without numbers. A response with no clear overview is unlikely to reach band 7 for Task Achievement."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Four paragraph structure",
+     "items": [
+      {
+       "label": "Introduction",
+       "note": "Paraphrase the task in one or two sentences."
+      },
+      {
+       "label": "Overview",
+       "note": "The two or three biggest features."
+      },
+      {
+       "label": "Detail paragraph 1",
+       "note": "One group of data with figures and comparisons."
+      },
+      {
+       "label": "Detail paragraph 2",
+       "note": "The other group, with figures and comparisons."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Finding key features",
+     "items": [
+      {
+       "label": "Highest and lowest",
+       "note": "Which category leads and which trails?"
+      },
+      {
+       "label": "Overall direction",
+       "note": "Do most lines or bars rise, fall or stay level?"
+      },
+      {
+       "label": "Biggest change",
+       "note": "What moved most?"
+      },
+      {
+       "label": "Exception",
+       "note": "What goes against the pattern?"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "From data to overview",
+     "steps": [
+      "Data: between 2000 and 2020, bus use in a city fell from 40 to 25 per cent of journeys, cycling rose from 5 to 20, and car use stayed near 50.",
+      "Biggest changes: bus down, cycling up. Stable: car, which is also the highest.",
+      "Overview: Overall, the car remained the most common way to travel, while cycling gained ground largely as bus use declined.",
+      "No figures are needed here. They belong in the detail paragraphs."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Overall, there are many changes in the graph.",
+       "note": "Overall, sales of electric models rose sharply, whereas petrol sales declined."
+      },
+      {
+       "label": "The chart shows bus, car and bicycle from 2000 to 2020.",
+       "note": "The chart compares how residents travelled to work by three modes over two decades."
+      },
+      {
+       "label": "In 2000 bus was 40. In 2005 bus was 36. In 2010 bus was 31.",
+       "note": "Bus use declined steadily, from 40 per cent to a quarter of journeys."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the best answer.",
+       "items": [
+        {
+         "n": 1,
+         "q": "A line graph shows rail passengers rising from 2 to 9 million, while ferry passengers fall from 6 to 3 million. Which is the best overview?",
+         "options": [
+          "A The graph shows passengers on rail and ferry.",
+          "B Rail passengers were 2 million at the start and 9 million at the end.",
+          "C Overall, rail travel grew considerably and overtook the ferry, which declined.",
+          "D I think rail is better than ferry because it grew."
+         ],
+         "answer": "C",
+         "why": "It gives both trends and the key comparison, without unnecessary figures or opinion."
+        },
+        {
+         "n": 2,
+         "q": "A pie chart shows household spending: housing 45, food 20, transport 15, leisure 12, other 8. Which overview is best?",
+         "options": [
+          "A Overall, people should spend less on housing.",
+          "B Overall, households spend money on five things.",
+          "C Overall, other is 8 per cent.",
+          "D Overall, housing took by far the largest share, more than double that of food."
+         ],
+         "answer": "D",
+         "why": "It states the dominant feature and a meaningful comparison."
+        },
+        {
+         "n": 3,
+         "q": "Which sentence does not belong in a Task 1 answer?",
+         "options": [
+          "A This is probably because the government was careless.",
+          "B Imports remained below exports throughout.",
+          "C Exports peaked in 2015.",
+          "D The gap narrowed after 2018."
+         ],
+         "answer": "A",
+         "why": "It adds an explanation and opinion that the data does not show."
+        },
+        {
+         "n": 4,
+         "q": "A table gives visitor numbers for eight museums. What should the detail paragraphs do?",
+         "options": [
+          "A Discuss only the largest museum.",
+          "B Group similar museums and compare the groups.",
+          "C List all figures in the order printed.",
+          "D Explain why people visit museums."
+         ],
+         "answer": "B",
+         "why": "Grouping and comparing is selection, which examiners reward."
+        },
+        {
+         "n": 5,
+         "q": "Which introduction paraphrases the task well? Task: The chart shows the number of books borrowed from a library between 2010 and 2020.",
+         "options": [
+          "A Books are very important in a library.",
+          "B In this essay I will discuss libraries.",
+          "C The bar chart illustrates how many library loans were made over the ten years from 2010.",
+          "D The chart shows the number of books borrowed from a library between 2010 and 2020."
+         ],
+         "answer": "C",
+         "why": "It restates the task in different words without copying."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Write the overview straight after the introduction, so you cannot run out of time before reaching it.",
+      "Do not copy the task sentence. Copied words are not counted as your own.",
+      "Aim for about 160 to 190 words. Longer is not better and steals time from Task 2.",
+      "Use one conclusion or an overview, not both.",
+      "Check the time frame. Past data needs past tenses; projections need is expected to or is predicted to.",
+      "Never invent reasons for a trend."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t1-language",
+   "skill": "writing",
+   "title": "Task 1: describing trends, comparisons and numbers",
+   "minutes": 18,
+   "summary": "Use accurate verbs, nouns and prepositions so that your figures say what the chart says.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Accuracy matters more than rare vocabulary. A small set of trend verbs and nouns, with the right prepositions, covers most charts."
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Verb form (left) and noun form (right)",
+     "items": [
+      {
+       "label": "sales rose sharply",
+       "note": "there was a sharp rise in sales"
+      },
+      {
+       "label": "the figure fell slightly",
+       "note": "there was a slight fall in the figure"
+      },
+      {
+       "label": "prices fluctuated",
+       "note": "prices showed considerable fluctuation"
+      },
+      {
+       "label": "demand levelled off",
+       "note": "demand reached a plateau"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Prepositions with numbers",
+     "items": [
+      {
+       "label": "rose by 10",
+       "note": "the size of the change"
+      },
+      {
+       "label": "rose to 10",
+       "note": "the end point"
+      },
+      {
+       "label": "rose from 5 to 10",
+       "note": "start and end"
+      },
+      {
+       "label": "a rise of 10 in sales",
+       "note": "of for the amount, in for the thing that changed"
+      },
+      {
+       "label": "peaked at 30",
+       "note": "the highest value"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Building one rich sentence",
+     "steps": [
+      "Data: tea 20 per cent in 1990, 35 in 2010. Coffee 40 in both years.",
+      "Plain: Tea went up. Coffee was the same.",
+      "Add figures: The share of tea rose from 20 to 35 per cent.",
+      "Add a comparison: The share of tea climbed from 20 to 35 per cent, although it remained below that of coffee, which was unchanged at 40."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "The number of students increased to 50 per cent.",
+       "note": "The proportion of students increased to 50 per cent."
+      },
+      {
+       "label": "The price went up 5 dollars from 10 dollars to 15 dollars.",
+       "note": "The price rose by 5 dollars to reach 15."
+      },
+      {
+       "label": "China is more big than others.",
+       "note": "China was by far the largest, at almost twice the figure for India."
+      },
+      {
+       "label": "Sales was decreased.",
+       "note": "Sales declined."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete each sentence with ONE WORD ONLY.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "sentences",
+       "items": [
+        {
+         "n": 1,
+         "before": "Rents rose",
+         "after": "20 per cent, from 500 to 600 pounds.",
+         "answers": [
+          "by"
+         ],
+         "why": "By gives the size of the change."
+        },
+        {
+         "n": 2,
+         "before": "Output fell from 90 tonnes",
+         "after": "just 60.",
+         "answers": [
+          "to"
+         ],
+         "why": "From goes with to."
+        },
+        {
+         "n": 3,
+         "before": "There was a sharp increase",
+         "after": "the number of visitors.",
+         "answers": [
+          "in"
+         ],
+         "why": "A rise or increase takes in before the thing that changed."
+        },
+        {
+         "n": 4,
+         "before": "Attendance",
+         "after": "at 8,000 in July before declining.",
+         "answers": [
+          "peaked",
+          "stood"
+         ],
+         "why": "Peaked at means reached its highest point; stood at also fits."
+        },
+        {
+         "n": 5,
+         "before": "The",
+         "after": "of people working from home doubled.",
+         "answers": [
+          "proportion",
+          "number",
+          "percentage",
+          "share"
+         ],
+         "why": "A singular noun followed by of people fits."
+        },
+        {
+         "n": 6,
+         "before": "Twice",
+         "after": "many women as men chose nursing.",
+         "answers": [
+          "as"
+         ],
+         "why": "The structure is twice as many as."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Use per cent after a number and percentage without one: 30 per cent, a large percentage.",
+      "Use number for countable things and amount for uncountable things: the number of cars, the amount of water.",
+      "Rounding is useful: just under a third, roughly half. Do not round a figure so far that it becomes wrong.",
+      "Increase and fall need no passive: write prices increased, not prices were increased, unless someone did it.",
+      "Vary between verb and noun forms, but do not force a new synonym into every sentence.",
+      "Do not write 20 millions. Write 20 million people."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t1-types",
+   "skill": "writing",
+   "title": "Task 1: maps, processes and tables",
+   "minutes": 15,
+   "summary": "Adapt the same four paragraph plan to diagrams that show change in places, stages or grids of figures.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Not every Task 1 is a graph. Maps usually show how a place changed, processes show how something is made or happens, and tables give exact figures. Each still needs an introduction, an overview and grouped detail."
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Task type (left) and what the overview says (right)",
+     "items": [
+      {
+       "label": "Map",
+       "note": "the general character of the change, such as more built up"
+      },
+      {
+       "label": "Process",
+       "note": "number of stages, where it starts and ends, whether it is a cycle"
+      },
+      {
+       "label": "Table",
+       "note": "the leading and weakest rows or columns"
+      },
+      {
+       "label": "Two charts together",
+       "note": "the main point of each and any link visible in the data"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Describing a process",
+     "items": [
+      {
+       "label": "Count the stages",
+       "note": "Say how many there are."
+      },
+      {
+       "label": "Use sequence words",
+       "note": "First, next, after this, once, finally."
+      },
+      {
+       "label": "Use the passive",
+       "note": "The clay is shaped and then fired."
+      },
+      {
+       "label": "Name materials and changes",
+       "note": "Say what goes in and what comes out."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Describing a map change",
+     "steps": [
+      "Plan 1 shows fields east of a river. Plan 2 shows houses there and a new bridge.",
+      "Overview: Overall, the area was transformed from farmland into a residential district with better access.",
+      "Detail: The fields to the east of the river were replaced by housing.",
+      "Detail: A bridge was constructed, linking the new homes with the village centre."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Then they put the leaves in machine and it is dry.",
+       "note": "The leaves are then fed into a machine, where they are dried."
+      },
+      {
+       "label": "The school is became bigger.",
+       "note": "The school was extended to the north."
+      },
+      {
+       "label": "Before there is a park, now is a car park.",
+       "note": "The park has given way to a car park."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Match each sentence opening or phrase to the job it does. Use each letter once.",
+       "options": [
+        {
+         "key": "A",
+         "text": "a stage that happens after another is complete"
+        },
+        {
+         "key": "B",
+         "text": "something removed and replaced on a map"
+        },
+        {
+         "key": "C",
+         "text": "describing a repeating process"
+        },
+        {
+         "key": "D",
+         "text": "giving a location on a map"
+        },
+        {
+         "key": "E",
+         "text": "comparing figures in a table"
+        },
+        {
+         "key": "F",
+         "text": "a passive describing a manufacturing step"
+        }
+       ],
+       "items": [
+        {
+         "n": 1,
+         "q": "Once the young insects have hatched, they crawl to the nearest leaf.",
+         "answer": "A",
+         "why": "Once introduces a step that follows a completed one."
+        },
+        {
+         "n": 2,
+         "q": "The orchard made way for a supermarket.",
+         "answer": "B",
+         "why": "Made way for means was removed so that something else could take its place."
+        },
+        {
+         "n": 3,
+         "q": "The cycle then begins again.",
+         "answer": "C",
+         "why": "This signals that the process repeats."
+        },
+        {
+         "n": 4,
+         "q": "In the north-west corner, next to the station, stands a hotel.",
+         "answer": "D",
+         "why": "It fixes a position using direction and proximity."
+        },
+        {
+         "n": 5,
+         "q": "Spain recorded almost three times as many visitors as Norway.",
+         "answer": "E",
+         "why": "It compares two figures."
+        },
+        {
+         "n": 6,
+         "q": "The juice is filtered to remove any seeds.",
+         "answer": "F",
+         "why": "Is filtered is a present passive."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Processes use the present simple. Maps with dates in the past use the past; a proposed plan uses will or is to be.",
+      "Do not use first person or explain why a town planned its changes.",
+      "If a process is a natural one, such as the water cycle, use active verbs where nothing is acting on the thing.",
+      "Tables tempt you to list everything. Choose extremes, large gaps and similar groups.",
+      "Learn location language: to the south of, on the opposite bank, in the centre, along the coast."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t2-structure",
+   "skill": "writing",
+   "title": "Task 2: essay structure for each question type",
+   "minutes": 20,
+   "summary": "Recognise the question and use a plan that answers every part of it.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Task 2 asks for an essay of at least 250 words. Read the question twice and find every part. An essay that answers only half of it is limited for Task Response, however good the English."
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Question type (left) and plan (right)",
+     "items": [
+      {
+       "label": "Do you agree or disagree?",
+       "note": "state your view; reason one; reason two; conclusion"
+      },
+      {
+       "label": "Discuss both views and give your opinion",
+       "note": "view one; view two with your position; conclusion"
+      },
+      {
+       "label": "Do the advantages outweigh the disadvantages?",
+       "note": "the weaker side; the stronger side; clear verdict"
+      },
+      {
+       "label": "Problem and solution",
+       "note": "problems explained; solutions linked to them"
+      },
+      {
+       "label": "Two direct questions",
+       "note": "one body paragraph for each question"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "A reliable four paragraph essay",
+     "items": [
+      {
+       "label": "Introduction, about 45 words",
+       "note": "Paraphrase the topic and give your position."
+      },
+      {
+       "label": "Body 1, about 90 words",
+       "note": "One central idea, explained and illustrated."
+      },
+      {
+       "label": "Body 2, about 90 words",
+       "note": "A second central idea, explained and illustrated."
+      },
+      {
+       "label": "Conclusion, about 35 words",
+       "note": "Restate the position; add no new ideas."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Planning an opinion essay",
+     "steps": [
+      "Question: Some people think all university students should study a practical subject. To what extent do you agree?",
+      "Position: I mostly disagree; practical modules are useful but should not be compulsory degrees.",
+      "Body 1: society needs research, history and pure science.",
+      "Body 2: students learn better when they choose; employability can come from placements.",
+      "Conclusion: restate that choice with practical options is better than compulsion."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "There are many opinions about this topic. I will discuss it in this essay.",
+       "note": "While vocational degrees have clear value, I do not believe they should be required of everyone."
+      },
+      {
+       "label": "In conclusion, both sides are good and it depends.",
+       "note": "In conclusion, although specialist training matters, the choice of subject should remain with the student."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the best answer.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Question: Why do many young people leave rural areas, and what can be done? How should the body be organised?",
+         "options": [
+          "A Agree, then disagree.",
+          "B One paragraph on your childhood.",
+          "C Advantages, then disadvantages.",
+          "D One paragraph on causes and one on solutions."
+         ],
+         "answer": "D",
+         "why": "The question has two parts, so each needs developed coverage."
+        },
+        {
+         "n": 2,
+         "q": "For Discuss both views and give your own opinion, what is essential?",
+         "options": [
+          "A Both views and a clear personal position.",
+          "B Both views and no opinion.",
+          "C Only your own view.",
+          "D A list of five views."
+         ],
+         "answer": "A",
+         "why": "The question asks for all three elements."
+        },
+        {
+         "n": 3,
+         "q": "Which is the clearest thesis for an agree or disagree question?",
+         "options": [
+          "A This is a very interesting topic today.",
+          "B I strongly agree, chiefly because early language learning is efficient and builds confidence.",
+          "C Some say yes and some say no.",
+          "D I will write about both things."
+         ],
+         "answer": "B",
+         "why": "It states a position and signals the reasons."
+        },
+        {
+         "n": 4,
+         "q": "What should a conclusion avoid?",
+         "options": [
+          "A Being short.",
+          "B Restating the position.",
+          "C Introducing a new argument.",
+          "D Summarising the main points."
+         ],
+         "answer": "C",
+         "why": "A new argument cannot be developed at the end and weakens coherence."
+        },
+        {
+         "n": 5,
+         "q": "To what extent do you agree allows you to",
+         "options": [
+          "A change your view halfway without saying so.",
+          "B avoid giving a view.",
+          "C write only about the other side.",
+          "D agree partly, if you make your position clear."
+         ],
+         "answer": "D",
+         "why": "A partial position is valid when it is consistent and clear."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Spend five minutes planning. It is the cheapest way to improve coherence.",
+      "Keep the same opinion from introduction to conclusion.",
+      "Do not learn whole memorised introductions. Examiners recognise them and they are not credited.",
+      "Aim for 260 to 290 words.",
+      "Underline the key limiting words in the question, such as all, only or children.",
+      "Write in an academic register: avoid contractions and slang."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t2-ideas",
+   "skill": "writing",
+   "title": "Task 2: developing ideas and paragraphs",
+   "minutes": 18,
+   "summary": "Turn a bare opinion into an explained, supported paragraph.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Examiners would rather see two ideas developed well than five listed. A developed paragraph states the point, explains how it works, gives an example and shows why it answers the question."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Paragraph pattern",
+     "items": [
+      {
+       "label": "Point",
+       "note": "The one idea of the paragraph."
+      },
+      {
+       "label": "Explain",
+       "note": "Why or how is it true?"
+      },
+      {
+       "label": "Example",
+       "note": "A specific, believable case."
+      },
+      {
+       "label": "Link",
+       "note": "Back to the question and your position."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Finding ideas in two minutes",
+     "items": [
+      {
+       "label": "Ask who is affected",
+       "note": "Individuals, families, employers, government."
+      },
+      {
+       "label": "Ask which areas",
+       "note": "Money, health, time, environment, fairness."
+      },
+      {
+       "label": "Ask why",
+       "note": "Push each idea one step further."
+      },
+      {
+       "label": "Keep the two you can explain",
+       "note": "Not the two that sound clever."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Developing one idea",
+     "steps": [
+      "Idea: public libraries are still useful.",
+      "Explain: they provide quiet space and internet access to people who lack both at home.",
+      "Example: a teenager in a crowded flat can finish homework there.",
+      "Link: so closing libraries would widen the gap between richer and poorer pupils.",
+      "The idea has grown from five words to a full argument."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Cars are bad. They make pollution. Pollution is bad for people.",
+       "note": "Traffic fumes worsen breathing problems, which raises costs for health services as well as harming residents."
+      },
+      {
+       "label": "For example, many people in the world like this.",
+       "note": "For instance, a commuter with no direct bus may have little choice but to drive."
+      },
+      {
+       "label": "Technology has good and bad points.",
+       "note": "Online banking saves time, yet it can exclude older customers who distrust it."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Each sentence plays one role in a paragraph about working from home. Match them. Use each letter once.",
+       "options": [
+        {
+         "key": "A",
+         "text": "point"
+        },
+        {
+         "key": "B",
+         "text": "explanation"
+        },
+        {
+         "key": "C",
+         "text": "example"
+        },
+        {
+         "key": "D",
+         "text": "link back to the question"
+        },
+        {
+         "key": "E",
+         "text": "concession"
+        },
+        {
+         "key": "F",
+         "text": "result of the concession being answered"
+        }
+       ],
+       "items": [
+        {
+         "n": 1,
+         "q": "The strongest benefit of home working is the time it returns to employees.",
+         "answer": "A",
+         "why": "It states the single idea of the paragraph."
+        },
+        {
+         "n": 2,
+         "q": "Without a daily journey, hours once lost to traffic can be spent on sleep or family.",
+         "answer": "B",
+         "why": "It explains how the benefit arises."
+        },
+        {
+         "n": 3,
+         "q": "A parent who used to travel an hour each way can now collect a child from school.",
+         "answer": "C",
+         "why": "It is a specific case."
+        },
+        {
+         "n": 4,
+         "q": "It is for this reason that I believe the change is largely positive.",
+         "answer": "D",
+         "why": "It ties the idea to the writer's position."
+        },
+        {
+         "n": 5,
+         "q": "Admittedly, some people find it harder to stop working at night.",
+         "answer": "E",
+         "why": "Admittedly grants an opposing point."
+        },
+        {
+         "n": 6,
+         "q": "Clear working hours, however, can remove much of this difficulty.",
+         "answer": "F",
+         "why": "It answers the concession so the argument stands."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Use general but plausible examples. Invented statistics are unnecessary and can look careless.",
+      "If you cannot explain an idea, drop it.",
+      "A short concession shows balance, but answer it, or it weakens your case.",
+      "Each body paragraph should be roughly four or five sentences.",
+      "Ask so what after your last sentence. If it has an answer, write it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-t2-cohesion",
+   "skill": "writing",
+   "title": "Task 2: cohesion, paraphrasing and vocabulary",
+   "minutes": 18,
+   "summary": "Link ideas naturally and vary your wording without losing the meaning.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Cohesion is how sentences connect. Good writers use linking words, but also pronouns, this plus a noun, and synonyms. A connector at the start of every sentence sounds mechanical."
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Purpose (left) and linkers (right)",
+     "items": [
+      {
+       "label": "adding",
+       "note": "moreover, in addition, also"
+      },
+      {
+       "label": "contrast",
+       "note": "however, whereas, although"
+      },
+      {
+       "label": "cause",
+       "note": "because, since, owing to"
+      },
+      {
+       "label": "result",
+       "note": "therefore, as a result, consequently"
+      },
+      {
+       "label": "example",
+       "note": "for instance, such as"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Paraphrasing safely",
+     "items": [
+      {
+       "label": "Change the word form",
+       "note": "pollute to pollution"
+      },
+      {
+       "label": "Change the structure",
+       "note": "active to passive, clause to noun phrase"
+      },
+      {
+       "label": "Use a true synonym",
+       "note": "children and young people are not always the same"
+      },
+      {
+       "label": "Keep technical words",
+       "note": "Do not force a synonym for museum or vaccine."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Paraphrasing a question",
+     "steps": [
+      "Original: Many people believe that governments should spend more on public transport.",
+      "Word form: There is a widespread belief that public transport deserves greater government spending.",
+      "Structure: It is often argued that more state money should go into buses and trains.",
+      "Both keep the meaning. Buses and trains is a fair, specific form of public transport."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Firstly, parks are good. Moreover, people walk. Furthermore, it is healthy.",
+       "note": "Parks give people a place to walk, and this regular exercise benefits their health."
+      },
+      {
+       "label": "Although it is expensive, but it is useful.",
+       "note": "Although it is expensive, it is useful."
+      },
+      {
+       "label": "The problem is bad. The problem is growing.",
+       "note": "This problem is serious and, worse still, growing."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "gap",
+       "instructions": "Complete each sentence with ONE WORD ONLY.",
+       "wordLimit": "ONE WORD ONLY",
+       "layout": "sentences",
+       "items": [
+        {
+         "n": 1,
+         "before": "",
+         "after": "the scheme was popular, it was too costly to continue.",
+         "answers": [
+          "although",
+          "though",
+          "while",
+          "whilst"
+         ],
+         "why": "A clause of concession is needed."
+        },
+        {
+         "n": 2,
+         "before": "Many shops closed",
+         "after": "a result of falling trade.",
+         "answers": [
+          "as"
+         ],
+         "why": "The phrase is as a result of."
+        },
+        {
+         "n": 3,
+         "before": "The air is cleaner in the suburbs,",
+         "after": "in the centre it remains poor.",
+         "answers": [
+          "whereas",
+          "but",
+          "while",
+          "whilst",
+          "yet",
+          "although",
+          "though"
+         ],
+         "why": "The sentence contrasts two places."
+        },
+        {
+         "n": 4,
+         "before": "Water is scarce;",
+         "after": "farmers are changing their crops.",
+         "answers": [
+          "therefore",
+          "consequently",
+          "hence",
+          "so",
+          "thus"
+         ],
+         "why": "The second clause is a result of the first."
+        },
+        {
+         "n": 5,
+         "before": "Some towns, such",
+         "after": "Ashford, have banned cars from the centre.",
+         "answers": [
+          "as"
+         ],
+         "why": "Such as introduces an example."
+        },
+        {
+         "n": 6,
+         "before": "Fees rose and enrolments fell.",
+         "after": "trend worried the college.",
+         "answers": [
+          "this",
+          "the",
+          "that"
+         ],
+         "why": "This plus a noun refers back to the previous sentence."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Use a synonym only if you are sure of its meaning and grammar. A wrong rare word costs more than a correct common one.",
+      "Collocations matter: make a decision, do research, raise awareness.",
+      "However joins two sentences with a full stop or semicolon, not just a comma.",
+      "Avoid on the other hand unless you are contrasting two sides.",
+      "Check that every this and it has one clear thing to refer to.",
+      "Spell consistently in either British or American style."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "w-grammar",
+   "skill": "writing",
+   "title": "Complex sentences without errors",
+   "minutes": 18,
+   "summary": "Add range with clauses you can control, and check for the errors that cost most.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "A band 7 writer uses a variety of complex structures and produces many error free sentences. Length is not the aim. A clear sentence with one or two clauses is better than a long one that collapses."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Four dependable structures",
+     "items": [
+      {
+       "label": "Concession",
+       "note": "Although prices fell, sales did not rise."
+      },
+      {
+       "label": "Relative clause",
+       "note": "Cities that invest in cycling often see less congestion."
+      },
+      {
+       "label": "Conditional",
+       "note": "If fares were lower, more people would travel by bus."
+      },
+      {
+       "label": "Noun clause",
+       "note": "What matters is whether the policy is enforced."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "Two minute proofreading order",
+     "items": [
+      {
+       "label": "Subject and verb",
+       "note": "Do they agree?"
+      },
+      {
+       "label": "Tense",
+       "note": "Is it consistent with the time?"
+      },
+      {
+       "label": "Articles and plurals",
+       "note": "a, an, the, final s"
+      },
+      {
+       "label": "Sentence boundaries",
+       "note": "No comma joining two full sentences."
+      },
+      {
+       "label": "Spelling",
+       "note": "Especially words you always doubt."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Repairing a run-on sentence",
+     "steps": [
+      "Wrong: Traffic is worse, people arrive late.",
+      "Two complete sentences are joined only by a comma.",
+      "Fix 1: Traffic is worse, so people arrive late.",
+      "Fix 2: Because traffic is worse, people arrive late.",
+      "Fix 3: Traffic is worse, which means that people arrive late."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "People who lives in cities they have more choice.",
+       "note": "People who live in cities have more choice."
+      },
+      {
+       "label": "If the government will ban it, pollution reduces.",
+       "note": "If the government banned it, pollution would fall."
+      },
+      {
+       "label": "Despite of the cost, it is popular.",
+       "note": "Despite the cost, it is popular."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the correct sentence.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Which is correct?",
+         "options": [
+          "A The number of cars has increased.",
+          "B The number of cars have increased.",
+          "C The number of car has increased.",
+          "D Number of cars has increase."
+         ],
+         "answer": "A",
+         "why": "The subject is number, which is singular."
+        },
+        {
+         "n": 2,
+         "q": "Which is correct?",
+         "options": [
+          "A The report, was long, was ignored.",
+          "B The report, which was long, was ignored.",
+          "C The report, that was long, was ignored.",
+          "D The report which it was long was ignored."
+         ],
+         "answer": "B",
+         "why": "A non-defining clause between commas takes which."
+        },
+        {
+         "n": 3,
+         "q": "Which is correct?",
+         "options": [
+          "A If I studied, I would have passed yesterday.",
+          "B If I would have studied, I would have passed.",
+          "C If I had studied, I would have passed.",
+          "D If I had study, I would pass."
+         ],
+         "answer": "C",
+         "why": "A past unreal condition uses had plus participle, then would have."
+        },
+        {
+         "n": 4,
+         "q": "Which is correct?",
+         "options": [
+          "A Although he was tired, but he continued.",
+          "B Despite he was tired, he continued.",
+          "C He was tired, he continued.",
+          "D Although he was tired, he continued."
+         ],
+         "answer": "D",
+         "why": "One linker is enough, and despite cannot take a clause like this."
+        },
+        {
+         "n": 5,
+         "q": "Which is correct?",
+         "options": [
+          "A Information is available online.",
+          "B An information is available online.",
+          "C Information are available online.",
+          "D The informations is available online."
+         ],
+         "answer": "A",
+         "why": "Information is uncountable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Know your three most frequent errors and check for them specifically.",
+      "Which refers to things, who to people. That cannot follow a comma in a relative clause.",
+      "After despite use a noun or an -ing form. After although use a clause.",
+      "Do not use would in the if clause.",
+      "Read sentences backwards from the last one when proofreading; it stops you reading what you meant."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-part1",
+   "skill": "speaking",
+   "title": "Part 1: extending short answers",
+   "minutes": 12,
+   "summary": "Answer directly, add a reason or example, and stop before it becomes a speech.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Part 1 lasts a few minutes and asks about familiar topics: your home, studies, work and interests. The examiner wants natural answers of two or three sentences. One word answers give nothing to assess, and long speeches will be interrupted."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Answer, reason, detail",
+     "items": [
+      {
+       "label": "Answer",
+       "note": "Reply to the question itself."
+      },
+      {
+       "label": "Reason",
+       "note": "Say why, using because or since."
+      },
+      {
+       "label": "Detail",
+       "note": "One example, contrast or recent occasion."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Do (left) and avoid (right)",
+     "items": [
+      {
+       "label": "Answer first, then add",
+       "note": "A long introduction such as That is a very interesting question"
+      },
+      {
+       "label": "Use your real life",
+       "note": "A memorised paragraph"
+      },
+      {
+       "label": "Say I am not sure, but",
+       "note": "Sitting in silence"
+      },
+      {
+       "label": "Ask the examiner to repeat",
+       "note": "Guessing at a question you did not hear"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Growing an answer",
+     "steps": [
+      "Question: Do you like cooking?",
+      "Short: Yes, I do.",
+      "With reason: Yes, I do, because it helps me relax after work.",
+      "With detail: Yes, I do, because it helps me relax after work. I'm not very adventurous, though; I tend to make the same three curries."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Yes, I like my town. It is nice. It is good.",
+       "note": "I do, mostly because it's compact, so I can walk almost everywhere."
+      },
+      {
+       "label": "I am listening music every day.",
+       "note": "I listen to music every day, especially on the train."
+      },
+      {
+       "label": "I don't read. Finish.",
+       "note": "Not as much as I'd like to. I usually only manage it on holiday."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the strongest answer.",
+       "items": [
+        {
+         "n": 1,
+         "q": "Do you work or study?",
+         "options": [
+          "A Work.",
+          "B I work. I'm a nurse at a clinic, mostly on early shifts, which suits me.",
+          "C I am working in a company which is a company that works.",
+          "D Thank you for this question. Work is important for all people in the world."
+         ],
+         "answer": "B",
+         "why": "It answers directly and adds a clear detail."
+        },
+        {
+         "n": 2,
+         "q": "How often do you see your friends?",
+         "options": [
+          "A Once.",
+          "B Friends are very important.",
+          "C Probably once a week. We live in different areas, so Saturday is the only easy day.",
+          "D Yes."
+         ],
+         "answer": "C",
+         "why": "It gives frequency and a reason."
+        },
+        {
+         "n": 3,
+         "q": "Do you prefer mornings or evenings?",
+         "options": [
+          "A Both are times of the day.",
+          "B Morning evening it depends of many factors in modern society.",
+          "C I prefer.",
+          "D Evenings, definitely. I'm useless before my second coffee."
+         ],
+         "answer": "D",
+         "why": "It states a choice with a natural, personal detail."
+        },
+        {
+         "n": 4,
+         "q": "If you did not understand a question, what should you say?",
+         "options": [
+          "A Sorry, could you say that again, please?",
+          "B I will talk about my hobby instead.",
+          "C No.",
+          "D Nothing."
+         ],
+         "answer": "A",
+         "why": "Asking politely for repetition is natural and acceptable."
+        },
+        {
+         "n": 5,
+         "q": "Did you enjoy sport at school?",
+         "options": [
+          "A Sport is sport.",
+          "B Not really. I was always picked last for football, although I did like swimming.",
+          "C I enjoy it.",
+          "D Yes, I am enjoy."
+         ],
+         "answer": "B",
+         "why": "It uses the past tense correctly and adds contrast."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Match the tense of the question: Did you asks for the past; Would you like asks for a conditional or a hope.",
+      "Contractions such as I'm and it's sound natural.",
+      "Do not memorise answers. Examiners can tell, and will move you on.",
+      "Vary openings: actually, to be honest, not really, it depends.",
+      "Record yourself answering five questions and listen for long pauses and repeated words."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-part2",
+   "skill": "speaking",
+   "title": "Part 2: cue cards and the one minute plan",
+   "minutes": 15,
+   "summary": "Use your preparation minute well and speak for up to two minutes without drying up.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "In Part 2 you receive a card with a topic and points to cover. You have one minute to prepare, with paper and pencil, and then speak for one to two minutes. The points are a helpful frame, not a cage."
+    },
+    {
+     "type": "infographic",
+     "kind": "split",
+     "title": "A two minute talk, in seconds",
+     "items": [
+      {
+       "label": "Set the scene",
+       "value": 20,
+       "note": "What, when, where."
+      },
+      {
+       "label": "Main story",
+       "value": 60,
+       "note": "What happened, step by step."
+      },
+      {
+       "label": "Feelings and why",
+       "value": 30,
+       "note": "The final point on the card deserves depth."
+      },
+      {
+       "label": "Round off",
+       "value": 10,
+       "note": "A sentence that looks back or forward."
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "steps",
+     "title": "The one minute plan",
+     "items": [
+      {
+       "label": "Choose fast",
+       "note": "Pick something you can talk about, true or not."
+      },
+      {
+       "label": "One word per point",
+       "note": "Write a keyword beside each bullet."
+      },
+      {
+       "label": "Add two details",
+       "note": "A name, a smell, a number, a small problem."
+      },
+      {
+       "label": "Note a tense",
+       "note": "Past for stories, present for habits."
+      },
+      {
+       "label": "Pick two phrases",
+       "note": "Vocabulary you want to use."
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Planning a card",
+     "steps": [
+      "Card: Describe a journey you remember. Say where you went, how you travelled, what happened and why you remember it.",
+      "Notes: coast; night bus; broke down 3am; stars; first time away alone.",
+      "Opening: I'd like to tell you about a bus journey I took when I was nineteen.",
+      "The breakdown provides the story, and first time alone answers why."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "I will talk about a journey. The journey was to a beach. The beach was nice.",
+       "note": "The trip I'd like to describe is an overnight bus ride to the coast, which didn't go quite to plan."
+      },
+      {
+       "label": "We waited. It was long. I was not happy.",
+       "note": "We were stuck for what felt like hours, and I remember growing more and more anxious."
+      },
+      {
+       "label": "That is all.",
+       "note": "Looking back, I think that was the night I learned to stop worrying about delays."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "match",
+       "instructions": "Match each phrase to what it helps you do. Use each letter once.",
+       "options": [
+        {
+         "key": "A",
+         "text": "open the talk"
+        },
+        {
+         "key": "B",
+         "text": "move on in a story"
+        },
+        {
+         "key": "C",
+         "text": "buy a moment to think"
+        },
+        {
+         "key": "D",
+         "text": "express a feeling"
+        },
+        {
+         "key": "E",
+         "text": "explain why it matters"
+        },
+        {
+         "key": "F",
+         "text": "close the talk"
+        }
+       ],
+       "items": [
+        {
+         "n": 1,
+         "q": "The person I'd like to tell you about is my first manager.",
+         "answer": "A",
+         "why": "It introduces the subject."
+        },
+        {
+         "n": 2,
+         "q": "A few days later, something unexpected happened.",
+         "answer": "B",
+         "why": "It moves the story forward in time."
+        },
+        {
+         "n": 3,
+         "q": "How can I put it?",
+         "answer": "C",
+         "why": "A natural filler that gives thinking time."
+        },
+        {
+         "n": 4,
+         "q": "I was absolutely thrilled.",
+         "answer": "D",
+         "why": "It describes an emotion."
+        },
+        {
+         "n": 5,
+         "q": "The reason it has stayed with me is that it changed my plans.",
+         "answer": "E",
+         "why": "It gives significance."
+        },
+        {
+         "n": 6,
+         "q": "So that's why I still think of it today.",
+         "answer": "F",
+         "why": "It signals the end."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "Keep talking until the examiner stops you. Being stopped is not a penalty.",
+      "If you finish early, add how you felt then and how you feel now.",
+      "You may bend the truth. You are assessed on English, not honesty about your holiday.",
+      "Do not write sentences in your preparation minute. There is no time to read them.",
+      "Practise with a timer until two minutes feels familiar."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s-part3",
+   "skill": "speaking",
+   "title": "Part 3: abstract ideas, fluency and pronunciation",
+   "minutes": 18,
+   "summary": "Discuss general questions with reasons and comparisons, and sound clear and easy to follow.",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Part 3 is a discussion linked to your Part 2 topic. The questions move from you to society: why, how, what if. Give an opinion, explain it and, when useful, compare or speculate. There is no correct opinion."
+    },
+    {
+     "type": "infographic",
+     "kind": "stack",
+     "title": "Shape of a developed answer",
+     "items": [
+      {
+       "label": "Position",
+       "note": "I'd say it depends, but mostly yes."
+      },
+      {
+       "label": "Reason",
+       "note": "The main thing is that"
+      },
+      {
+       "label": "Example or comparison",
+       "note": "Whereas in the past"
+      },
+      {
+       "label": "Speculation or limit",
+       "note": "That might change if"
+      }
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Habit that helps (left) and habit that hurts (right)",
+     "items": [
+      {
+       "label": "Pause between ideas",
+       "note": "Pausing in the middle of a phrase"
+      },
+      {
+       "label": "Stress the important words",
+       "note": "Giving every syllable equal weight"
+      },
+      {
+       "label": "Rephrase when stuck",
+       "note": "Stopping to hunt for one perfect word"
+      },
+      {
+       "label": "Finish word endings",
+       "note": "Dropping final s, d and t"
+      },
+      {
+       "label": "Speak at a steady pace",
+       "note": "Rushing to sound fluent"
+      }
+     ]
+    },
+    {
+     "type": "example",
+     "title": "Handling a hard question",
+     "steps": [
+      "Question: Why do some traditions disappear?",
+      "Buy time: That's something I haven't thought much about.",
+      "Position and reason: I suppose it's mainly that people move to cities and lose contact with the older generation.",
+      "Example: Harvest festivals mean little to someone who has never seen a farm.",
+      "Speculate: Some might survive if schools took them up."
+     ]
+    },
+    {
+     "type": "infographic",
+     "kind": "compare",
+     "title": "Band 6 (left) compared with band 7 (right)",
+     "items": [
+      {
+       "label": "Yes, because technology. Technology is very good for society.",
+       "note": "On the whole I think it has, largely because people can now learn from anywhere."
+      },
+      {
+       "label": "I don't know this word.",
+       "note": "It's the thing you use to, you know, keep food cold while you travel."
+      },
+      {
+       "label": "In the past is different with now.",
+       "note": "It's quite different now; my parents' generation had far fewer options."
+      }
+     ]
+    },
+    {
+     "type": "practice",
+     "groups": [
+      {
+       "type": "mcq",
+       "instructions": "Choose the best answer.",
+       "items": [
+        {
+         "n": 1,
+         "q": "The examiner asks: Do you think cities will become greener? Which reply is strongest?",
+         "options": [
+          "A Cities are cities.",
+          "B Yes.",
+          "C I think so, at least in wealthier places, since residents are demanding parks. It may take decades, though.",
+          "D Green is my favourite colour."
+         ],
+         "answer": "C",
+         "why": "It gives a position, reason and limit."
+        },
+        {
+         "n": 2,
+         "q": "You forget the word museum curator. What should you do?",
+         "options": [
+          "A Stop and wait.",
+          "B Change to a different topic without saying anything.",
+          "C Say it in your first language.",
+          "D Describe it: the person who looks after the collection."
+         ],
+         "answer": "D",
+         "why": "Paraphrasing shows lexical resource and keeps fluency."
+        },
+        {
+         "n": 3,
+         "q": "Which phrase introduces speculation?",
+         "options": [
+          "A I imagine that might change if costs fell.",
+          "B It is a fact.",
+          "C My name is Sam.",
+          "D I went there last year."
+         ],
+         "answer": "A",
+         "why": "Might and if signal a hypothetical."
+        },
+        {
+         "n": 4,
+         "q": "Which sentence compares past and present correctly?",
+         "options": [
+          "A People are used write letters before.",
+          "B People used to write far more letters than they do now.",
+          "C People use to write letters more.",
+          "D People was writing letters more than now usually."
+         ],
+         "answer": "B",
+         "why": "Used to plus base verb describes a past habit."
+        },
+        {
+         "n": 5,
+         "q": "What helps pronunciation most?",
+         "options": [
+          "A Speaking as fast as possible.",
+          "B Whispering to hide mistakes.",
+          "C Speaking clearly with natural stress and pauses.",
+          "D Copying one accent exactly."
+         ],
+         "answer": "C",
+         "why": "Examiners judge how easy you are to understand, not which accent you have."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "type": "tips",
+     "title": "Tips and tricks",
+     "items": [
+      "A short thinking phrase is fine; a long silence is not.",
+      "Use language of generalisation: tend to, on the whole, for many people.",
+      "It is acceptable to disagree with the idea in a question, politely and with a reason.",
+      "Shadow short recordings: speak with the speaker and copy the rhythm.",
+      "Record a two minute answer each day and note one habit to fix, not ten.",
+      "Self-correcting a clear slip is fine. Do not correct every sentence."
+     ]
+    }
+   ]
+  }
+ ]
+}

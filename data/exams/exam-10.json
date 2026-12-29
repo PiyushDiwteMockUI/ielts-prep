@@ -1,0 +1,1700 @@
+{
+ "id": "exam-10",
+ "title": "Exam 10",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "A woman telephones a shop to report a fault with her washing machine.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Assistant",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Mrs Haddad",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Carter Home Appliances, service department. Sam speaking."
+     },
+     {
+      "s": "B",
+      "t": "Oh, good morning. I'm ringing because my washing machine has stopped working properly and I think it's still under guarantee."
+     },
+     {
+      "s": "A",
+      "t": "I'm sorry to hear that. Let me take some details and we'll get someone out to you. Can I have your surname first?"
+     },
+     {
+      "s": "B",
+      "t": "It's Haddad. That's H, A, D, D, A, D."
+     },
+     {
+      "s": "A",
+      "t": "Haddad, thank you. And the address?"
+     },
+     {
+      "s": "B",
+      "t": "Flat 3, Kingfisher Court, on Weaver Street."
+     },
+     {
+      "s": "A",
+      "t": "Weaver Street. Do you have your receipt? The order number is printed at the top."
+     },
+     {
+      "s": "B",
+      "t": "I've got it here. It says KH, then 5, 2, 9, 6."
+     },
+     {
+      "s": "A",
+      "t": "KH 5296. Yes, I've found you. You bought the machine in, let me see, March of last year."
+     },
+     {
+      "s": "B",
+      "t": "Was it? I thought it was May."
+     },
+     {
+      "s": "A",
+      "t": "The order was placed in March. It wasn't delivered until May, which may be why you remember that. The guarantee runs for two years from delivery, so you're well covered."
+     },
+     {
+      "s": "B",
+      "t": "That's a relief."
+     },
+     {
+      "s": "A",
+      "t": "Now, what exactly is it doing? Is it not switching on at all?"
+     },
+     {
+      "s": "B",
+      "t": "No, it switches on, and it fills with water and washes. The problem comes at the end. It won't drain, so everything's left sitting in water."
+     },
+     {
+      "s": "A",
+      "t": "Right, so it isn't draining. Is there any message on the display?"
+     },
+     {
+      "s": "B",
+      "t": "There's a code flashing. E, 1, 8. I looked in the booklet but it didn't say much."
+     },
+     {
+      "s": "A",
+      "t": "E18 usually points to the pump. Have you noticed any noises?"
+     },
+     {
+      "s": "B",
+      "t": "I thought I heard rattling at first, but that was a coin in my son's jeans. What I do hear now is a sort of humming, and then it just stops."
+     },
+     {
+      "s": "A",
+      "t": "Humming. That's helpful. Have you tried cleaning the filter?"
+     },
+     {
+      "s": "B",
+      "t": "I did that last night. I pulled out all sorts of fluff and a hair clip, but it made no difference. A bit of water leaked on the floor while I was doing it, though that's all mopped up."
+     },
+     {
+      "s": "A",
+      "t": "Then we'll need an engineer. The earliest I have is Tuesday."
+     },
+     {
+      "s": "B",
+      "t": "I'm at work all day Tuesday. What about later in the week?"
+     },
+     {
+      "s": "A",
+      "t": "I could do Thursday or Friday."
+     },
+     {
+      "s": "B",
+      "t": "Friday would be best."
+     },
+     {
+      "s": "A",
+      "t": "Friday it is. We offer a morning slot, from 8 till 1, or an afternoon one."
+     },
+     {
+      "s": "B",
+      "t": "Afternoon, please, because I take the children to school."
+     },
+     {
+      "s": "A",
+      "t": "The afternoon slot starts at 1 and the engineer will arrive before 5. Can I have a phone number he can ring when he's on his way?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, it's my mobile. 0, 7, 7, 0, 0, 9, double 0, 3, 8, 6."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. Is there anything he should know about getting in? Is there an entry system?"
+     },
+     {
+      "s": "B",
+      "t": "There is, but the buzzer's broken, so he should use the side door by the bins. I'll leave it unlocked."
+     },
+     {
+      "s": "A",
+      "t": "Side door. I've noted that. One more thing. Parking. Is there anywhere for the van?"
+     },
+     {
+      "s": "B",
+      "t": "There are spaces for visitors behind the building, but you need a permit, which I can leave with the caretaker."
+     },
+     {
+      "s": "A",
+      "t": "He can collect it from the caretaker. Lovely. Now, a few things you should know. There's no charge for the visit or for parts, as long as the fault isn't caused by misuse. If something like a coin has damaged the pump, there would be a fee of 45 pounds."
+     },
+     {
+      "s": "B",
+      "t": "And if the machine can't be repaired?"
+     },
+     {
+      "s": "A",
+      "t": "Then we'd replace it with the same model, or one of equal value."
+     },
+     {
+      "s": "B",
+      "t": "Good. Should I do anything before Friday?"
+     },
+     {
+      "s": "A",
+      "t": "Just switch it off at the wall and don't try to run it. And please have your receipt ready, because the engineer will need to see it."
+     },
+     {
+      "s": "B",
+      "t": "I'll put it on the kitchen table. Do I get a confirmation?"
+     },
+     {
+      "s": "A",
+      "t": "I'll send you a text this afternoon with the job number."
+     },
+     {
+      "s": "B",
+      "t": "A text is fine. Will the engineer bring a new pump with him?"
+     },
+     {
+      "s": "A",
+      "t": "He carries the common ones in the van, including the one for your model, so with luck it'll be fixed in a single visit."
+     },
+     {
+      "s": "B",
+      "t": "That's good news. Thank you very much."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome, Mrs Haddad. Goodbye."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Repair request",
+      "items": [
+       {
+        "n": 1,
+        "before": "Customer surname:",
+        "after": "",
+        "answers": [
+         "haddad"
+        ],
+        "why": "She spells it: 'H, A, D, D, A, D.'"
+       },
+       {
+        "n": 2,
+        "before": "Address: Flat 3, Kingfisher Court,",
+        "after": "Street",
+        "answers": [
+         "weaver"
+        ],
+        "why": "'Flat 3, Kingfisher Court, on Weaver Street.'"
+       },
+       {
+        "n": 3,
+        "before": "Order number: KH",
+        "after": "",
+        "answers": [
+         "5296"
+        ],
+        "why": "'KH, then 5, 2, 9, 6', repeated as KH 5296."
+       },
+       {
+        "n": 4,
+        "before": "Month of purchase:",
+        "after": "",
+        "answers": [
+         "march"
+        ],
+        "why": "'The order was placed in March'; May was the delivery."
+       },
+       {
+        "n": 5,
+        "before": "Fault: the machine will not",
+        "after": "",
+        "answers": [
+         "drain"
+        ],
+        "why": "'It won't drain, so everything's left sitting in water.'"
+       },
+       {
+        "n": 6,
+        "before": "Noise: a",
+        "after": "sound",
+        "answers": [
+         "humming"
+        ],
+        "why": "'What I do hear now is a sort of humming'; the rattling was a coin."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 7,
+        "q": "When will the engineer come?",
+        "options": [
+         "A Tuesday",
+         "B Thursday",
+         "C Friday"
+        ],
+        "answer": "C",
+        "why": "'Friday would be best.' 'Friday it is.'"
+       },
+       {
+        "n": 8,
+        "q": "How should the engineer get into the building?",
+        "options": [
+         "A by ringing the buzzer",
+         "B through the side door",
+         "C by asking the caretaker to open up"
+        ],
+        "answer": "B",
+        "why": "'The buzzer's broken, so he should use the side door.'"
+       },
+       {
+        "n": 9,
+        "q": "Mrs Haddad would have to pay if",
+        "options": [
+         "A an object had damaged the pump.",
+         "B a replacement machine was needed.",
+         "C the filter had not been cleaned."
+        ],
+        "answer": "A",
+        "why": "'If something like a coin has damaged the pump, there would be a fee.'"
+       },
+       {
+        "n": 10,
+        "q": "How will the job number be sent?",
+        "options": [
+         "A by email",
+         "B by text",
+         "C by post"
+        ],
+        "answer": "B",
+        "why": "'I'll send you a text this afternoon with the job number.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "A student guide gives an orientation tour talk to new students on a university campus.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hi everyone, I'm Josh, I'm in my third year, and I'll be taking you round the campus this morning. Before we set off, I'll run through a few things that people usually wish they'd known in their first week."
+     },
+     {
+      "s": "A",
+      "t": "First, the tour itself. It takes about an hour and a quarter. We'll finish at the sports hall, not back here, so if you've left a bag in this room, please take it with you now."
+     },
+     {
+      "s": "A",
+      "t": "Your student card. You'll have collected it at registration, or you'll do so this afternoon. It gets you into the buildings and it's your library card. A lot of new students think they can also use it to pay for food, but that changed last year, and the cafes only take bank cards now. You can, however, use it to get the reduced fare on the number 16 bus, which is worth knowing."
+     },
+     {
+      "s": "A",
+      "t": "The library. It's open all night during exam periods. For the rest of the year it closes at midnight. The thing I'd really recommend is the training session on how to search for journal articles. It's not compulsory, but everyone I know who skipped it regretted it when their first essay was due."
+     },
+     {
+      "s": "A",
+      "t": "If you're worried about money, there's an emergency fund. You apply through the student services desk, not through your department, and you don't need to pay it back. It isn't meant for tuition fees, though. It's for things like a sudden rent problem or a broken laptop."
+     },
+     {
+      "s": "A",
+      "t": "And clubs. The clubs fair is on Saturday. People rush to sign up for ten things. My advice is to go to the free first meetings before you pay any membership fees."
+     },
+     {
+      "s": "A",
+      "t": "Right. Let me tell you about some of the buildings we'll walk past, because their names don't tell you much."
+     },
+     {
+      "s": "A",
+      "t": "The Hadley Building is the big brick one. It used to be where the science labs were, but they've all moved. These days it's where you go to see an adviser about jobs and placements, so you'll probably want it in your final year, if not before."
+     },
+     {
+      "s": "A",
+      "t": "Next to it is the Octagon. You'd think, from the shape, that it was a lecture theatre. It's actually the health centre. You can see a nurse or a doctor there, and you should register in your first fortnight."
+     },
+     {
+      "s": "A",
+      "t": "The Linden Rooms are the low building by the lake. There was a bar there once. It's now a quiet study space, with no phones and no talking, which is brilliant when your flatmates are noisy."
+     },
+     {
+      "s": "A",
+      "t": "Then there's Ferris House. That's where the computer help desk is. If your password stops working or you can't connect to the wireless, that's your place."
+     },
+     {
+      "s": "A",
+      "t": "And the Weston Centre, the glass one. You can borrow cameras, recorders and laptops there, free of charge, for up to a week. Very few students realise this."
+     },
+     {
+      "s": "A",
+      "t": "A word about food, since I can see some of you thinking about lunch. The main dining hall does a hot meal at a student price, but only between 12 and 2, and the queue is enormous at quarter past. If you go towards half past one, you'll walk straight in. There are also microwaves in the common room by the main entrance if you'd rather bring something from home, which is what I do most of the week to save money."
+     },
+     {
+      "s": "A",
+      "t": "And on the subject of getting around, please don't leave bikes against railings. Security will move them. There are covered racks behind most buildings, and you can register your frame number with security for free, which makes it much easier to get a bike back if it goes missing."
+     },
+     {
+      "s": "A",
+      "t": "One last tip. There are maps on posts all over campus, but they're a couple of years out of date, so use the app instead. It shows which entrances have ramps and lifts, and it tells you if a room has been changed, which happens more often than you'd expect in the first few weeks of term."
+     },
+     {
+      "s": "A",
+      "t": "If you get lost, ask anyone wearing an orange shirt like mine. We'll be around until the end of next week."
+     },
+     {
+      "s": "A",
+      "t": "Okay, any questions before we go? No? Then grab your things and follow me."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The tour will end",
+        "options": [
+         "A in this room.",
+         "B at the library.",
+         "C at the sports hall."
+        ],
+        "answer": "C",
+        "why": "'We'll finish at the sports hall, not back here.'"
+       },
+       {
+        "n": 12,
+        "q": "The student card can now be used to",
+        "options": [
+         "A pay for food on campus.",
+         "B get cheaper bus travel.",
+         "C collect parcels."
+        ],
+        "answer": "B",
+        "why": "'You can, however, use it to get the reduced fare on the number 16 bus.'"
+       },
+       {
+        "n": 13,
+        "q": "What does Josh strongly recommend?",
+        "options": [
+         "A a session on searching for articles",
+         "B studying in the library at night",
+         "C buying the course textbooks early"
+        ],
+        "answer": "A",
+        "why": "'The thing I'd really recommend is the training session.'"
+       },
+       {
+        "n": 14,
+        "q": "The emergency fund",
+        "options": [
+         "A is applied for through departments.",
+         "B covers tuition fees.",
+         "C does not have to be repaid."
+        ],
+        "answer": "C",
+        "why": "'You don't need to pay it back.'"
+       },
+       {
+        "n": 15,
+        "q": "What is Josh's advice about clubs?",
+        "options": [
+         "A Join as many as possible on Saturday.",
+         "B Try meetings before paying.",
+         "C Wait until the second term."
+        ],
+        "answer": "B",
+        "why": "'Go to the free first meetings before you pay any membership fees.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What can students now do in each building? Choose five answers from A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "get help with computers"
+       },
+       {
+        "key": "B",
+        "text": "borrow equipment"
+       },
+       {
+        "key": "C",
+        "text": "attend lectures"
+       },
+       {
+        "key": "D",
+        "text": "receive careers advice"
+       },
+       {
+        "key": "E",
+        "text": "buy food and drink"
+       },
+       {
+        "key": "F",
+        "text": "see medical staff"
+       },
+       {
+        "key": "G",
+        "text": "study in silence"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Hadley Building",
+        "answer": "D",
+        "why": "'Where you go to see an adviser about jobs and placements.'"
+       },
+       {
+        "n": 17,
+        "q": "The Octagon",
+        "answer": "F",
+        "why": "'It's actually the health centre.'"
+       },
+       {
+        "n": 18,
+        "q": "Linden Rooms",
+        "answer": "G",
+        "why": "'Now a quiet study space, with no phones and no talking.'"
+       },
+       {
+        "n": 19,
+        "q": "Ferris House",
+        "answer": "A",
+        "why": "'That's where the computer help desk is.'"
+       },
+       {
+        "n": 20,
+        "q": "Weston Centre",
+        "answer": "B",
+        "why": "'You can borrow cameras, recorders and laptops there.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "Two psychology students, Nadia and Ben, give each other and their tutor feedback on an experiment.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "T",
+      "name": "Professor Lind",
+      "gender": "m"
+     },
+     {
+      "id": "N",
+      "name": "Nadia",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Ben",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "T",
+      "t": "Okay, today is peer review. Nadia, you've read Ben's draft report on his memory experiment. Ben, you'll listen first and respond afterwards. Start with what works."
+     },
+     {
+      "s": "N",
+      "t": "Sure. The question is clear. He's asking whether people remember a list of words better if they hear music with lyrics or without. I also think the method section is really thorough. I could repeat the whole study from what's written there."
+     },
+     {
+      "s": "B",
+      "t": "Thanks. I spent ages on that."
+     },
+     {
+      "s": "N",
+      "t": "What impressed me most, though, was that he ran a small pilot first. He found the original word list was too easy, everyone got nearly all of them, so he lengthened it. That saved the study."
+     },
+     {
+      "s": "T",
+      "t": "Good. Now, the design. Ben, each participant did both conditions, is that right?"
+     },
+     {
+      "s": "B",
+      "t": "Yes. Everyone did one list with lyrics and one with instrumental music."
+     },
+     {
+      "s": "N",
+      "t": "That's my main concern. Everyone had the lyrics condition first. So if they did better the second time, it might just be practice, not the type of music."
+     },
+     {
+      "s": "B",
+      "t": "I did think about tiredness, but I figured ten minutes wasn't long enough for that to matter."
+     },
+     {
+      "s": "T",
+      "t": "Tiredness is probably fine. Order is the problem. What could he do?"
+     },
+     {
+      "s": "N",
+      "t": "Half the group should get the instrumental music first."
+     },
+     {
+      "s": "T",
+      "t": "Exactly. And the sample?"
+     },
+     {
+      "s": "B",
+      "t": "Twenty-four students, all from my course."
+     },
+     {
+      "s": "N",
+      "t": "The number's acceptable for a class project. But since they're all psychology students, some may have guessed what he was testing. I'd at least mention that."
+     },
+     {
+      "s": "B",
+      "t": "Fair point. I'll add it to the limitations."
+     },
+     {
+      "s": "T",
+      "t": "Let's turn to the results. Nadia, what about the graph?"
+     },
+     {
+      "s": "N",
+      "t": "It's clear, but the axis doesn't start at zero, so a difference of one word looks enormous."
+     },
+     {
+      "s": "B",
+      "t": "The software did that automatically."
+     },
+     {
+      "s": "T",
+      "t": "Well, override it when you redo the graph. What about collecting more data?"
+     },
+     {
+      "s": "B",
+      "t": "I want to run another eight people with the order reversed. But I can't book the lab until the fifteenth."
+     },
+     {
+      "s": "T",
+      "t": "You don't need the lab. A quiet seminar room is enough, as long as you use the same headphones."
+     },
+     {
+      "s": "B",
+      "t": "Great, I'll do that."
+     },
+     {
+      "s": "T",
+      "t": "Good. Now the writing itself. Let's take it section by section. How's the introduction?"
+     },
+     {
+      "s": "N",
+      "t": "It reads well, but it covers too much. There's a long history of memory research that doesn't connect to his question."
+     },
+     {
+      "s": "B",
+      "t": "I was worried it'd look thin otherwise."
+     },
+     {
+      "s": "T",
+      "t": "Shorter and focused is better than long. What about the statistics?"
+     },
+     {
+      "s": "N",
+      "t": "He chose the right test. He just reports the result without saying what it means in ordinary language."
+     },
+     {
+      "s": "T",
+      "t": "And the discussion?"
+     },
+     {
+      "s": "N",
+      "t": "He says the results prove that lyrics damage memory. I'd say prove is much too strong. The difference was small."
+     },
+     {
+      "s": "B",
+      "t": "Would suggest be better?"
+     },
+     {
+      "s": "T",
+      "t": "Much better. One thing I'd add myself. Ben, how did you control the volume of the music?"
+     },
+     {
+      "s": "B",
+      "t": "I set it at the same level on my laptop each time."
+     },
+     {
+      "s": "T",
+      "t": "Then write that down. A reader can't guess it, and someone might reasonably ask whether the songs with lyrics were simply louder."
+     },
+     {
+      "s": "N",
+      "t": "I wondered that too, actually, but I forgot to put it in my notes. And the room was different for the last few people, wasn't it?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, the first room was booked. I used one next to the corridor."
+     },
+     {
+      "s": "T",
+      "t": "Report that as well. It isn't a disaster, but hiding it would be. Markers are far more sympathetic to a problem you've noticed than to one they discover."
+     },
+     {
+      "s": "T",
+      "t": "And the references?"
+     },
+     {
+      "s": "N",
+      "t": "Several are in the wrong format. I marked them in the margin. I can send him the department guide."
+     },
+     {
+      "s": "T",
+      "t": "Please do. Ben, one more suggestion. Ask your participants afterwards what they thought the study was about. It only takes a minute."
+     },
+     {
+      "s": "B",
+      "t": "Then I can check whether anyone guessed."
+     },
+     {
+      "s": "T",
+      "t": "Precisely. Now, how did you both find the process?"
+     },
+     {
+      "s": "B",
+      "t": "Honestly, I expected to feel defensive. Actually it was useful to hear where someone got confused, rather than just getting a mark."
+     },
+     {
+      "s": "N",
+      "t": "For me, reading his made me notice the same order problem in my own design."
+     },
+     {
+      "s": "T",
+      "t": "That's usually the biggest benefit. Right, swap over. Ben, tell us about Nadia's."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO strengths of Ben's report does Nadia mention?",
+        "options": [
+         "A a detailed method section",
+         "B a wide-ranging introduction",
+         "C the use of a preliminary trial",
+         "D a large number of participants",
+         "E a clear discussion section"
+        ],
+        "answers": [
+         "A",
+         "C"
+        ],
+        "why": "The method 'is really thorough' and 'he ran a small pilot first'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What is the most serious weakness in the design?",
+        "options": [
+         "A Participants became tired.",
+         "B The conditions were always in the same order.",
+         "C The word lists were too easy."
+        ],
+        "answer": "B",
+        "why": "'Everyone had the lyrics condition first... Order is the problem.'"
+       },
+       {
+        "n": 24,
+        "q": "What does Nadia say about the participants?",
+        "options": [
+         "A There were far too few of them.",
+         "B They should have been paid.",
+         "C Some may have worked out the aim."
+        ],
+        "answer": "C",
+        "why": "'Some may have guessed what he was testing.'"
+       },
+       {
+        "n": 25,
+        "q": "What is wrong with the graph?",
+        "options": [
+         "A It exaggerates the difference.",
+         "B It has no labels.",
+         "C It shows the wrong data."
+        ],
+        "answer": "A",
+        "why": "'A difference of one word looks enormous.'"
+       },
+       {
+        "n": 26,
+        "q": "Where will Ben collect the extra data?",
+        "options": [
+         "A in the lab",
+         "B in a seminar room",
+         "C online"
+        ],
+        "answer": "B",
+        "why": "'You don't need the lab. A quiet seminar room is enough.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What is said about each part of the report? Choose four answers from A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "It should be shorter."
+       },
+       {
+        "key": "B",
+        "text": "The wording of a claim is too strong."
+       },
+       {
+        "key": "C",
+        "text": "It needs a clearer explanation in everyday words."
+       },
+       {
+        "key": "D",
+        "text": "It contains formatting mistakes."
+       },
+       {
+        "key": "E",
+        "text": "It is excellent and needs no change."
+       },
+       {
+        "key": "F",
+        "text": "It is missing completely."
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Introduction",
+        "answer": "A",
+        "why": "'It covers too much.'"
+       },
+       {
+        "n": 28,
+        "q": "Results (statistics)",
+        "answer": "C",
+        "why": "'Without saying what it means in ordinary language.'"
+       },
+       {
+        "n": 29,
+        "q": "Discussion",
+        "answer": "B",
+        "why": "'Prove is much too strong.'"
+       },
+       {
+        "n": 30,
+        "q": "References",
+        "answer": "D",
+        "why": "'Several are in the wrong format.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "A lecture about how scientists monitor volcanoes.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "This week we're looking at how volcanoes are monitored. Hundreds of millions of people live close enough to an active volcano to be at risk, partly because volcanic soils are so fertile. We can't prevent an eruption, but we can often see one coming."
+     },
+     {
+      "s": "A",
+      "t": "The key idea is that molten rock, or magma, rarely arrives without warning. As it rises it breaks rock, releases gas, pushes the ground around and gives off heat. Each of these can be measured, and no single one is enough on its own."
+     },
+     {
+      "s": "A",
+      "t": "Let's begin with earthquakes. As magma forces its way upwards it cracks the surrounding rock, producing swarms of small tremors. Instruments called seismometers record them. Scientists pay particular attention to the depth of these events: if they become steadily shallower, the magma is probably moving towards the surface. There is also a distinctive signal, a continuous vibration known as tremor, which is thought to be caused by fluids flowing through cracks, rather like the noise in old water pipes."
+     },
+     {
+      "s": "A",
+      "t": "Second, the shape of the ground. A volcano can swell like a loaf of bread as material accumulates beneath it. The changes may be only a few centimetres. Traditionally, surveyors carried out repeated measurements by hand. Today, fixed receivers using satellite positioning report movements continuously, and tiltmeters detect tiny changes in slope. Radar images taken from orbit can compare two dates and show deformation over a wide area, which is especially valuable for remote volcanoes where nobody has installed any equipment."
+     },
+     {
+      "s": "A",
+      "t": "Third, gas. Magma contains dissolved gases that escape as pressure falls, much as bubbles appear when you open a bottle of fizzy drink. Sulphur dioxide is the one most often measured, because there is very little of it in ordinary air, so an increase is easy to spot. Instruments pointed at the plume from a safe distance measure how sunlight is absorbed. A rise usually suggests fresh magma. A sudden drop, however, is not necessarily good news, since it may mean that the vent has become blocked and pressure is building."
+     },
+     {
+      "s": "A",
+      "t": "Fourth, temperature. Satellites with heat sensors can detect warming at a summit, and crater lakes may change colour or become hotter. Water in nearby springs is sampled too, as changes in its chemistry can be an early clue."
+     },
+     {
+      "s": "A",
+      "t": "Now, how is this information used? Most countries with active volcanoes have a system of alert levels, often shown by colours. Scientists advise, but the decision to evacuate is normally taken by local authorities. A good example of success comes from the Philippines in 1991, where monitoring at Mount Pinatubo led to evacuations that saved many thousands of lives."
+     },
+     {
+      "s": "A",
+      "t": "The difficulty is that volcanoes don't behave to a timetable. Signs of unrest may continue for months and then stop. If people are moved and nothing happens, they lose income, and they may ignore the next warning. So trust is as important as technology. In several places, communities take part by reporting smells, dead vegetation or unusual sounds, and by maintaining equipment. That gives scientists extra information and gives residents a reason to believe the advice."
+     },
+     {
+      "s": "A",
+      "t": "It's worth looking at what a good monitoring plan does in practice. Before any crisis, scientists need to know what is normal for that particular volcano. Some release gas constantly and tremble every day, while others are silent for centuries. Without several years of background measurements, it is very hard to say whether a reading is alarming. They also study old deposits to work out how far ash and mudflows travelled in the past, and draw maps showing which villages and roads would be in danger."
+     },
+     {
+      "s": "A",
+      "t": "Finally, cost. Only a minority of the world's potentially active volcanoes are properly monitored. Even where instruments exist, they can be destroyed by the eruption itself, stolen for their batteries or solar panels, or simply buried by ash. So future work is likely to rely more heavily on observation from space, supported by computers that can sift images and flag changes for a human to check."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Monitoring volcanoes",
+      "items": [
+       {
+        "n": 31,
+        "before": "Many people live nearby partly because the soils are",
+        "after": "",
+        "answers": [
+         "fertile"
+        ],
+        "why": "'Partly because volcanic soils are so fertile.'"
+       },
+       {
+        "n": 32,
+        "before": "Earthquakes: it is a warning sign if their",
+        "after": "decreases steadily",
+        "answers": [
+         "depth"
+        ],
+        "why": "'The depth of these events: if they become steadily shallower.'"
+       },
+       {
+        "n": 33,
+        "before": "A continuous vibration is thought to be caused by",
+        "after": "moving through cracks",
+        "answers": [
+         "fluids"
+        ],
+        "why": "'Caused by fluids flowing through cracks.'"
+       },
+       {
+        "n": 34,
+        "before": "Radar from orbit is very useful for",
+        "after": "volcanoes",
+        "answers": [
+         "remote"
+        ],
+        "why": "'Especially valuable for remote volcanoes.'"
+       },
+       {
+        "n": 35,
+        "before": "A fall in gas output may mean the",
+        "after": "is blocked",
+        "answers": [
+         "vent"
+        ],
+        "why": "'It may mean that the vent has become blocked.'"
+       },
+       {
+        "n": 36,
+        "before": "Heat: crater lakes may get hotter or change",
+        "after": "",
+        "answers": [
+         "colour",
+         "color"
+        ],
+        "why": "'Crater lakes may change colour or become hotter.'"
+       },
+       {
+        "n": 37,
+        "before": "Decisions to evacuate are usually made by local",
+        "after": "",
+        "answers": [
+         "authorities"
+        ],
+        "why": "'Normally taken by local authorities.'"
+       },
+       {
+        "n": 38,
+        "before": "False alarms cause people to lose",
+        "after": "",
+        "answers": [
+         "income"
+        ],
+        "why": "'If people are moved and nothing happens, they lose income.'"
+       },
+       {
+        "n": 39,
+        "before": "Some residents report strange smells and unusual",
+        "after": "",
+        "answers": [
+         "sounds"
+        ],
+        "why": "'Reporting smells, dead vegetation or unusual sounds.'"
+       },
+       {
+        "n": 40,
+        "before": "Equipment may be stolen or buried under",
+        "after": "",
+        "answers": [
+         "ash"
+        ],
+        "why": "'Simply buried by ash.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Canals and the industrial age",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Before the middle of the eighteenth century, moving heavy goods over land in Britain was slow, costly and unreliable. Roads were poorly maintained, and in wet weather many became deep channels of mud. A packhorse could carry little more than a hundredweight or so, and a wagon drawn by a team of horses managed only a couple of tonnes. Rivers and the sea offered a cheaper alternative, but they did not always go where goods were needed. Manufacturers who required large quantities of coal, clay or iron therefore had to be close to the source or pay dearly for transport. The same problem affected farmers, who often could not send grain or cheese far enough to reach a better price, and townspeople, who paid more for fuel the farther they lived from a navigable river."
+     },
+     {
+      "label": "B",
+      "text": "Artificial waterways were hardly a new idea. The Chinese had linked great river systems by canal many centuries earlier, and France completed a canal joining the Atlantic coast to the Mediterranean in 1681. In Britain the event usually seen as the start of the canal age was the opening, in 1761, of a waterway built for the Duke of Bridgewater to carry coal from his mines to Manchester. Its engineer, James Brindley, had little formal education and is said to have worked out problems in his head. One feature caused astonishment: a stone aqueduct carried the canal over a river, so that boats could be seen passing above other boats. Visitors travelled long distances to look at it, and artists published prints of the scene. The effect on trade was immediate, for the price of coal in Manchester fell by about half."
+     },
+     {
+      "label": "C",
+      "text": "The reason was simple physics. A single horse walking along a towpath could pull a boat loaded with around thirty tonnes, many times what it could drag along a road. Investors quickly grasped the possibilities. Companies were formed to raise money by selling shares, Parliament passed acts allowing them to buy land, and during the 1790s there was such enthusiasm that the period became known as a mania. Some of the schemes made excellent profits; others, hastily planned through hilly country with little trade, never paid their shareholders anything."
+     },
+     {
+      "label": "D",
+      "text": "Building a canal was an enormous undertaking carried out almost entirely by hand. Gangs of labourers, known as navigators, dug the channels with picks, shovels and wheelbarrows. The word was soon shortened to navvies. To prevent water from leaking away, the bed was lined with puddle, a mixture of clay and water worked until it became watertight; on some sites cattle were driven up and down to trample it into place. A leak in an embankment could drain a long stretch in a few hours, so this work was inspected with great care. Changes in level were managed by locks, chambers with gates at each end in which a boat is raised or lowered by letting water in or out. Where a hill could not be avoided, a tunnel was driven through it. Some tunnels had no path for the horse, so boatmen lay on their backs and pushed against the walls or roof with their feet, a practice called legging."
+     },
+     {
+      "label": "E",
+      "text": "The new network transformed industry. In the pottery towns of Staffordshire, the manufacturer Josiah Wedgwood was an early and energetic supporter, since canals could bring in clay from distant counties and carry out fragile wares with far fewer breakages than jolting carts. Towns grew up at junctions where goods were transferred between boats. Food could be moved more easily to the expanding urban population, and lime and manure could be delivered to farms. Because supplies arrived in bulk and at a predictable cost, factory owners could plan production further ahead, and coal merchants could offer fuel to households that had previously burned whatever wood or peat they could find."
+     },
+     {
+      "label": "F",
+      "text": "The canals' supremacy did not last long. From the 1830s railways offered much greater speed and could run through country where water was scarce. Canals suffered from problems of their own: they froze in winter, ran short of water in summer and had been built to differing widths, so that a boat suited to one might not fit another. Many canal companies were bought by railway firms, which sometimes allowed them to decay. Boat families, who had often lived aboard to save the cost of a house, saw their living gradually disappear."
+     },
+     {
+      "label": "G",
+      "text": "By the middle of the twentieth century much of the system was abandoned, choked with weeds and rubbish. Its revival owed a great deal to volunteers who saw its potential for leisure and cleared channels and repaired locks, often against official opposition. Today more boats use some British canals than did at the height of the industrial era, though their passengers are in no hurry at all."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 1,
+        "before": "Before canals, many roads turned into channels of",
+        "after": "in wet weather.",
+        "answers": [
+         "mud"
+        ],
+        "why": "Paragraph A: 'deep channels of mud'."
+       },
+       {
+        "n": 2,
+        "before": "The canal from the Duke's mines carried coal to",
+        "after": "",
+        "answers": [
+         "manchester"
+        ],
+        "why": "Paragraph B: 'to carry coal from his mines to Manchester'."
+       },
+       {
+        "n": 3,
+        "before": "A stone",
+        "after": "took the Bridgewater waterway across a river.",
+        "answers": [
+         "aqueduct"
+        ],
+        "why": "Paragraph B: 'a stone aqueduct carried the canal over a river'."
+       },
+       {
+        "n": 4,
+        "before": "One horse could pull a boat carrying about",
+        "after": "tonnes.",
+        "answers": [
+         "30",
+         "thirty"
+        ],
+        "why": "Paragraph C: 'around thirty tonnes'."
+       },
+       {
+        "n": 5,
+        "before": "The bed of a canal was sealed with a mixture called",
+        "after": "",
+        "answers": [
+         "puddle"
+        ],
+        "why": "Paragraph D: 'lined with puddle'."
+       },
+       {
+        "n": 6,
+        "before": "Boats are raised or lowered between levels by means of chambers called",
+        "after": ".",
+        "answers": [
+         "locks"
+        ],
+        "why": "Paragraph D: 'locks, chambers with gates at each end'."
+       },
+       {
+        "n": 7,
+        "before": "Boatmen used their",
+        "after": "to move boats through some tunnels.",
+        "answers": [
+         "feet"
+        ],
+        "why": "Paragraph D: they 'pushed against the walls or roof with their feet'."
+       }
+      ]
+     },
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Britain was the first country to build canals.",
+        "answer": "FALSE",
+        "why": "Paragraph B: China and France had built canals earlier."
+       },
+       {
+        "n": 9,
+        "q": "James Brindley had studied engineering at a university.",
+        "answer": "FALSE",
+        "why": "Paragraph B: he had little formal education."
+       },
+       {
+        "n": 10,
+        "q": "Every canal company formed in the 1790s made money for its investors.",
+        "answer": "FALSE",
+        "why": "Paragraph C: some never paid their shareholders anything."
+       },
+       {
+        "n": 11,
+        "q": "Navvies were paid more than farm labourers.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D describes their work but says nothing about wages."
+       },
+       {
+        "n": 12,
+        "q": "Pottery was less likely to be damaged when it was sent by canal than by road.",
+        "answer": "TRUE",
+        "why": "Paragraph E: 'far fewer breakages than jolting carts'."
+       },
+       {
+        "n": 13,
+        "q": "Some canals are busier with boats now than in the industrial period.",
+        "answer": "TRUE",
+        "why": "Paragraph G: more boats use some canals than at the height of the industrial era."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The science of taste and smell",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "When people say that a meal tastes wonderful, they are usually describing something that happens largely in the nose. Taste, in the strict sense, refers to the signals sent by receptor cells on the tongue and elsewhere in the mouth, and these distinguish only a small number of qualities: sweet, sour, salty, bitter and umami, the savoury quality found in broth and ripe tomatoes. The difference between a strawberry and a peach, or between lamb and beef, depends mainly on smell. Aromas released as food is chewed travel up a passage at the back of the throat to the nasal cavity. Anyone who has had a heavy cold knows the result of blocking this route: food seems dull, although the tongue is working perfectly well."
+     },
+     {
+      "label": "B",
+      "text": "A persistent belief holds that each region of the tongue detects a different taste, with sweetness at the tip and bitterness at the back. The familiar diagram appears to have arisen from a misreading of research published in German more than a century ago, which had reported only slight differences in sensitivity between areas. In reality, every part of the tongue that carries taste buds can respond to all the basic tastes. The mistake survived in school textbooks for decades, even though anyone could have disproved it with a little sugar and a moment's attention."
+     },
+     {
+      "label": "C",
+      "text": "Smell works on a very different principle. Humans possess roughly four hundred types of odour receptor, and a single odour molecule may activate several of them, while each receptor may respond to many molecules. The brain reads the resulting pattern, much as a vast number of words can be formed from a limited alphabet. This explains how we can tell apart an enormous range of smells with a comparatively small set of detectors. Unlike signals from the other senses, those from the nose also reach areas of the brain involved in memory and emotion rather directly, which may be why an odour can suddenly bring back a scene from childhood. It also helps to explain why tiny chemical changes can alter a smell completely."
+     },
+     {
+      "label": "D",
+      "text": "No two people live in quite the same sensory world. Some of the differences are inherited. A well-known example concerns a bitter compound that certain people find extremely unpleasant and others cannot detect at all. Similarly, a proportion of people perceive the herb coriander as soapy, and variation in smell receptors seems to contribute. Such findings suggest that arguments about whether a dish is good may sometimes be arguments between people who are not, in a chemical sense, tasting the same thing. Age matters as well: sensitivity to smell tends to decline from about sixty, which may be one reason why some older people lose interest in eating or add large amounts of salt to their food."
+     },
+     {
+      "label": "E",
+      "text": "Experience shapes preference as much as biology does. Infants are born liking sweetness and rejecting bitterness, a sensible arrangement when sweet foods tend to supply energy and many poisons are bitter. Sourness, too, tends to produce a puckered face, while the response to saltiness develops some months later. Yet adults learn to enjoy coffee, dark chocolate and leafy vegetables. Repeated exposure is the key. Studies of young children suggest that a vegetable refused at first may be accepted after it has been offered, without pressure, on eight or more occasions. Some flavours from the mother's diet even reach the baby before birth and through breast milk."
+     },
+     {
+      "label": "F",
+      "text": "The brain does not judge flavour from the mouth and nose alone. Colour, sound, texture and price all leave their mark. In one demonstration at a French university, students of wine tasting described a white wine that had been coloured red using the vocabulary normally reserved for red wines. Crisps are judged fresher when the sound of the crunch is made louder through headphones, and drinkers tend to rate the same liquid more highly if they believe it is expensive. Restaurants make use of such effects when they choose heavy cutlery, soft lighting or long descriptions on the menu."
+     },
+     {
+      "label": "G",
+      "text": "This understanding has practical uses. Food manufacturers trying to reduce sugar have found that adding aromas such as vanilla can make a product seem sweeter than it is. Doctors have begun to treat loss of smell with a simple training programme, in which patients sniff a set of strong scents twice a day for several months; many recover at least part of their ability. Such work has received more attention since respiratory illnesses left large numbers of people unable to smell and made them aware of how much they had depended on a sense that they had rarely thought about."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for each of paragraphs B to G from the list of headings.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Learning to like new foods"
+       },
+       {
+        "key": "ii",
+        "text": "A widespread error about the mouth"
+       },
+       {
+        "key": "iii",
+        "text": "The high cost of fine flavours"
+       },
+       {
+        "key": "iv",
+        "text": "How a limited number of detectors identifies countless odours"
+       },
+       {
+        "key": "v",
+        "text": "Influences from the other senses and from expectations"
+       },
+       {
+        "key": "vi",
+        "text": "Individual differences in perception"
+       },
+       {
+        "key": "vii",
+        "text": "Putting the research to work"
+       },
+       {
+        "key": "viii",
+        "text": "Why animals smell better than humans"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "The tongue map is described as a long-lasting mistake."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "iv",
+        "why": "About four hundred receptor types combine in patterns."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "vi",
+        "why": "Inherited and age-related differences between people."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "i",
+        "why": "Repeated exposure teaches people to accept flavours."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "v",
+        "why": "Colour, sound and price affect judgements."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "why": "Uses in food manufacture and medicine."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Taste and smell",
+      "items": [
+       {
+        "n": 20,
+        "before": "The tongue can detect only a few qualities, including the savoury one known as",
+        "after": "",
+        "answers": [
+         "umami"
+        ],
+        "why": "Paragraph A: 'umami, the savoury quality'."
+       },
+       {
+        "n": 21,
+        "before": ". Flavour depends largely on smell, as aromas rise from the back of the",
+        "after": "to the nose.",
+        "answers": [
+         "throat"
+        ],
+        "why": "Paragraph A: 'a passage at the back of the throat'."
+       },
+       {
+        "n": 22,
+        "before": "The brain interprets a",
+        "after": "of receptor activity,",
+        "answers": [
+         "pattern"
+        ],
+        "why": "Paragraph C: 'The brain reads the resulting pattern'."
+       },
+       {
+        "n": 23,
+        "before": "rather as words are built from an",
+        "after": "",
+        "answers": [
+         "alphabet"
+        ],
+        "why": "Paragraph C: 'formed from a limited alphabet'."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         24,
+         25
+        ],
+        "q": "Which TWO of the following statements are made in the passage?",
+        "options": [
+         "A Babies can meet some flavours before they are born.",
+         "B Older people have more taste buds than children.",
+         "C Making a crunch sound louder can change opinions about freshness.",
+         "D Cooking destroys most aromas.",
+         "E Smell training works for every patient."
+        ],
+        "answers": [
+         "A",
+         "C"
+        ],
+        "why": "Paragraph E mentions flavours reaching the baby before birth; paragraph F the louder crunch."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 26,
+        "q": "Why does the writer mention vanilla?",
+        "options": [
+         "A to show that natural flavours are healthier",
+         "B to illustrate how smell can affect perceived sweetness",
+         "C to explain why children like desserts",
+         "D to describe a treatment for loss of smell"
+        ],
+        "answer": "B",
+        "why": "Paragraph G: aromas 'can make a product seem sweeter than it is'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Are handwriting skills still worth teaching?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In many classrooms the pencil now shares the desk with the tablet, and in some it has been pushed to the edge. Several education systems have reduced the time devoted to handwriting, and a few have dropped the requirement to teach joined writing altogether. The reasoning is easy to understand. Keyboards are everywhere, employers rarely ask to see a sample of anyone's script, and spelling and grammar tools are built into the machines. Adults type most of what they write, the school day is crowded, and the hours spent perfecting the loops of a letter might be given to coding or to reading. I want to argue that this calculation, though not foolish, rests on too narrow an idea of what handwriting is for."
+     },
+     {
+      "label": "B",
+      "text": "It is worth being clear about what is not at stake. Nobody sensible believes that elegant penmanship is a mark of good character, as was once suggested, or that a child with untidy writing is destined to think untidily. Nor is there any virtue in the long copying exercises that made so many pupils dread the subject. If the case for handwriting depended on tradition or appearance, I would not bother to make it."
+     },
+     {
+      "label": "C",
+      "text": "The stronger case concerns learning to read. When young children form a letter by hand, they must attend to its shape, its direction and the order of its strokes, and they produce a slightly different version each time. Researchers who have scanned the brains of pre-school children report that practising letters by hand activates areas used in reading in a way that pressing keys or tracing does not. The studies are small, and they cannot show how long the advantage lasts. Still, they point in a consistent direction, and they concern precisely the age at which a weak start is hardest to repair. It would be rash to build a whole curriculum on them, but rasher to ignore them while we wait for better ones."
+     },
+     {
+      "label": "D",
+      "text": "There is a second argument about fluency. Writing is demanding because a child must decide what to say, find words, spell them and set them down, all at once. If forming letters requires effort, less attention is left for everything else. Children who write slowly tend to produce shorter and simpler compositions, not necessarily because they have less to say. Teachers may then judge their ideas as thin, when the real obstacle lies between the head and the page, and the children themselves may come to believe that they are poor writers. The same would apply to a child who hunts for keys, and this is my point: whatever tool is used, it must become automatic, and that takes deliberate teaching. Schools that abandon handwriting instruction in favour of screens often fail to teach typing systematically either, and leave children fluent in neither."
+     },
+     {
+      "label": "E",
+      "text": "What about older students? A widely reported study claimed that university students who took notes by hand understood lectures better than those using laptops, apparently because they could not write fast enough to copy every word and were forced to summarise. Later attempts to repeat the work have found a much weaker effect. I therefore think it unwise to ban laptops on the strength of it. A thoughtful student can summarise on a keyboard, and a careless one can copy mindlessly with a pen."
+     },
+     {
+      "label": "F",
+      "text": "Those who would drop handwriting also tend to overlook practical matters. Examinations in many countries are still written by hand, and markers, being human, may be influenced by legibility even when told not to be. Forms, labels and quick notes have not disappeared. Nor can every classroom, household or power supply be relied upon to provide a working device whenever something needs to be written down. For some children with physical difficulties, on the other hand, a keyboard is a liberation, and it would be cruel to insist that they struggle on with a pen out of principle."
+     },
+     {
+      "label": "G",
+      "text": "I would therefore propose a modest settlement. Handwriting should be taught carefully in the first few years, in short and frequent lessons, until children can write legibly without thinking about it. Whether the letters are joined seems to me a matter of secondary importance, and schools may reasonably differ. Typing should then be introduced and taught with equal seriousness, not left to chance. The aim is not to choose a winner but to give children two reliable tools and the judgement to know which suits the task."
+     },
+     {
+      "label": "H",
+      "text": "The danger in the current debate is that it invites us to think of skills as old or new, when the better question is what each one does for a developing mind. A school that asks that question may well decide to cut the hours. It should not, however, cut them to nothing."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "In the first paragraph, the writer says that the case for reducing handwriting is",
+        "options": [
+         "A entirely mistaken.",
+         "B understandable but based on a limited view.",
+         "C supported by strong evidence.",
+         "D mainly about saving money."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: 'though not foolish, rests on too narrow an idea'."
+       },
+       {
+        "n": 28,
+        "q": "In the second paragraph, the writer",
+        "options": [
+         "A defends copying exercises.",
+         "B links neat writing with clear thought.",
+         "C rejects some traditional arguments for handwriting.",
+         "D blames teachers for pupils' dislike of the subject."
+        ],
+        "answer": "C",
+        "why": "Paragraph B dismisses character, tidiness and copying."
+       },
+       {
+        "n": 29,
+        "q": "What does the writer say about the brain studies?",
+        "options": [
+         "A They are limited but broadly agree.",
+         "B They prove the benefit is permanent.",
+         "C They involved adults.",
+         "D They show typing is harmful."
+        ],
+        "answer": "A",
+        "why": "Paragraph C: small, but 'they point in a consistent direction'."
+       },
+       {
+        "n": 30,
+        "q": "The writer's main point about fluency is that",
+        "options": [
+         "A typing is quicker than handwriting.",
+         "B children should plan before writing.",
+         "C spelling matters more than letter shapes.",
+         "D any writing tool must be used without effort."
+        ],
+        "answer": "D",
+        "why": "Paragraph D: 'whatever tool is used, it must become automatic'."
+       },
+       {
+        "n": 31,
+        "q": "Why does the writer mention children with physical difficulties?",
+        "options": [
+         "A to show that examinations are unfair",
+         "B to acknowledge that keyboards are better for some",
+         "C to argue for more lessons",
+         "D to criticise markers"
+        ],
+        "answer": "B",
+        "why": "Paragraph F: a keyboard is a liberation for them."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+       {
+        "n": 32,
+        "q": "Laptops should be banned from university lectures.",
+        "answer": "NO",
+        "why": "Paragraph E: it would be 'unwise to ban laptops'."
+       },
+       {
+        "n": 33,
+        "q": "Examiners can be affected by how readable writing is.",
+        "answer": "YES",
+        "why": "Paragraph F: markers 'may be influenced by legibility'."
+       },
+       {
+        "n": 34,
+        "q": "Left-handed children need separate handwriting lessons.",
+        "answer": "NOT GIVEN",
+        "why": "The passage does not discuss left-handed children."
+       },
+       {
+        "n": 35,
+        "q": "All schools ought to teach joined writing.",
+        "answer": "NO",
+        "why": "Paragraph G: joining is secondary and schools may differ."
+       },
+       {
+        "n": 36,
+        "q": "Teachers today are less skilled at teaching handwriting than in the past.",
+        "answer": "NOT GIVEN",
+        "why": "No comparison of teachers' skill is made."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "The writer's proposal",
+      "items": [
+       {
+        "n": 37,
+        "before": "In the early years, handwriting lessons should be short and",
+        "after": "",
+        "answers": [
+         "frequent"
+        ],
+        "why": "Paragraph G: 'short and frequent lessons'."
+       },
+       {
+        "n": 38,
+        "before": "and continue until children can write",
+        "after": "without thought.",
+        "answers": [
+         "legibly"
+        ],
+        "why": "Paragraph G: 'write legibly without thinking about it'."
+       },
+       {
+        "n": 39,
+        "before": "After that,",
+        "after": "should be taught just as seriously,",
+        "answers": [
+         "typing"
+        ],
+        "why": "Paragraph G: 'Typing should then be introduced'."
+       },
+       {
+        "n": 40,
+        "before": "so that pupils have two dependable",
+        "after": "to choose between.",
+        "answers": [
+         "tools"
+        ],
+        "why": "Paragraph G: 'two reliable tools'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The line graph shows the percentage of people in three age groups who owned a smartphone in one country between 2011 and 2021. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Smartphone ownership by age group",
+    "xLabel": "Year",
+    "yLabel": "Share of people",
+    "unit": "%",
+    "categories": [
+     "2011",
+     "2013",
+     "2015",
+     "2017",
+     "2019",
+     "2021"
+    ],
+    "series": [
+     {
+      "name": "16 to 34",
+      "values": [
+       52,
+       70,
+       83,
+       90,
+       94,
+       96
+      ]
+     },
+     {
+      "name": "35 to 54",
+      "values": [
+       30,
+       48,
+       65,
+       77,
+       86,
+       91
+      ]
+     },
+     {
+      "name": "55 and over",
+      "values": [
+       8,
+       14,
+       26,
+       41,
+       55,
+       68
+      ]
+     }
+    ]
+   },
+   "model": "The line graph illustrates how smartphone ownership changed among three age groups in one country over the ten years from 2011.\n\nOverall, ownership rose substantially in all three groups. Younger people were the most likely to have a smartphone throughout, although the difference between them and the middle group became very small. The oldest group remained well behind, despite growing strongly.\n\nIn 2011, just over half of those aged 16 to 34 owned a smartphone (52%), compared with 30% of people aged 35 to 54 and only 8% of those aged 55 and over. The youngest group's figure climbed rapidly to 83% by 2015, after which growth slowed, reaching 96% in 2021.\n\nThe 35 to 54 group followed a similar pattern, rising to 65% in 2015 and 91% by the end of the period, only five points below the youngest. In contrast, ownership among the oldest people increased slowly at first, to 14% in 2013, before accelerating. It reached 68% in 2021, more than eight times the initial figure, but still far lower than in the other two groups.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the general rise, the narrowing gap and the lagging group.",
+    "Task Achievement: key figures are selected from the start, middle and end rather than every point.",
+    "Coherence and Cohesion: each age group is handled in a logical order with clear linkers.",
+    "Lexical Resource: verbs and adverbs such as climbed rapidly and accelerating describe trends precisely.",
+    "Grammatical Range and Accuracy: comparative structures and reduced clauses are accurate."
+   ]
+  },
+  "task2": {
+   "prompt": "In many places, a number of people who have served prison sentences go on to commit further crimes. Why does this happen? What can be done to reduce it? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "It is a common and worrying fact that some people who leave prison soon find themselves back inside. In my view, this is mainly because release often returns them to the very problems that led to offending, and the solution lies in preparing them properly for life outside.\n\nOne major cause is the difficulty of finding work. Many employers are unwilling to hire someone with a criminal record, and a number of prisoners lack basic qualifications in the first place. Without a regular wage or a stable address, returning to theft or drug dealing may seem the only way to survive. A further cause is the influence of other people. During a sentence, an offender is surrounded by criminals and may lose contact with family members who could offer support. After release, he or she is likely to rejoin old friends and fall into familiar habits.\n\nTo address this, prisons should treat education and training as central rather than optional. If inmates learn a trade such as plumbing or cooking, and can read and write confidently, they have a realistic chance of earning an honest living. Governments could also offer tax reductions to companies that employ former prisoners. Equally important is support after release, including temporary housing, treatment for addiction and a mentor who can help with practical matters such as opening a bank account. Finally, for minor offences, community service may be preferable to a short sentence, since it keeps people close to their jobs and families.\n\nIn conclusion, repeat offending stems largely from unemployment, isolation and bad influences. Punishment alone does little to change these conditions, whereas training and practical help can reduce crime and benefit society as a whole.",
+   "modelNotes": [
+    "Task Response: both questions are answered fully, with causes linked to matching solutions.",
+    "Coherence and Cohesion: causes and solutions are in separate paragraphs with clear signposting.",
+    "Lexical Resource: precise topic words such as inmates, offender, mentor and repeat offending.",
+    "Grammatical Range and Accuracy: conditionals, relative clauses and modals are used accurately.",
+    "The conclusion restates the position concisely and adds a final judgement."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Where do you live at the moment?",
+    "sample": "I share a flat on the edge of the city centre with two friends. It's small, but it's close to everything."
+   },
+   {
+    "q": "Do you enjoy giving presents?",
+    "sample": "I really do, especially when I've had a good idea in advance. What I don't like is rushing round the shops the day before."
+   },
+   {
+    "q": "When do people in your country usually give gifts?",
+    "sample": "Mostly at birthdays, weddings and the big festivals. It's also normal to take something small when you visit someone's home."
+   },
+   {
+    "q": "Do you prefer giving money or an object?",
+    "sample": "Usually an object, because it shows you've thought about the person. That said, students are often very grateful for money."
+   },
+   {
+    "q": "How often do you do laundry?",
+    "sample": "About twice a week. I do a big wash at the weekend and then a smaller one, mainly sports things, midweek."
+   },
+   {
+    "q": "Which household chore do you like least?",
+    "sample": "Ironing, without a doubt. I avoid buying anything that creases easily."
+   },
+   {
+    "q": "Do you cook for yourself?",
+    "sample": "Most evenings, yes. Nothing fancy, usually a quick pasta or a curry that lasts two days."
+   },
+   {
+    "q": "Is there a smell that reminds you of your childhood?",
+    "sample": "The smell of bread baking. My aunt used to bake on Sundays and you could smell it from the garden."
+   },
+   {
+    "q": "Do you write much by hand?",
+    "sample": "Not a lot, only shopping lists and the odd birthday card. My handwriting has definitely got worse."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a gift you gave that you were pleased with.",
+   "points": [
+    "who you gave it to",
+    "what it was",
+    "how you chose or made it",
+    "and explain why you were pleased with it"
+   ],
+   "sample": "I'm going to tell you about a present I gave my dad for his sixtieth birthday. He's notoriously difficult to buy for, because if he wants something he just goes and gets it. In the end I decided to make him a book of family recipes. My grandmother had been a wonderful cook, but she'd never written much down, apart from a few scraps of paper with things like a handful of this and a bit of that. So over about three months I rang my aunts and my dad's cousin, and I asked what they remembered. Then I actually tried cooking the dishes, which was the hard part. Her lamb stew took me four attempts. Once I was fairly happy, I typed everything up, added some old photographs that my aunt had in a shoebox, and had it printed and bound at a little shop near the university. When Dad opened it, he didn't say anything for quite a while, and then he went through it page by page, telling stories about each dish. That's why I was so pleased with it. It hadn't cost much money at all, but it had taken real time, and it saved something that would probably have been lost. My sister's since asked for a copy, so I suppose it's become a family thing now.",
+   "notes": [
+    "Answers every point and gives the explanation a clear ending.",
+    "Narrative tenses, including past perfect, are used accurately.",
+    "Natural idiom such as difficult to buy for and a bit of this and that.",
+    "Concrete details, such as the lamb stew and shoebox, make the talk vivid and easy to extend."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do people give gifts?",
+    "sample": "Partly to mark an occasion, but mainly to show that a relationship matters. In some cultures there's also a sense of obligation, so a gift creates a kind of balance between families or colleagues."
+   },
+   {
+    "q": "Is it better to be generous with money or with time?",
+    "sample": "Both help, but time is often harder to give. Writing a cheque takes a minute, whereas visiting a lonely neighbour every week is a real commitment. For a charity facing an emergency, though, money is probably more useful."
+   },
+   {
+    "q": "Can children be taught to be generous?",
+    "sample": "I think so, largely by example. If they see their parents helping others without making a fuss, it seems normal. Forcing a toddler to share doesn't work very well, in my experience."
+   },
+   {
+    "q": "Do you think people are less generous than in the past?",
+    "sample": "I'm not convinced. It's just taken different forms. People might not know everyone on their street, but they'll donate online to a stranger on the other side of the world within minutes."
+   },
+   {
+    "q": "Why do some wealthy people give away large sums?",
+    "sample": "Some genuinely care about a cause, perhaps because of personal experience. Others may want to be remembered, or to improve their reputation. I don't think the motive matters enormously if the money does some good."
+   }
+  ]
+ }
+}

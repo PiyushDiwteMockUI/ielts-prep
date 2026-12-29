@@ -1,0 +1,1711 @@
+{
+ "id": "exam-06",
+ "title": "Exam 6",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman at a car hire company taking a booking from a man over the telephone.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Megan",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Harbourside Car Hire, Megan speaking. How can I help?"
+     },
+     {
+      "s": "B",
+      "t": "Hi there. I'd like to book a car for a trip next month, if that's possible."
+     },
+     {
+      "s": "A",
+      "t": "Of course. Let me open a new booking form. Could I start with your family name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Pemberton. That's P-E-M-B-E-R-T-O-N."
+     },
+     {
+      "s": "A",
+      "t": "Lovely, thank you. And which of our branches would you like to collect from? We have one in the city centre and one at the airport."
+     },
+     {
+      "s": "B",
+      "t": "Well, I'm flying in, so I was going to say the airport. Actually, no. I'm staying with a friend the first night, so it makes more sense to pick it up near the railway station."
+     },
+     {
+      "s": "A",
+      "t": "That's our Station Road branch, then. I'll put that down. And the date of collection?"
+     },
+     {
+      "s": "B",
+      "t": "The fourteenth of June. No, sorry, I'm looking at the wrong week. It's the sixteenth of June."
+     },
+     {
+      "s": "A",
+      "t": "The sixteenth. And how long would you need it for?"
+     },
+     {
+      "s": "B",
+      "t": "I need it for nine days."
+     },
+     {
+      "s": "A",
+      "t": "Nine days, that's fine. What size of car were you thinking of?"
+     },
+     {
+      "s": "B",
+      "t": "There are only two of us, so something small would normally do. But we're taking camping equipment, so I think we'd better have an estate."
+     },
+     {
+      "s": "A",
+      "t": "Good idea. The estate has a very large boot. The standard rate for that is 52 pounds a day, but because you're hiring for more than a week, it comes down to 45."
+     },
+     {
+      "s": "B",
+      "t": "45 a day. That sounds reasonable. Does that include insurance?"
+     },
+     {
+      "s": "A",
+      "t": "It includes basic insurance. With basic cover, if the car is damaged, you'd pay the first 800 pounds yourself. That amount is called the excess."
+     },
+     {
+      "s": "B",
+      "t": "That's quite a lot. Can I reduce it?"
+     },
+     {
+      "s": "A",
+      "t": "You can. Our premium cover brings the excess down to 150 pounds, and it costs an extra 9 pounds a day."
+     },
+     {
+      "s": "B",
+      "t": "I think I'll take that. I'd rather not worry."
+     },
+     {
+      "s": "A",
+      "t": "Premium cover, then. Now, do you need any extras? We offer child seats, satellite navigation and roof racks."
+     },
+     {
+      "s": "B",
+      "t": "No children, and I've got maps on my phone. A roof rack would be useful, though, for the tent poles and so on."
+     },
+     {
+      "s": "A",
+      "t": "I'll add a roof rack. That's a one-off charge of 20 pounds."
+     },
+     {
+      "s": "B",
+      "t": "Fine. What do I need to bring with me when I collect the car?"
+     },
+     {
+      "s": "A",
+      "t": "Your driving licence, obviously, and the credit card you'll use for the deposit. We also ask for your passport if your licence was issued abroad."
+     },
+     {
+      "s": "B",
+      "t": "Mine was issued here, so I won't need that."
+     },
+     {
+      "s": "A",
+      "t": "Then just the licence and card. Oh, and one thing people often forget: the name on the card has to match the name of the main driver. We can't accept a friend's card."
+     },
+     {
+      "s": "B",
+      "t": "Understood. It'll be my own. My friend might do some of the driving, though."
+     },
+     {
+      "s": "A",
+      "t": "In that case she'll need to come in with her licence too. There's no charge for a second driver at the moment."
+     },
+     {
+      "s": "B",
+      "t": "Great. What about fuel?"
+     },
+     {
+      "s": "A",
+      "t": "The car will have a full tank when you get it, and we ask you to return it full. If you don't, we charge for the missing fuel plus a service fee."
+     },
+     {
+      "s": "B",
+      "t": "And if I'm running late on the last day?"
+     },
+     {
+      "s": "A",
+      "t": "You have a grace period of 30 minutes. After that, we charge for an extra day, so do ring us if there's a problem."
+     },
+     {
+      "s": "B",
+      "t": "The branch closes at six, doesn't it?"
+     },
+     {
+      "s": "A",
+      "t": "On weekdays, yes. But you'd be returning it on a Saturday, when we shut at one o'clock. You can leave the keys in the secure box by the side door if you're later than that."
+     },
+     {
+      "s": "B",
+      "t": "Good to know. Is there a limit on mileage?"
+     },
+     {
+      "s": "A",
+      "t": "No limit within this country. Taking the car on a ferry is the one thing that isn't allowed, so please bear that in mind if you're thinking of visiting the islands."
+     },
+     {
+      "s": "B",
+      "t": "We were actually, but we can go as foot passengers."
+     },
+     {
+      "s": "A",
+      "t": "That works well. Finally, how did you hear about us?"
+     },
+     {
+      "s": "B",
+      "t": "I nearly said the internet, but it was my neighbour who recommended you. He hires from you quite often."
+     },
+     {
+      "s": "A",
+      "t": "That's always nice to hear. I'll note that down as a neighbour. You'll get an email confirmation within the hour."
+     },
+     {
+      "s": "B",
+      "t": "Thanks very much for your help."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 1,
+        "before": "Customer's family name:",
+        "after": "",
+        "answers": [
+         "pemberton"
+        ],
+        "why": "The man spells it: P-E-M-B-E-R-T-O-N."
+       },
+       {
+        "n": 2,
+        "before": "Collection branch:",
+        "after": "Road",
+        "answers": [
+         "station"
+        ],
+        "why": "He rejects the airport; Megan says: That's our Station Road branch."
+       },
+       {
+        "n": 3,
+        "before": "Collection date:",
+        "after": "June",
+        "answers": [
+         "16",
+         "sixteenth",
+         "16th"
+        ],
+        "why": "He corrects himself from the fourteenth: It's the sixteenth of June."
+       },
+       {
+        "n": 4,
+        "before": "Type of car:",
+        "after": "",
+        "answers": [
+         "estate"
+        ],
+        "why": "Because of the camping equipment he says: we'd better have an estate."
+       },
+       {
+        "n": 5,
+        "before": "Daily rate: £",
+        "after": "",
+        "answers": [
+         "45"
+        ],
+        "why": "The standard 52 pounds comes down to 45 for more than a week."
+       },
+       {
+        "n": 6,
+        "before": "Excess with premium cover: £",
+        "after": "",
+        "answers": [
+         "150"
+        ],
+        "why": "Premium cover brings the excess down to 150 pounds; 800 applies to basic cover."
+       },
+       {
+        "n": 7,
+        "before": "Extra requested: roof",
+        "after": "",
+        "answers": [
+         "rack"
+        ],
+        "why": "He declines other extras and says: A roof rack would be useful."
+       },
+       {
+        "n": 8,
+        "before": "Bring driving licence and credit",
+        "after": "",
+        "answers": [
+         "card"
+        ],
+        "why": "Megan says: just the licence and card."
+       },
+       {
+        "n": 9,
+        "before": "Branch closing time on Saturday:",
+        "after": "pm",
+        "answers": [
+         "1",
+         "one"
+        ],
+        "why": "On Saturday, when we shut at one o'clock."
+       },
+       {
+        "n": 10,
+        "before": "Heard about the company from a",
+        "after": "",
+        "answers": [
+         "neighbour"
+        ],
+        "why": "It was my neighbour who recommended you."
+       }
+      ],
+      "title": "Harbourside Car Hire: booking form"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear the introduction to an audio tour at a local museum.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Grace",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hello and welcome to the Calder Valley Museum. My name is Grace, and this is the introduction to your audio tour. Please listen to it before you set off, because it'll save you some time later."
+     },
+     {
+      "s": "A",
+      "t": "The building you're standing in was not designed as a museum. People often guess that it was a school, because of the tall windows, or perhaps a town hall. In fact it was built as a textile warehouse, where finished cloth was stored before being sent down the river. It stood empty for almost twenty years before the museum moved in."
+     },
+     {
+      "s": "A",
+      "t": "Your audio guide is very simple to use. Each display that has a recording is marked with a small symbol of an ear and a number. Type that number on the keypad and press the green button. There's no need to follow the numbers in order. Some visitors try to listen to everything, but that would take you well over four hours, so we suggest choosing the rooms that interest you most. Younger visitors have their own set of recordings, told by a character called Pip the mill mouse, and you can recognise those numbers because they're printed in yellow."
+     },
+     {
+      "s": "A",
+      "t": "This month there's something new. You may have read that our steam engine is running again. It is, but only on Sundays. What you can see every day is the loom demonstration, which started this month, and which shows how a single weaver looked after several machines at once. It's extremely noisy, so you might want to use the ear protectors by the door."
+     },
+     {
+      "s": "A",
+      "t": "Before you go, a word about photography. You're welcome to take pictures almost everywhere, including of the machinery. The one thing we ask is that you don't use a flash near the textile collection, because strong light damages the dyes. Tripods are fine in quiet periods."
+     },
+     {
+      "s": "A",
+      "t": "Now, please take out your floor plan. You're at the front entrance, at the bottom of the plan, and the desk where you collected this audio guide is just beside you. In the middle of the ground floor you can see the courtyard, which is open to the sky."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with the things people ask about most. The cloakroom, where you can leave large bags and coats, is immediately to your left as you come through the entrance. Please don't confuse it with the room directly opposite, on your right, which is the shop. You'll probably want to visit that on your way out."
+     },
+     {
+      "s": "A",
+      "t": "If you walk straight ahead and cross the courtyard, you'll reach a long room that runs across the back of the building. That's the machine hall, where the loom demonstration takes place. It's the largest room we have."
+     },
+     {
+      "s": "A",
+      "t": "To the left of the courtyard there are two rooms, one behind the other. The one nearer to you, just beyond the cloakroom, is the café. It used to be at the back, in the corner next to the machine hall, but we moved it forward last year so that it could open onto the street. That back left corner is now the dye workshop, where you can try colouring a small square of cotton yourself. There's a session every hour."
+     },
+     {
+      "s": "A",
+      "t": "On the other side of the courtyard, to the right, there are two more rooms. The one further from the entrance, in the back right corner, is the family gallery, with things to touch and dressing-up clothes. The one in front of it, between the family gallery and the shop, is where we hold temporary exhibitions. At the moment it has a display of photographs of mill workers, lent to us by local families."
+     },
+     {
+      "s": "A",
+      "t": "Finally, toilets. There are some upstairs, but the nearest ones are in the small building in the middle of the courtyard. They're clearly signed."
+     },
+     {
+      "s": "A",
+      "t": "The museum closes at five, and we start clearing the upper floors about fifteen minutes before that. Audio guides should be returned to the desk, not left in the box by the exit, which is for donations."
+     },
+     {
+      "s": "A",
+      "t": "I hope you enjoy your visit. When you're ready, press the green button and we'll begin."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The museum building was originally",
+        "options": [
+         "A a school.",
+         "B a warehouse.",
+         "C a town hall."
+        ],
+        "answer": "B",
+        "why": "It was built as a textile warehouse."
+       },
+       {
+        "n": 12,
+        "q": "Recordings for children can be recognised by",
+        "options": [
+         "A a picture of an ear.",
+         "B a green button.",
+         "C the colour of the number."
+        ],
+        "answer": "C",
+        "why": "Those numbers are printed in yellow."
+       },
+       {
+        "n": 13,
+        "q": "What can visitors now see every day?",
+        "options": [
+         "A a demonstration of weaving",
+         "B a working steam engine",
+         "C a film about the mill"
+        ],
+        "answer": "A",
+        "why": "What you can see every day is the loom demonstration; the engine runs only on Sundays."
+       },
+       {
+        "n": 14,
+        "q": "Visitors are asked not to",
+        "options": [
+         "A photograph the machines.",
+         "B use tripods at any time.",
+         "C use flash near the textiles."
+        ],
+        "answer": "C",
+        "why": "Don't use a flash near the textile collection."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "items": [
+       {
+        "n": 15,
+        "q": "cloakroom",
+        "answer": "D",
+        "why": "The cloakroom is immediately to your left as you come through the entrance."
+       },
+       {
+        "n": 16,
+        "q": "machine hall",
+        "answer": "A",
+        "why": "Cross the courtyard to a long room that runs across the back of the building."
+       },
+       {
+        "n": 17,
+        "q": "café",
+        "answer": "C",
+        "why": "On the left, the room nearer to you, just beyond the cloakroom, is the café."
+       },
+       {
+        "n": 18,
+        "q": "dye workshop",
+        "answer": "B",
+        "why": "That back left corner is now the dye workshop."
+       },
+       {
+        "n": 19,
+        "q": "temporary exhibitions",
+        "answer": "F",
+        "why": "On the right, the room between the family gallery and the shop holds temporary exhibitions."
+       },
+       {
+        "n": 20,
+        "q": "toilets",
+        "answer": "H",
+        "why": "The nearest ones are in the small building in the middle of the courtyard."
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Calder Valley Museum, ground floor",
+       "shapes": [
+        {
+         "x": 28,
+         "y": 23,
+         "w": 44,
+         "h": 28,
+         "name": "Courtyard"
+        },
+        {
+         "x": 20,
+         "y": 4,
+         "w": 60,
+         "h": 14,
+         "label": "A"
+        },
+        {
+         "x": 2,
+         "y": 4,
+         "w": 16,
+         "h": 20,
+         "label": "B"
+        },
+        {
+         "x": 2,
+         "y": 28,
+         "w": 20,
+         "h": 20,
+         "label": "C"
+        },
+        {
+         "x": 2,
+         "y": 52,
+         "w": 22,
+         "h": 14,
+         "label": "D"
+        },
+        {
+         "x": 82,
+         "y": 4,
+         "w": 16,
+         "h": 20,
+         "label": "E"
+        },
+        {
+         "x": 78,
+         "y": 28,
+         "w": 20,
+         "h": 20,
+         "label": "F"
+        },
+        {
+         "x": 76,
+         "y": 52,
+         "w": 22,
+         "h": 14,
+         "label": "G"
+        },
+        {
+         "x": 42,
+         "y": 30,
+         "w": 16,
+         "h": 12,
+         "label": "H"
+        },
+        {
+         "x": 40,
+         "y": 61,
+         "w": 20,
+         "h": 6,
+         "name": "Desk"
+        }
+       ],
+       "notes": "Entrance at bottom"
+      }
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Priya and Sam, discussing a history essay about trade routes with their tutor.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Sam",
+      "gender": "m"
+     },
+     {
+      "id": "C",
+      "name": "Priya",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Come in, both of you. So, this is our meeting about your joint essay on trade routes. How's it going?"
+     },
+     {
+      "s": "B",
+      "t": "Slowly, I'd say. We started off wanting to write about the Silk Road as a whole."
+     },
+     {
+      "s": "C",
+      "t": "And we soon realised that was hopeless. There's just too much."
+     },
+     {
+      "s": "A",
+      "t": "That happens every year. So what have you narrowed it down to?"
+     },
+     {
+      "s": "C",
+      "t": "We did think about spices and the sea route to India, but half the class seems to be doing that. In the end we chose the salt and gold trade across the Sahara, mainly because neither of us knew anything about it and we wanted to learn something new."
+     },
+     {
+      "s": "A",
+      "t": "That's a perfectly respectable reason. What have you found difficult so far?"
+     },
+     {
+      "s": "B",
+      "t": "I expected the problem to be a shortage of material, but there's plenty. The trouble is that a lot of the accounts were written by travellers from outside the region, sometimes people who never actually went there themselves."
+     },
+     {
+      "s": "C",
+      "t": "Yes, so it's hard to know how much to trust them."
+     },
+     {
+      "s": "A",
+      "t": "Good. That's exactly the sort of difficulty you should discuss openly in the essay, not hide. Now, I've read your draft introduction."
+     },
+     {
+      "s": "B",
+      "t": "And?"
+     },
+     {
+      "s": "A",
+      "t": "It's clearly written, and the length is about right. My concern is that it tells the reader what happened but doesn't say what you're going to argue. A marker will be looking for a position by the end of the first paragraph."
+     },
+     {
+      "s": "C",
+      "t": "We weren't sure we had one yet."
+     },
+     {
+      "s": "A",
+      "t": "Then ask yourselves a question you can answer. For instance, did the trade create the cities, or did existing towns create the trade?"
+     },
+     {
+      "s": "B",
+      "t": "I like that. I'd say the towns came first, actually."
+     },
+     {
+      "s": "C",
+      "t": "I'm not so sure. But that could be what we argue about."
+     },
+     {
+      "s": "A",
+      "t": "Excellent. What about your sources? Which ones have been useful?"
+     },
+     {
+      "s": "C",
+      "t": "The general textbook was fine for dates, but not much else. The most helpful thing was an article about archaeological finds, because it showed that some settlements were trading long before any written record mentions them."
+     },
+     {
+      "s": "B",
+      "t": "And there was a museum website with maps, although I couldn't tell who had made them."
+     },
+     {
+      "s": "A",
+      "t": "Be careful with that, then. Now, the two of you should each take responsibility for particular things. And I'd like you to think about which two points your conclusion really needs to make."
+     },
+     {
+      "s": "C",
+      "t": "We talked about that on the way here. I wanted to mention modern tourism."
+     },
+     {
+      "s": "B",
+      "t": "But that's a different essay."
+     },
+     {
+      "s": "A",
+      "t": "I agree, leave it out. "
+     },
+     {
+      "s": "B",
+      "t": "We definitely want to say that the trade spread ideas as well as goods, including a system of writing and new legal practices."
+     },
+     {
+      "s": "A",
+      "t": "Yes, that should be there. What else?"
+     },
+     {
+      "s": "C",
+      "t": "That the decline was gradual? A lot of people assume ships from Europe ended it almost overnight."
+     },
+     {
+      "s": "A",
+      "t": "That's a strong point, and it corrects a common misunderstanding, so include it. I wouldn't bother comparing it with the Silk Road at the end; you haven't the space. And you don't need to recommend further research."
+     },
+     {
+      "s": "B",
+      "t": "Fine, ideas and gradual decline."
+     },
+     {
+      "s": "A",
+      "t": "Now let's sort out who does what before the next meeting. Who's drawing the map?"
+     },
+     {
+      "s": "C",
+      "t": "I'd better do it. I've used the software before."
+     },
+     {
+      "s": "B",
+      "t": "Thank goodness. I'll check the references, because I'm fussy about that sort of thing."
+     },
+     {
+      "s": "A",
+      "t": "Good. What about the section on camels and transport?"
+     },
+     {
+      "s": "C",
+      "t": "I thought you were doing that, Sam."
+     },
+     {
+      "s": "B",
+      "t": "I was, but then I said I'd write up the archaeology, so could you take it on?"
+     },
+     {
+      "s": "C",
+      "t": "All right, I'll do camels."
+     },
+     {
+      "s": "A",
+      "t": "And someone needs to rewrite the introduction."
+     },
+     {
+      "s": "B",
+      "t": "Since I'm the one who has a view about the towns, I'll have a go at it."
+     },
+     {
+      "s": "C",
+      "t": "Only if I can comment on it."
+     },
+     {
+      "s": "B",
+      "t": "Of course. And the conclusion we can write together, once everything else is done."
+     },
+     {
+      "s": "A",
+      "t": "One last thing. Keep a note of every page you use as you go along, because trying to find a reference again the night before you hand in is a miserable experience."
+     },
+     {
+      "s": "B",
+      "t": "I've learned that the hard way already, so yes, we'll keep a shared list."
+     },
+     {
+      "s": "A",
+      "t": "That sounds sensible. Send me a draft by Friday week, and we'll meet again after I've read it. "
+     },
+     {
+      "s": "C",
+      "t": "Will do. Thanks."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students choose the trans-Saharan trade?",
+        "options": [
+         "A Few other students are interested in history.",
+         "B It was new to both of them.",
+         "C There is very little to read about it."
+        ],
+        "answer": "B",
+        "why": "We wanted to learn something new; neither of us knew anything about it."
+       },
+       {
+        "n": 22,
+        "q": "What difficulty have they had with their research?",
+        "options": [
+         "A There is not enough material.",
+         "B Many sources are in other languages.",
+         "C Some accounts may not be reliable."
+        ],
+        "answer": "C",
+        "why": "Accounts were written by outsiders, so it is hard to know how much to trust them."
+       },
+       {
+        "n": 23,
+        "q": "What is the tutor's criticism of the draft introduction?",
+        "options": [
+         "A It does not put forward an argument.",
+         "B It is too long.",
+         "C It is difficult to follow."
+        ],
+        "answer": "A",
+        "why": "It doesn't say what you're going to argue."
+       },
+       {
+        "n": 24,
+        "q": "Which source did Priya find most useful?",
+        "options": [
+         "A a textbook",
+         "B an article on archaeology",
+         "C a museum website"
+        ],
+        "answer": "B",
+        "why": "The most helpful thing was an article about archaeological finds."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO points will the students include in their conclusion?",
+        "options": [
+         "A the effect of modern tourism",
+         "B the spread of ideas",
+         "C the slow nature of the decline",
+         "D a comparison with the Silk Road",
+         "E suggestions for further research"
+        ],
+        "answers": [
+         "B",
+         "C"
+        ],
+        "why": "They agree: Fine, ideas and gradual decline. The other three are rejected."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will do each task? Choose A, B or C.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Priya"
+       },
+       {
+        "key": "B",
+        "text": "Sam"
+       },
+       {
+        "key": "C",
+        "text": "both students"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "draw the map",
+        "answer": "A",
+        "why": "Priya says: I'd better do it."
+       },
+       {
+        "n": 28,
+        "q": "check the references",
+        "answer": "B",
+        "why": "Sam says: I'll check the references."
+       },
+       {
+        "n": 29,
+        "q": "write the section on transport",
+        "answer": "A",
+        "why": "Priya says: All right, I'll do camels."
+       },
+       {
+        "n": 30,
+        "q": "write the conclusion",
+        "answer": "C",
+        "why": "Sam says: the conclusion we can write together."
+       }
+      ],
+      "reuse": true
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a university lecture about the origins of writing systems.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today's lecture is about where writing came from. It's tempting to imagine that someone, somewhere, sat down and decided to record speech. The evidence suggests something far less dramatic. In the earliest case we know well, in southern Mesopotamia, writing grew out of accounting."
+     },
+     {
+      "s": "A",
+      "t": "For thousands of years before any script appeared, people in that region used small shaped pieces of clay, which archaeologists call tokens. A cone or a disc might stand for a certain quantity of grain or a certain animal. As towns grew, temples had to keep track of goods coming in and going out. At some point officials began sealing tokens inside hollow clay balls. The difficulty, of course, was that once the ball was sealed you couldn't see what was in it. The solution was to press the tokens into the soft surface before closing it. And once the marks were on the outside, the contents were no longer really needed. A flat tablet would do."
+     },
+     {
+      "s": "A",
+      "t": "By around 3200 BCE we have tablets with numerals and simple pictures. These early signs could be read in any language, because they stood for things, not sounds. They're mostly lists: sheep, barley, rations for workers. There are no stories and no letters."
+     },
+     {
+      "s": "A",
+      "t": "The great step came with what's called the rebus principle. This means using a picture for its sound rather than its meaning. To give an English example, you could draw a bee to represent the verb to be. Once a society does this, it can write things that are impossible to draw, above all names. In time the signs became more abstract, pressed into clay with a cut reed, producing the wedge shapes that give this script its name, cuneiform."
+     },
+     {
+      "s": "A",
+      "t": "Was writing invented only once? Almost certainly not. Chinese writing appears around 1200 BCE, on what are known as oracle bones. Kings used them to put questions to their ancestors about matters such as the harvest or the outcome of a battle. The bone was heated until it cracked, and the question and sometimes the answer were carved beside the cracks. So here the motive looks religious rather than economic, although we should remember that records on wood or silk may simply have rotted away."
+     },
+     {
+      "s": "A",
+      "t": "A third clear case of independent invention is in Central America, where the Maya developed a sophisticated script. It was used on monuments, and much of it concerns rulers and their calendar."
+     },
+     {
+      "s": "A",
+      "t": "Now let me turn to the alphabet. Systems like cuneiform needed hundreds of signs, so only trained scribes could master them. The alphabet was far more economical. The earliest examples seem to have been made by people speaking a Semitic language who were working in Egypt, many of them probably miners. They borrowed a small number of Egyptian pictures and used each one for just the first sound of its name. With fewer than 30 signs, almost anything could be written."
+     },
+     {
+      "s": "A",
+      "t": "That early alphabet recorded consonants only. It was traders, particularly the Phoenicians, who carried it around the Mediterranean. When the Greeks adopted it, they found some letters represented sounds they didn't use, and they reassigned these to vowels. The Latin alphabet, which you're using to take notes, descends from that Greek model."
+     },
+     {
+      "s": "A",
+      "t": "I'd like to finish with a rare case in which we know exactly who was responsible. In fifteenth-century Korea, people wrote using Chinese characters, which fitted their language badly and took years to learn. King Sejong, spelled S-E-J-O-N-G, introduced a new script, now called Hangul. The shapes of several consonants were based on the position of the mouth and tongue when pronouncing them. The stated aim was that ordinary people should be able to express themselves. Members of the elite objected, and for centuries the script had low status. Today, however, it's a source of great national pride."
+     },
+     {
+      "s": "A",
+      "t": "So writing has been created for trade, for ritual and for education. Next week we'll look at how materials such as clay, papyrus and paper shaped what people chose to write."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 31,
+        "before": "In Mesopotamia, writing developed from",
+        "after": "",
+        "answers": [
+         "accounting"
+        ],
+        "why": "Writing grew out of accounting."
+       },
+       {
+        "n": 32,
+        "before": "Before writing, quantities were represented by clay",
+        "after": "",
+        "answers": [
+         "tokens"
+        ],
+        "why": "Small shaped pieces of clay, which archaeologists call tokens."
+       },
+       {
+        "n": 33,
+        "before": "Early signs stood for things rather than",
+        "after": "",
+        "answers": [
+         "sounds"
+        ],
+        "why": "They stood for things, not sounds."
+       },
+       {
+        "n": 34,
+        "before": "The rebus principle made it possible to write",
+        "after": "",
+        "answers": [
+         "names"
+        ],
+        "why": "It can write things that are impossible to draw, above all names."
+       },
+       {
+        "n": 35,
+        "before": "Cuneiform signs were made with a cut",
+        "after": "",
+        "answers": [
+         "reed"
+        ],
+        "why": "Pressed into clay with a cut reed."
+       },
+       {
+        "n": 36,
+        "before": "Chinese oracle",
+        "after": "were used to ask ancestors questions.",
+        "answers": [
+         "bones"
+        ],
+        "why": "What are known as oracle bones."
+       },
+       {
+        "n": 37,
+        "before": "Many makers of the first alphabet were probably",
+        "after": "",
+        "answers": [
+         "miners"
+        ],
+        "why": "Many of them probably miners."
+       },
+       {
+        "n": 38,
+        "before": "Greeks used some spare letters for",
+        "after": "",
+        "answers": [
+         "vowels"
+        ],
+        "why": "They reassigned these to vowels."
+       },
+       {
+        "n": 39,
+        "before": "In Korea, the script called Hangul was introduced by King",
+        "after": "",
+        "answers": [
+         "sejong"
+        ],
+        "why": "King Sejong introduced a new script."
+       },
+       {
+        "n": 40,
+        "before": "Some consonant shapes were based on the position of the mouth and",
+        "after": "",
+        "answers": [
+         "tongue"
+        ],
+        "why": "Based on the position of the mouth and tongue."
+       }
+      ],
+      "title": "The origins of writing"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "The history of paper",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few materials are as familiar as paper, and few have had such an effect on how knowledge is stored and shared. The word itself comes from papyrus, the reed from which ancient Egyptians made a writing surface. Yet papyrus is not paper in the strict sense. It was produced by laying strips of the plant across one another and pressing them flat. True paper is made by breaking plant material down into separate fibres, mixing these with water, and lifting a thin layer out on a screen, so that the fibres bond to one another as they dry. The difference matters, because separate fibres can be obtained from a great many plants, and even from worn-out cloth, whereas papyrus depended on a single reed that grew well in only a few places."
+     },
+     {
+      "label": "B",
+      "text": "Chinese records credit an official of the imperial court named Cai Lun with the invention of paper in about 105 CE. His recipe used tree bark, hemp waste, old rags and fishing nets. Archaeologists have since found fragments of crude paper that are a couple of centuries older, so Cai Lun is now generally seen as the man who improved and promoted the process rather than the one who first devised it. The early sheets were not only used for writing. Paper also served as wrapping, and later for windows, umbrellas and money. Before this, people in China had written mainly on strips of bamboo, which were heavy to carry, and on silk, which was expensive."
+     },
+     {
+      "label": "C",
+      "text": "For several hundred years the craft remained largely in East Asia, spreading to Korea and Japan. Its movement westwards is often explained by a story in which Chinese prisoners, captured in a battle near Samarkand in 751, taught their captors how to make it. Many historians doubt this, since paper appears to have been known in Central Asia before that date. What is certain is that by the end of the eighth century there was a paper mill in Baghdad. Paper was cheaper than parchment, which is made from animal skin, and officials valued it for another reason: ink soaked into the fibres, so that a document could not easily be altered without leaving a trace. Books in the city's markets became far more common, and scholars there translated and copied works on medicine, astronomy and mathematics on the new material."
+     },
+     {
+      "label": "D",
+      "text": "From the Islamic world the technique travelled across North Africa to Spain, and by the thirteenth century paper was being made in Italy. Craftsmen in the town of Fabriano introduced several improvements. They used water power to beat rags into pulp, coated the sheets with gelatine made from animal remains so that ink would not spread, and added watermarks by fixing wire designs to the screen. Some Europeans were at first suspicious of the new material, which they associated with foreign cultures and regarded as less durable than parchment. In time, however, its lower price won the argument, especially among merchants and lawyers, who produced large quantities of routine records."
+     },
+     {
+      "label": "E",
+      "text": "The spread of printing in the fifteenth century transformed demand. Printers needed enormous quantities of paper, and the supply of linen and cotton rags could not keep pace. Some governments restricted the export of rags, and collectors went from door to door buying worn clothing. Inventors spent decades looking for a substitute. In the eighteenth century a French scientist observed that wasps built their nests from a paper-like substance made of chewed wood, and suggested that people might do the same. He did not, however, put the idea into practice. The difficulty was that nobody yet knew how to separate the fibres in wood cheaply enough for the idea to be worth pursuing."
+     },
+     {
+      "label": "F",
+      "text": "The solution came in the nineteenth century. A machine that produced paper as a continuous roll, rather than sheet by sheet, had already been developed in France and England. Then, in the 1840s, a method of grinding wood into pulp was patented in Germany. Chemical processes followed, which removed the substance in wood known as lignin and produced stronger fibres. Paper became so cheap that newspapers and inexpensive novels reached a mass readership. Ground wood pulp was inexpensive but gave weak paper that soon discoloured, so it was mainly used for products that were not expected to last. Chemically treated pulp cost more and was reserved for better work."
+     },
+     {
+      "label": "G",
+      "text": "This cheapness had a cost. Much paper made between the mid-nineteenth and late twentieth centuries contained acid, which slowly weakens the fibres and turns pages yellow and brittle. Libraries now spend considerable sums treating or copying such books, while many older volumes printed on rag paper remain in good condition. Most modern book paper is made to be free of acid. The prediction, common in the 1980s, that computers would soon create a paperless office proved premature. Although the use of paper for writing and printing has fallen in many countries, demand for cardboard packaging has grown with the rise of online shopping. Paper is also one of the more widely recycled materials, although each time it is reprocessed its fibres become shorter, so some new material has to be added."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Papyrus was made by a different process from true paper.",
+        "answer": "TRUE",
+        "why": "Paragraph A: papyrus strips were pressed flat, whereas paper is made from separated fibres."
+       },
+       {
+        "n": 2,
+        "q": "Cai Lun is now believed to have been the first person ever to make paper.",
+        "answer": "FALSE",
+        "why": "Paragraph B: older fragments exist, so he is seen as an improver."
+       },
+       {
+        "n": 3,
+        "q": "Cai Lun was rewarded by the emperor for his work on paper.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph B says nothing about any reward."
+       },
+       {
+        "n": 4,
+        "q": "All historians accept that prisoners taught papermaking to people near Samarkand.",
+        "answer": "FALSE",
+        "why": "Paragraph C: many historians doubt this."
+       },
+       {
+        "n": 5,
+        "q": "Officials liked paper because changes to documents could be detected.",
+        "answer": "TRUE",
+        "why": "Paragraph C: a document could not easily be altered without leaving a trace."
+       },
+       {
+        "n": 6,
+        "q": "The mill in Baghdad was owned by the government.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C mentions the mill but not its owner."
+       },
+       {
+        "n": 7,
+        "q": "Europeans welcomed paper from the start.",
+        "answer": "FALSE",
+        "why": "Paragraph D: some were at first suspicious."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 8,
+        "before": "Fabriano: sheets were coated with",
+        "after": "to stop ink spreading",
+        "answers": [
+         "gelatine"
+        ],
+        "why": "Paragraph D: coated the sheets with gelatine."
+       },
+       {
+        "n": 9,
+        "before": "Fabriano: wire designs on the screen produced",
+        "after": "",
+        "answers": [
+         "watermarks"
+        ],
+        "why": "Paragraph D: added watermarks."
+       },
+       {
+        "n": 10,
+        "before": "Printing led to a shortage of",
+        "after": "for making paper",
+        "answers": [
+         "rags"
+        ],
+        "why": "Paragraph E: the supply of rags could not keep pace."
+       },
+       {
+        "n": 11,
+        "before": "A French scientist got an idea from the nests of",
+        "after": "",
+        "answers": [
+         "wasps"
+        ],
+        "why": "Paragraph E: wasps built their nests from a paper-like substance."
+       },
+       {
+        "n": 12,
+        "before": "Chemical processes removed",
+        "after": "from wood",
+        "answers": [
+         "lignin"
+        ],
+        "why": "Paragraph F: removed the substance known as lignin."
+       },
+       {
+        "n": 13,
+        "before": "Today there is rising demand for cardboard",
+        "after": "",
+        "answers": [
+         "packaging"
+        ],
+        "why": "Paragraph G: demand for cardboard packaging has grown."
+       }
+      ],
+      "title": "Developments in papermaking"
+     }
+    ]
+   },
+   {
+    "title": "How coral reefs recover after bleaching",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A healthy reef owes much of its colour, and almost all of its energy, to a partnership. Each coral is a colony of small animals called polyps, and within their tissues live microscopic algae. The algae use sunlight to make sugars, most of which pass to the coral, and in return they receive shelter and nutrients. When the sea becomes unusually warm, often by only a degree or so above the normal summer maximum for several weeks, this arrangement breaks down. The coral expels its algae, the white limestone skeleton shows through the transparent tissue, and the reef is said to have bleached. Because this partnership is so productive, reefs can flourish in clear tropical water that otherwise contains very little food, and they support an extraordinary range of fish and other creatures."
+     },
+     {
+      "label": "B",
+      "text": "Bleaching is often reported as though it were the same thing as death, but a bleached coral is still alive. It can catch small animals from the water with its tentacles, although for most species this supplies only a fraction of the food it needs. If temperatures fall within a few weeks, algae can return and the coral regains its colour. If the heat persists, the coral starves or succumbs to disease, and its bare skeleton is soon covered by a fuzz of seaweed. Even survivors may pay a price, growing more slowly and producing fewer eggs for a year or more afterwards. Divers visiting a reef shortly after a heatwave may therefore be looking at corals whose fate has not yet been decided."
+     },
+     {
+      "label": "C",
+      "text": "Where many corals have died, the reef depends on new arrivals. Most species reproduce by releasing eggs and sperm into the water, and the resulting larvae drift for days or weeks before settling. A damaged reef that lies downstream of a healthy one therefore has a considerable advantage. Larvae are choosy about where they land. They avoid surfaces thick with seaweed or sediment, and are attracted to a hard, pink, crust-like algae, which seems to give off chemical signals indicating a suitable home. Once attached, a larva turns into a single polyp, which builds its first skeleton and then divides repeatedly to form a colony. Very few survive the first year."
+     },
+     {
+      "label": "D",
+      "text": "Because seaweed competes with young corals for space and light, the animals that eat it play an unexpectedly large part in recovery. Parrotfish and surgeonfish graze the reef continually, as do some sea urchins. Where these grazers have been removed by heavy fishing, seaweed can take over so completely that the reef settles into a new state that may last for decades. Researchers at an Australian university who fenced off small areas of reef to keep large fish out found that seaweed inside the cages grew into a dense mat, while the surrounding surfaces remained largely clear. When the cages were later removed, fish moved in and began to feed, but it took many months for the mat to disappear."
+     },
+     {
+      "label": "E",
+      "text": "Water quality matters too. Rain washing over farmland and building sites carries soil, fertiliser and sewage into coastal seas. Sediment can smother young corals, and extra nutrients feed the very seaweed that they are trying to escape. Reefs far from such run-off have generally been observed to bounce back faster, though distance from the coast is no protection against a marine heatwave. Cloudy water also reduces the light available to the algae inside coral tissue, which leaves the colony with less energy for repair at precisely the time it needs it most."
+     },
+     {
+      "label": "F",
+      "text": "How long does recovery take? On reefs with good larval supply and plenty of grazers, fast-growing branching corals can restore much of the lost cover in ten to fifteen years. That figure can mislead, however. The large, boulder-shaped corals, which grow perhaps a centimetre a year, may need centuries to replace a big colony. A reef can therefore appear recovered while containing far less variety than before. It is also more fragile, since branching forms are usually the first to bleach and the most easily broken by storms. Divers may see a reef covered in living coral, yet find only a few species where there were once dozens."
+     },
+     {
+      "label": "G",
+      "text": "The central difficulty is that the intervals between heatwaves are shrinking. Severe bleaching once struck a given reef perhaps every few decades; in many regions it now recurs within five or six years, which is too soon for full recovery. Scientists are testing ways to help, such as breeding corals that tolerate heat or attaching fragments grown in a nursery to damaged areas. These methods can work locally, but they are costly and cover only a tiny proportion of the world's reefs. Most specialists therefore regard them as a means of buying time while the underlying cause, the warming of the oceans, is addressed. Some corals appear able to take in algae that cope better with heat, but it is not yet clear how much protection this provides or how long it lasts."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs A to F from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "The importance of animals that graze"
+       },
+       {
+        "key": "ii",
+        "text": "A partnership that breaks down"
+       },
+       {
+        "key": "iii",
+        "text": "Damaged but not yet dead"
+       },
+       {
+        "key": "iv",
+        "text": "The effects of what comes off the land"
+       },
+       {
+        "key": "v",
+        "text": "How new corals arrive and settle"
+       },
+       {
+        "key": "vi",
+        "text": "Why apparent recovery may be deceptive"
+       },
+       {
+        "key": "vii",
+        "text": "The cost of protecting reefs through law"
+       },
+       {
+        "key": "viii",
+        "text": "A threat from visiting divers"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "ii",
+        "why": "A explains the coral and algae partnership and its collapse in warm water."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "why": "B says a bleached coral is still alive, though weakened."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "v",
+        "why": "C describes larvae drifting and choosing where to settle."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "i",
+        "why": "D concerns fish and urchins that eat seaweed."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "iv",
+        "why": "E is about run-off from farmland and building sites."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "why": "F warns that a reef can look recovered while having less variety."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS AND/OR A NUMBER",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 20,
+        "before": "A bleached coral can use its",
+        "after": "to catch food.",
+        "answers": [
+         "tentacles"
+        ],
+        "why": "Paragraph B: it can catch small animals with its tentacles."
+       },
+       {
+        "n": 21,
+        "before": "Coral larvae are drawn to a pink type of",
+        "after": "on hard surfaces.",
+        "answers": [
+         "algae"
+        ],
+        "why": "Paragraph C: they are attracted to a hard, pink, crust-like algae."
+       },
+       {
+        "n": 22,
+        "before": "In an experiment, cages stopped",
+        "after": "from reaching parts of the reef.",
+        "answers": [
+         "large fish",
+         "fish"
+        ],
+        "why": "Paragraph D: fenced off small areas to keep large fish out."
+       },
+       {
+        "n": 23,
+        "before": "Young corals can be smothered by",
+        "after": "washed into the sea.",
+        "answers": [
+         "sediment",
+         "soil"
+        ],
+        "why": "Paragraph E: sediment can smother young corals."
+       },
+       {
+        "n": 24,
+        "before": "Branching corals are easily damaged by",
+        "after": "",
+        "answers": [
+         "storms"
+        ],
+        "why": "Paragraph F: the most easily broken by storms."
+       },
+       {
+        "n": 25,
+        "before": "In many places severe bleaching now returns every five or",
+        "after": "years.",
+        "answers": [
+         "6",
+         "six"
+        ],
+        "why": "Paragraph G: within five or six years."
+       },
+       {
+        "n": 26,
+        "before": "Researchers are attaching pieces of coral raised in a",
+        "after": "to damaged reefs.",
+        "answers": [
+         "nursery"
+        ],
+        "why": "Paragraph G: attaching fragments grown in a nursery to damaged areas."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Do zoos help conservation?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Ask a zoo why it exists and the answer will almost certainly include the word conservation. It is on the signs, the tickets and the fundraising leaflets. Critics reply that this is a modern label attached to an old business, the display of animals for money. Both sides tend to argue as if zoos were a single thing. My own view is that some zoos make a real contribution to the survival of species, that many make very little, and that the public is poorly equipped to tell them apart. The difficulty is that the word conservation can describe anything from a large, long-term programme in the field to a single poster beside the gift shop."
+     },
+     {
+      "label": "B",
+      "text": "The strongest case for zoos rests on breeding. A handful of animals, among them the Arabian oryx and the California condor, disappeared or nearly disappeared from the wild and were later returned to it from captive populations. These are genuine achievements, and it would be churlish to dismiss them. They are also unusual. Reintroduction succeeds only where the original threat, whether hunting, poison or the loss of habitat, has been removed. Where a forest has been cleared, a thriving group of captive animals has nowhere to go. Breeding programmes are best thought of as an insurance policy, and an insurance policy is worth little if nobody ever intends to make a claim on it. It can also take decades. Animals born in captivity may not know how to find food or avoid predators, and many of those released die in the early years."
+     },
+     {
+      "label": "C",
+      "text": "Then there is the question of which animals are kept. Visitors want to see elephants, big cats and apes, and zoos, which depend on ticket sales, oblige. Yet many of the creatures most likely to benefit from captive breeding are frogs, snails, freshwater fish and insects. They are cheap to house, reproduce quickly and can be kept in large numbers in a few rooms. A zoo that devoted half the space occupied by a single elephant enclosure to threatened amphibians might do considerably more for biodiversity. That few do so suggests that the needs of the turnstile often outweigh those of the planet. I do not blame managers for wanting visitors; an empty zoo saves nothing. But we should be honest that the choice of animals is largely a commercial one."
+     },
+     {
+      "label": "D",
+      "text": "Defenders answer that popular animals pay for the unpopular ones, and that a child who has watched a gorilla will grow up wanting to protect its home. The first claim can be checked, and it deserves to be: some institutions send a substantial share of their income to projects in the field, while others send a fraction of one per cent and advertise it as though it were their main purpose. The second claim is harder. Surveys taken at the exit often show that visitors express more concern for wildlife than they did on arrival. But saying that one cares, minutes after seeing an appealing animal, is not the same as changing what one buys or how one votes. I know of no convincing evidence that a day at the zoo alters behaviour a year later. A visitor may leave with warm feelings and a soft toy, and nothing more. That is not worthless, but it is a long way from the claims that are often made."
+     },
+     {
+      "label": "E",
+      "text": "The welfare of the animals cannot be left out of the account. Wide-ranging species such as polar bears and elephants frequently show signs of distress in captivity, pacing the same route or swaying for hours. Larger and more varied enclosures help, but no city site can reproduce a territory of hundreds of square kilometres. Conservation is concerned with the survival of species, and it is possible to argue that some discomfort to individuals is a price worth paying. I have some sympathy with that argument, but only where the species concerned actually gains. A bear that paces its enclosure for the sake of an entrance fee has been asked to make a sacrifice for nothing. Good keepers know this, and many work hard to give their animals choice and occupation, for example by hiding food so that it has to be searched for."
+     },
+     {
+      "label": "F",
+      "text": "What should follow from all this? Calls to close every zoo strike me as mistaken. Much expertise in veterinary care, genetics and animal handling has been built up inside them, and field projects in several countries depend on that knowledge and that money. It would not be easy to replace. Nor, however, should the word conservation be accepted as a blank permit. Zoos ought to publish, in plain figures, what they spend on protecting wild populations, which of their species belong to a managed breeding programme, and what has been returned to the wild. Licences could then be tied to results. A good zoo would have nothing to fear from such a rule, and visitors could at last choose which ones deserve their money. It would also reward those institutions, often smaller and less famous ones, that already do serious work with little publicity."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "In the first paragraph, the writer suggests that both supporters and critics of zoos",
+        "options": [
+         "A have ignored the question of money.",
+         "B treat all zoos as if they were alike.",
+         "C rely on information from leaflets.",
+         "D agree about the purpose of zoos."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: both sides argue as if zoos were a single thing."
+       },
+       {
+        "n": 28,
+        "q": "What does the writer say about reintroducing animals to the wild?",
+        "options": [
+         "A It has never succeeded.",
+         "B It works best for birds.",
+         "C It depends on the original danger having gone.",
+         "D It is cheaper than protecting habitat."
+        ],
+        "answer": "C",
+        "why": "Paragraph B: it succeeds only where the original threat has been removed."
+       },
+       {
+        "n": 29,
+        "q": "The writer mentions frogs and snails in order to show that",
+        "options": [
+         "A zoos often neglect species they could help most.",
+         "B small animals are difficult to breed.",
+         "C visitors are becoming interested in insects.",
+         "D elephants need more space than they are given."
+        ],
+        "answer": "A",
+        "why": "Paragraph C: they would benefit most, yet few zoos give them space."
+       },
+       {
+        "n": 30,
+        "q": "What is the writer's point about exit surveys?",
+        "options": [
+         "A They are usually badly designed.",
+         "B They show that visitors dislike seeing animals in cages.",
+         "C They prove that zoos change how people vote.",
+         "D They do not show that behaviour changes afterwards."
+        ],
+        "answer": "D",
+        "why": "Paragraph D: expressing concern is not the same as changing behaviour."
+       },
+       {
+        "n": 31,
+        "q": "What would the writer like zoos to do?",
+        "options": [
+         "A charge higher entrance fees",
+         "B report clearly on their conservation work",
+         "C stop keeping all large animals",
+         "D move away from city centres"
+        ],
+        "answer": "B",
+        "why": "Paragraph F: publish in plain figures what they spend and achieve."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 32,
+        "q": "The successful return of species such as the oryx should be given credit.",
+        "answer": "YES",
+        "why": "Paragraph B: genuine achievements which it would be churlish to dismiss."
+       },
+       {
+        "n": 33,
+        "q": "Ticket sales have too much influence on which animals zoos keep.",
+        "answer": "YES",
+        "why": "Paragraph C: the needs of the turnstile often outweigh those of the planet."
+       },
+       {
+        "n": 34,
+        "q": "Claims about how much money zoos give to field projects should be examined.",
+        "answer": "YES",
+        "why": "Paragraph D: the first claim can be checked, and it deserves to be."
+       },
+       {
+        "n": 35,
+        "q": "Animals in large rural zoos live longer than those in city zoos.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph E mentions city sites but says nothing about how long animals live."
+       },
+       {
+        "n": 36,
+        "q": "It would be best if all zoos were shut down.",
+        "answer": "NO",
+        "why": "Paragraph F: calls to close every zoo strike me as mistaken."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "only when it helps the species to survive."
+       },
+       {
+        "key": "B",
+        "text": "because they can be bred in large numbers in little space."
+       },
+       {
+        "key": "C",
+        "text": "unless there is somewhere safe for the animals to return to."
+       },
+       {
+        "key": "D",
+        "text": "even when visitors are warned about it."
+       },
+       {
+        "key": "E",
+        "text": "that would be difficult to obtain elsewhere."
+       },
+       {
+        "key": "F",
+        "text": "so that governments can reduce their own spending."
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Captive breeding is of limited value",
+        "answer": "C",
+        "why": "Paragraph B: where a forest has been cleared, captive animals have nowhere to go."
+       },
+       {
+        "n": 38,
+        "q": "Amphibians are well suited to zoo programmes",
+        "answer": "B",
+        "why": "Paragraph C: they reproduce quickly and can be kept in large numbers in a few rooms."
+       },
+       {
+        "n": 39,
+        "q": "The writer accepts some suffering by individual animals",
+        "answer": "A",
+        "why": "Paragraph E: only where the species concerned actually gains."
+       },
+       {
+        "n": 40,
+        "q": "Zoos have developed knowledge",
+        "answer": "E",
+        "why": "Paragraph F: it would not be easy to replace."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The graph below shows the percentage of people in four age groups who used the internet every day in one country between 2004 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Daily internet use by age group",
+    "xLabel": "Year",
+    "yLabel": "Share using the internet daily",
+    "unit": "%",
+    "categories": [
+     "2004",
+     "2009",
+     "2014",
+     "2019",
+     "2024"
+    ],
+    "series": [
+     {
+      "name": "16 to 24",
+      "values": [
+       62,
+       80,
+       91,
+       97,
+       98
+      ]
+     },
+     {
+      "name": "25 to 44",
+      "values": [
+       48,
+       69,
+       85,
+       93,
+       97
+      ]
+     },
+     {
+      "name": "45 to 64",
+      "values": [
+       25,
+       44,
+       63,
+       79,
+       90
+      ]
+     },
+     {
+      "name": "65 and over",
+      "values": [
+       6,
+       15,
+       31,
+       50,
+       68
+      ]
+     }
+    ]
+   },
+   "model": "The line graph illustrates how the proportion of people going online every day changed among four age groups in one country over a twenty-year period from 2004.\n\nOverall, daily internet use rose in every group. Younger people were consistently the most frequent users, but the gap between the generations narrowed considerably, with the fastest growth in the later years occurring among the oldest people.\n\nIn 2004, 62% of those aged 16 to 24 were daily users, compared with 48% of 25 to 44 year olds. Both figures climbed steeply until 2014, reaching 91% and 85% respectively, before levelling off. By 2024, the two groups were almost identical, at 98% and 97%.\n\nThe older groups started from much lower levels. Only a quarter of people aged 45 to 64 went online daily in 2004, but this figure rose steadily to 90% by the end of the period. The most dramatic relative change was among the over-65s, whose figure increased from a mere 6% to 68%, although they still remained well behind everyone else.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the two main trends, general growth and a narrowing gap.",
+    "Task Achievement: key figures for the start and end of the period are compared accurately.",
+    "Coherence and Cohesion: age groups with similar patterns are dealt with together.",
+    "Lexical Resource: varied trend language such as climbed steeply, levelling off and rose steadily.",
+    "Grammatical Range and Accuracy: comparisons and relative clauses are used correctly."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people believe that all advertising aimed at young children should be banned. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Companies spend large sums persuading children to want toys, snacks and games, and there are calls for this practice to be prohibited altogether. I largely agree that advertising directed at young children should be banned, although a ban would not solve every problem connected with it.\n\nThe main reason is that small children are not equipped to judge what they are being told. An adult understands that a commercial is trying to sell something, whereas a five-year-old may see a cheerful cartoon character recommending a sugary cereal as a friend offering advice. Taking advantage of this trust seems unfair. There is also a practical consequence for families, since children who have seen an advertisement often pester their parents until they give in, which contributes to unhealthy diets and unnecessary spending.\n\nOpponents argue that parents, not governments, should decide what their children see and buy. There is some truth in this, but it underestimates how difficult supervision has become when advertisements appear inside online videos and mobile games. Another objection is that children's programmes depend on advertising income. However, broadcasters could still earn money from products aimed at adults, or receive public support, as educational channels do in some countries.\n\nThat said, a ban has limits. Children would still encounter brands on shop shelves, on clothing and through their friends. For this reason, it should be accompanied by lessons at school that help pupils to recognise when someone is trying to sell to them.\n\nIn conclusion, I believe that advertising to young children ought to be prohibited because they cannot evaluate it fairly, but this measure will work best if it is combined with education that prepares them for the commercial messages they will inevitably meet.",
+   "modelNotes": [
+    "Task Response: a clear position is stated in the introduction and held to the end.",
+    "Task Response: opposing arguments are considered and answered.",
+    "Coherence and Cohesion: each paragraph has one central idea and is linked naturally.",
+    "Lexical Resource: precise phrases such as pester their parents and commercial messages.",
+    "Grammatical Range and Accuracy: a mix of conditional, concessive and relative structures."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "What kind of music do you like?",
+    "sample": "I'm mostly into acoustic stuff, singers with just a guitar or a piano. It helps me unwind after a busy day."
+   },
+   {
+    "q": "When do you usually listen to music?",
+    "sample": "Mainly on the bus to work, and when I'm cooking. I can't listen while I'm reading, though, because the lyrics distract me."
+   },
+   {
+    "q": "Has your taste in music changed since you were a child?",
+    "sample": "Quite a lot, yes. As a kid I just liked whatever was in the charts, but now I'm happier with older songs that my parents used to play."
+   },
+   {
+    "q": "Did you learn to play an instrument?",
+    "sample": "I had a few keyboard lessons when I was about ten. I gave up after a year, which I slightly regret now."
+   },
+   {
+    "q": "Do you prefer live music or recordings?",
+    "sample": "Recordings for everyday life, obviously, but nothing beats a small live gig. You feel part of it in a way you just don't at home."
+   },
+   {
+    "q": "Is music an important part of your country's culture?",
+    "sample": "Definitely. You hear it at every wedding and festival, and people of all ages tend to join in."
+   },
+   {
+    "q": "Do you ever sing?",
+    "sample": "Only when I'm fairly sure nobody can hear me. The car is perfect for that."
+   },
+   {
+    "q": "Would you like to learn more about music in the future?",
+    "sample": "I'd love to learn the guitar properly. It's just a question of finding the time."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a teacher who influenced you.",
+   "points": [
+    "who this teacher was",
+    "what subject they taught",
+    "what they did that was different",
+    "and explain why this teacher influenced you"
+   ],
+   "sample": "I'd like to talk about my science teacher from secondary school, a woman called Mrs Ahmed, who taught me when I was about fourteen. At that point I wasn't keen on science at all. I thought it was basically memorising diagrams and formulas, and I'd more or less decided I was no good at it.\n\nWhat made her different was that she started almost every lesson with a question rather than an explanation. She might ask why the bathroom mirror steams up, or why a metal bench feels colder than a wooden one, and then she'd just wait. At first the silence was really awkward, but after a while people started guessing, and she never made anyone feel stupid for getting it wrong. In fact she seemed to enjoy wrong answers, because she could ask, right, how could we test that?\n\nThe reason she had such an effect on me is that she changed how I felt about not knowing something. Before, I used to keep quiet and hope nobody noticed. After a year in her class I was actually willing to say I didn't understand, which has been useful in every job I've had since. I didn't become a scientist or anything, but I still catch myself wondering how things work, and that's down to her. I wish I'd told her that, to be honest.",
+   "notes": [
+    "Covers all four points, with most time on the final one.",
+    "A specific example of her questions makes the description vivid.",
+    "Natural spoken phrases such as to be honest and that's down to her.",
+    "A range of past forms, including used to and I wish I'd told her."
+   ]
+  },
+  "part3": [
+   {
+    "q": "What qualities make a good teacher?",
+    "sample": "I'd say patience and a real interest in the subject are the obvious ones. But I think the ability to notice who's lost is even more important. Some people know their subject brilliantly and still can't see that half the class stopped following ten minutes ago."
+   },
+   {
+    "q": "Should teachers be paid according to their students' results?",
+    "sample": "I can see the appeal, because it rewards effort. The problem is that results depend on so much besides teaching, like family support or class size. It might also push teachers to avoid the pupils who need them most, so on balance I'm against it."
+   },
+   {
+    "q": "How has technology changed the way people learn?",
+    "sample": "The biggest change is probably that information is available all the time. You can watch someone explain almost anything, as often as you like. What it doesn't give you is someone checking whether you've actually understood, and that's why I don't think classrooms are going to disappear."
+   },
+   {
+    "q": "Is it better to study alone or in a group?",
+    "sample": "It depends on the stage. For getting to grips with something new, I prefer being on my own so I can go at my own pace. Once I've got the basics, a group is great, because explaining an idea to someone else soon shows where the gaps are."
+   },
+   {
+    "q": "Do you think schools should teach practical skills?",
+    "sample": "Yes, to some extent. Things like managing money or cooking a simple meal would be really useful. That said, schools can't do everything, and families have a part to play too."
+   }
+  ]
+ }
+}

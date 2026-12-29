@@ -1,0 +1,1769 @@
+{
+ "id": "exam-09",
+ "title": "Exam 9",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "A man telephones an arts centre to ask about joining its film club.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Secretary",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Owen",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, Riverside Arts Centre, film club desk. How can I help?"
+     },
+     {
+      "s": "B",
+      "t": "Hello. A friend of mine goes to your film club and I'd like to join, if there's still room."
+     },
+     {
+      "s": "A",
+      "t": "There certainly is. I can fill in the form with you now, if you have a few minutes."
+     },
+     {
+      "s": "B",
+      "t": "Yes, that's fine."
+     },
+     {
+      "s": "A",
+      "t": "Lovely. Can I start with your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Owen Pritchard."
+     },
+     {
+      "s": "A",
+      "t": "Pritchard. Could you spell that for me?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, Pritchard. P, R, I, T, C, H, A, R, D."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. And where do you live, Owen?"
+     },
+     {
+      "s": "B",
+      "t": "I've just moved, actually. I was on Station Road, but now I'm at number 27 Orchard Lane."
+     },
+     {
+      "s": "A",
+      "t": "Number 27, Orchard Lane. And the postcode?"
+     },
+     {
+      "s": "B",
+      "t": "I'm still learning it. It's on a letter here. It's R, V, 4, 8, T, N."
+     },
+     {
+      "s": "A",
+      "t": "R V 4, 8 T N. Got it. Now, we offer two kinds of membership. The full one is 60 pounds a year, and the concession one is 42 pounds."
+     },
+     {
+      "s": "B",
+      "t": "Who gets the concession?"
+     },
+     {
+      "s": "A",
+      "t": "Students, people over 65 and anyone who's currently looking for work."
+     },
+     {
+      "s": "B",
+      "t": "I'm studying part time. Does that count?"
+     },
+     {
+      "s": "A",
+      "t": "It does, as long as you can show a student card. So your fee would be 42 pounds."
+     },
+     {
+      "s": "B",
+      "t": "Great. And when are the films shown?"
+     },
+     {
+      "s": "A",
+      "t": "We used to meet on Mondays, but the hall is now used for a dance class then, so screenings are on Wednesday evenings."
+     },
+     {
+      "s": "B",
+      "t": "Wednesdays suit me better anyway. What time do they begin?"
+     },
+     {
+      "s": "A",
+      "t": "The doors open at 7, and the film itself starts at half past, so 7.30."
+     },
+     {
+      "s": "B",
+      "t": "And is there a discussion afterwards? My friend mentioned one."
+     },
+     {
+      "s": "A",
+      "t": "There is, usually for about twenty minutes. People stay in the screening room if it's free, but most weeks we move to the cafe, because it's more comfortable."
+     },
+     {
+      "s": "B",
+      "t": "Good to know. What sort of films do you show?"
+     },
+     {
+      "s": "A",
+      "t": "A real mixture. Each season has a theme. Last autumn it was comedies from the nineteen fifties. This spring the theme is journeys."
+     },
+     {
+      "s": "B",
+      "t": "Journeys. So road movies, that sort of thing?"
+     },
+     {
+      "s": "A",
+      "t": "Partly. There's also one about a sailing voyage and an animated one about a train. Now, do you have any particular interests? We like to record them for planning."
+     },
+     {
+      "s": "B",
+      "t": "I enjoy old thrillers, but if I had to choose one thing, I'd say documentaries."
+     },
+     {
+      "s": "A",
+      "t": "Documentaries. We show about three a year. How did you hear about us? You mentioned a friend."
+     },
+     {
+      "s": "B",
+      "t": "Well, she told me the details, but I actually first saw a poster at the dentist's."
+     },
+     {
+      "s": "A",
+      "t": "Oh, I'm pleased those posters are working. I'll put dentist. Do members need anything else? Let me see. You'll get a membership card, which you should bring each week."
+     },
+     {
+      "s": "B",
+      "t": "Do I have to book a seat?"
+     },
+     {
+      "s": "A",
+      "t": "Not normally. The only time you need to book is for the summer screening, which is held outdoors in the garden. Places there are limited."
+     },
+     {
+      "s": "B",
+      "t": "I'll remember that. Can members bring a guest?"
+     },
+     {
+      "s": "A",
+      "t": "Yes. A guest pays 5 pounds at the door. It used to be 3, but we had to raise it last year."
+     },
+     {
+      "s": "B",
+      "t": "That's still reasonable. And how do I pay my own fee?"
+     },
+     {
+      "s": "A",
+      "t": "You can pay online, or by cheque, or in cash at the desk. We no longer take cards over the phone, I'm afraid."
+     },
+     {
+      "s": "B",
+      "t": "I'll pay in cash on my first evening, then."
+     },
+     {
+      "s": "A",
+      "t": "That's absolutely fine. Your first screening can be this week. It's a film called The Long Crossing."
+     },
+     {
+      "s": "B",
+      "t": "Is it in English?"
+     },
+     {
+      "s": "A",
+      "t": "No, it's in Portuguese, but it has subtitles. Nearly all our foreign films do."
+     },
+     {
+      "s": "B",
+      "t": "That's no problem. One last thing. Is there parking?"
+     },
+     {
+      "s": "A",
+      "t": "There's a car park behind the centre, but it fills up quickly on Wednesdays. I'd recommend using the one next to the library. It's free after 6."
+     },
+     {
+      "s": "B",
+      "t": "Next to the library. Right. And do I need to bring anything on the first night?"
+     },
+     {
+      "s": "A",
+      "t": "Just your student card and the fee. Tea and coffee are provided, so you needn't worry about that."
+     },
+     {
+      "s": "B",
+      "t": "Lovely. Thanks very much for your help."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome, Owen. We'll see you on Wednesday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Film club membership form",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "pritchard"
+        ],
+        "why": "He spells it: 'P, R, I, T, C, H, A, R, D.'"
+       },
+       {
+        "n": 2,
+        "before": "Address: 27",
+        "after": "Lane",
+        "answers": [
+         "orchard"
+        ],
+        "why": "'Now I'm at number 27 Orchard Lane'; Station Road is the old address."
+       },
+       {
+        "n": 3,
+        "before": "Membership fee: £",
+        "after": "",
+        "answers": [
+         "42"
+        ],
+        "why": "'So your fee would be 42 pounds'; 60 is the full rate."
+       },
+       {
+        "n": 4,
+        "before": "Screenings held on",
+        "after": "evenings",
+        "answers": [
+         "wednesday"
+        ],
+        "why": "'Screenings are on Wednesday evenings'; Monday was the old night."
+       },
+       {
+        "n": 5,
+        "before": "Discussion usually held in the",
+        "after": "",
+        "answers": [
+         "cafe",
+         "café"
+        ],
+        "why": "'Most weeks we move to the cafe.'"
+       },
+       {
+        "n": 6,
+        "before": "Theme this spring:",
+        "after": "",
+        "answers": [
+         "journeys"
+        ],
+        "why": "'This spring the theme is journeys'; comedies were last autumn."
+       },
+       {
+        "n": 7,
+        "before": "Main interest:",
+        "after": "",
+        "answers": [
+         "documentaries"
+        ],
+        "why": "'If I had to choose one thing, I'd say documentaries.'"
+       },
+       {
+        "n": 8,
+        "before": "First heard about the club from a poster at the",
+        "after": "",
+        "answers": [
+         "dentist",
+         "dentist's",
+         "dentists"
+        ],
+        "why": "'I actually first saw a poster at the dentist's.'"
+       },
+       {
+        "n": 9,
+        "before": "Guest fee: £",
+        "after": "",
+        "answers": [
+         "5",
+         "five"
+        ],
+        "why": "'A guest pays 5 pounds at the door'; 3 was the old price."
+       },
+       {
+        "n": 10,
+        "before": "Recommended car park is next to the",
+        "after": "",
+        "answers": [
+         "library"
+        ],
+        "why": "'I'd recommend using the one next to the library.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "A guide welcomes a group of visitors to a botanical garden.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, everyone, and welcome to Ashby Botanical Garden. My name's Carol, and before you wander off I'd like to tell you a little about the place and help you find your way around."
+     },
+     {
+      "s": "A",
+      "t": "People often assume that the garden was created by a wealthy family for their own enjoyment, because of the grand iron gates. In fact, it was set up in 1871 by the town's medical school, which needed somewhere to grow plants used in medicines. The family house next door was only added to the property much later."
+     },
+     {
+      "s": "A",
+      "t": "These days our work has changed. We still have a few medicinal beds, and we run classes for schools, but the thing that takes up most of our staff's time is looking after a seed collection. We store seeds from rare plants of this region, so that they can be replanted if they disappear in the wild."
+     },
+     {
+      "s": "A",
+      "t": "If you're thinking of coming back, you might like to know about membership. Members used to get a discount in the tea room, but that ended when the tea room changed hands. What they do get now is free entry to evening openings, which are very popular in summer. Plants from our nursery are sold to everyone at the same price."
+     },
+     {
+      "s": "A",
+      "t": "A word about rules. You're welcome to walk on the lawns, and you can take photographs anywhere. Dogs are fine as long as they're on a lead. The one thing we really must ask is that you don't pick up anything from the ground, even fallen seeds or cones, because our staff collect them for the seed store."
+     },
+     {
+      "s": "A",
+      "t": "Now, if you look at the plan you were given, you'll see we're standing at the entrance, at the bottom, which is the south side. In the middle of the garden is the lily pond, and that makes a very useful landmark."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with the tea room, since someone always asks. It isn't the building nearest to you on the right. It's further up: go to the right of the lily pond, level with the water, and you'll find it there on the eastern edge."
+     },
+     {
+      "s": "A",
+      "t": "The glasshouse, with our tropical plants, is at the far end of the garden. Walk straight ahead from the entrance, past the pond, and it's directly in front of you at the northern end."
+     },
+     {
+      "s": "A",
+      "t": "The herb garden, where the medicinal beds are, is in one of the corners. Head for the north-west, that's the top left as you look at your plan, and you'll smell it before you see it."
+     },
+     {
+      "s": "A",
+      "t": "Families often want the children's trail. It begins in the corner just to your left as you come in, the south-west corner, and winds gently round a small wood."
+     },
+     {
+      "s": "A",
+      "t": "The seed store isn't normally open, but on the first Saturday of the month you can look through its windows. It's in the north-east corner, at the top on the right."
+     },
+     {
+      "s": "A",
+      "t": "And lastly, the rock garden. It used to sit beside the glasshouse, but it was too shady there, so it was moved. You'll now find it on the western side, level with the lily pond, directly opposite the tea room."
+     },
+     {
+      "s": "A",
+      "t": "As for the shop, that's the small building on your right just here by the gate, in the south-east corner, so you can call in on your way out. It closes half an hour before the garden does."
+     },
+     {
+      "s": "A",
+      "t": "Guided walks leave from the pond at 11 and again at 2. They last about forty minutes and there's no need to book. If it rains, we take the walk through the glasshouse instead, which is no hardship at this time of year."
+     },
+     {
+      "s": "A",
+      "t": "One more thing: the paths around the northern end can be slippery after rain, so please wear sensible shoes, and take care on the steps behind the glasshouse."
+     },
+     {
+      "s": "A",
+      "t": "Right, that's enough from me. Enjoy your visit, and do come and find me if you have any questions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The garden was originally established by",
+        "options": [
+         "A a wealthy family.",
+         "B a medical school.",
+         "C the town council."
+        ],
+        "answer": "B",
+        "why": "'It was set up in 1871 by the town's medical school.'"
+       },
+       {
+        "n": 12,
+        "q": "Most staff time is now spent on",
+        "options": [
+         "A caring for a seed collection.",
+         "B teaching school classes.",
+         "C growing medicinal plants."
+        ],
+        "answer": "A",
+        "why": "'The thing that takes up most of our staff's time is looking after a seed collection.'"
+       },
+       {
+        "n": 13,
+        "q": "One current benefit of membership is",
+        "options": [
+         "A cheaper food and drink.",
+         "B lower prices for plants.",
+         "C free entry to evening events."
+        ],
+        "answer": "C",
+        "why": "'What they do get now is free entry to evening openings.'"
+       },
+       {
+        "n": 14,
+        "q": "Visitors are asked not to",
+        "options": [
+         "A walk on the grass.",
+         "B collect things from the ground.",
+         "C bring dogs."
+        ],
+        "answer": "B",
+        "why": "'Don't pick up anything from the ground, even fallen seeds or cones.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to G, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Ashby Botanical Garden",
+       "notes": "Entrance at bottom. Top of the plan is north.",
+       "shapes": [
+        {
+         "x": 44,
+         "y": 62,
+         "w": 12,
+         "h": 6,
+         "name": "Entrance"
+        },
+        {
+         "x": 40,
+         "y": 30,
+         "w": 20,
+         "h": 12,
+         "name": "Lily pond"
+        },
+        {
+         "x": 8,
+         "y": 6,
+         "w": 16,
+         "h": 12,
+         "label": "A"
+        },
+        {
+         "x": 42,
+         "y": 4,
+         "w": 16,
+         "h": 12,
+         "label": "B"
+        },
+        {
+         "x": 76,
+         "y": 6,
+         "w": 16,
+         "h": 12,
+         "label": "C"
+        },
+        {
+         "x": 8,
+         "y": 30,
+         "w": 16,
+         "h": 12,
+         "label": "D"
+        },
+        {
+         "x": 76,
+         "y": 30,
+         "w": 16,
+         "h": 12,
+         "label": "E"
+        },
+        {
+         "x": 8,
+         "y": 52,
+         "w": 16,
+         "h": 12,
+         "label": "F"
+        },
+        {
+         "x": 76,
+         "y": 52,
+         "w": 16,
+         "h": 12,
+         "label": "G"
+        }
+       ]
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "Tea room",
+        "answer": "E",
+        "why": "'Go to the right of the lily pond, level with the water... on the eastern edge.'"
+       },
+       {
+        "n": 16,
+        "q": "Glasshouse",
+        "answer": "B",
+        "why": "'Directly in front of you at the northern end.'"
+       },
+       {
+        "n": 17,
+        "q": "Herb garden",
+        "answer": "A",
+        "why": "'Head for the north-west, that's the top left.'"
+       },
+       {
+        "n": 18,
+        "q": "Children's trail",
+        "answer": "F",
+        "why": "'The corner just to your left as you come in, the south-west corner.'"
+       },
+       {
+        "n": 19,
+        "q": "Seed store",
+        "answer": "C",
+        "why": "'It's in the north-east corner, at the top on the right.'"
+       },
+       {
+        "n": 20,
+        "q": "Rock garden",
+        "answer": "D",
+        "why": "'On the western side, level with the lily pond.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "Two geology students, Hana and Leo, discuss plans for a field trip with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "T",
+      "name": "Dr Reyes",
+      "gender": "f"
+     },
+     {
+      "id": "H",
+      "name": "Hana",
+      "gender": "f"
+     },
+     {
+      "id": "L",
+      "name": "Leo",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "T",
+      "t": "So, you two have the draft plan for the second-year field trip. Talk me through your thinking. Why the Carrick coast?"
+     },
+     {
+      "s": "H",
+      "t": "At first we liked it because it's cheap to get to. But when we checked, the coach actually costs more than going to the inland quarries."
+     },
+     {
+      "s": "L",
+      "t": "The real attraction is that within one short walk you can see three kinds of rock, one after the other. Students can compare them on the same day, which you can't do at the quarries."
+     },
+     {
+      "s": "T",
+      "t": "Good. That's a sound reason. What about timing? The draft says late April."
+     },
+     {
+      "s": "L",
+      "t": "We started with early March, because there are no exams then. The trouble is daylight and weather."
+     },
+     {
+      "s": "H",
+      "t": "And the thing that settled it was the tides. The lower platform is only uncovered for a long enough period around the spring tides, and the best ones that fall in term time are in late April."
+     },
+     {
+      "s": "T",
+      "t": "Fine. Now, what worries me most with coastal trips is safety. What have you identified as the biggest risk?"
+     },
+     {
+      "s": "H",
+      "t": "I'd assumed falling rock from the cliffs, and we will insist on helmets."
+     },
+     {
+      "s": "L",
+      "t": "But when we read the reports from previous years, the commonest problem was people slipping on wet seaweed. Two ankle injuries. So we'd put that first."
+     },
+     {
+      "s": "T",
+      "t": "I agree. And what will students actually produce at the end?"
+     },
+     {
+      "s": "L",
+      "t": "Originally a long report, to be handed in two weeks later."
+     },
+     {
+      "s": "H",
+      "t": "But we thought people would rely on each other's notes. So now each student submits their field notebook on the final evening. It's marked as it is."
+     },
+     {
+      "s": "T",
+      "t": "I like that very much. It rewards careful observation."
+     },
+     {
+      "s": "T",
+      "t": "Let's look at equipment. You've listed quite a lot. Are there things you want to drop?"
+     },
+     {
+      "s": "L",
+      "t": "We had a drone on the list to photograph the cliffs, but flying one there needs a permit, and there are nesting birds, so it's out."
+     },
+     {
+      "s": "H",
+      "t": "And rock hammers. The site is protected, so we can't break off samples anyway. Those are the two we're removing."
+     },
+     {
+      "s": "T",
+      "t": "Right. Hand lenses and measuring tapes will still be needed, and waterproof notebooks. What about the accommodation?"
+     },
+     {
+      "s": "H",
+      "t": "There's a hostel in the village. It's basic, but it has a large room where we can work in the evenings, which the hotel doesn't."
+     },
+     {
+      "s": "T",
+      "t": "Good. Now, each of you will be leading activities. Let's go through the sites and agree what students will do at each one. The first stop is the harbour wall."
+     },
+     {
+      "s": "L",
+      "t": "I thought about sketching there, but the wall is built from blocks brought in from all over. So it's ideal for practising identifying minerals with a hand lens before we get to the natural rock."
+     },
+     {
+      "s": "T",
+      "t": "Sensible. And then North Point?"
+     },
+     {
+      "s": "H",
+      "t": "The folds there are spectacular. Measuring them is difficult because it's steep, so we'd have students draw them. A careful labelled sketch."
+     },
+     {
+      "s": "T",
+      "t": "And the middle bay?"
+     },
+     {
+      "s": "L",
+      "t": "That's where the fossils are. I know collecting isn't allowed, so people will count them inside a square frame and compare different layers."
+     },
+     {
+      "s": "T",
+      "t": "Excellent. Finally the long platform to the south."
+     },
+     {
+      "s": "H",
+      "t": "That's flat and open, so it's the safest place to use instruments. Students will measure the angle and direction of the beds there."
+     },
+     {
+      "s": "T",
+      "t": "Very good. One change I'd suggest: give a short briefing at the start of each day rather than one long one on arrival, because nobody remembers the long ones."
+     },
+     {
+      "s": "L",
+      "t": "We can do that. We were also going to email a reading list."
+     },
+     {
+      "s": "T",
+      "t": "A reading list is fine in principle. How long is it at the moment?"
+     },
+     {
+      "s": "L",
+      "t": "About nine items. A couple of book chapters, some journal papers and the geological survey map."
+     },
+     {
+      "s": "H",
+      "t": "I did say that was a lot."
+     },
+     {
+      "s": "T",
+      "t": "Keep it to one article. If it's longer, they won't open it."
+     },
+     {
+      "s": "T",
+      "t": "Now, has either of you spoken to the hostel about meals? Some of the students are vegetarian."
+     },
+     {
+      "s": "L",
+      "t": "I phoned them yesterday. They can cater for everyone, but they need the dietary information a week before we arrive."
+     },
+     {
+      "s": "T",
+      "t": "Then collect it at the same time as the consent forms, so you're not chasing people twice."
+     },
+     {
+      "s": "H",
+      "t": "That makes sense. I'll add it to the form tonight."
+     },
+     {
+      "s": "T",
+      "t": "Can you send me the revised plan by Friday?"
+     },
+     {
+      "s": "H",
+      "t": "Yes. And we'll attach the risk form."
+     },
+     {
+      "s": "T",
+      "t": "Excellent work, both of you. It's already in much better shape than most first drafts I see."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What is the main reason the students chose the Carrick coast?",
+        "options": [
+         "A It is inexpensive to reach.",
+         "B Several rock types can be seen close together.",
+         "C It has been used successfully before."
+        ],
+        "answer": "B",
+        "why": "'Within one short walk you can see three kinds of rock.'"
+       },
+       {
+        "n": 22,
+        "q": "Why will the trip take place in late April?",
+        "options": [
+         "A There are no examinations.",
+         "B The days are warmer.",
+         "C The tides are suitable."
+        ],
+        "answer": "C",
+        "why": "'The thing that settled it was the tides.'"
+       },
+       {
+        "n": 23,
+        "q": "What do the students now regard as the greatest risk?",
+        "options": [
+         "A slipping on seaweed",
+         "B rocks falling from cliffs",
+         "C being cut off by the sea"
+        ],
+        "answer": "A",
+        "why": "'The commonest problem was people slipping on wet seaweed... we'd put that first.'"
+       },
+       {
+        "n": 24,
+        "q": "What will be assessed?",
+        "options": [
+         "A a report written afterwards",
+         "B a notebook handed in during the trip",
+         "C a group presentation"
+        ],
+        "answer": "B",
+        "why": "'Each student submits their field notebook on the final evening.'"
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO items have been removed from the equipment list?",
+        "options": [
+         "A drone",
+         "B hand lenses",
+         "C rock hammers",
+         "D measuring tapes",
+         "E waterproof notebooks"
+        ],
+        "answers": [
+         "A",
+         "C"
+        ],
+        "why": "The drone 'needs a permit... so it's out', and hammers go because samples cannot be broken off."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What will students mainly do at each site? Choose four answers from A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "draw a sketch"
+       },
+       {
+        "key": "B",
+        "text": "count fossils"
+       },
+       {
+        "key": "C",
+        "text": "identify minerals"
+       },
+       {
+        "key": "D",
+        "text": "take rock samples"
+       },
+       {
+        "key": "E",
+        "text": "measure angles of rock layers"
+       },
+       {
+        "key": "F",
+        "text": "photograph cliffs"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Harbour wall",
+        "answer": "C",
+        "why": "'Ideal for practising identifying minerals with a hand lens.'"
+       },
+       {
+        "n": 28,
+        "q": "North Point",
+        "answer": "A",
+        "why": "'We'd have students draw them. A careful labelled sketch.'"
+       },
+       {
+        "n": 29,
+        "q": "Middle bay",
+        "answer": "B",
+        "why": "'People will count them inside a square frame.'"
+       },
+       {
+        "n": 30,
+        "q": "South platform",
+        "answer": "E",
+        "why": "'Students will measure the angle and direction of the beds there.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "A lecture on the history of weather forecasting.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today I want to trace how weather forecasting grew from folklore into one of the most demanding computing tasks we have."
+     },
+     {
+      "s": "A",
+      "t": "For most of human history, people relied on signs. Farmers and sailors watched the sky, the behaviour of animals and the direction of the wind. Much of this survives as rhymes, such as the one about a red sky at night. Some of these sayings have a basis in fact, but they could only tell you about the next few hours."
+     },
+     {
+      "s": "A",
+      "t": "The first real change came with instruments. In the seventeenth century, scientists in Italy developed the barometer, which measures air pressure. Observers soon noticed that a sharp fall in pressure was often followed by a storm. For the first time there was a number that seemed to look ahead."
+     },
+     {
+      "s": "A",
+      "t": "But a reading in one place was of limited use. Weather moves, and to follow it you need observations from many places at the same moment. In the eighteenth century letters were simply too slow: by the time a report arrived, the storm had arrived before it. What changed everything was the telegraph, in the middle of the nineteenth century. Readings could now be gathered in a central office within an hour or so."
+     },
+     {
+      "s": "A",
+      "t": "One early spur to action was war. In 1854, a violent storm in the Black Sea destroyed a large number of French and British ships. Afterwards, an astronomer in Paris showed that the storm's path could have been followed across Europe, and that the fleet might have been warned."
+     },
+     {
+      "s": "A",
+      "t": "In Britain, a naval officer named Robert FitzRoy took charge of a new weather department. He set up a system of storm warnings, displayed in ports by means of shapes hoisted on a mast. He also began publishing daily predictions in newspapers, and it was he who gave us the word forecast. Unfortunately, the predictions were often wrong. He was mocked in the press, and some owners of fishing fleets complained that the warnings kept their boats in harbour and cost them money."
+     },
+     {
+      "s": "A",
+      "t": "The tool of this period was the weather map, with lines joining places of equal pressure. A forecaster compared today's map with old maps that looked similar, and assumed that the weather would develop in the same way. This depended heavily on memory and experience."
+     },
+     {
+      "s": "A",
+      "t": "A quite different idea appeared in the early twentieth century. A Norwegian physicist argued that the atmosphere obeys the laws of physics, so its future state could in principle be calculated. A British mathematician, Lewis Fry Richardson, actually tried it. Working by hand, he spent months calculating a change over just six hours, and his result was badly wrong. Still, he imagined a great hall filled with 64,000 people, each working on one part of the globe, directed by a sort of conductor."
+     },
+     {
+      "s": "A",
+      "t": "Meanwhile, the collection of data was improving. Weather balloons carrying radio transmitters could send back temperature and humidity from high in the atmosphere. During the Second World War, aircraft crews reported very fast winds at great heights, which we now call the jet stream."
+     },
+     {
+      "s": "A",
+      "t": "Richardson's dream became practical with the electronic computer. In 1950 a team in the United States produced the first computer forecast. It covered twenty-four hours, and it took about twenty-four hours to run, so it was hardly useful, but it proved the method worked. Ten years later, the first successful weather satellite sent back pictures of clouds, and forecasters could at last see storms forming over the oceans, where there were almost no observers."
+     },
+     {
+      "s": "A",
+      "t": "There was, however, a limit. In the 1960s the American researcher Edward Lorenz found that rounding one number very slightly in his computer model produced a completely different result within a couple of months of simulated time. Tiny errors grow. This is why forecasters now run a model many times, each with slightly different starting conditions. If most runs agree, they can speak with confidence; if they scatter, they express the forecast as a probability."
+     },
+     {
+      "s": "A",
+      "t": "The progress has been remarkable. A five-day forecast today is about as accurate as a one-day forecast was around 1980. What is striking is that the public rarely notices, because we tend to remember the occasions when the umbrella was left at home."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Weather forecasting",
+      "items": [
+       {
+        "n": 31,
+        "before": "Barometer: a sudden drop in",
+        "after": "often came before a storm",
+        "answers": [
+         "pressure"
+        ],
+        "why": "'A sharp fall in pressure was often followed by a storm.'"
+       },
+       {
+        "n": 32,
+        "before": "The",
+        "after": "allowed readings from many places to be collected quickly",
+        "answers": [
+         "telegraph"
+        ],
+        "why": "'What changed everything was the telegraph.'"
+       },
+       {
+        "n": 33,
+        "before": "1854: many ships were lost in a Black Sea storm during a",
+        "after": "",
+        "answers": [
+         "war"
+        ],
+        "why": "'One early spur to action was war. In 1854...'"
+       },
+       {
+        "n": 34,
+        "before": "FitzRoy's predictions were published in",
+        "after": "",
+        "answers": [
+         "newspapers"
+        ],
+        "why": "'He also began publishing daily predictions in newspapers.'"
+       },
+       {
+        "n": 35,
+        "before": "Some fleet owners said warnings cost them",
+        "after": "",
+        "answers": [
+         "money"
+        ],
+        "why": "'The warnings kept their boats in harbour and cost them money.'"
+       },
+       {
+        "n": 36,
+        "before": "Map forecasting relied on the forecaster's",
+        "after": "and experience",
+        "answers": [
+         "memory"
+        ],
+        "why": "'This depended heavily on memory and experience.'"
+       },
+       {
+        "n": 37,
+        "before": "Aircraft crews reported strong high-level winds, now called the",
+        "after": "stream",
+        "answers": [
+         "jet"
+        ],
+        "why": "'Which we now call the jet stream.'"
+       },
+       {
+        "n": 38,
+        "before": "Satellites showed storms forming above the",
+        "after": "",
+        "answers": [
+         "oceans"
+        ],
+        "why": "'See storms forming over the oceans.'"
+       },
+       {
+        "n": 39,
+        "before": "Lorenz: very small",
+        "after": "increase over time",
+        "answers": [
+         "errors"
+        ],
+        "why": "'Tiny errors grow.'"
+       },
+       {
+        "n": 40,
+        "before": "When model runs disagree, the forecast is given as a",
+        "after": "",
+        "answers": [
+         "probability"
+        ],
+        "why": "'If they scatter, they express the forecast as a probability.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "The story of the pencil",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few objects are as ordinary as the pencil, and few have a history so full of accidents, secrecy and ingenuity. Its story begins, according to most accounts, in the hills of northern England in the sixteenth century, where a deposit of an unusually pure dark mineral was found near the village of Seathwaite. Local people noticed that it left a clear mark, and shepherds began to use lumps of it to identify their sheep. Because it looked rather like lead ore, it was called black lead, and the misleading name has survived: the core of a modern pencil is still often referred to as its lead, although it has never contained any. Chemists did not establish until the late eighteenth century that the substance was in fact a form of carbon, after which it received the name graphite, from a Greek word meaning to write."
+     },
+     {
+      "label": "B",
+      "text": "The mineral soon proved valuable for more than marking sheep. It could withstand great heat, and it was used to line the moulds in which cannonballs were cast. This military use made it a matter of national importance. The mine was guarded, it was opened only for limited periods so that the price would stay high, and laws were passed to punish anyone who stole from it. In spite of this, a lively illegal trade flourished."
+     },
+     {
+      "label": "C",
+      "text": "Pure graphite is soft and dirties the fingers, so early users wrapped sticks of it in string or sheepskin. The wooden case appears to have been developed on the European continent, by craftsmen who worked with fine timber. One early method was to cut a groove in a strip of wood, fit a thin slice of graphite into it, and glue a second strip on top. English graphite was so good that for two centuries it could simply be sawn into the required shape, and English pencils were prized abroad."
+     },
+     {
+      "label": "D",
+      "text": "Countries without such a supply had to find other solutions. Makers in Germany mixed graphite dust with sulphur and glue, but the result was scratchy and inferior. The decisive advance came in France in 1795. War had cut off imports of English graphite, and the government asked an engineer and inventor named Nicolas-Jacques Conté to find a substitute. Within a few weeks, it is said, he had devised one. He ground poor-quality graphite to powder, mixed it with clay and water, pressed the paste into moulds and baked the rods in a kiln. The process had a further advantage that pure graphite could not offer. By changing the proportion of clay, a maker could control the hardness of the core: more clay produced a harder pencil that gave a paler line, while less produced a softer, darker one. Modern pencils are still made on essentially the same principle."
+     },
+     {
+      "label": "E",
+      "text": "In the nineteenth century the pencil became an industrial product. American manufacturers, who had access to large forests, introduced machines that could cut grooved slats by the thousand. Their preferred timber was red cedar, which is soft enough to sharpen without splitting and has a pleasant smell. So much of it was consumed that supplies ran short in the early twentieth century, and companies bought up old cedar fences and barns in order to reuse the wood. Eventually they turned to incense cedar from the western states, which remains the most common choice today."
+     },
+     {
+      "label": "F",
+      "text": "The familiar yellow paint has its own explanation. Before the 1890s, good pencils were often left in natural polished wood, partly to show that the timber had no flaws; paint was regarded as a way of hiding defects. Then a manufacturer exhibited a luxury pencil painted bright yellow at a world fair in Paris. The colour was associated at the time with high-quality graphite from Asia, and the pencil was so successful that competitors copied it."
+     },
+     {
+      "label": "G",
+      "text": "The eraser was joined to the pencil in 1858, when an American obtained a patent for fixing a piece of rubber into one end. The patent was later cancelled by the courts, on the grounds that he had merely combined two existing things without creating anything new. Some schools objected to the combination, believing that it would encourage children to be careless."
+     },
+     {
+      "label": "H",
+      "text": "It might be expected that keyboards and touch screens would have made the pencil obsolete. In fact, billions are still manufactured every year. A pencil needs no power, works upside down and in freezing temperatures, and allows mistakes to be removed. Carpenters, artists and children each have reasons to keep it, and it is difficult to think of a tool that offers so much for so little."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The substance found near Seathwaite was given its name because it contained lead.",
+        "answer": "FALSE",
+        "why": "Paragraph A: it only looked like lead ore and 'has never contained any'."
+       },
+       {
+        "n": 2,
+        "q": "Shepherds were paid to extract the mineral for the government.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph A says shepherds used it to mark sheep; payment for extraction is not mentioned."
+       },
+       {
+        "n": 3,
+        "q": "The Seathwaite mine was kept open continuously to meet demand.",
+        "answer": "FALSE",
+        "why": "Paragraph B: it was opened only for limited periods."
+       },
+       {
+        "n": 4,
+        "q": "Early English pencil cores could be cut directly from the mineral.",
+        "answer": "TRUE",
+        "why": "Paragraph C: it 'could simply be sawn into the required shape'."
+       },
+       {
+        "n": 5,
+        "q": "Conté had previously worked as a pencil maker.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D calls him an engineer and inventor; earlier pencil work is not mentioned."
+       },
+       {
+        "n": 6,
+        "q": "Adding more clay to the mixture makes the line darker.",
+        "answer": "FALSE",
+        "why": "Paragraph D: more clay gave a harder pencil and a paler line."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Later developments",
+      "items": [
+       {
+        "n": 7,
+        "before": "American machines produced grooved",
+        "after": "in large numbers",
+        "answers": [
+         "slats"
+        ],
+        "why": "Paragraph E: 'machines that could cut grooved slats by the thousand'."
+       },
+       {
+        "n": 8,
+        "before": "Cedar was reused from old barns and",
+        "after": "",
+        "answers": [
+         "fences"
+        ],
+        "why": "Paragraph E: 'old cedar fences and barns'."
+       },
+       {
+        "n": 9,
+        "before": "Before the 1890s, paint was thought to conceal",
+        "after": "in the wood",
+        "answers": [
+         "defects",
+         "flaws"
+        ],
+        "why": "Paragraph F: paint was 'a way of hiding defects'."
+       },
+       {
+        "n": 10,
+        "before": "Yellow was linked with fine graphite from",
+        "after": "",
+        "answers": [
+         "asia"
+        ],
+        "why": "Paragraph F: 'high-quality graphite from Asia'."
+       },
+       {
+        "n": 11,
+        "before": "The patent for a pencil with a",
+        "after": "attached was later cancelled",
+        "answers": [
+         "rubber",
+         "eraser"
+        ],
+        "why": "Paragraph G: fixing a piece of rubber into one end."
+       },
+       {
+        "n": 12,
+        "before": "Some schools thought it would make pupils",
+        "after": "",
+        "answers": [
+         "careless"
+        ],
+        "why": "Paragraph G: it 'would encourage children to be careless'."
+       },
+       {
+        "n": 13,
+        "before": "A pencil can be used without any",
+        "after": "",
+        "answers": [
+         "power"
+        ],
+        "why": "Paragraph H: 'A pencil needs no power'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "How ants organise their labour",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "An ant colony can contain anything from a few dozen individuals to several million. Its members build nests, find food, care for the young, remove waste and defend the territory, often all at the same time. What is remarkable is that no one is in charge. The queen, despite her title, gives no orders; her role is to lay eggs. Each worker acts on information that it gathers for itself, from its surroundings and from brief meetings with nestmates, and the orderly behaviour of the whole emerges from countless small decisions."
+     },
+     {
+      "label": "B",
+      "text": "In some species, the tasks an ant performs are influenced by its body. Leafcutter ants are a well-known example. Their largest workers have powerful heads and guard the trails, middle-sized ones cut and carry pieces of leaf, and the smallest remain inside the nest, tending the fungus that the colony grows for food. Such marked physical differences, however, are found in only a minority of ant species. In most, the workers look much alike, and other factors decide who does what."
+     },
+     {
+      "label": "C",
+      "text": "Age is one of the most important of these. A young worker usually begins deep in the nest, looking after eggs and larvae. Later it moves on to building and cleaning, and only towards the end of its life does it go outside to search for food. This sequence makes sense from the colony's point of view. Foraging is dangerous, since an ant in the open may be eaten or lost, and it is less costly to risk a worker that has already contributed much and has little time left."
+     },
+     {
+      "label": "D",
+      "text": "The sequence is not fixed. When researchers at a Swiss university removed all the foragers from laboratory colonies, some of the younger ants began leaving the nest within days, long before they would normally have done so. When, in another experiment, the nurses were removed, certain older workers returned to caring for the brood. The colony, it seems, can rebalance its workforce according to need."
+     },
+     {
+      "label": "E",
+      "text": "How does an individual ant know what is needed? Part of the answer lies in chemistry. Ants are covered in a thin waxy layer whose composition changes with the work they do; an ant that spends time in the sun acquires a different mixture from one that stays underground. By touching one another with their antennae, ants can detect these differences. In studies of desert harvester ants, a worker's decision to set out foraging depended on how often it met returning foragers. A quick succession of such meetings suggested that food was plentiful and easy to collect; a slow trickle suggested that it was not worth going out. The system needs no messenger to report the state of the food supply. The rate at which successful ants come home carries the information by itself, and it adjusts automatically when conditions change."
+     },
+     {
+      "label": "F",
+      "text": "Individuals also differ in how readily they respond. One ant may start fanning or cleaning as soon as conditions change slightly, whereas another waits until the problem is much worse. This variation is useful, because it prevents every worker from rushing to the same job at once. As the task grows more urgent, more individuals pass their personal threshold and join in."
+     },
+     {
+      "label": "G",
+      "text": "Perhaps the most surprising finding concerns ants that appear to do nothing at all. Researchers who marked every worker in a number of small colonies with dots of paint and filmed them over two weeks found that a large proportion, in some cases around forty per cent, were inactive for much of the time. When the most active workers were taken away, many of the idle ones started work. The colony's overall output was soon much as it had been before. Removing inactive ants, by contrast, led to no such replacement. This has led to the suggestion that they form a reserve. Other possibilities are that they are too young to be useful, or that they serve as living stores of food. These explanations are not mutually exclusive, and the truth may differ from one species to another."
+     },
+     {
+      "label": "H",
+      "text": "These principles have attracted attention far outside biology. Engineers have borrowed the idea of trails that grow stronger with use to plan delivery routes and direct data through communication networks. Designers of small robots are interested in systems that need no central controller and that continue to function when individual units fail. Yet the comparison should not be pushed too far. An ant colony is not especially efficient at any given moment: workers duplicate one another's efforts, carry things in the wrong direction and sometimes undo what others have done. Its strength is rather that it goes on working in an unpredictable world, where a perfectly planned system might break down."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to H.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "a reason why it is sensible for older ants to do risky work",
+        "answer": "C",
+        "why": "Paragraph C: it is less costly to risk a worker with little time left."
+       },
+       {
+        "n": 15,
+        "q": "a description of how differences in body size relate to jobs",
+        "answer": "B",
+        "why": "Paragraph B describes large, middle-sized and small leafcutter workers."
+       },
+       {
+        "n": 16,
+        "q": "examples of the use of ant behaviour in technology",
+        "answer": "H",
+        "why": "Paragraph H mentions delivery routes, data networks and robots."
+       },
+       {
+        "n": 17,
+        "q": "why it helps that ants do not all react at the same moment",
+        "answer": "F",
+        "why": "Paragraph F: variation stops every worker rushing to one job."
+       },
+       {
+        "n": 18,
+        "q": "a contrast between ants whose absence was made up for and ants whose absence was not",
+        "answer": "G",
+        "why": "Paragraph G: idle ants took over when the most active workers were removed, but removing inactive ants led to no replacement."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Sharing information",
+      "items": [
+       {
+        "n": 19,
+        "before": "Ants have a waxy coating which varies with the",
+        "after": "they are doing.",
+        "answers": [
+         "work"
+        ],
+        "why": "Paragraph E: composition changes with the work they do."
+       },
+       {
+        "n": 20,
+        "before": "They identify these differences using their",
+        "after": "",
+        "answers": [
+         "antennae"
+        ],
+        "why": "Paragraph E: 'touching one another with their antennae'."
+       },
+       {
+        "n": 21,
+        "before": ". Among harvester ants living in the",
+        "after": "the choice to go out depends on how often an ant meets others coming back.",
+        "answers": [
+         "desert"
+        ],
+        "why": "Paragraph E: 'desert harvester ants'."
+       },
+       {
+        "n": 22,
+        "before": "Frequent meetings indicate that",
+        "after": "is plentiful,",
+        "answers": [
+         "food"
+        ],
+        "why": "Paragraph E: 'food was plentiful and easy to collect'."
+       },
+       {
+        "n": 23,
+        "before": "while a slow",
+        "after": "of returning ants indicates that the journey is not worthwhile.",
+        "answers": [
+         "trickle"
+        ],
+        "why": "Paragraph E: 'a slow trickle'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 24,
+        "q": "What does the writer say about the queen?",
+        "options": [
+         "A She decides which workers forage.",
+         "B Her function is reproduction, not command.",
+         "C She communicates mainly by touch.",
+         "D She is replaced when the colony grows."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: she gives no orders; her role is to lay eggs."
+       },
+       {
+        "n": 25,
+        "q": "What did the Swiss experiments show?",
+        "options": [
+         "A Older ants cannot relearn earlier tasks.",
+         "B Colonies shrink when foragers are lost.",
+         "C The usual order of jobs can change when necessary.",
+         "D Young ants are poor foragers."
+        ],
+        "answer": "C",
+        "why": "Paragraph D: the sequence is not fixed and the workforce is rebalanced."
+       },
+       {
+        "n": 26,
+        "q": "According to the final paragraph, the main advantage of an ant colony is its",
+        "options": [
+         "A speed.",
+         "B lack of wasted effort.",
+         "C careful planning.",
+         "D ability to keep functioning in changing conditions."
+        ],
+        "answer": "D",
+        "why": "Paragraph H: 'it goes on working in an unpredictable world'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Green space or more housing: a false choice?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Almost every growing city now faces the same argument. A patch of open land becomes available, perhaps a disused sports ground or a neglected field behind a depot, and two camps form. One insists that families cannot find anywhere affordable to live and that the site should be built on. The other replies that the city is already short of places to breathe. Each side tends to present its case as a matter of simple decency, and each has hold of something true. My contention is that the way the question is usually put, as housing against greenery, does more harm than good."
+     },
+     {
+      "label": "B",
+      "text": "The case for building is strong and should not be waved away. When homes are scarce, rents rise faster than wages, young adults stay longer with their parents, and workers on modest incomes are pushed to the edges of the region, from where they endure long journeys. These are not minor inconveniences. Moreover, a city that refuses to grow inwards will grow outwards, converting farmland and woodland into low-density suburbs whose residents depend on cars. Protecting a small urban field at the price of a much larger area of countryside is a poor bargain for nature, even if it feels like a victory to the people who live next door."
+     },
+     {
+      "label": "C",
+      "text": "Yet the defenders of green space are not merely sentimental. Studies in several countries have linked access to parks with lower levels of stress and more frequent exercise, and trees can make a street noticeably cooler during a heatwave. Soil and vegetation absorb rain that would otherwise overwhelm drains. These benefits fall most heavily on people with no private garden, who are disproportionately the less well off. It is therefore mistaken to portray parks as a luxury enjoyed by the comfortable at the expense of those seeking a home."
+     },
+     {
+      "label": "D",
+      "text": "Where both camps go wrong, I believe, is in measuring green space by area alone. Planning documents commonly set a target of so many square metres per resident, and a developer who meets the figure is judged to have done enough. But a broad stretch of mown grass beside a main road, with nowhere to sit and nothing to shelter from the wind, contributes very little to anyone's life. A small, well-planted square that people cross on the way to the shops may contribute a great deal. Some surveys suggest that people are far more likely to visit a park within a few minutes' walk than a larger one further away. What matters is not only how much there is but where it is, what it is like and whether people feel safe using it."
+     },
+     {
+      "label": "E",
+      "text": "Once this is accepted, the choice looks different. New housing can finance the improvement of poor land. A field that is waterlogged for half the year and visited mainly by dog owners might be replaced by homes on one third of the site and a properly designed park on the remainder, open to old and new residents alike. Taller buildings on a smaller footprint leave more room at ground level. Roofs, courtyards and tree-lined streets can add planting where no new park is possible."
+     },
+     {
+      "label": "F",
+      "text": "I do not wish to suggest that such compromises are automatically good. Promises made at the planning stage have a way of fading. The generous park in the architect's drawing may become a narrow strip once costs rise, or a courtyard may be locked to everyone except the people whose flats surround it. Residents who have seen this happen are not being unreasonable when they distrust the next proposal. The answer, to my mind, is for city authorities to make the green element a binding condition, to specify its quality as well as its size, and to refuse occupation of the final homes until it has been delivered. It is also necessary to decide at the outset who will pay for its upkeep, since a park that is not maintained soon becomes a place that people avoid."
+     },
+     {
+      "label": "G",
+      "text": "Nor should every open space be open to negotiation. In a district that has almost no parks, building on the last one would be indefensible however urgent the demand for flats, and some sites have ecological value that no rooftop garden can replace. The point is that these judgements have to be made case by case, with evidence about who currently uses a space and what else lies within walking distance."
+     },
+     {
+      "label": "H",
+      "text": "Public consultation, as usually practised, is poorly suited to this. Meetings held on weekday evenings attract those with time to spare and a direct interest in preventing change, while the people who would one day occupy the new homes are by definition not in the room. A city that listens only to those who attend will hear half the story. Surveys of a wider population, including those on housing waiting lists, would give a fairer picture. The disagreement would not vanish, but it would at least be about the right things."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Presenting the issue as homes versus greenery is unhelpful.",
+        "answer": "YES",
+        "why": "Paragraph A: putting it that way 'does more harm than good'."
+       },
+       {
+        "n": 28,
+        "q": "Refusing to build within a city can damage the countryside.",
+        "answer": "YES",
+        "why": "Paragraph B: the city grows outwards onto farmland and woodland."
+       },
+       {
+        "n": 29,
+        "q": "Parks mainly benefit wealthier residents.",
+        "answer": "NO",
+        "why": "Paragraph C: benefits fall most on those without gardens, often the less well off."
+       },
+       {
+        "n": 30,
+        "q": "Most city residents would rather have a private garden than a nearby park.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C mentions people without gardens but says nothing about which residents would prefer."
+       },
+       {
+        "n": 31,
+        "q": "Residents who doubt developers' promises are being irrational.",
+        "answer": "NO",
+        "why": "Paragraph F: they 'are not being unreasonable'."
+       },
+       {
+        "n": 32,
+        "q": "Developers should be required to pay for park maintenance indefinitely.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F says who pays must be decided early but does not say it should be developers."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "What criticism does the writer make of area-based targets?",
+        "options": [
+         "A They are set too low.",
+         "B They ignore how useful a space actually is.",
+         "C Developers rarely meet them.",
+         "D They discourage the building of tall blocks."
+        ],
+        "answer": "B",
+        "why": "Paragraph D: a large but poor space can satisfy the figure."
+       },
+       {
+        "n": 34,
+        "q": "The example of the waterlogged field is used to show that",
+        "options": [
+         "A building can sometimes improve what is available to residents.",
+         "B dog owners have too much influence.",
+         "C drainage problems make housing unsuitable.",
+         "D old residents usually oppose new ones."
+        ],
+        "answer": "A",
+        "why": "Paragraph E: homes can finance a better park on poor land."
+       },
+       {
+        "n": 35,
+        "q": "In which case does the writer believe building should not happen?",
+        "options": [
+         "A where the land floods",
+         "B where residents have complained",
+         "C where it would remove a district's only park",
+         "D where flats would be very tall"
+        ],
+        "answer": "C",
+        "why": "Paragraph G: building on the last park would be indefensible."
+       },
+       {
+        "n": 36,
+        "q": "What is wrong with typical consultation, according to the writer?",
+        "options": [
+         "A It takes too long.",
+         "B It excludes some people who would be affected.",
+         "C Officials ignore the results.",
+         "D It relies too heavily on surveys."
+        ],
+        "answer": "B",
+        "why": "Paragraph H: future occupants are not in the room."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "because private gardens are becoming smaller."
+       },
+       {
+        "key": "B",
+        "text": "because it may force residents into car-dependent suburbs beyond the city."
+       },
+       {
+        "key": "C",
+        "text": "if it is made a legal condition with a stated standard."
+       },
+       {
+        "key": "D",
+        "text": "if people can reach it quickly on foot."
+       },
+       {
+        "key": "E",
+        "text": "because those able to attend are not representative."
+       },
+       {
+        "key": "F",
+        "text": "if it is paid for by a tax on new residents."
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "A small park is likely to be well used",
+        "answer": "D",
+        "why": "Paragraph D: people are far more likely to visit a park a few minutes' walk away."
+       },
+       {
+        "n": 38,
+        "q": "Green space promised with new housing is more likely to be delivered",
+        "answer": "C",
+        "why": "Paragraph F: make it binding and specify quality and size."
+       },
+       {
+        "n": 39,
+        "q": "Protecting every urban field can harm nature",
+        "answer": "B",
+        "why": "Paragraph B: growth moves outwards to car-dependent suburbs."
+       },
+       {
+        "n": 40,
+        "q": "Evening meetings give a distorted picture",
+        "answer": "E",
+        "why": "Paragraph H: they attract those with time and an interest in stopping change."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The bar chart shows the average amount of household waste produced per person in four countries in 2000, 2010 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "title": "Household waste per person per year",
+    "xLabel": "Country",
+    "yLabel": "Waste",
+    "unit": "kg",
+    "categories": [
+     "Belmar",
+     "Dorvia",
+     "Estland Isles",
+     "Fennway"
+    ],
+    "series": [
+     {
+      "name": "2000",
+      "values": [
+       520,
+       410,
+       300,
+       460
+      ]
+     },
+     {
+      "name": "2010",
+      "values": [
+       480,
+       450,
+       340,
+       465
+      ]
+     },
+     {
+      "name": "2020",
+      "values": [
+       390,
+       470,
+       420,
+       455
+      ]
+     }
+    ]
+   },
+   "model": "The bar chart compares how much household waste the average person generated annually in four countries in three different years between 2000 and 2020.\n\nOverall, the trends differed considerably from one country to another. Belmar recorded a marked fall, while Dorvia and the Estland Isles both saw increases. Fennway, by contrast, remained almost unchanged. As a result, the gap between the countries narrowed noticeably over the period.\n\nIn 2000, Belmar was clearly the largest producer, at 520 kg per person, followed by Fennway with 460 kg and Dorvia with 410 kg. The Estland Isles produced far less, at only 300 kg. Over the next two decades, Belmar's figure declined to 480 kg and then more sharply to 390 kg, which left it with the lowest total of the four by 2020.\n\nMeanwhile, waste in Dorvia rose steadily to 470 kg, making it the highest producer in the final year. The Estland Isles experienced the most dramatic growth, climbing by 120 kg to reach 420 kg. Figures for Fennway fluctuated only slightly, ending at 455 kg.",
+   "modelNotes": [
+    "Task Achievement: a clear overview gives the main trends before any detail, and all key changes are covered.",
+    "Task Achievement: figures are chosen selectively and compared rather than listed one by one.",
+    "Coherence and Cohesion: countries are grouped by trend, with linkers such as by contrast and meanwhile.",
+    "Lexical Resource: change is described in varied ways, for example declined, climbing and fluctuated only slightly.",
+    "Grammatical Range and Accuracy: relative and participle clauses are used accurately, such as which left it with the lowest total."
+   ]
+  },
+  "task2": {
+   "prompt": "In many countries, a growing number of people work at night or on rotating shifts. What are the advantages and disadvantages of this? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Hospitals, factories, transport networks and call centres increasingly operate around the clock, so more employees than ever work at night or on changing shifts. Although this arrangement brings clear benefits to society and to some individuals, I believe its drawbacks for workers are serious and need to be managed carefully.\n\nThe most obvious advantage is that essential services remain available at all hours. A patient who has a heart attack at three in the morning needs a nurse as urgently as one who falls ill at midday, and goods delivered overnight keep shops supplied without adding to daytime traffic. Businesses also gain because expensive equipment does not stand idle. For employees, shifts can offer higher pay and a flexible pattern of life. A parent, for instance, may work at night while a partner works during the day, which reduces the cost of childcare.\n\nOn the other hand, the human cost can be considerable. Our bodies are designed to sleep in darkness, and people who constantly change their hours often sleep badly. Over time, this is likely to affect their concentration and health, and tiredness can lead to dangerous mistakes, particularly among drivers and machine operators. Social life suffers too. Someone who works most weekends may gradually lose touch with friends and miss important family occasions, leaving them feeling isolated.\n\nIn conclusion, shift work is unavoidable in a modern economy and provides both reliable services and extra income. However, these gains should not be achieved at the expense of employees' wellbeing. Employers ought to give staff predictable timetables, adequate rest between shifts and regular health checks, so that those who serve others at night are not harmed by doing so.",
+   "modelNotes": [
+    "Task Response: both advantages and disadvantages are developed with reasons and examples, and a view is stated.",
+    "Coherence and Cohesion: each body paragraph has one clear focus and a topic sentence.",
+    "Lexical Resource: topic vocabulary such as around the clock, stand idle and childcare is used naturally.",
+    "Grammatical Range and Accuracy: a mix of complex sentences, relative clauses and modals is well controlled.",
+    "The conclusion summarises without repeating word for word and adds a relevant recommendation."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you work or are you a student?",
+    "sample": "I work at the moment, as a lab assistant at a water company. I've been there about two years and I'm thinking about further study."
+   },
+   {
+    "q": "What do you like most about your job?",
+    "sample": "Probably the variety. No two days are quite the same, and the people I work with are really easy to get on with."
+   },
+   {
+    "q": "Are you a morning person?",
+    "sample": "Not naturally, no. I need a good half hour and a strong coffee before I can hold a sensible conversation."
+   },
+   {
+    "q": "What do you usually do first in the morning?",
+    "sample": "I open the curtains and put the kettle on. Then I check the weather, because I cycle to work and it decides what I wear."
+   },
+   {
+    "q": "Have your mornings changed since you were a child?",
+    "sample": "Yes, a lot. My mum used to do everything for me, whereas now I'm the one rushing around looking for my keys."
+   },
+   {
+    "q": "Do you like taking photographs?",
+    "sample": "I do, though mostly on my phone. I tend to photograph food and odd things I notice in the street."
+   },
+   {
+    "q": "Do you keep printed photos?",
+    "sample": "Only a few, mainly ones of my grandparents. The rest just sit on my phone, which is a bit of a shame really."
+   },
+   {
+    "q": "Did you play any sport at school?",
+    "sample": "I played a bit of netball, but I was never much good. I enjoyed being part of a team more than the game itself."
+   },
+   {
+    "q": "Do you prefer watching sport or playing it?",
+    "sample": "Playing, definitely. Watching a match on television makes me restless unless it's a really close final."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a building that you admire.",
+   "points": [
+    "where the building is",
+    "what it looks like",
+    "what it is used for",
+    "and explain why you admire it"
+   ],
+   "sample": "I'd like to talk about the central library in the town where I grew up. It's on the corner of the market square, right opposite the bus station, so you really can't miss it. It was built over a hundred years ago, originally as a corn exchange, where farmers came to buy and sell grain. From the outside it's quite solid-looking, made of honey-coloured stone, with tall arched windows and a small clock above the door. But the surprise is inside. When it was converted, about ten years ago, they kept the old iron roof and put glass panels along the top, so the whole main hall is flooded with daylight. They added a wooden gallery round the sides with desks, and there's a little cafe near the entrance. These days it's used as a library, of course, but also for exhibitions, evening talks and even a children's singing group on Saturdays. I admire it for two reasons, I suppose. First, the architects didn't try to show off. They respected what was already there and just made it work for a new purpose, which I think is much harder than knocking something down and starting again. And second, it's a building that actually gets used. You see pensioners reading the papers, teenagers revising, people who just want somewhere warm to sit. I used to study there before my exams, and I still pop in whenever I go home.",
+   "notes": [
+    "Covers all four points and spends most time on the explanation.",
+    "Uses a range of tenses naturally: past for the history, present for current use.",
+    "Specific details such as honey-coloured stone and iron roof show precise vocabulary.",
+    "Discourse markers like of course, I suppose and first keep it conversational."
+   ]
+  },
+  "part3": [
+   {
+    "q": "What makes a building attractive to most people?",
+    "sample": "I think proportion matters a lot, even if people can't explain it. Buildings that feel the right size for their street tend to be liked. Materials make a difference too, because brick and stone age well, whereas some cheap panels look tired after a few years."
+   },
+   {
+    "q": "Should new buildings match the older ones around them?",
+    "sample": "Not necessarily match, but they should respond to them. A modern building next to an old church can look wonderful if the height and scale are considered. What jars is when something ignores its surroundings completely."
+   },
+   {
+    "q": "How does the design of a building affect the people inside it?",
+    "sample": "Enormously, I'd say. Daylight and fresh air affect how alert we feel, and noise can make an office exhausting. There's also the matter of shared space. If there's a pleasant staircase or courtyard, people actually meet one another."
+   },
+   {
+    "q": "Why do some cities have so much similar architecture?",
+    "sample": "Mostly cost, I imagine. It's cheaper to repeat a design than to create a new one, and building firms use the same materials everywhere. Investors also like what they know will sell, so there's little incentive to take risks."
+   },
+   {
+    "q": "Do you think architects should be free to design whatever they like?",
+    "sample": "Within limits. A private house in the countryside is one thing, but a large public building affects thousands of people who never chose it. So I think residents should have some say, without designing it by committee."
+   }
+  ]
+ }
+}

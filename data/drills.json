@@ -1,0 +1,3904 @@
+{
+ "drills": [
+  {
+   "id": "v-001",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'significant' mean?",
+   "options": [
+    "temporary",
+    "secret",
+    "optional",
+    "important or large enough to notice"
+   ],
+   "answer": 3,
+   "why": "'Significant' means: important or large enough to notice."
+  },
+  {
+   "id": "v-002",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'increase' mean?",
+   "options": [
+    "become larger in amount",
+    "stay the same",
+    "become cheaper",
+    "disappear slowly"
+   ],
+   "answer": 0,
+   "why": "'Increase' means: become larger in amount."
+  },
+  {
+   "id": "v-003",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'benefit' mean?",
+   "options": [
+    "a written request",
+    "a sudden accident",
+    "a legal punishment",
+    "an advantage gained from something"
+   ],
+   "answer": 3,
+   "why": "'Benefit' means: an advantage gained from something."
+  },
+  {
+   "id": "v-004",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'environment' mean?",
+   "options": [
+    "a school subject about money",
+    "a type of government",
+    "a private opinion",
+    "the natural world around us"
+   ],
+   "answer": 3,
+   "why": "'Environment' means: the natural world around us."
+  },
+  {
+   "id": "v-005",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'require' mean?",
+   "options": [
+    "refuse something",
+    "repair something",
+    "need something",
+    "reward someone"
+   ],
+   "answer": 2,
+   "why": "'Require' means: need something."
+  },
+  {
+   "id": "v-006",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'available' mean?",
+   "options": [
+    "recently invented",
+    "able to be broken",
+    "able to be used or obtained",
+    "too costly to buy"
+   ],
+   "answer": 2,
+   "why": "'Available' means: able to be used or obtained."
+  },
+  {
+   "id": "v-007",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'approach' mean?",
+   "options": [
+    "a public holiday",
+    "a final result",
+    "a large debt",
+    "a way of dealing with something"
+   ],
+   "answer": 3,
+   "why": "'Approach' means: a way of dealing with something."
+  },
+  {
+   "id": "v-008",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'consume' mean?",
+   "options": [
+    "measure exactly",
+    "store safely",
+    "use up food, fuel or time",
+    "produce goods"
+   ],
+   "answer": 2,
+   "why": "'Consume' means: use up food, fuel or time."
+  },
+  {
+   "id": "v-009",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'purchase' mean?",
+   "options": [
+    "sell",
+    "borrow",
+    "buy",
+    "exchange for free"
+   ],
+   "answer": 2,
+   "why": "'Purchase' means: buy."
+  },
+  {
+   "id": "v-010",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'maintain' mean?",
+   "options": [
+    "keep in good condition",
+    "take apart",
+    "forget about",
+    "make much bigger"
+   ],
+   "answer": 0,
+   "why": "'Maintain' means: keep in good condition."
+  },
+  {
+   "id": "v-011",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'region' mean?",
+   "options": [
+    "a short period of time",
+    "a system of belief",
+    "an area of a country or the world",
+    "a unit of weight"
+   ],
+   "answer": 2,
+   "why": "'Region' means: an area of a country or the world."
+  },
+  {
+   "id": "v-012",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'obtain' mean?",
+   "options": [
+    "get something",
+    "lose something",
+    "hide something",
+    "describe something"
+   ],
+   "answer": 0,
+   "why": "'Obtain' means: get something."
+  },
+  {
+   "id": "v-013",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'reduce' mean?",
+   "options": [
+    "make clearer",
+    "make faster",
+    "make again",
+    "make smaller"
+   ],
+   "answer": 3,
+   "why": "'Reduce' means: make smaller."
+  },
+  {
+   "id": "v-014",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'rural' mean?",
+   "options": [
+    "relating to the countryside",
+    "relating to the sea",
+    "relating to cities",
+    "relating to rules"
+   ],
+   "answer": 0,
+   "why": "'Rural' means: relating to the countryside."
+  },
+  {
+   "id": "v-015",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'annual' mean?",
+   "options": [
+    "happening by chance",
+    "happening once a year",
+    "lasting a century",
+    "happening every day"
+   ],
+   "answer": 1,
+   "why": "'Annual' means: happening once a year."
+  },
+  {
+   "id": "v-016",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'evidence' mean?",
+   "options": [
+    "an amount of money saved",
+    "a personal wish",
+    "facts that show something is true",
+    "a planned journey"
+   ],
+   "answer": 2,
+   "why": "'Evidence' means: facts that show something is true."
+  },
+  {
+   "id": "v-017",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'affect' mean?",
+   "options": [
+    "ask for permission",
+    "copy exactly",
+    "produce a change in something",
+    "arrange something neatly"
+   ],
+   "answer": 2,
+   "why": "'Affect' means: produce a change in something."
+  },
+  {
+   "id": "v-018",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'community' mean?",
+   "options": [
+    "a single expert",
+    "a group of people living in one place",
+    "a kind of machine",
+    "a private contract"
+   ],
+   "answer": 1,
+   "why": "'Community' means: a group of people living in one place."
+  },
+  {
+   "id": "v-019",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'previous' mean?",
+   "options": [
+    "happening next",
+    "happening rarely",
+    "happening at night",
+    "happening before the present one"
+   ],
+   "answer": 3,
+   "why": "'Previous' means: happening before the present one."
+  },
+  {
+   "id": "v-020",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'assist' mean?",
+   "options": [
+    "avoid",
+    "delay",
+    "help",
+    "judge"
+   ],
+   "answer": 2,
+   "why": "'Assist' means: help."
+  },
+  {
+   "id": "v-021",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'major' mean?",
+   "options": [
+    "very recent",
+    "easily hidden",
+    "very important or serious",
+    "very quiet"
+   ],
+   "answer": 2,
+   "why": "'Major' means: very important or serious."
+  },
+  {
+   "id": "v-022",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'resource' mean?",
+   "options": [
+    "a written complaint",
+    "something useful that can be drawn on",
+    "a sports contest",
+    "a form of punishment"
+   ],
+   "answer": 1,
+   "why": "'Resource' means: something useful that can be drawn on."
+  },
+  {
+   "id": "v-023",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'occur' mean?",
+   "options": [
+    "happen",
+    "measure",
+    "choose",
+    "agree"
+   ],
+   "answer": 0,
+   "why": "'Occur' means: happen."
+  },
+  {
+   "id": "v-024",
+   "cat": "vocab",
+   "level": 1,
+   "q": "What does 'seek' mean?",
+   "options": [
+    "try to find or get",
+    "give away",
+    "look down on",
+    "keep secret"
+   ],
+   "answer": 0,
+   "why": "'Seek' means: try to find or get."
+  },
+  {
+   "id": "v-025",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'allocate' mean?",
+   "options": [
+    "estimate roughly",
+    "set aside for a particular purpose",
+    "remove by force",
+    "praise in public"
+   ],
+   "answer": 1,
+   "why": "'Allocate' means: set aside for a particular purpose."
+  },
+  {
+   "id": "v-026",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'decline' mean?",
+   "options": [
+    "become more complex",
+    "spread widely",
+    "become smaller or weaker",
+    "recover quickly"
+   ],
+   "answer": 2,
+   "why": "'Decline' means: become smaller or weaker."
+  },
+  {
+   "id": "v-027",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'diverse' mean?",
+   "options": [
+    "very similar",
+    "deeply divided by war",
+    "hard to believe",
+    "showing a lot of variety"
+   ],
+   "answer": 3,
+   "why": "'Diverse' means: showing a lot of variety."
+  },
+  {
+   "id": "v-028",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'implement' mean?",
+   "options": [
+    "cancel a plan",
+    "put a plan into action",
+    "copy a plan",
+    "criticise a plan"
+   ],
+   "answer": 1,
+   "why": "'Implement' means: put a plan into action."
+  },
+  {
+   "id": "v-029",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'incentive' mean?",
+   "options": [
+    "a formal apology",
+    "something that encourages action",
+    "a fixed yearly tax",
+    "something that blocks progress"
+   ],
+   "answer": 1,
+   "why": "'Incentive' means: something that encourages action."
+  },
+  {
+   "id": "v-030",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'inevitable' mean?",
+   "options": [
+    "unlikely to happen",
+    "certain to happen",
+    "impossible to see",
+    "easy to prevent"
+   ],
+   "answer": 1,
+   "why": "'Inevitable' means: certain to happen."
+  },
+  {
+   "id": "v-031",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'sustainable' mean?",
+   "options": [
+    "popular with young people",
+    "built from metal",
+    "able to continue without serious harm",
+    "very profitable for a short time"
+   ],
+   "answer": 2,
+   "why": "'Sustainable' means: able to continue without serious harm."
+  },
+  {
+   "id": "v-032",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'subsequent' mean?",
+   "options": [
+    "coming before something",
+    "coming after something",
+    "equal in size",
+    "of lower quality"
+   ],
+   "answer": 1,
+   "why": "'Subsequent' means: coming after something."
+  },
+  {
+   "id": "v-033",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'prohibit' mean?",
+   "options": [
+    "officially forbid",
+    "partly finance",
+    "quietly allow",
+    "strongly recommend"
+   ],
+   "answer": 0,
+   "why": "'Prohibit' means: officially forbid."
+  },
+  {
+   "id": "v-034",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'substantial' mean?",
+   "options": [
+    "large in amount or value",
+    "based on feeling",
+    "changing daily",
+    "barely visible"
+   ],
+   "answer": 0,
+   "why": "'Substantial' means: large in amount or value."
+  },
+  {
+   "id": "v-035",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'perceive' mean?",
+   "options": [
+    "notice or understand in a particular way",
+    "measure with tools",
+    "forget on purpose",
+    "prove beyond doubt"
+   ],
+   "answer": 0,
+   "why": "'Perceive' means: notice or understand in a particular way."
+  },
+  {
+   "id": "v-036",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'derive' mean?",
+   "options": [
+    "divide equally",
+    "get from a source",
+    "push away",
+    "keep within limits"
+   ],
+   "answer": 1,
+   "why": "'Derive' means: get from a source."
+  },
+  {
+   "id": "v-037",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'accumulate' mean?",
+   "options": [
+    "be shared fairly",
+    "suddenly vanish",
+    "gradually collect or increase",
+    "become liquid"
+   ],
+   "answer": 2,
+   "why": "'Accumulate' means: gradually collect or increase."
+  },
+  {
+   "id": "v-038",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'advocate' mean?",
+   "options": [
+    "publicly support",
+    "carefully ignore",
+    "accidentally damage",
+    "secretly oppose"
+   ],
+   "answer": 0,
+   "why": "'Advocate' means: publicly support."
+  },
+  {
+   "id": "v-039",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'coherent' mean?",
+   "options": [
+    "very long",
+    "logical and well organised",
+    "strongly emotional",
+    "hard to translate"
+   ],
+   "answer": 1,
+   "why": "'Coherent' means: logical and well organised."
+  },
+  {
+   "id": "v-040",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'constraint' mean?",
+   "options": [
+    "a reward for effort",
+    "a sudden idea",
+    "a limit on what can be done",
+    "a written agreement to sell"
+   ],
+   "answer": 2,
+   "why": "'Constraint' means: a limit on what can be done."
+  },
+  {
+   "id": "v-041",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'fluctuate' mean?",
+   "options": [
+    "rise and fall irregularly",
+    "rise steadily",
+    "fall sharply once",
+    "remain fixed"
+   ],
+   "answer": 0,
+   "why": "'Fluctuate' means: rise and fall irregularly."
+  },
+  {
+   "id": "v-042",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'prevalent' mean?",
+   "options": [
+    "illegal but tolerated",
+    "recently ended",
+    "rare and valuable",
+    "common in a place or group"
+   ],
+   "answer": 3,
+   "why": "'Prevalent' means: common in a place or group."
+  },
+  {
+   "id": "v-043",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'undermine' mean?",
+   "options": [
+    "secretly improve",
+    "legally protect",
+    "carefully explain",
+    "gradually weaken"
+   ],
+   "answer": 3,
+   "why": "'Undermine' means: gradually weaken."
+  },
+  {
+   "id": "v-044",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'viable' mean?",
+   "options": [
+    "purely theoretical",
+    "certain to fail",
+    "easily broken",
+    "capable of working successfully"
+   ],
+   "answer": 3,
+   "why": "'Viable' means: capable of working successfully."
+  },
+  {
+   "id": "v-045",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'contradict' mean?",
+   "options": [
+    "repeat exactly",
+    "add detail to",
+    "say or show the opposite of",
+    "agree with partly"
+   ],
+   "answer": 2,
+   "why": "'Contradict' means: say or show the opposite of."
+  },
+  {
+   "id": "v-046",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'disparity' mean?",
+   "options": [
+    "an official record",
+    "a close similarity",
+    "a large difference, often an unfair one",
+    "a short delay"
+   ],
+   "answer": 2,
+   "why": "'Disparity' means: a large difference, often an unfair one."
+  },
+  {
+   "id": "v-047",
+   "cat": "vocab",
+   "level": 2,
+   "q": "What does 'emerge' mean?",
+   "options": [
+    "sink out of sight",
+    "stay unchanged",
+    "return to the start",
+    "come into view or become known"
+   ],
+   "answer": 3,
+   "why": "'Emerge' means: come into view or become known."
+  },
+  {
+   "id": "v-048",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'mitigate' mean?",
+   "options": [
+    "cause a new problem",
+    "make a problem less severe",
+    "ignore a problem",
+    "make a problem permanent"
+   ],
+   "answer": 1,
+   "why": "'Mitigate' means: make a problem less severe."
+  },
+  {
+   "id": "v-049",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'exacerbate' mean?",
+   "options": [
+    "describe a situation calmly",
+    "solve a situation completely",
+    "delay a situation slightly",
+    "make a bad situation worse"
+   ],
+   "answer": 3,
+   "why": "'Exacerbate' means: make a bad situation worse."
+  },
+  {
+   "id": "v-050",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'ubiquitous' mean?",
+   "options": [
+    "found everywhere",
+    "recently discredited",
+    "extremely expensive",
+    "found only in museums"
+   ],
+   "answer": 0,
+   "why": "'Ubiquitous' means: found everywhere."
+  },
+  {
+   "id": "v-051",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'detrimental' mean?",
+   "options": [
+    "helpful",
+    "harmful",
+    "neutral",
+    "temporary"
+   ],
+   "answer": 1,
+   "why": "'Detrimental' means: harmful."
+  },
+  {
+   "id": "v-052",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'paramount' mean?",
+   "options": [
+    "open to any price",
+    "equal to other concerns",
+    "only slightly relevant",
+    "more important than anything else"
+   ],
+   "answer": 3,
+   "why": "'Paramount' means: more important than anything else."
+  },
+  {
+   "id": "v-053",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'scrutinise' mean?",
+   "options": [
+    "approve without reading",
+    "examine very carefully",
+    "glance at briefly",
+    "destroy completely"
+   ],
+   "answer": 1,
+   "why": "'Scrutinise' means: examine very carefully."
+  },
+  {
+   "id": "v-054",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'proliferate' mean?",
+   "options": [
+    "increase rapidly in number",
+    "be strictly controlled",
+    "gradually die out",
+    "become more expensive"
+   ],
+   "answer": 0,
+   "why": "'Proliferate' means: increase rapidly in number."
+  },
+  {
+   "id": "v-055",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'tangible' mean?",
+   "options": [
+    "real enough to be seen or measured",
+    "hard to pronounce",
+    "slightly dishonest",
+    "purely imaginary"
+   ],
+   "answer": 0,
+   "why": "'Tangible' means: real enough to be seen or measured."
+  },
+  {
+   "id": "v-056",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'lucrative' mean?",
+   "options": [
+    "causing heavy losses",
+    "done without payment",
+    "requiring no skill",
+    "producing a lot of money"
+   ],
+   "answer": 3,
+   "why": "'Lucrative' means: producing a lot of money."
+  },
+  {
+   "id": "v-057",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'ambiguous' mean?",
+   "options": [
+    "completely clear",
+    "open to more than one meaning",
+    "out of date",
+    "deliberately rude"
+   ],
+   "answer": 1,
+   "why": "'Ambiguous' means: open to more than one meaning."
+  },
+  {
+   "id": "v-058",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'pragmatic' mean?",
+   "options": [
+    "refusing to change",
+    "dealing with things in a practical way",
+    "easily upset",
+    "guided only by theory"
+   ],
+   "answer": 1,
+   "why": "'Pragmatic' means: dealing with things in a practical way."
+  },
+  {
+   "id": "v-059",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'unprecedented' mean?",
+   "options": [
+    "happening every few years",
+    "predicted long ago",
+    "never having happened before",
+    "officially denied"
+   ],
+   "answer": 2,
+   "why": "'Unprecedented' means: never having happened before."
+  },
+  {
+   "id": "v-060",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'alleviate' mean?",
+   "options": [
+    "increase pressure on",
+    "put blame on",
+    "take no notice of",
+    "make suffering or difficulty less"
+   ],
+   "answer": 3,
+   "why": "'Alleviate' means: make suffering or difficulty less."
+  },
+  {
+   "id": "v-061",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'corroborate' mean?",
+   "options": [
+    "prove to be false",
+    "summarise briefly",
+    "keep confidential",
+    "support with further evidence"
+   ],
+   "answer": 3,
+   "why": "'Corroborate' means: support with further evidence."
+  },
+  {
+   "id": "v-062",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'discrepancy' mean?",
+   "options": [
+    "a difference between things that should match",
+    "a fixed percentage",
+    "a polite refusal",
+    "a perfect agreement"
+   ],
+   "answer": 0,
+   "why": "'Discrepancy' means: a difference between things that should match."
+  },
+  {
+   "id": "v-063",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'indigenous' mean?",
+   "options": [
+    "made in a factory",
+    "brought in from abroad",
+    "originally from a particular place",
+    "living underground"
+   ],
+   "answer": 2,
+   "why": "'Indigenous' means: originally from a particular place."
+  },
+  {
+   "id": "v-064",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'obsolete' mean?",
+   "options": [
+    "widely admired",
+    "no longer used because something newer exists",
+    "difficult to repair",
+    "not yet invented"
+   ],
+   "answer": 1,
+   "why": "'Obsolete' means: no longer used because something newer exists."
+  },
+  {
+   "id": "v-065",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'resilient' mean?",
+   "options": [
+    "able to recover quickly from difficulty",
+    "unable to adapt",
+    "likely to complain",
+    "unwilling to help"
+   ],
+   "answer": 0,
+   "why": "'Resilient' means: able to recover quickly from difficulty."
+  },
+  {
+   "id": "v-066",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'stringent' mean?",
+   "options": [
+    "very cheap",
+    "very strict",
+    "very flexible",
+    "very recent"
+   ],
+   "answer": 1,
+   "why": "'Stringent' means: very strict."
+  },
+  {
+   "id": "v-067",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'salient' mean?",
+   "options": [
+    "containing salt",
+    "most noticeable or important",
+    "hidden and minor",
+    "politely worded"
+   ],
+   "answer": 1,
+   "why": "'Salient' means: most noticeable or important."
+  },
+  {
+   "id": "v-068",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'curtail' mean?",
+   "options": [
+    "reduce or limit",
+    "extend without limit",
+    "hand over",
+    "keep secret"
+   ],
+   "answer": 0,
+   "why": "'Curtail' means: reduce or limit."
+  },
+  {
+   "id": "v-069",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'foster' mean?",
+   "options": [
+    "encourage the development of",
+    "charge a fee for",
+    "formally end",
+    "prevent the growth of"
+   ],
+   "answer": 0,
+   "why": "'Foster' means: encourage the development of."
+  },
+  {
+   "id": "v-070",
+   "cat": "vocab",
+   "level": 3,
+   "q": "What does 'nuance' mean?",
+   "options": [
+    "a serious error",
+    "a loud complaint",
+    "a main conclusion",
+    "a slight difference in meaning"
+   ],
+   "answer": 3,
+   "why": "'Nuance' means: a slight difference in meaning."
+  },
+  {
+   "id": "c-001",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Many students ___ research before choosing a university.",
+   "options": [
+    "give",
+    "take",
+    "make",
+    "do"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Many students do research before choosing a university."
+  },
+  {
+   "id": "c-002",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: It is important to ___ a decision carefully.",
+   "options": [
+    "perform",
+    "create",
+    "make",
+    "do"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: It is important to make a decision carefully."
+  },
+  {
+   "id": "c-003",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Regular exercise can ___ an effect on mood.",
+   "options": [
+    "do",
+    "have",
+    "make",
+    "give"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: Regular exercise can have an effect on mood."
+  },
+  {
+   "id": "c-004",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Parents should ___ attention to what children watch.",
+   "options": [
+    "pay",
+    "make",
+    "do",
+    "spend"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Parents should pay attention to what children watch."
+  },
+  {
+   "id": "c-005",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: The course will help you ___ progress quickly.",
+   "options": [
+    "get",
+    "do",
+    "take",
+    "make"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The course will help you make progress quickly."
+  },
+  {
+   "id": "c-006",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Some people ___ responsibility for the whole team.",
+   "options": [
+    "make",
+    "do",
+    "catch",
+    "take"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Some people take responsibility for the whole team."
+  },
+  {
+   "id": "c-007",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Pollution can ___ damage to buildings.",
+   "options": [
+    "make",
+    "create",
+    "have",
+    "cause"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Pollution can cause damage to buildings."
+  },
+  {
+   "id": "c-008",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: We need to ___ advantage of new technology.",
+   "options": [
+    "take",
+    "make",
+    "get",
+    "hold"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: We need to take advantage of new technology."
+  },
+  {
+   "id": "c-009",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Most of us ___ a mistake from time to time.",
+   "options": [
+    "commit",
+    "take",
+    "make",
+    "do"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: Most of us make a mistake from time to time."
+  },
+  {
+   "id": "c-010",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: The government must ___ action on housing.",
+   "options": [
+    "have",
+    "take",
+    "make",
+    "do"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The government must take action on housing."
+  },
+  {
+   "id": "c-011",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Children ___ knowledge through play.",
+   "options": [
+    "win",
+    "reach",
+    "earn",
+    "acquire"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Children acquire knowledge through play."
+  },
+  {
+   "id": "c-012",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Cities should ___ a solution to traffic jams.",
+   "options": [
+    "find",
+    "catch",
+    "meet",
+    "look"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Cities should find a solution to traffic jams."
+  },
+  {
+   "id": "c-013",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: The report ___ attention to the problem of waste.",
+   "options": [
+    "writes",
+    "pulls",
+    "draws",
+    "drags"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The report draws attention to the problem of waste."
+  },
+  {
+   "id": "c-014",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Volunteers ___ an important role in local life.",
+   "options": [
+    "make",
+    "act",
+    "do",
+    "play"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Volunteers play an important role in local life."
+  },
+  {
+   "id": "c-015",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Tourism can ___ jobs for local people.",
+   "options": [
+    "create",
+    "invent",
+    "grow",
+    "compose"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Tourism can create jobs for local people."
+  },
+  {
+   "id": "c-016",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: She wants to ___ a career in medicine.",
+   "options": [
+    "hunt",
+    "chase",
+    "follow up",
+    "pursue"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: She wants to pursue a career in medicine."
+  },
+  {
+   "id": "c-017",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: It is hard to ___ a balance between work and family.",
+   "options": [
+    "hit",
+    "strike",
+    "knock",
+    "beat"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: It is hard to strike a balance between work and family."
+  },
+  {
+   "id": "c-018",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: The new law will ___ into force in May.",
+   "options": [
+    "walk",
+    "come",
+    "arrive",
+    "go"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The new law will come into force in May."
+  },
+  {
+   "id": "c-019",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: Smoking can seriously ___ your health.",
+   "options": [
+    "damage",
+    "wound",
+    "spoil",
+    "break"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Smoking can seriously damage your health."
+  },
+  {
+   "id": "c-020",
+   "cat": "collocation",
+   "level": 1,
+   "q": "Choose the word that completes the sentence: They ___ a conversation about the news.",
+   "options": [
+    "had",
+    "performed",
+    "passed",
+    "did"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: They had a conversation about the news."
+  },
+  {
+   "id": "c-021",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The charity aims to ___ awareness of mental health.",
+   "options": [
+    "rise",
+    "grow",
+    "raise",
+    "lift"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The charity aims to raise awareness of mental health."
+  },
+  {
+   "id": "c-022",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The findings ___ doubt on the earlier theory.",
+   "options": [
+    "drop",
+    "lay",
+    "shoot",
+    "cast"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The findings cast doubt on the earlier theory."
+  },
+  {
+   "id": "c-023",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The city has ___ significant measures to cut emissions.",
+   "options": [
+    "initialled",
+    "introduced",
+    "induced",
+    "inserted"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The city has introduced significant measures to cut emissions."
+  },
+  {
+   "id": "c-024",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: Researchers ___ an experiment with two groups.",
+   "options": [
+    "conducted",
+    "led",
+    "delivered",
+    "drove"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Researchers conducted an experiment with two groups."
+  },
+  {
+   "id": "c-025",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The scheme ___ a threat to local wildlife.",
+   "options": [
+    "poses",
+    "sets",
+    "places",
+    "puts"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The scheme poses a threat to local wildlife."
+  },
+  {
+   "id": "c-026",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: Rising costs place a heavy ___ on families.",
+   "options": [
+    "weight load",
+    "cargo",
+    "baggage",
+    "burden"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Rising costs place a heavy burden on families."
+  },
+  {
+   "id": "c-027",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: There is a growing ___ for skilled workers.",
+   "options": [
+    "request",
+    "claim",
+    "demand",
+    "asking"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: There is a growing demand for skilled workers."
+  },
+  {
+   "id": "c-028",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The study ___ light on how memory works.",
+   "options": [
+    "drops",
+    "sheds",
+    "spills",
+    "pours"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The study sheds light on how memory works."
+  },
+  {
+   "id": "c-029",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: Few people ___ the deadline without stress.",
+   "options": [
+    "catch",
+    "arrive",
+    "meet",
+    "touch"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: Few people meet the deadline without stress."
+  },
+  {
+   "id": "c-030",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The plan met with strong ___ from residents.",
+   "options": [
+    "objective",
+    "opposite",
+    "obstacle",
+    "opposition"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The plan met with strong opposition from residents."
+  },
+  {
+   "id": "c-031",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: We must ___ the root causes of crime.",
+   "options": [
+    "wrestle",
+    "attack at",
+    "tackle",
+    "strike on"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: We must tackle the root causes of crime."
+  },
+  {
+   "id": "c-032",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: Social media can ___ pressure on teenagers.",
+   "options": [
+    "export",
+    "exist",
+    "extend",
+    "exert"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: Social media can exert pressure on teenagers."
+  },
+  {
+   "id": "c-033",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The company ___ a profit for the first time.",
+   "options": [
+    "did",
+    "created",
+    "made",
+    "performed"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The company made a profit for the first time."
+  },
+  {
+   "id": "c-034",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: He ___ an argument in favour of free transport.",
+   "options": [
+    "put through",
+    "put forward",
+    "put off",
+    "put out"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: He put forward an argument in favour of free transport."
+  },
+  {
+   "id": "c-035",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The policy had far-___ consequences.",
+   "options": [
+    "going",
+    "running",
+    "reaching",
+    "stretching"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The policy had far-reaching consequences."
+  },
+  {
+   "id": "c-036",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The two events are closely ___.",
+   "options": [
+    "stuck",
+    "linked",
+    "chained",
+    "knotted"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The two events are closely linked."
+  },
+  {
+   "id": "c-037",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: A good diet can reduce the ___ of heart disease.",
+   "options": [
+    "jeopardy",
+    "hazard",
+    "peril",
+    "risk"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: A good diet can reduce the risk of heart disease."
+  },
+  {
+   "id": "c-038",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The report highlights a ___ need for clean water.",
+   "options": [
+    "hurrying",
+    "pressing",
+    "squeezing",
+    "pushing"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The report highlights a pressing need for clean water."
+  },
+  {
+   "id": "c-039",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: Exports account ___ a third of income.",
+   "options": [
+    "for",
+    "of",
+    "to",
+    "on"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: Exports account for a third of income."
+  },
+  {
+   "id": "c-040",
+   "cat": "collocation",
+   "level": 2,
+   "q": "Choose the word that completes the sentence: The new rules apply ___ all members.",
+   "options": [
+    "into",
+    "at",
+    "with",
+    "to"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The new rules apply to all members."
+  },
+  {
+   "id": "c-041",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The evidence lends ___ to the claim.",
+   "options": [
+    "heaviness",
+    "load",
+    "weight",
+    "mass"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The evidence lends weight to the claim."
+  },
+  {
+   "id": "c-042",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: Ministers are under mounting ___ to act.",
+   "options": [
+    "push",
+    "stress",
+    "pressure",
+    "force"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: Ministers are under mounting pressure to act."
+  },
+  {
+   "id": "c-043",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The reform will ___ the way for wider change.",
+   "options": [
+    "pave",
+    "brick",
+    "tile",
+    "stone"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The reform will pave the way for wider change."
+  },
+  {
+   "id": "c-044",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The decision sparked a heated ___.",
+   "options": [
+    "chatting",
+    "debate",
+    "speech",
+    "conversing"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The decision sparked a heated debate."
+  },
+  {
+   "id": "c-045",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: There is a ___ consensus among experts.",
+   "options": [
+    "fat",
+    "broad",
+    "wide-open",
+    "large-size"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: There is a broad consensus among experts."
+  },
+  {
+   "id": "c-046",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The gap between rich and poor continues to ___.",
+   "options": [
+    "widen",
+    "enlarge out",
+    "wide",
+    "broad"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The gap between rich and poor continues to widen."
+  },
+  {
+   "id": "c-047",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The drug is still in its ___ stages of testing.",
+   "options": [
+    "early",
+    "fresh",
+    "soon",
+    "young"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The drug is still in its early stages of testing."
+  },
+  {
+   "id": "c-048",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The plan is fraught ___ difficulties.",
+   "options": [
+    "from",
+    "with",
+    "by",
+    "of"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The plan is fraught with difficulties."
+  },
+  {
+   "id": "c-049",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The argument does not stand up to ___.",
+   "options": [
+    "looking",
+    "inspecting",
+    "viewing",
+    "scrutiny"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The argument does not stand up to scrutiny."
+  },
+  {
+   "id": "c-050",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The loss of habitat has taken a heavy ___ on birds.",
+   "options": [
+    "fine",
+    "toll",
+    "fee",
+    "tax"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: The loss of habitat has taken a heavy toll on birds."
+  },
+  {
+   "id": "c-051",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: Automation may render some skills ___.",
+   "options": [
+    "leftover",
+    "spare",
+    "redundant",
+    "idle"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: Automation may render some skills redundant."
+  },
+  {
+   "id": "c-052",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The charity relies ___ on public donations.",
+   "options": [
+    "heavily",
+    "weightily",
+    "hardly",
+    "thickly"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The charity relies heavily on public donations."
+  },
+  {
+   "id": "c-053",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: Officials were quick to ___ fears of shortages.",
+   "options": [
+    "alloy",
+    "allow",
+    "allay",
+    "ally"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: Officials were quick to allay fears of shortages."
+  },
+  {
+   "id": "c-054",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The findings are open to ___.",
+   "options": [
+    "interpretation",
+    "reading",
+    "explaining",
+    "translating"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The findings are open to interpretation."
+  },
+  {
+   "id": "c-055",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The two studies reached ___ opposite conclusions.",
+   "options": [
+    "diametrically",
+    "remotely",
+    "distantly",
+    "lengthily"
+   ],
+   "answer": 0,
+   "why": "The natural combination gives: The two studies reached diametrically opposite conclusions."
+  },
+  {
+   "id": "c-056",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The firm has a proven track ___.",
+   "options": [
+    "recording",
+    "report",
+    "register",
+    "record"
+   ],
+   "answer": 3,
+   "why": "The natural combination gives: The firm has a proven track record."
+  },
+  {
+   "id": "c-057",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: She raised a ___ point about funding.",
+   "options": [
+    "worthy",
+    "valid",
+    "costly",
+    "sound out"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: She raised a valid point about funding."
+  },
+  {
+   "id": "c-058",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The law seeks to remove barriers and ___ equality.",
+   "options": [
+    "upgrade",
+    "raise up",
+    "promote",
+    "elevate up"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The law seeks to remove barriers and promote equality."
+  },
+  {
+   "id": "c-059",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: His remarks were taken out of ___.",
+   "options": [
+    "contact",
+    "context",
+    "content",
+    "contest"
+   ],
+   "answer": 1,
+   "why": "The natural combination gives: His remarks were taken out of context."
+  },
+  {
+   "id": "c-060",
+   "cat": "collocation",
+   "level": 3,
+   "q": "Choose the word that completes the sentence: The proposal is unlikely to gain ___ with voters.",
+   "options": [
+    "friction",
+    "grip",
+    "traction",
+    "attraction"
+   ],
+   "answer": 2,
+   "why": "The natural combination gives: The proposal is unlikely to gain traction with voters."
+  },
+  {
+   "id": "p-001",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The number of tourists rose.",
+   "options": [
+    "Visitor numbers went down.",
+    "Visitor numbers went up.",
+    "Visitors spent more money.",
+    "There were fewer tourists."
+   ],
+   "answer": 1,
+   "why": "'Rose' and 'went up' both describe an increase in the number."
+  },
+  {
+   "id": "p-002",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Smoking is not allowed here.",
+   "options": [
+    "You may smoke here sometimes.",
+    "Smoking is banned in this place.",
+    "This place sells cigarettes.",
+    "Smoking is encouraged here."
+   ],
+   "answer": 1,
+   "why": "'Not allowed' means the same as 'banned'."
+  },
+  {
+   "id": "p-003",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Most people own a phone.",
+   "options": [
+    "People rarely use phones.",
+    "A few people have a phone.",
+    "The majority of people have a phone.",
+    "Every person has a phone."
+   ],
+   "answer": 2,
+   "why": "'Most' means the majority, not everyone."
+  },
+  {
+   "id": "p-004",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The museum is free to enter.",
+   "options": [
+    "The museum is open at all hours.",
+    "You must book to enter the museum.",
+    "The museum is not busy.",
+    "There is no charge for admission to the museum."
+   ],
+   "answer": 3,
+   "why": "'Free to enter' refers to cost."
+  },
+  {
+   "id": "p-005",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: She stopped working there last year.",
+   "options": [
+    "She took a break from work last week.",
+    "She still works there.",
+    "She started that job last year.",
+    "She left that job last year."
+   ],
+   "answer": 3,
+   "why": "Stopping work there means leaving the job."
+  },
+  {
+   "id": "p-006",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The price is too high for students.",
+   "options": [
+    "Students cannot afford it.",
+    "The price is lower for students.",
+    "Students pay the highest price.",
+    "Students think it is cheap."
+   ],
+   "answer": 0,
+   "why": "A price too high for them means they cannot afford it."
+  },
+  {
+   "id": "p-007",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The bridge was built in 1900.",
+   "options": [
+    "The bridge was repaired in 1900.",
+    "The bridge dates from 1900.",
+    "The bridge closed in 1900.",
+    "The bridge is 1900 metres long."
+   ],
+   "answer": 1,
+   "why": "'Dates from' gives the time something was made."
+  },
+  {
+   "id": "p-008",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Children must be accompanied by an adult.",
+   "options": [
+    "Children can come alone.",
+    "Adults may not enter with children.",
+    "An adult has to go with any child.",
+    "Children must pay the adult price."
+   ],
+   "answer": 2,
+   "why": "'Accompanied by' means someone goes with them."
+  },
+  {
+   "id": "p-009",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The weather prevented us from leaving.",
+   "options": [
+    "We left despite the weather.",
+    "We could not leave because of the weather.",
+    "The weather helped us to leave.",
+    "We chose not to check the weather."
+   ],
+   "answer": 1,
+   "why": "'Prevented' means made it impossible."
+  },
+  {
+   "id": "p-010",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: He rarely eats meat.",
+   "options": [
+    "He does not often eat meat.",
+    "He usually eats meat.",
+    "He never eats meat.",
+    "He eats only meat."
+   ],
+   "answer": 0,
+   "why": "'Rarely' means seldom, not never."
+  },
+  {
+   "id": "p-011",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The shop is next to the bank.",
+   "options": [
+    "The shop is behind the bank.",
+    "The shop is opposite the bank.",
+    "The shop is far from the bank.",
+    "The shop is beside the bank."
+   ],
+   "answer": 3,
+   "why": "'Next to' means beside."
+  },
+  {
+   "id": "p-012",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Water is essential for life.",
+   "options": [
+    "Life produces water.",
+    "Water is the only thing needed for life.",
+    "Water is useful but not needed.",
+    "Life cannot exist without water."
+   ],
+   "answer": 3,
+   "why": "'Essential' means absolutely necessary, though not the only necessity."
+  },
+  {
+   "id": "p-013",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The film was longer than I expected.",
+   "options": [
+    "I had thought the film would be longer.",
+    "The film was as long as I expected.",
+    "I did not expect to like the film.",
+    "I had thought the film would be shorter."
+   ],
+   "answer": 3,
+   "why": "If it was longer than expected, the expectation was shorter."
+  },
+  {
+   "id": "p-014",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Fewer people read newspapers now.",
+   "options": [
+    "Newspaper readership has grown.",
+    "People read newspapers more slowly now.",
+    "Newspapers cost less now.",
+    "Newspaper readership has fallen."
+   ],
+   "answer": 3,
+   "why": "Fewer readers means readership has fallen."
+  },
+  {
+   "id": "p-015",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: We had to cancel the match.",
+   "options": [
+    "The game was moved forward.",
+    "The game was delayed by an hour.",
+    "The game was called off.",
+    "The game was won."
+   ],
+   "answer": 2,
+   "why": "'Call off' means cancel."
+  },
+  {
+   "id": "p-016",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The task is compulsory.",
+   "options": [
+    "The task is difficult.",
+    "You may skip the task.",
+    "The task is paid.",
+    "You have to do the task."
+   ],
+   "answer": 3,
+   "why": "'Compulsory' means required."
+  },
+  {
+   "id": "p-017",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: They live close to their work.",
+   "options": [
+    "Their job is to close houses.",
+    "Their home is near their workplace.",
+    "They live far from their job.",
+    "They work from home."
+   ],
+   "answer": 1,
+   "why": "'Close to' means near."
+  },
+  {
+   "id": "p-018",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: Hardly anyone came.",
+   "options": [
+    "Nobody attended.",
+    "People found it hard to leave.",
+    "Very few people attended.",
+    "Many people attended."
+   ],
+   "answer": 2,
+   "why": "'Hardly anyone' means almost no one."
+  },
+  {
+   "id": "p-019",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: The road is under repair.",
+   "options": [
+    "The road is being fixed.",
+    "The road will never be fixed.",
+    "The road has been fixed.",
+    "The road is below ground."
+   ],
+   "answer": 0,
+   "why": "'Under repair' means work is happening now."
+  },
+  {
+   "id": "p-020",
+   "cat": "paraphrase",
+   "level": 1,
+   "q": "Which sentence means the same as: I would rather stay in.",
+   "options": [
+    "I used to stay at home.",
+    "I must stay at home.",
+    "I prefer to stay at home.",
+    "I have decided to go out."
+   ],
+   "answer": 2,
+   "why": "'Would rather' expresses preference."
+  },
+  {
+   "id": "p-021",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The benefits outweigh the drawbacks.",
+   "options": [
+    "The advantages and disadvantages are equal.",
+    "The disadvantages are greater than the advantages.",
+    "The advantages are greater than the disadvantages.",
+    "There are no disadvantages."
+   ],
+   "answer": 2,
+   "why": "'Outweigh' means are more important than."
+  },
+  {
+   "id": "p-022",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Sales levelled off after June.",
+   "options": [
+    "Sales stopped changing much after June.",
+    "Sales fell sharply after June.",
+    "Sales continued to climb after June.",
+    "Sales reached zero after June."
+   ],
+   "answer": 0,
+   "why": "'Levelled off' means stopped rising or falling and stayed steady."
+  },
+  {
+   "id": "p-023",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The policy is likely to reduce crime.",
+   "options": [
+    "Crime will certainly end because of the policy.",
+    "The policy may increase crime.",
+    "Crime will probably fall because of the policy.",
+    "The policy was caused by falling crime."
+   ],
+   "answer": 2,
+   "why": "'Likely' expresses probability, not certainty."
+  },
+  {
+   "id": "p-024",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Not until 1950 did the town have electricity.",
+   "options": [
+    "The town had electricity until 1950.",
+    "The town lost its electricity in 1950.",
+    "The town still had no electricity after 1950.",
+    "The town had no electricity before 1950."
+   ],
+   "answer": 3,
+   "why": "'Not until' means it first happened then."
+  },
+  {
+   "id": "p-025",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Researchers have yet to find a cause.",
+   "options": [
+    "No cause has been found so far.",
+    "Researchers have stopped looking for a cause.",
+    "A cause has just been found.",
+    "There is certainly no cause."
+   ],
+   "answer": 0,
+   "why": "'Have yet to' means have not done so up to now."
+  },
+  {
+   "id": "p-026",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Urban areas have expanded at the expense of farmland.",
+   "options": [
+    "Cities and farmland have both grown.",
+    "Farmland has grown faster than cities.",
+    "Cities have grown, and farmland has been lost as a result.",
+    "Cities have paid farmers to grow."
+   ],
+   "answer": 2,
+   "why": "'At the expense of' means causing the loss of."
+  },
+  {
+   "id": "p-027",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The figures should be treated with caution.",
+   "options": [
+    "The data may not be fully reliable.",
+    "The data are dangerous to handle.",
+    "The data are certainly false.",
+    "The data have been proved correct."
+   ],
+   "answer": 0,
+   "why": "Caution implies possible unreliability, not proven error."
+  },
+  {
+   "id": "p-028",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Only a minority opposed the scheme.",
+   "options": [
+    "Most people were against the plan.",
+    "Exactly half were against the plan.",
+    "Nobody was against the plan.",
+    "Fewer than half were against the plan."
+   ],
+   "answer": 3,
+   "why": "A minority is fewer than half."
+  },
+  {
+   "id": "p-029",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The change was introduced gradually.",
+   "options": [
+    "The change was phased in.",
+    "The change was later reversed.",
+    "The change was proposed but rejected.",
+    "The change was made overnight."
+   ],
+   "answer": 0,
+   "why": "'Phased in' means introduced step by step."
+  },
+  {
+   "id": "p-030",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Success depends largely on funding.",
+   "options": [
+    "Funding makes little difference.",
+    "Funding is the only thing that matters.",
+    "Success will bring funding.",
+    "Money is a major factor in whether it succeeds."
+   ],
+   "answer": 3,
+   "why": "'Largely' means mainly, not entirely."
+  },
+  {
+   "id": "p-031",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: He is reluctant to move.",
+   "options": [
+    "He cannot wait to move.",
+    "He does not want to move.",
+    "He is not able to move his arm.",
+    "He has already moved."
+   ],
+   "answer": 1,
+   "why": "'Reluctant' means unwilling."
+  },
+  {
+   "id": "p-032",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The museum's popularity has waned.",
+   "options": [
+    "The museum has stayed equally popular.",
+    "The museum has become less popular.",
+    "The museum has closed.",
+    "The museum has become more popular."
+   ],
+   "answer": 1,
+   "why": "'Waned' means decreased."
+  },
+  {
+   "id": "p-033",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Owing to a strike, trains were delayed.",
+   "options": [
+    "A strike caused the trains to run late.",
+    "The strike was delayed by trains.",
+    "The delays caused a strike.",
+    "Trains ran on time despite a strike."
+   ],
+   "answer": 0,
+   "why": "'Owing to' introduces the cause."
+  },
+  {
+   "id": "p-034",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The two species are virtually identical.",
+   "options": [
+    "The two species are completely different.",
+    "The two species are exactly the same in every way.",
+    "The two species are almost exactly alike.",
+    "The two species exist only on computers."
+   ],
+   "answer": 2,
+   "why": "'Virtually' means almost."
+  },
+  {
+   "id": "p-035",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Spending on roads has been cut back.",
+   "options": [
+    "More money is now spent on roads.",
+    "Road spending has been stopped completely.",
+    "Less money is now spent on roads.",
+    "Roads have been removed."
+   ],
+   "answer": 2,
+   "why": "'Cut back' means reduced, not ended."
+  },
+  {
+   "id": "p-036",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: This applies regardless of age.",
+   "options": [
+    "It makes no difference how old you are.",
+    "Age decides how it applies.",
+    "It does not apply to the young.",
+    "It applies only to older people."
+   ],
+   "answer": 0,
+   "why": "'Regardless of' means without being affected by."
+  },
+  {
+   "id": "p-037",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The project fell short of its target.",
+   "options": [
+    "The project passed its goal.",
+    "The project was finished early.",
+    "The project had no goal.",
+    "The project did not reach its goal."
+   ],
+   "answer": 3,
+   "why": "'Fell short' means did not reach."
+  },
+  {
+   "id": "p-038",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Demand is expected to double.",
+   "options": [
+    "It is predicted that twice as much will be wanted.",
+    "Demand has already doubled.",
+    "Demand is expected to halve.",
+    "Two kinds of demand are expected."
+   ],
+   "answer": 0,
+   "why": "'Expected to' marks a prediction about the future."
+  },
+  {
+   "id": "p-039",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: Few, if any, students failed.",
+   "options": [
+    "Most students failed.",
+    "A few students definitely failed.",
+    "Students were not examined.",
+    "Almost no students failed, possibly none."
+   ],
+   "answer": 3,
+   "why": "'Few, if any' allows that there were none."
+  },
+  {
+   "id": "p-040",
+   "cat": "paraphrase",
+   "level": 2,
+   "q": "Which sentence means the same as: The issue has received scant attention.",
+   "options": [
+    "The problem has been widely discussed.",
+    "Little notice has been taken of the problem.",
+    "People have complained loudly about the problem.",
+    "The problem has been solved."
+   ],
+   "answer": 1,
+   "why": "'Scant' means very little."
+  },
+  {
+   "id": "p-041",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The findings are by no means conclusive.",
+   "options": [
+    "There were no results.",
+    "The results do not settle the question.",
+    "The results settle the question completely.",
+    "The results have no meaning."
+   ],
+   "answer": 1,
+   "why": "'By no means conclusive' means definitely not final proof."
+  },
+  {
+   "id": "p-042",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Far from easing congestion, the new road worsened it.",
+   "options": [
+    "The new road was a long way from the traffic.",
+    "The new road eased traffic a great deal.",
+    "Traffic was unaffected by the new road.",
+    "The new road made traffic worse instead of better."
+   ],
+   "answer": 3,
+   "why": "'Far from' signals that the opposite happened."
+  },
+  {
+   "id": "p-043",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Had funding continued, the work would have succeeded.",
+   "options": [
+    "The money continued and the work succeeded.",
+    "The work failed partly because the money stopped.",
+    "The work will succeed if money arrives.",
+    "The work succeeded without money."
+   ],
+   "answer": 1,
+   "why": "The inverted conditional describes an unreal past: funding did not continue."
+  },
+  {
+   "id": "p-044",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The reforms have done little to narrow the gap.",
+   "options": [
+    "The changes have almost closed the difference.",
+    "The changes have widened the difference greatly.",
+    "The changes have had hardly any effect on the difference.",
+    "The changes were too small to be introduced."
+   ],
+   "answer": 2,
+   "why": "'Done little to' means had hardly any effect."
+  },
+  {
+   "id": "p-045",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: It is not so much the cost as the delay that angers people.",
+   "options": [
+    "People are upset more by the waiting than by the price.",
+    "People are equally upset by both.",
+    "People are not upset about the delay.",
+    "People are upset more by the price than by the waiting."
+   ],
+   "answer": 0,
+   "why": "'Not so much A as B' puts the emphasis on B."
+  },
+  {
+   "id": "p-046",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The theory has fallen out of favour.",
+   "options": [
+    "The idea was never proposed seriously.",
+    "Fewer experts now support the idea.",
+    "The idea has been proved beyond doubt.",
+    "The idea has recently become popular."
+   ],
+   "answer": 1,
+   "why": "'Fallen out of favour' means lost support."
+  },
+  {
+   "id": "p-047",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: No sooner had it opened than complaints began.",
+   "options": [
+    "People complained before it opened.",
+    "Complaints began a long time after the opening.",
+    "People complained almost immediately after the opening.",
+    "It opened soon after the complaints."
+   ],
+   "answer": 2,
+   "why": "'No sooner ... than' describes two events in quick succession."
+  },
+  {
+   "id": "p-048",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The rise can be attributed to better diagnosis.",
+   "options": [
+    "Diagnosis has become less accurate.",
+    "The increase has led to better diagnosis.",
+    "The increase cannot be explained.",
+    "Improved detection is thought to explain the increase."
+   ],
+   "answer": 3,
+   "why": "'Attributed to' names the cause."
+  },
+  {
+   "id": "p-049",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The benefits are unevenly distributed.",
+   "options": [
+    "The gains are given out slowly.",
+    "Nobody gains anything.",
+    "Everyone gains equally.",
+    "Some groups gain much more than others."
+   ],
+   "answer": 3,
+   "why": "'Unevenly' means not equally shared."
+  },
+  {
+   "id": "p-050",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Opposition was all but silenced.",
+   "options": [
+    "Everyone except critics was quietened.",
+    "Critics were almost completely quietened.",
+    "Critics were not affected.",
+    "Critics spoke more loudly."
+   ],
+   "answer": 1,
+   "why": "'All but' means almost."
+  },
+  {
+   "id": "p-051",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The method is not without its drawbacks.",
+   "options": [
+    "The approach has no weaknesses.",
+    "The approach has some weaknesses.",
+    "The approach cannot be used.",
+    "The approach has only weaknesses."
+   ],
+   "answer": 1,
+   "why": "'Not without' is a double negative meaning it does have some."
+  },
+  {
+   "id": "p-052",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Public support is a prerequisite for change.",
+   "options": [
+    "Change cannot happen unless people back it first.",
+    "Change will automatically bring public support.",
+    "The public must pay for change.",
+    "Public support is helpful but unnecessary."
+   ],
+   "answer": 0,
+   "why": "A prerequisite is something required beforehand."
+  },
+  {
+   "id": "p-053",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Such cases are the exception rather than the rule.",
+   "options": [
+    "This does not usually happen.",
+    "This never happens.",
+    "This happens because of a rule.",
+    "This is what normally happens."
+   ],
+   "answer": 0,
+   "why": "'The exception' means unusual, though it does occur."
+  },
+  {
+   "id": "p-054",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The decline shows no sign of abating.",
+   "options": [
+    "The fall does not seem to be slowing.",
+    "The fall has not yet started.",
+    "The fall has stopped.",
+    "The fall is beginning to reverse."
+   ],
+   "answer": 0,
+   "why": "'Abating' means becoming weaker."
+  },
+  {
+   "id": "p-055",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Much as I admire the aim, I doubt the method.",
+   "options": [
+    "Although I respect the goal, I am unsure about the approach.",
+    "I doubt the goal because I admire the approach.",
+    "I admire both the goal and the approach.",
+    "I admire the method very much."
+   ],
+   "answer": 0,
+   "why": "'Much as' introduces a concession."
+  },
+  {
+   "id": "p-056",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The scheme proved anything but cheap.",
+   "options": [
+    "The plan turned out to be cheap.",
+    "The plan could have been anything.",
+    "The plan turned out to be very far from inexpensive.",
+    "The plan cost nothing."
+   ],
+   "answer": 2,
+   "why": "'Anything but' means certainly not."
+  },
+  {
+   "id": "p-057",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Scientists cannot rule out other explanations.",
+   "options": [
+    "Other causes have been eliminated.",
+    "Scientists refuse to consider other causes.",
+    "Other causes are still possible.",
+    "No explanation is possible."
+   ],
+   "answer": 2,
+   "why": "If something cannot be ruled out, it remains possible."
+  },
+  {
+   "id": "p-058",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The advice is as relevant today as it was then.",
+   "options": [
+    "The guidance is out of date.",
+    "The guidance was irrelevant at the time.",
+    "The guidance still matters just as much.",
+    "The guidance matters more now than before."
+   ],
+   "answer": 2,
+   "why": "'As ... as' states equal relevance."
+  },
+  {
+   "id": "p-059",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: The city owes its wealth to the port.",
+   "options": [
+    "The city's wealth built the port.",
+    "The port is the source of the city's prosperity.",
+    "The city must pay money to the port.",
+    "The port owes money to the city."
+   ],
+   "answer": 1,
+   "why": "'Owes ... to' means has because of."
+  },
+  {
+   "id": "p-060",
+   "cat": "paraphrase",
+   "level": 3,
+   "q": "Which sentence means the same as: Under no circumstances should the door be locked.",
+   "options": [
+    "The door should be locked in an emergency.",
+    "The door must never be locked.",
+    "The door cannot physically be locked.",
+    "The door may be locked at night."
+   ],
+   "answer": 1,
+   "why": "'Under no circumstances' means never, in any situation."
+  },
+  {
+   "id": "g-001",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: She ___ to work by bus every day.",
+   "options": [
+    "is go",
+    "going",
+    "go",
+    "goes"
+   ],
+   "answer": 3,
+   "why": "A daily habit takes the present simple, with s for she."
+  },
+  {
+   "id": "g-002",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: I ___ in this city since 2019.",
+   "options": [
+    "live",
+    "have lived",
+    "am living",
+    "lived"
+   ],
+   "answer": 1,
+   "why": "Since with a time up to now takes the present perfect."
+  },
+  {
+   "id": "g-003",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: They ___ a film when the lights went out.",
+   "options": [
+    "are watching",
+    "watch",
+    "have watched",
+    "were watching"
+   ],
+   "answer": 3,
+   "why": "An action in progress that is interrupted takes the past continuous."
+  },
+  {
+   "id": "g-004",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "The bus was late this morning.",
+    "My brother work in a bank.",
+    "Our neighbours have two dogs.",
+    "My sister works in a school."
+   ],
+   "answer": 1,
+   "why": "A singular subject needs works, not work."
+  },
+  {
+   "id": "g-005",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: ___ sun rises in the east.",
+   "options": [
+    "A",
+    "An",
+    "The",
+    "Some"
+   ],
+   "answer": 2,
+   "why": "There is only one sun, so it takes the."
+  },
+  {
+   "id": "g-006",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: There ___ many reasons for this.",
+   "options": [
+    "is",
+    "was",
+    "has",
+    "are"
+   ],
+   "answer": 3,
+   "why": "Reasons is plural, so the verb is are."
+  },
+  {
+   "id": "g-007",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: The man ___ lives next door is a chef.",
+   "options": [
+    "whose",
+    "where",
+    "which",
+    "who"
+   ],
+   "answer": 3,
+   "why": "Who refers to a person as the subject of the clause."
+  },
+  {
+   "id": "g-008",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: If it rains, we ___ indoors.",
+   "options": [
+    "stayed",
+    "will stay",
+    "would stayed",
+    "will stayed"
+   ],
+   "answer": 1,
+   "why": "A real future condition uses the present in the if clause and will in the result."
+  },
+  {
+   "id": "g-009",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: We have very ___ money left.",
+   "options": [
+    "many",
+    "a few",
+    "little",
+    "few"
+   ],
+   "answer": 2,
+   "why": "Money is uncountable and takes little."
+  },
+  {
+   "id": "g-010",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: She is taller ___ her brother.",
+   "options": [
+    "as",
+    "then",
+    "than",
+    "that"
+   ],
+   "answer": 2,
+   "why": "A comparative is followed by than."
+  },
+  {
+   "id": "g-011",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: I look forward to ___ from you.",
+   "options": [
+    "be heard",
+    "hearing",
+    "hear",
+    "heard"
+   ],
+   "answer": 1,
+   "why": "After look forward to use the -ing form."
+  },
+  {
+   "id": "g-012",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: He didn't ___ the letter.",
+   "options": [
+    "sends",
+    "sent",
+    "sending",
+    "send"
+   ],
+   "answer": 3,
+   "why": "After did not use the base form."
+  },
+  {
+   "id": "g-013",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: This is the ___ building in the town.",
+   "options": [
+    "oldest",
+    "older",
+    "most old",
+    "more old"
+   ],
+   "answer": 0,
+   "why": "A superlative of a short adjective ends in -est."
+  },
+  {
+   "id": "g-014",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: I am interested ___ history.",
+   "options": [
+    "in",
+    "for",
+    "at",
+    "on"
+   ],
+   "answer": 0,
+   "why": "The adjective interested takes in."
+  },
+  {
+   "id": "g-015",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: Each student ___ a locker.",
+   "options": [
+    "has",
+    "are having",
+    "have",
+    "having"
+   ],
+   "answer": 0,
+   "why": "Each takes a singular verb."
+  },
+  {
+   "id": "g-016",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "She has never seen snow.",
+    "I have visited Rome last year.",
+    "We were tired after the flight.",
+    "I visited Paris in May."
+   ],
+   "answer": 1,
+   "why": "A finished time such as last year takes the past simple, not the present perfect."
+  },
+  {
+   "id": "g-017",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "The school gave us many informations.",
+    "The school gave us a lot of advice.",
+    "He bought two new chairs.",
+    "There is some furniture in the room."
+   ],
+   "answer": 0,
+   "why": "Information is uncountable, so it has no plural."
+  },
+  {
+   "id": "g-018",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: She gave me some useful ___.",
+   "options": [
+    "an advice",
+    "advice",
+    "advise",
+    "advices"
+   ],
+   "answer": 1,
+   "why": "Advice is uncountable, so it has no plural and no an."
+  },
+  {
+   "id": "g-019",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Choose the correct option: She asked me where I ___.",
+   "options": [
+    "did live",
+    "do live",
+    "lived",
+    "am live"
+   ],
+   "answer": 2,
+   "why": "A reported question uses statement word order and shifts back the tense."
+  },
+  {
+   "id": "g-020",
+   "cat": "grammar",
+   "level": 1,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "He is interested in music.",
+    "I am afraid of heights.",
+    "They are good at chess.",
+    "She is married with a doctor."
+   ],
+   "answer": 3,
+   "why": "The correct preposition is married to."
+  },
+  {
+   "id": "g-021",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The number of cars on the roads ___ sharply.",
+   "options": [
+    "have risen",
+    "has risen",
+    "rising",
+    "are risen"
+   ],
+   "answer": 1,
+   "why": "The subject is the number, which is singular."
+  },
+  {
+   "id": "g-022",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: By the time the buyer arrived in 2015, the factory ___.",
+   "options": [
+    "has closed",
+    "was close",
+    "closes",
+    "had closed"
+   ],
+   "answer": 3,
+   "why": "By a past time, a completed action takes the past perfect."
+  },
+  {
+   "id": "g-023",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: If I ___ more time, I would learn Spanish.",
+   "options": [
+    "had",
+    "have",
+    "will have",
+    "would have"
+   ],
+   "answer": 0,
+   "why": "An unreal present condition uses the past simple in the if clause."
+  },
+  {
+   "id": "g-024",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The report, ___ was published in May, caused concern.",
+   "options": [
+    "that",
+    "who",
+    "which",
+    "what"
+   ],
+   "answer": 2,
+   "why": "A non-defining clause about a thing takes which."
+  },
+  {
+   "id": "g-025",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The village ___ I grew up has changed.",
+   "options": [
+    "whose",
+    "who",
+    "which",
+    "where"
+   ],
+   "answer": 3,
+   "why": "Where refers to a place in which something happened."
+  },
+  {
+   "id": "g-026",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: Neither of the answers ___ correct.",
+   "options": [
+    "be",
+    "am",
+    "were being",
+    "is"
+   ],
+   "answer": 3,
+   "why": "Neither of takes a singular verb in formal writing."
+  },
+  {
+   "id": "g-027",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The new bridge ___ next year.",
+   "options": [
+    "will be built",
+    "will build",
+    "will been built",
+    "is building it"
+   ],
+   "answer": 0,
+   "why": "The bridge receives the action, so a future passive is needed."
+  },
+  {
+   "id": "g-028",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: ___ the heavy rain, the match went ahead.",
+   "options": [
+    "Although",
+    "However",
+    "Despite",
+    "Even"
+   ],
+   "answer": 2,
+   "why": "Despite is followed by a noun phrase."
+  },
+  {
+   "id": "g-029",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "The town where he was born has grown.",
+    "The woman who called is my aunt.",
+    "The house that we rented was small.",
+    "The people which work here are friendly."
+   ],
+   "answer": 3,
+   "why": "People take who or that, not which."
+  },
+  {
+   "id": "g-030",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The more you practise, ___ you become.",
+   "options": [
+    "the better",
+    "better",
+    "the more good",
+    "the best"
+   ],
+   "answer": 0,
+   "why": "The structure is the plus comparative, the plus comparative."
+  },
+  {
+   "id": "g-031",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: Pollution is ___ serious problem in many cities.",
+   "options": [
+    "a",
+    "many",
+    "an",
+    "the most of"
+   ],
+   "answer": 0,
+   "why": "A singular countable noun phrase with serious takes a."
+  },
+  {
+   "id": "g-032",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: ___ people in the survey preferred tea.",
+   "options": [
+    "The most of",
+    "Most of",
+    "Most of the",
+    "Almost"
+   ],
+   "answer": 2,
+   "why": "Most of needs a determiner such as the before the noun."
+  },
+  {
+   "id": "g-033",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "Despite the noise, he slept well.",
+    "Although it was cold, we went out.",
+    "Although it was raining, but we walked home.",
+    "It was late, but the shop was open."
+   ],
+   "answer": 2,
+   "why": "Although and but cannot both link the same two clauses."
+  },
+  {
+   "id": "g-034",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: She has worked here ___ three years.",
+   "options": [
+    "since",
+    "during of",
+    "for",
+    "from"
+   ],
+   "answer": 2,
+   "why": "For is used with a length of time."
+  },
+  {
+   "id": "g-035",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The company ___ staff are unhappy is under review.",
+   "options": [
+    "who's",
+    "who",
+    "whose",
+    "which"
+   ],
+   "answer": 2,
+   "why": "Whose shows that the staff belong to the company."
+  },
+  {
+   "id": "g-036",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "The level of pollution in these cities have fallen.",
+    "The number of visitors has grown.",
+    "Many of the rooms are empty.",
+    "Each of the players has a locker."
+   ],
+   "answer": 0,
+   "why": "The subject is level, so the verb should be has."
+  },
+  {
+   "id": "g-037",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: The instructions were so unclear ___ nobody understood them.",
+   "options": [
+    "than",
+    "that",
+    "which",
+    "as"
+   ],
+   "answer": 1,
+   "why": "So plus adjective is followed by that."
+  },
+  {
+   "id": "g-038",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: Research ___ that sleep improves memory.",
+   "options": [
+    "suggest",
+    "are suggesting",
+    "suggests",
+    "have suggested"
+   ],
+   "answer": 2,
+   "why": "Research is uncountable and takes a singular verb."
+  },
+  {
+   "id": "g-039",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: You ___ have told me; I would have helped.",
+   "options": [
+    "does",
+    "should",
+    "must",
+    "can"
+   ],
+   "answer": 1,
+   "why": "Should have expresses that something was a good idea but did not happen."
+  },
+  {
+   "id": "g-040",
+   "cat": "grammar",
+   "level": 2,
+   "q": "Choose the correct option: Not only ___ cheap, but it is also fast.",
+   "options": [
+    "it does",
+    "is it",
+    "does it be",
+    "it is"
+   ],
+   "answer": 1,
+   "why": "Not only at the start of a sentence causes inversion."
+  },
+  {
+   "id": "g-041",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: Had they checked the figures, the error ___.",
+   "options": [
+    "would not have occurred",
+    "would not occur",
+    "had not occurred",
+    "did not occur"
+   ],
+   "answer": 0,
+   "why": "An inverted third conditional takes would have plus participle in the result."
+  },
+  {
+   "id": "g-042",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: It is essential that every visitor ___ a badge.",
+   "options": [
+    "wearing",
+    "wears to",
+    "wear",
+    "would wore"
+   ],
+   "answer": 2,
+   "why": "After it is essential that, formal English uses the base form."
+  },
+  {
+   "id": "g-043",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: Rarely ___ such a clear result.",
+   "options": [
+    "have researchers seen",
+    "researchers saw",
+    "researchers have seen",
+    "have seen researchers"
+   ],
+   "answer": 0,
+   "why": "A negative adverb at the start causes inversion of auxiliary and subject."
+  },
+  {
+   "id": "g-044",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The data, ___ collected over ten years, show a clear trend.",
+   "options": [
+    "what were",
+    "which were",
+    "they were",
+    "which was it"
+   ],
+   "answer": 1,
+   "why": "A relative clause is needed to avoid two main clauses without a linker."
+  },
+  {
+   "id": "g-045",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: No sooner had the doors opened ___ the crowd rushed in.",
+   "options": [
+    "that",
+    "then",
+    "when",
+    "than"
+   ],
+   "answer": 3,
+   "why": "No sooner is completed by than."
+  },
+  {
+   "id": "g-046",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The committee insisted that the plan ___ changed at once.",
+   "options": [
+    "would been",
+    "is to",
+    "being",
+    "be"
+   ],
+   "answer": 3,
+   "why": "Insist that, meaning demand, takes the base form."
+  },
+  {
+   "id": "g-047",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: ___ been warned earlier, we would have left.",
+   "options": [
+    "We had",
+    "If we had have",
+    "Should we have",
+    "Had we"
+   ],
+   "answer": 3,
+   "why": "Had we replaces if we had."
+  },
+  {
+   "id": "g-048",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The city, much of ___ was rebuilt after the fire, is now busy.",
+   "options": [
+    "it",
+    "what",
+    "which",
+    "that"
+   ],
+   "answer": 2,
+   "why": "Much of which refers back to the city in a non-defining clause."
+  },
+  {
+   "id": "g-049",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: Were the tax to rise, sales ___ fall.",
+   "options": [
+    "are",
+    "had",
+    "will have",
+    "would"
+   ],
+   "answer": 3,
+   "why": "The inverted form were to expresses a hypothetical with would."
+  },
+  {
+   "id": "g-050",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: She is believed ___ the first to describe it, a century ago.",
+   "options": [
+    "to have been",
+    "that she was",
+    "to be been",
+    "having been to"
+   ],
+   "answer": 0,
+   "why": "A passive reporting verb is followed by a perfect infinitive for a past event."
+  },
+  {
+   "id": "g-051",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: Only after the trial ended ___ the problem.",
+   "options": [
+    "they did discover",
+    "they discovered",
+    "did they discover",
+    "discovered they"
+   ],
+   "answer": 2,
+   "why": "Only after at the start causes inversion in the main clause."
+  },
+  {
+   "id": "g-052",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The results were not ___ encouraging as we had hoped.",
+   "options": [
+    "that much",
+    "as",
+    "more",
+    "than"
+   ],
+   "answer": 1,
+   "why": "The negative comparison is not as ... as."
+  },
+  {
+   "id": "g-053",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: ___ the evidence, the court could not decide.",
+   "options": [
+    "Given the weakness of",
+    "Despite of",
+    "Although weak",
+    "Because"
+   ],
+   "answer": 0,
+   "why": "Given plus a noun phrase means considering."
+  },
+  {
+   "id": "g-054",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The factory is thought to be responsible, ___ it denies.",
+   "options": [
+    "which",
+    "that",
+    "whom",
+    "what"
+   ],
+   "answer": 0,
+   "why": "Which can refer to the whole previous idea."
+  },
+  {
+   "id": "g-055",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: It is high time the government ___ this.",
+   "options": [
+    "has address",
+    "will address",
+    "addressed",
+    "addressing"
+   ],
+   "answer": 2,
+   "why": "It is high time is followed by the past simple with present meaning."
+  },
+  {
+   "id": "g-056",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "Having finished the report, she switched off the computer.",
+    "Having finished the report, the computer was switched off by her.",
+    "Tired after the meeting, he left early.",
+    "After the report was finished, she went home."
+   ],
+   "answer": 1,
+   "why": "The opening phrase must describe the subject, and the computer did not finish the report."
+  },
+  {
+   "id": "g-057",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: By next June, she ___ here for a decade.",
+   "options": [
+    "will have worked",
+    "has worked",
+    "is working",
+    "will work since"
+   ],
+   "answer": 0,
+   "why": "Duration up to a future point takes the future perfect."
+  },
+  {
+   "id": "g-058",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Choose the correct option: The list of approved suppliers ___ updated every month.",
+   "options": [
+    "are",
+    "were being",
+    "have",
+    "is"
+   ],
+   "answer": 3,
+   "why": "The head of the subject is list, which is singular."
+  },
+  {
+   "id": "g-059",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "The plan is cheap, simple and popular.",
+    "The aim is to reduce costs, improving quality and to save time.",
+    "She likes reading, swimming and cycling.",
+    "The aim is to reduce costs, improve quality and save time."
+   ],
+   "answer": 1,
+   "why": "Items in a list need the same grammatical form."
+  },
+  {
+   "id": "g-060",
+   "cat": "grammar",
+   "level": 3,
+   "q": "Which sentence contains a grammatical error?",
+   "options": [
+    "If fares fall, more people will travel.",
+    "If the council would invest more, traffic would improve.",
+    "If I had known, I would have helped.",
+    "If the council invested more, traffic would improve."
+   ],
+   "answer": 1,
+   "why": "Would is not used in the if clause of this conditional."
+  },
+  {
+   "id": "s-001",
+   "cat": "spelling",
+   "level": 1,
+   "say": "accommodation",
+   "hint": "a place to stay",
+   "answer": "accommodation"
+  },
+  {
+   "id": "s-002",
+   "cat": "spelling",
+   "level": 1,
+   "say": "address",
+   "hint": "the details of where someone lives",
+   "answer": "address"
+  },
+  {
+   "id": "s-003",
+   "cat": "spelling",
+   "level": 1,
+   "say": "advertisement",
+   "hint": "a public notice to sell something",
+   "answer": "advertisement"
+  },
+  {
+   "id": "s-004",
+   "cat": "spelling",
+   "level": 1,
+   "say": "beautiful",
+   "hint": "very attractive",
+   "answer": "beautiful"
+  },
+  {
+   "id": "s-005",
+   "cat": "spelling",
+   "level": 1,
+   "say": "beginning",
+   "hint": "the start",
+   "answer": "beginning"
+  },
+  {
+   "id": "s-006",
+   "cat": "spelling",
+   "level": 1,
+   "say": "believe",
+   "hint": "think that something is true",
+   "answer": "believe"
+  },
+  {
+   "id": "s-007",
+   "cat": "spelling",
+   "level": 1,
+   "say": "business",
+   "hint": "a company or trade",
+   "answer": "business"
+  },
+  {
+   "id": "s-008",
+   "cat": "spelling",
+   "level": 1,
+   "say": "calendar",
+   "hint": "a chart of days and months",
+   "answer": "calendar"
+  },
+  {
+   "id": "s-009",
+   "cat": "spelling",
+   "level": 1,
+   "say": "February",
+   "hint": "the second month",
+   "answer": "February"
+  },
+  {
+   "id": "s-010",
+   "cat": "spelling",
+   "level": 1,
+   "say": "foreign",
+   "hint": "from another country",
+   "answer": "foreign"
+  },
+  {
+   "id": "s-011",
+   "cat": "spelling",
+   "level": 1,
+   "say": "government",
+   "hint": "the group that runs a country",
+   "answer": "government"
+  },
+  {
+   "id": "s-012",
+   "cat": "spelling",
+   "level": 1,
+   "say": "interesting",
+   "hint": "holding your attention",
+   "answer": "interesting"
+  },
+  {
+   "id": "s-013",
+   "cat": "spelling",
+   "level": 1,
+   "say": "library",
+   "hint": "a place to borrow books",
+   "answer": "library"
+  },
+  {
+   "id": "s-014",
+   "cat": "spelling",
+   "level": 1,
+   "say": "necessary",
+   "hint": "needed",
+   "answer": "necessary"
+  },
+  {
+   "id": "s-015",
+   "cat": "spelling",
+   "level": 1,
+   "say": "restaurant",
+   "hint": "a place to buy and eat a meal",
+   "answer": "restaurant"
+  },
+  {
+   "id": "s-016",
+   "cat": "spelling",
+   "level": 1,
+   "say": "Wednesday",
+   "hint": "the day after Tuesday",
+   "answer": "Wednesday"
+  },
+  {
+   "id": "s-017",
+   "cat": "spelling",
+   "level": 1,
+   "say": "receive",
+   "hint": "get something that is sent",
+   "answer": "receive"
+  },
+  {
+   "id": "s-018",
+   "cat": "spelling",
+   "level": 2,
+   "say": "environment",
+   "hint": "the natural world around us",
+   "answer": "environment"
+  },
+  {
+   "id": "s-019",
+   "cat": "spelling",
+   "level": 2,
+   "say": "successful",
+   "hint": "achieving what was wanted",
+   "answer": "successful"
+  },
+  {
+   "id": "s-020",
+   "cat": "spelling",
+   "level": 2,
+   "say": "separate",
+   "hint": "not joined together",
+   "answer": "separate"
+  },
+  {
+   "id": "s-021",
+   "cat": "spelling",
+   "level": 2,
+   "say": "definitely",
+   "hint": "without any doubt",
+   "answer": "definitely"
+  },
+  {
+   "id": "s-022",
+   "cat": "spelling",
+   "level": 2,
+   "say": "embarrassed",
+   "hint": "feeling awkward or ashamed",
+   "answer": "embarrassed"
+  },
+  {
+   "id": "s-023",
+   "cat": "spelling",
+   "level": 2,
+   "say": "professional",
+   "hint": "relating to a skilled job",
+   "answer": "professional"
+  },
+  {
+   "id": "s-024",
+   "cat": "spelling",
+   "level": 2,
+   "say": "committee",
+   "hint": "a group chosen to make decisions",
+   "answer": "committee"
+  },
+  {
+   "id": "s-025",
+   "cat": "spelling",
+   "level": 2,
+   "say": "opportunity",
+   "hint": "a chance to do something",
+   "answer": "opportunity"
+  },
+  {
+   "id": "s-026",
+   "cat": "spelling",
+   "level": 2,
+   "say": "immediately",
+   "hint": "at once",
+   "answer": "immediately"
+  },
+  {
+   "id": "s-027",
+   "cat": "spelling",
+   "level": 2,
+   "say": "recommend",
+   "hint": "suggest that something is good",
+   "answer": "recommend"
+  },
+  {
+   "id": "s-028",
+   "cat": "spelling",
+   "level": 2,
+   "say": "questionnaire",
+   "hint": "a written list of questions for a survey",
+   "answer": "questionnaire"
+  },
+  {
+   "id": "s-029",
+   "cat": "spelling",
+   "level": 2,
+   "say": "schedule",
+   "hint": "a timetable or plan",
+   "answer": "schedule"
+  },
+  {
+   "id": "s-030",
+   "cat": "spelling",
+   "level": 2,
+   "say": "knowledge",
+   "hint": "what a person knows",
+   "answer": "knowledge"
+  },
+  {
+   "id": "s-031",
+   "cat": "spelling",
+   "level": 2,
+   "say": "occurred",
+   "hint": "happened, past tense",
+   "answer": "occurred"
+  },
+  {
+   "id": "s-032",
+   "cat": "spelling",
+   "level": 2,
+   "say": "available",
+   "hint": "able to be used or obtained",
+   "answer": "available"
+  },
+  {
+   "id": "s-033",
+   "cat": "spelling",
+   "level": 2,
+   "say": "temperature",
+   "hint": "how hot or cold something is",
+   "answer": "temperature"
+  },
+  {
+   "id": "s-034",
+   "cat": "spelling",
+   "level": 2,
+   "say": "equipment",
+   "hint": "the tools needed for a job",
+   "answer": "equipment"
+  },
+  {
+   "id": "s-035",
+   "cat": "spelling",
+   "level": 3,
+   "say": "conscientious",
+   "hint": "careful to do work properly",
+   "answer": "conscientious"
+  },
+  {
+   "id": "s-036",
+   "cat": "spelling",
+   "level": 3,
+   "say": "hierarchy",
+   "hint": "a system of ranks",
+   "answer": "hierarchy"
+  },
+  {
+   "id": "s-037",
+   "cat": "spelling",
+   "level": 3,
+   "say": "phenomenon",
+   "hint": "a fact or event that can be observed, singular",
+   "answer": "phenomenon"
+  },
+  {
+   "id": "s-038",
+   "cat": "spelling",
+   "level": 3,
+   "say": "millennium",
+   "hint": "a period of a thousand years",
+   "answer": "millennium"
+  },
+  {
+   "id": "s-039",
+   "cat": "spelling",
+   "level": 3,
+   "say": "occurrence",
+   "hint": "something that happens",
+   "answer": "occurrence"
+  },
+  {
+   "id": "s-040",
+   "cat": "spelling",
+   "level": 3,
+   "say": "privilege",
+   "hint": "a special advantage",
+   "answer": "privilege"
+  },
+  {
+   "id": "s-041",
+   "cat": "spelling",
+   "level": 3,
+   "say": "perseverance",
+   "hint": "continued effort despite difficulty",
+   "answer": "perseverance"
+  },
+  {
+   "id": "s-042",
+   "cat": "spelling",
+   "level": 3,
+   "say": "maintenance",
+   "hint": "keeping something in good condition",
+   "answer": "maintenance"
+  },
+  {
+   "id": "s-043",
+   "cat": "spelling",
+   "level": 3,
+   "say": "liaison",
+   "hint": "contact and cooperation between groups",
+   "answer": "liaison"
+  },
+  {
+   "id": "s-044",
+   "cat": "spelling",
+   "level": 3,
+   "say": "entrepreneur",
+   "hint": "a person who starts a business",
+   "answer": "entrepreneur"
+  },
+  {
+   "id": "s-045",
+   "cat": "spelling",
+   "level": 3,
+   "say": "pronunciation",
+   "hint": "the way a word is spoken",
+   "answer": "pronunciation"
+  },
+  {
+   "id": "s-046",
+   "cat": "spelling",
+   "level": 3,
+   "say": "supersede",
+   "hint": "take the place of something older",
+   "answer": "supersede"
+  },
+  {
+   "id": "s-047",
+   "cat": "spelling",
+   "level": 3,
+   "say": "exaggerate",
+   "hint": "make something seem larger than it is",
+   "answer": "exaggerate"
+  },
+  {
+   "id": "s-048",
+   "cat": "spelling",
+   "level": 3,
+   "say": "miscellaneous",
+   "hint": "of various kinds",
+   "answer": "miscellaneous"
+  },
+  {
+   "id": "s-049",
+   "cat": "spelling",
+   "level": 3,
+   "say": "surveillance",
+   "hint": "close watch over a person or place",
+   "answer": "surveillance"
+  },
+  {
+   "id": "s-050",
+   "cat": "spelling",
+   "level": 3,
+   "say": "acquaintance",
+   "hint": "a person you know slightly",
+   "answer": "acquaintance"
+  }
+ ]
+}

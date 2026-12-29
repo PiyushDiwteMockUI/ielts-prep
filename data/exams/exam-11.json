@@ -1,0 +1,1841 @@
+{
+ "id": "exam-11",
+ "title": "Exam 11",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "A man telephones a business centre to book a conference room.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Booking officer",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Mr Whitaker",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Northgate Business Centre, room bookings. How can I help you?"
+     },
+     {
+      "s": "B",
+      "t": "Hello. I need to book a room for a one-day training event for my company, and I was told you have a few different sizes."
+     },
+     {
+      "s": "A",
+      "t": "We do. Let me take some details first. Can I have your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Daniel Whitaker."
+     },
+     {
+      "s": "A",
+      "t": "Is that Whittaker with two Ts?"
+     },
+     {
+      "s": "B",
+      "t": "No, only one. W, H, I, T, A, K, E, R."
+     },
+     {
+      "s": "A",
+      "t": "Whitaker. Thank you. And the company?"
+     },
+     {
+      "s": "B",
+      "t": "It's called Brightwell Surveys."
+     },
+     {
+      "s": "A",
+      "t": "Brightwell Surveys. What date did you have in mind?"
+     },
+     {
+      "s": "B",
+      "t": "We were hoping for the sixteenth of June."
+     },
+     {
+      "s": "A",
+      "t": "Let me look. I'm afraid the sixteenth is fully booked. I could offer you the eighteenth or the twenty-third."
+     },
+     {
+      "s": "B",
+      "t": "The eighteenth would work. Yes, let's say 18 June."
+     },
+     {
+      "s": "A",
+      "t": "And how many people will be coming?"
+     },
+     {
+      "s": "B",
+      "t": "I originally said thirty, but a few have dropped out, so it'll be 24."
+     },
+     {
+      "s": "A",
+      "t": "For 24, I'd suggest the Maple Room. The Oak Room is bigger, but it's really meant for sixty or more."
+     },
+     {
+      "s": "B",
+      "t": "Maple it is. How would the furniture be set out?"
+     },
+     {
+      "s": "A",
+      "t": "We can arrange it however you like. Rows, a horseshoe, or small tables."
+     },
+     {
+      "s": "B",
+      "t": "There'll be a lot of group work, so small tables, please."
+     },
+     {
+      "s": "A",
+      "t": "Small tables. And the times?"
+     },
+     {
+      "s": "B",
+      "t": "We'd like to start the training at 9.30, but I need to get in beforehand to set up. Could we have the room from 8.45?"
+     },
+     {
+      "s": "A",
+      "t": "That's fine. And finishing?"
+     },
+     {
+      "s": "B",
+      "t": "At 5."
+     },
+     {
+      "s": "A",
+      "t": "Now, equipment. The room has a screen and a projector already. Is there anything else you need?"
+     },
+     {
+      "s": "B",
+      "t": "A whiteboard would be useful. No, actually, we'll be practising presentations, so could we have two cameras instead?"
+     },
+     {
+      "s": "A",
+      "t": "Two cameras, of course. A microphone?"
+     },
+     {
+      "s": "B",
+      "t": "Not for 24 people, thank you."
+     },
+     {
+      "s": "A",
+      "t": "What about catering? We can do tea and coffee on arrival, and lunch."
+     },
+     {
+      "s": "B",
+      "t": "Yes to both. Could the lunch be a buffet?"
+     },
+     {
+      "s": "A",
+      "t": "It can. The sandwich buffet is very popular, and there's also a hot one."
+     },
+     {
+      "s": "B",
+      "t": "The sandwich one is fine. But two of our staff are vegan, so please make sure there's something for them."
+     },
+     {
+      "s": "A",
+      "t": "I'll note that. Two vegan meals. Would you like lunch in the room?"
+     },
+     {
+      "s": "B",
+      "t": "If there's another space, I'd rather people got out for a bit."
+     },
+     {
+      "s": "A",
+      "t": "There's the garden terrace, at no extra charge."
+     },
+     {
+      "s": "B",
+      "t": "Perfect, the terrace."
+     },
+     {
+      "s": "A",
+      "t": "Now, a few practical points. The building opens at eight, so your early start won't be a problem. There's a reception desk on the ground floor where your guests sign in, and the Maple Room is on the first floor, just to the left of the lift. It has large windows overlooking the river, and the blinds come down if the screen is hard to see."
+     },
+     {
+      "s": "B",
+      "t": "That sounds pleasant. Is there wireless internet?"
+     },
+     {
+      "s": "A",
+      "t": "There is, and it's included. The password changes every week, so it'll be written on a card in the room."
+     },
+     {
+      "s": "B",
+      "t": "And if anything goes wrong with the projector during the day?"
+     },
+     {
+      "s": "A",
+      "t": "Ring the number beside the door and a technician will come up. He's usually there within ten minutes."
+     },
+     {
+      "s": "B",
+      "t": "That's reassuring."
+     },
+     {
+      "s": "A",
+      "t": "Right. The room hire is 320 pounds for the day, and lunch is 14 pounds a head."
+     },
+     {
+      "s": "B",
+      "t": "Is there any discount if we book more than once?"
+     },
+     {
+      "s": "A",
+      "t": "There is. If you book again within six months, you get 10 percent off the room hire."
+     },
+     {
+      "s": "B",
+      "t": "Good to know. How do I confirm?"
+     },
+     {
+      "s": "A",
+      "t": "I'll email you a form. We ask for a deposit of 100 pounds, and the balance is due after the event."
+     },
+     {
+      "s": "B",
+      "t": "And if we have to cancel?"
+     },
+     {
+      "s": "A",
+      "t": "You get the deposit back as long as you give us 14 days' notice. It used to be seven, but we've changed it."
+     },
+     {
+      "s": "B",
+      "t": "Right. Last question. Where do people park?"
+     },
+     {
+      "s": "A",
+      "t": "There's parking on site, but visitors need to give their car registration at reception when they arrive."
+     },
+     {
+      "s": "B",
+      "t": "I'll tell them."
+     },
+     {
+      "s": "A",
+      "t": "One other thing. If numbers change, could you let us know at least three days before, so the kitchen can adjust the lunch order?"
+     },
+     {
+      "s": "B",
+      "t": "I'll make a note of that. I'll confirm the final figure on the Monday before. Thanks very much for your help."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome, Mr Whitaker."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Room booking",
+      "items": [
+       {
+        "n": 1,
+        "before": "Name: Daniel",
+        "after": "",
+        "answers": [
+         "whitaker"
+        ],
+        "why": "He spells it: 'W, H, I, T, A, K, E, R.'"
+       },
+       {
+        "n": 2,
+        "before": "Date:",
+        "after": "June",
+        "answers": [
+         "18",
+         "18th",
+         "eighteenth"
+        ],
+        "why": "'Yes, let's say 18 June'; the 16th is full."
+       },
+       {
+        "n": 3,
+        "before": "Number of people:",
+        "after": "",
+        "answers": [
+         "24"
+        ],
+        "why": "'I originally said thirty... so it'll be 24.'"
+       },
+       {
+        "n": 4,
+        "before": "Room: the",
+        "after": "Room",
+        "answers": [
+         "maple"
+        ],
+        "why": "'For 24, I'd suggest the Maple Room.'"
+       },
+       {
+        "n": 5,
+        "before": "Layout: small",
+        "after": "",
+        "answers": [
+         "tables"
+        ],
+        "why": "'Small tables, please.'"
+       },
+       {
+        "n": 6,
+        "before": "Extra equipment: two",
+        "after": "",
+        "answers": [
+         "cameras"
+        ],
+        "why": "'Could we have two cameras instead?' He changes his mind about the whiteboard."
+       },
+       {
+        "n": 7,
+        "before": "Special meals: two",
+        "after": "",
+        "answers": [
+         "vegan"
+        ],
+        "why": "'Two of our staff are vegan.'"
+       },
+       {
+        "n": 8,
+        "before": "Lunch to be served on the garden",
+        "after": "",
+        "answers": [
+         "terrace"
+        ],
+        "why": "'Perfect, the terrace.'"
+       },
+       {
+        "n": 9,
+        "before": "Deposit: £",
+        "after": "",
+        "answers": [
+         "100"
+        ],
+        "why": "'We ask for a deposit of 100 pounds.'"
+       },
+       {
+        "n": 10,
+        "before": "Visitors must give their car",
+        "after": "at reception",
+        "answers": [
+         "registration"
+        ],
+        "why": "'Give their car registration at reception.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "The manager of a community theatre talks to new volunteers about the coming season and the building.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Manager",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hello, and thank you all for giving up your evening. I'm Jen, I manage the Lantern Theatre, and since you've offered to volunteer this season, I'd like to show you where everything is and then tell you what's coming up."
+     },
+     {
+      "s": "A",
+      "t": "You've each got a plan of the ground floor. We're sitting in the auditorium, with the stage at the top of the plan, and the main entrance is down at the bottom."
+     },
+     {
+      "s": "A",
+      "t": "The Lantern was a chapel originally, which explains the tall windows and why the sound carries so well. A group of residents bought it when it was threatened with demolition, and for the first few years they performed with the audience sitting on borrowed school chairs. We've come a long way since then, although we still rely almost entirely on volunteers. There are about sixty of you now, doing everything from selling programmes to painting scenery."
+     },
+     {
+      "s": "A",
+      "t": "So, let me take you round the building in your heads before we walk it."
+     },
+     {
+      "s": "A",
+      "t": "First, the box office, which is where many of you will start. When you come through the main entrance, it's the larger space on your right-hand side. It used to be over on the left, but there was a terrible draught, so we swapped it."
+     },
+     {
+      "s": "A",
+      "t": "The space that's now on your left as you come in, the larger one, is the cafe. We open it an hour before each performance."
+     },
+     {
+      "s": "A",
+      "t": "Straight ahead of the entrance, between you and the auditorium doors, is the cloakroom. Please don't let people take large bags into the seats."
+     },
+     {
+      "s": "A",
+      "t": "Now, backstage. The dressing rooms are at the top of the plan, beside the stage, on the left as you look at it. The room on the other side of the stage, at the top right, is the workshop, where scenery is built. Only trained volunteers may use the tools in there."
+     },
+     {
+      "s": "A",
+      "t": "The costume store is along the side of the auditorium. It's on the right, halfway down the building. And opposite it, on the left side, is the rehearsal room, which we also hire out to a dance group on Mondays."
+     },
+     {
+      "s": "A",
+      "t": "And the toilets aren't marked in big letters, so people will ask you. They're the small room down in the bottom left corner, next to the cafe."
+     },
+     {
+      "s": "A",
+      "t": "Right, the season. We open in September with a comedy, written by a local teacher. It's her first full-length play, and the last two nights have nearly sold out already."
+     },
+     {
+      "s": "A",
+      "t": "In December, as usual, there's a family show. This year we're doing it with live music for the first time. Previously we used recordings."
+     },
+     {
+      "s": "A",
+      "t": "The spring production is a classic tragedy. I know some of you expected a musical, but the performing rights were simply too expensive."
+     },
+     {
+      "s": "A",
+      "t": "And we finish in June with an evening of short plays by our youth group, who write as well as perform them."
+     },
+     {
+      "s": "A",
+      "t": "Alongside the main productions we also run a few extra events. There's a monthly film night, and local bands hire the space from time to time. Volunteers aren't expected to cover those, but you're welcome to put your name down if you enjoy them. They tend to be quieter, so they're a good way for new people to learn the job without the pressure of a full house."
+     },
+     {
+      "s": "A",
+      "t": "As for your duties, ushers should arrive forty-five minutes before the show. You'll be given a torch and a badge, and you don't need to wear uniform, just something dark, so you don't distract the audience. After the performance, please check under the seats. You'd be amazed what people leave behind."
+     },
+     {
+      "s": "A",
+      "t": "Volunteers can't be paid, of course, but once you've done three shifts you're entitled to two free tickets for any production. I'm afraid the discount at the cafe applies only to members."
+     },
+     {
+      "s": "A",
+      "t": "If you can't make a shift, please don't just text a friend. Change it on the online rota, so that we know who's actually coming."
+     },
+     {
+      "s": "A",
+      "t": "If anyone in the audience feels unwell, don't try to manage it alone. Find the duty manager, who'll always be wearing a red lanyard. That's usually me, but on Sundays it's my colleague Raj. The first aid box is kept behind the counter where tickets are sold, and there's a list beside it of which volunteers have had training."
+     },
+     {
+      "s": "A",
+      "t": "Finally, there's a safety briefing on the second Saturday of the month, and everyone has to attend one before their first show. Sign the list by the door on your way out."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "The Lantern Theatre, ground floor",
+       "notes": "Main entrance at bottom. The stage is at the top of the plan.",
+       "shapes": [
+        {
+         "x": 35,
+         "y": 4,
+         "w": 30,
+         "h": 10,
+         "name": "Stage"
+        },
+        {
+         "x": 30,
+         "y": 18,
+         "w": 40,
+         "h": 24,
+         "name": "Auditorium"
+        },
+        {
+         "x": 44,
+         "y": 64,
+         "w": 12,
+         "h": 5,
+         "name": "Main entrance"
+        },
+        {
+         "x": 6,
+         "y": 4,
+         "w": 18,
+         "h": 10,
+         "label": "A"
+        },
+        {
+         "x": 76,
+         "y": 4,
+         "w": 18,
+         "h": 10,
+         "label": "B"
+        },
+        {
+         "x": 6,
+         "y": 22,
+         "w": 18,
+         "h": 14,
+         "label": "C"
+        },
+        {
+         "x": 76,
+         "y": 22,
+         "w": 18,
+         "h": 14,
+         "label": "D"
+        },
+        {
+         "x": 6,
+         "y": 46,
+         "w": 22,
+         "h": 14,
+         "label": "E"
+        },
+        {
+         "x": 38,
+         "y": 47,
+         "w": 24,
+         "h": 11,
+         "label": "F"
+        },
+        {
+         "x": 72,
+         "y": 46,
+         "w": 22,
+         "h": 14,
+         "label": "G"
+        },
+        {
+         "x": 6,
+         "y": 63,
+         "w": 20,
+         "h": 6,
+         "label": "H"
+        }
+       ]
+      },
+      "items": [
+       {
+        "n": 11,
+        "q": "Box office",
+        "answer": "G",
+        "why": "'The larger space on your right-hand side' as you come in."
+       },
+       {
+        "n": 12,
+        "q": "Cafe",
+        "answer": "E",
+        "why": "'The space that's now on your left as you come in, the larger one.'"
+       },
+       {
+        "n": 13,
+        "q": "Cloakroom",
+        "answer": "F",
+        "why": "'Straight ahead of the entrance, between you and the auditorium doors.'"
+       },
+       {
+        "n": 14,
+        "q": "Workshop",
+        "answer": "B",
+        "why": "'The room on the other side of the stage, at the top right.'"
+       },
+       {
+        "n": 15,
+        "q": "Costume store",
+        "answer": "D",
+        "why": "'On the right, halfway down the building.'"
+       },
+       {
+        "n": 16,
+        "q": "Toilets",
+        "answer": "H",
+        "why": "'The small room down in the bottom left corner.'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 17,
+        "q": "What is said about the September comedy?",
+        "options": [
+         "A It has been performed here before.",
+         "B It is its writer's first full-length play.",
+         "C It is already completely sold out."
+        ],
+        "answer": "B",
+        "why": "'It's her first full-length play.'"
+       },
+       {
+        "n": 18,
+        "q": "What will be new about the December show?",
+        "options": [
+         "A live music",
+         "B a larger cast",
+         "C a later start time"
+        ],
+        "answer": "A",
+        "why": "'With live music for the first time.'"
+       },
+       {
+        "n": 19,
+        "q": "Why is there no musical this spring?",
+        "options": [
+         "A There were not enough singers.",
+         "B The stage is too small.",
+         "C The rights cost too much."
+        ],
+        "answer": "C",
+        "why": "'The performing rights were simply too expensive.'"
+       },
+       {
+        "n": 20,
+        "q": "After three shifts, volunteers receive",
+        "options": [
+         "A a discount in the cafe.",
+         "B free tickets.",
+         "C a small payment."
+        ],
+        "answer": "B",
+        "why": "'You're entitled to two free tickets.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "Two business students, Aisha and Tom, discuss their plan for a café with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "T",
+      "name": "Dr Okafor",
+      "gender": "m"
+     },
+     {
+      "id": "A",
+      "name": "Aisha",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Tom",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "T",
+      "t": "So, the cafe plan. I've read the draft. Before we get to details, what made you choose this idea?"
+     },
+     {
+      "s": "A",
+      "t": "Tom wanted a food truck at first."
+     },
+     {
+      "s": "B",
+      "t": "I did, but the permits looked complicated. What decided it was that there's an empty shop right by the railway station, and no one's selling decent food to commuters."
+     },
+     {
+      "s": "A",
+      "t": "And the rent's lower than in the town centre, about two thirds as much."
+     },
+     {
+      "s": "T",
+      "t": "A gap in the market at a specific site. Good."
+     },
+     {
+      "s": "B",
+      "t": "The unit used to be a phone shop, so it'd need water and a new electrical supply. We've put that in the start-up costs, though we're guessing at the figure."
+     },
+     {
+      "s": "T",
+      "t": "Get a quotation. A guess of that size can sink a plan. Now, who are your customers?"
+     },
+     {
+      "s": "A",
+      "t": "We wrote students and young professionals, but when we stood outside the station counting, most people before nine were older office workers in a hurry."
+     },
+     {
+      "s": "T",
+      "t": "And what does that change?"
+     },
+     {
+      "s": "A",
+      "t": "Speed matters more than comfortable seats."
+     },
+     {
+      "s": "B",
+      "t": "So we'd offer a pre-order service on a phone, and they just collect."
+     },
+     {
+      "s": "T",
+      "t": "Sensible. Your competitor analysis is rather short. There's the kiosk inside the station."
+     },
+     {
+      "s": "B",
+      "t": "We didn't think it was a threat, since the coffee's poor."
+     },
+     {
+      "s": "T",
+      "t": "It may be poor, but it's on the platform side of the ticket barriers. That convenience is what you're up against, and you don't mention it."
+     },
+     {
+      "s": "A",
+      "t": "We'll add that."
+     },
+     {
+      "s": "T",
+      "t": "What about your prices? You've put coffee slightly below the chain on the high street."
+     },
+     {
+      "s": "A",
+      "t": "We thought we'd need to be cheaper to get noticed."
+     },
+     {
+      "s": "T",
+      "t": "Maybe. But a new business with small volumes rarely wins on price. If your selling point is speed and fresh food, charge a fair amount for it."
+     },
+     {
+      "s": "B",
+      "t": "So match them, rather than undercut."
+     },
+     {
+      "s": "T",
+      "t": "That's what I'd do, and perhaps offer a loyalty card to bring people back. Have you thought about opening hours?"
+     },
+     {
+      "s": "A",
+      "t": "Six thirty until four. There's almost nobody at the station in the middle of the afternoon."
+     },
+     {
+      "s": "T",
+      "t": "Then say so and show your counting. It's good evidence, and you did the work."
+     },
+     {
+      "s": "T",
+      "t": "Now, the finances. What did you find hardest to estimate?"
+     },
+     {
+      "s": "B",
+      "t": "I thought it'd be rent, but the agent gave us a figure. It was the number of customers. Everything else depends on it."
+     },
+     {
+      "s": "T",
+      "t": "Right. And your figure of two hundred a day in the first month?"
+     },
+     {
+      "s": "A",
+      "t": "Too high?"
+     },
+     {
+      "s": "T",
+      "t": "Very. How did you arrive at it?"
+     },
+     {
+      "s": "A",
+      "t": "We based it on the chain's shop. We sat inside one and counted the orders for an hour."
+     },
+     {
+      "s": "T",
+      "t": "That's enterprising, but an established chain in the high street isn't a new, unknown business on a side of the station that some passengers never see. It'll take time for people to change their habits."
+     },
+     {
+      "s": "T",
+      "t": "I'd show three versions: a cautious one, an expected one and an optimistic one. Then a lender can see you've thought about failure."
+     },
+     {
+      "s": "A",
+      "t": "And how should we fund it? We'd planned on a bank loan for the whole amount."
+     },
+     {
+      "s": "T",
+      "t": "A bank is unlikely to lend everything to a business with no trading history. What else is there?"
+     },
+     {
+      "s": "B",
+      "t": "My uncle offered to invest, but he'd want a say in how it's run."
+     },
+     {
+      "s": "A",
+      "t": "I'd rather not. There's a regional grant for young founders, and we could cover the rest with a smaller loan."
+     },
+     {
+      "s": "T",
+      "t": "I'd go that way. Check the closing date for the grant. Right, you have several sections to revise. Who's doing what? And tell me how you feel about each. Marketing first."
+     },
+     {
+      "s": "A",
+      "t": "I'm taking that. I've done a module on it, so I'm quite confident."
+     },
+     {
+      "s": "T",
+      "t": "Good. Staffing?"
+     },
+     {
+      "s": "B",
+      "t": "Mine. I'm a bit worried, because I don't understand the rules on contracts and holiday pay."
+     },
+     {
+      "s": "T",
+      "t": "There's a free advice service for small firms. Suppliers?"
+     },
+     {
+      "s": "A",
+      "t": "We've already spoken to a bakery and a coffee roaster, so that's more or less finished."
+     },
+     {
+      "s": "T",
+      "t": "Excellent. The cash flow forecast?"
+     },
+     {
+      "s": "B",
+      "t": "We're both doing it. Honestly, it's the part we're dreading, but we've booked a session with the accounting tutor."
+     },
+     {
+      "s": "T",
+      "t": "Sensible. And the risk section?"
+     },
+     {
+      "s": "A",
+      "t": "We haven't started it at all."
+     },
+     {
+      "s": "T",
+      "t": "Then don't leave it to the night before. It's where many plans lose marks. One last thing: cut the introduction by half. Readers want to get to the point."
+     },
+     {
+      "s": "B",
+      "t": "Will do. Can we send you a new draft in two weeks?"
+     },
+     {
+      "s": "T",
+      "t": "Make it ten days, so there's time to act on my comments."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students settle on a café?",
+        "options": [
+         "A A food truck would have been too expensive.",
+         "B There is an unmet need at a particular location.",
+         "C One of them has café experience."
+        ],
+        "answer": "B",
+        "why": "'An empty shop right by the railway station, and no one's selling decent food to commuters.'"
+       },
+       {
+        "n": 22,
+        "q": "What did their observations show about customers?",
+        "options": [
+         "A Most were students.",
+         "B Many wanted somewhere to sit.",
+         "C Most early customers were older workers in a hurry."
+        ],
+        "answer": "C",
+        "why": "'Most people before nine were older office workers in a hurry.'"
+       },
+       {
+        "n": 23,
+        "q": "The tutor says the station kiosk is a threat because of its",
+        "options": [
+         "A location.",
+         "B prices.",
+         "C range of food."
+        ],
+        "answer": "A",
+        "why": "'That convenience is what you're up against.'"
+       },
+       {
+        "n": 24,
+        "q": "What did Tom find hardest to estimate?",
+        "options": [
+         "A the rent",
+         "B the number of customers",
+         "C staff costs"
+        ],
+        "answer": "B",
+        "why": "'It was the number of customers.'"
+       },
+       {
+        "n": 25,
+        "q": "How will the students probably fund the business?",
+        "options": [
+         "A a bank loan for the full amount",
+         "B investment from a relative",
+         "C a grant and a smaller loan"
+        ],
+        "answer": "C",
+        "why": "'A regional grant... and we could cover the rest with a smaller loan.' 'I'd go that way.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What is the students' position on each section of the plan? Choose five answers from A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "feeling confident"
+       },
+       {
+        "key": "B",
+        "text": "worried about legal rules"
+       },
+       {
+        "key": "C",
+        "text": "nearly complete"
+       },
+       {
+        "key": "D",
+        "text": "anxious, but getting help"
+       },
+       {
+        "key": "E",
+        "text": "not yet begun"
+       },
+       {
+        "key": "F",
+        "text": "to be removed"
+       },
+       {
+        "key": "G",
+        "text": "waiting for data"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "Marketing",
+        "answer": "A",
+        "why": "'I've done a module on it, so I'm quite confident.'"
+       },
+       {
+        "n": 27,
+        "q": "Staffing",
+        "answer": "B",
+        "why": "'I don't understand the rules on contracts and holiday pay.'"
+       },
+       {
+        "n": 28,
+        "q": "Suppliers",
+        "answer": "C",
+        "why": "'That's more or less finished.'"
+       },
+       {
+        "n": 29,
+        "q": "Cash flow forecast",
+        "answer": "D",
+        "why": "'The part we're dreading, but we've booked a session.'"
+       },
+       {
+        "n": 30,
+        "q": "Risk section",
+        "answer": "E",
+        "why": "'We haven't started it at all.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "A lecture on the psychology of colour.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "If you search for the psychology of colour, you'll be told with great confidence that red makes you hungry, blue makes you calm and yellow makes babies cry. My aim today is to separate what has reasonable evidence from what is mostly folklore."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with what colour is. Objects don't carry colour in the way they carry weight. They reflect certain wavelengths of light, and our brains construct the experience. That construction depends heavily on context. The same grey patch looks lighter against black than against white. And under different lighting, we still see a banana as yellow, because the brain corrects for the light source."
+     },
+     {
+      "s": "A",
+      "t": "This matters for the rest of the lecture, because it means that you can't study a colour in isolation. A red square on a laboratory screen is not the same experience as a red warning light, a red dress or a red pen mark on your essay. Each of those carries its own meaning, learned in its own situation."
+     },
+     {
+      "s": "A",
+      "t": "Now, emotional associations. Large surveys across many countries find some striking agreement. Red is linked with strong feelings, both love and anger. Blue is very often chosen as a favourite colour. But there are real differences too. White is associated with weddings in some places and with mourning in others. So any claim that a colour has one universal meaning should be treated with caution."
+     },
+     {
+      "s": "A",
+      "t": "Where do preferences come from? One influential proposal is that we like the colours of things that have been good for us. We like clear blues because they belong to clean water and fine skies, and we tend to dislike brownish greens that remind us of decay. It's an attractive theory because it explains why preferences can differ between people: each of us has a slightly different history."
+     },
+     {
+      "s": "A",
+      "t": "There are also differences with age. Infants look longer at some colours than others, but what a baby looks at is not necessarily what it likes, and preferences go on changing through childhood and adult life. Fashion plays a part too. A shade that seemed modern a generation ago may now look tired."
+     },
+     {
+      "s": "A",
+      "t": "What about effects on behaviour? Here the picture is much weaker. A well-known example is a particular shade of pink that was painted on the walls of holding cells in the United States, on the grounds that it reduced aggression. Early reports were enthusiastic. Later, better controlled studies found no lasting effect. The likely explanation is that any change of surroundings briefly affects mood."
+     },
+     {
+      "s": "A",
+      "t": "There has also been interest in sport. An analysis of combat events suggested that competitors wearing red won slightly more often. One explanation concerns the athletes themselves, but another concerns the referees, who may score a red competitor more generously. When researchers digitally changed the colours in video recordings, officials did indeed award more points to whoever appeared in red."
+     },
+     {
+      "s": "A",
+      "t": "I should add that the effect in sport is small. A skilled competitor in blue will still beat a weaker one in red. But in a close contest, where judgement is involved, a small bias could decide a medal, which is one argument for using electronic scoring."
+     },
+     {
+      "s": "A",
+      "t": "Colour certainly matters in marketing, though not in the simple way that's often claimed. No colour sells everything. What seems to matter is whether it suits the product and whether it helps people recognise the brand. A distinctive colour used consistently is valuable mainly because it is remembered."
+     },
+     {
+      "s": "A",
+      "t": "Then there's time of day. Light rich in blue wavelengths, such as daylight or many screens, tends to suppress the hormone that prepares us for sleep. Strictly speaking, this is an effect of light on the body clock rather than of seeing a colour we find blue, but it has practical consequences for hospitals and for anyone who reads in bed."
+     },
+     {
+      "s": "A",
+      "t": "So why do the myths persist? Partly because they're simple, and partly because so much early research was badly designed. Studies often compared colours that differed not only in hue but also in brightness and saturation, so it was impossible to know which mattered. More careful work controls all three."
+     },
+     {
+      "s": "A",
+      "t": "The sensible conclusion is that colour does influence us, but modestly, and in ways that depend on culture, experience and setting. If a designer tells you that one shade will transform your productivity, ask to see the evidence."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The psychology of colour",
+      "items": [
+       {
+        "n": 31,
+        "before": "Our perception of colour depends strongly on",
+        "after": "",
+        "answers": [
+         "context"
+        ],
+        "why": "'That construction depends heavily on context.'"
+       },
+       {
+        "n": 32,
+        "before": "White is linked with weddings in some cultures and with",
+        "after": "in others",
+        "answers": [
+         "mourning"
+        ],
+        "why": "'With mourning in others.'"
+       },
+       {
+        "n": 33,
+        "before": "One theory: we dislike colours that suggest",
+        "after": "",
+        "answers": [
+         "decay"
+        ],
+        "why": "'Brownish greens that remind us of decay.'"
+       },
+       {
+        "n": 34,
+        "before": "Pink paint was used in cells to reduce",
+        "after": "",
+        "answers": [
+         "aggression"
+        ],
+        "why": "'On the grounds that it reduced aggression.'"
+       },
+       {
+        "n": 35,
+        "before": "Sport: the advantage of wearing red may be caused partly by",
+        "after": "",
+        "answers": [
+         "referees",
+         "officials"
+        ],
+        "why": "'Another concerns the referees, who may score a red competitor more generously.'"
+       },
+       {
+        "n": 36,
+        "before": "Marketing: a colour should suit the",
+        "after": "",
+        "answers": [
+         "product"
+        ],
+        "why": "'Whether it suits the product.'"
+       },
+       {
+        "n": 37,
+        "before": "It should also help people to recognise the",
+        "after": "",
+        "answers": [
+         "brand"
+        ],
+        "why": "'Helps people recognise the brand.'"
+       },
+       {
+        "n": 38,
+        "before": "Blue-rich light affects the hormone that prepares us for",
+        "after": "",
+        "answers": [
+         "sleep"
+        ],
+        "why": "'The hormone that prepares us for sleep.'"
+       },
+       {
+        "n": 39,
+        "before": "Early studies failed to separate hue from",
+        "after": "and saturation",
+        "answers": [
+         "brightness"
+        ],
+        "why": "'Differed not only in hue but also in brightness and saturation.'"
+       },
+       {
+        "n": 40,
+        "before": "Claims of large effects on",
+        "after": "should be questioned",
+        "answers": [
+         "productivity"
+        ],
+        "why": "'One shade will transform your productivity, ask to see the evidence.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "A history of clocks and timekeeping",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For most of the human past, time was something read from the sky. The rising and setting of the sun marked the day, the phases of the moon suggested the month, and the return of particular stars announced the season. The first devices for dividing the day into smaller parts exploited the same source. A stick planted in the ground casts a shadow that shortens and lengthens, and the sundials of ancient Egypt refined this principle. Their weakness was obvious: they were useless at night and in cloudy weather. The length of an hour also varied, since daylight was commonly divided into twelve parts whatever the season, so that a summer hour was considerably longer than a winter one. For farmers and priests this was no great hardship, because their work followed the light in any case."
+     },
+     {
+      "label": "B",
+      "text": "Water offered an alternative. In a simple water clock, liquid drips from one vessel through a small hole, and the level marks the passing hours. Such clocks were used in Athens to limit the length of speeches in law courts. Chinese engineers built far more elaborate versions, including an astronomical clock tower completed in the late eleventh century, in which a large water wheel drove models of the heavens and figures that struck bells. Water, however, flows at a rate that changes with temperature, and it freezes in a hard winter. People also tried sand in glasses and marked candles that burned down at a steady rate, both of which were handy for measuring a short interval but of little use for telling the time of day."
+     },
+     {
+      "label": "C",
+      "text": "The mechanical clock appeared in Europe in the late thirteenth century, probably in religious communities that needed to know when to pray. It was driven by a falling weight, and its crucial part was the escapement, a mechanism that lets the weight drop in small, regular steps and produces the familiar ticking sound. Early examples often had no face or hands at all, but simply rang a bell; the English word clock is related to words for bell in other European languages. They could lose or gain a quarter of an hour in a day and had to be reset frequently by reference to the sun. Even so, the public clock on a church or town hall changed daily life. Markets could open at a stated hour, and workers could be expected to arrive at one."
+     },
+     {
+      "label": "D",
+      "text": "A great improvement followed in 1656, when the Dutch scientist Christiaan Huygens built the first pendulum clock. Galileo had earlier observed that a swinging weight takes almost the same time for each swing, whether the swing is large or small. By using this regular motion to control the escapement, Huygens reduced the daily error to less than a minute, and later refinements brought it down to a few seconds. For the first time it became worthwhile to add a minute hand. Pendulum clocks in tall wooden cases soon became prized possessions in prosperous households."
+     },
+     {
+      "label": "E",
+      "text": "At sea the problem was different. Sailors could find their latitude from the sun or stars, but to find longitude they needed to know the time at a fixed reference point, and a pendulum could not swing steadily on a rolling ship. Changes of temperature and damp upset other kinds of mechanism, and mistakes in position led to wrecks and great loss of life. In 1714 the British government offered a large reward for a solution. A self-taught clockmaker from Yorkshire, John Harrison, spent decades on the task. His most successful instrument, completed in 1759, resembled a large pocket watch. On a voyage to Jamaica it lost only a few seconds, although Harrison had to struggle for years to receive his full payment."
+     },
+     {
+      "label": "F",
+      "text": "Until the nineteenth century each town kept its own time, set by the sun, so that noon in one place arrived several minutes before noon in another. This mattered little when travel was slow, but it caused confusion and even danger once trains ran between cities. British railway companies adopted a single standard time in the 1840s, and in 1884 an international conference agreed that the line through Greenwich should be the starting point for measuring longitude, which encouraged the spread of time zones. Not every country adopted the system at once, and some kept their own local standards for decades."
+     },
+     {
+      "label": "G",
+      "text": "The twentieth century brought timekeepers with no swinging parts. In a quartz clock, an electric current makes a tiny crystal vibrate many thousands of times a second. Atomic clocks, first made practical in the 1950s, count the oscillations associated with atoms of caesium, and the best modern instruments would not lose a second in many millions of years. Satellite navigation depends on them entirely. The effort to measure time, which began with a shadow, now underpins the systems that tell us where we are."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts it, or NOT GIVEN if there is no information on this.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Egyptian sundials could be used in all weather conditions.",
+        "answer": "FALSE",
+        "why": "Paragraph A: they were useless at night and in cloudy weather."
+       },
+       {
+        "n": 2,
+        "q": "Water clocks were used in Athenian courts to control how long people spoke.",
+        "answer": "TRUE",
+        "why": "Paragraph B: 'to limit the length of speeches in law courts'."
+       },
+       {
+        "n": 3,
+        "q": "The Chinese clock tower was destroyed by fire.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph B describes the tower but not what happened to it."
+       },
+       {
+        "n": 4,
+        "q": "The first mechanical clocks all had faces with hands.",
+        "answer": "FALSE",
+        "why": "Paragraph C: early examples often had no face or hands."
+       },
+       {
+        "n": 5,
+        "q": "Galileo built a working pendulum clock before Huygens did.",
+        "answer": "FALSE",
+        "why": "Paragraph D: Huygens built the first; Galileo had observed the swing."
+       },
+       {
+        "n": 6,
+        "q": "Harrison received no formal training as a clockmaker.",
+        "answer": "TRUE",
+        "why": "Paragraph E: 'A self-taught clockmaker'."
+       },
+       {
+        "n": 7,
+        "q": "Passengers objected when railway time was introduced.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F mentions adoption but no reaction from passengers."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Answer the questions. Write NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "layout": "short",
+      "items": [
+       {
+        "n": 8,
+        "before": "Which part of a mechanical clock controls the fall of the weight?",
+        "after": "",
+        "answers": [
+         "escapement",
+         "the escapement"
+        ],
+        "why": "Paragraph C: 'its crucial part was the escapement'."
+       },
+       {
+        "n": 9,
+        "before": "What was the Dutch inventor's new clock regulated by?",
+        "after": "",
+        "answers": [
+         "pendulum",
+         "a pendulum",
+         "swinging weight"
+        ],
+        "why": "Paragraph D: 'the first pendulum clock'."
+       },
+       {
+        "n": 10,
+        "before": "What did sailors need clocks to help them calculate?",
+        "after": "",
+        "answers": [
+         "longitude",
+         "their longitude"
+        ],
+        "why": "Paragraph E: to find longitude."
+       },
+       {
+        "n": 11,
+        "before": "Which form of transport made local times a problem?",
+        "after": "",
+        "answers": [
+         "trains",
+         "train",
+         "railways",
+         "railway"
+        ],
+        "why": "Paragraph F: 'once trains ran between cities'."
+       },
+       {
+        "n": 12,
+        "before": "What vibrates inside a quartz clock?",
+        "after": "",
+        "answers": [
+         "crystal",
+         "a crystal",
+         "tiny crystal"
+        ],
+        "why": "Paragraph G: 'a tiny crystal vibrate'."
+       },
+       {
+        "n": 13,
+        "before": "Atoms of which element are used in atomic clocks?",
+        "after": "",
+        "answers": [
+         "caesium",
+         "cesium"
+        ],
+        "why": "Paragraph G: 'atoms of caesium'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "How desalination works",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "About ninety-seven per cent of the water on Earth is salty, and much of the rest is locked in ice. For coastal regions with little rain and growing populations, the sea is therefore a tempting source of supply. Desalination, the removal of dissolved salts, is not a new ambition. Sailors long ago boiled seawater and caught the steam in sponges or cloths, and larger ships later carried stills. On dry islands and in desert ports, small distilling works supplied a few thousand people at considerable expense. What is new is the scale: many thousands of plants now operate around the world, and some cities, particularly in the Middle East, rely on them for most of their drinking water."
+     },
+     {
+      "label": "B",
+      "text": "The older family of methods is thermal. Water is heated until it evaporates, leaving the salt behind, and the vapour is then cooled so that it condenses as fresh water. Doing this once uses a great deal of energy, so industrial plants repeat it in a series of chambers. In multi-stage flash distillation, hot seawater enters a chamber held at reduced pressure, where part of it instantly boils, or flashes, into steam. The remainder passes to the next chamber, where the pressure is lower still. Heat released as the steam condenses is used to warm the incoming water. Such plants are robust and cope well with very salty or dirty water, and they are often built beside power stations so that they can use heat that would otherwise be wasted. Their drawback is size: they are expensive to build and can take years to plan and construct, and they are usually designed to run steadily rather than to be switched on and off."
+     },
+     {
+      "label": "C",
+      "text": "Most new plants use a different method, reverse osmosis. In ordinary osmosis, water moves through a thin barrier from a weak solution towards a stronger one. By applying high pressure to the salty side, engineers force water in the opposite direction, through a membrane whose pores are so fine that water molecules pass while most salt ions do not. The process needs no boiling and uses considerably less energy than thermal distillation. Since the 1970s, better membranes and devices that recover pressure from the outgoing stream have cut its consumption dramatically. Plants of this kind are also modular. Membranes are rolled into long tubes, and capacity can be increased by adding more of them, which makes the method suitable for a small village as well as a large city. It is used too for brackish water from wells and estuaries, which contains less salt than the sea and therefore needs less pressure."
+     },
+     {
+      "label": "D",
+      "text": "The membranes are delicate, however, and much of the engineering in a modern plant happens before the water reaches them. Intake pipes are designed to draw water in slowly, to avoid trapping fish. The water is screened and filtered to remove sand, algae and organic matter, and chemicals may be added to stop minerals forming a crust. Without such pretreatment, the membranes quickly become fouled and must be cleaned or replaced."
+     },
+     {
+      "label": "E",
+      "text": "The product that emerges is, if anything, too pure. It lacks the calcium and magnesium that give water its taste, and it can corrode metal pipes. Before distribution it is therefore treated by adding minerals, often by passing it over crushed limestone, and it is disinfected."
+     },
+     {
+      "label": "F",
+      "text": "The chief objections concern energy and waste. Even the most efficient plant uses far more power than treating water from a river, and where that power comes from fossil fuels it adds to the emissions that are making some regions drier. Then there is the brine, the concentrated salty liquid left over, of which roughly a litre or more is produced for every litre of fresh water. Returned carelessly to the sea, it sinks and can harm life on the seabed. Operators can reduce the damage by mixing it with other water or releasing it through nozzles in places with strong currents, and researchers are investigating whether useful minerals can be extracted from it. Inland plants face a harder problem, since they have no ocean to receive the waste and may have to store it in shallow ponds until the water evaporates."
+     },
+     {
+      "label": "G",
+      "text": "For these reasons many planners regard desalination as one tool among several. Repairing leaking pipes, reusing treated wastewater and encouraging households to use less are often cheaper. These measures also take effect more quickly and use little additional energy. Yet in a severe drought, a supply that does not depend on rain has an obvious attraction. Some cities keep plants idle in wet years as a form of insurance, which is costly, but less costly than running out."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Which method, stage or product is described by each statement? Choose A, B, C or D. You may use any letter more than once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "thermal distillation"
+       },
+       {
+        "key": "B",
+        "text": "reverse osmosis"
+       },
+       {
+        "key": "C",
+        "text": "pretreatment"
+       },
+       {
+        "key": "D",
+        "text": "final treatment before distribution"
+       }
+      ],
+      "reuse": true,
+      "items": [
+       {
+        "n": 14,
+        "q": "It often makes use of surplus heat from electricity generation.",
+        "answer": "A",
+        "why": "Paragraph B: built beside power stations to use waste heat."
+       },
+       {
+        "n": 15,
+        "q": "It depends on pressure to push water through a barrier.",
+        "answer": "B",
+        "why": "Paragraph C: high pressure forces water through a membrane."
+       },
+       {
+        "n": 16,
+        "q": "It protects a sensitive component from becoming blocked.",
+        "answer": "C",
+        "why": "Paragraph D: prevents membranes becoming fouled."
+       },
+       {
+        "n": 17,
+        "q": "It puts back substances that have been removed.",
+        "answer": "D",
+        "why": "Paragraph E: minerals are added."
+       },
+       {
+        "n": 18,
+        "q": "It manages well with water that is extremely salty.",
+        "answer": "A",
+        "why": "Paragraph B: thermal plants cope well with very salty water."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 19,
+        "before": "In the past, sailors collected steam from boiled seawater using cloths or",
+        "after": "",
+        "answers": [
+         "sponges"
+        ],
+        "why": "Paragraph A: 'in sponges or cloths'."
+       },
+       {
+        "n": 20,
+        "before": "In flash distillation, each chamber has a lower",
+        "after": "than the one before.",
+        "answers": [
+         "pressure"
+        ],
+        "why": "Paragraph B: 'the pressure is lower still'."
+       },
+       {
+        "n": 21,
+        "before": "Better",
+        "after": "and pressure recovery have helped reverse osmosis to use less energy.",
+        "answers": [
+         "membranes"
+        ],
+        "why": "Paragraph C: 'better membranes and devices that recover pressure... have cut its consumption dramatically'."
+       },
+       {
+        "n": 22,
+        "before": "Desalinated water may be run over",
+        "after": "to add minerals.",
+        "answers": [
+         "limestone"
+        ],
+        "why": "Paragraph E: 'crushed limestone'."
+       },
+       {
+        "n": 23,
+        "before": "The salty liquid left after the process is known as",
+        "after": "",
+        "answers": [
+         "brine"
+        ],
+        "why": "Paragraph F: 'the brine'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 24,
+        "q": "Why are intake pipes designed to take in water slowly?",
+        "options": [
+         "A to save energy",
+         "B to protect marine animals",
+         "C to allow chemicals to mix",
+         "D to reduce corrosion"
+        ],
+        "answer": "B",
+        "why": "Paragraph D: 'to avoid trapping fish'."
+       },
+       {
+        "n": 25,
+        "q": "What does the writer say about brine?",
+        "options": [
+         "A It can damage sea life if it is not released with care.",
+         "B It is now usually sold for its minerals.",
+         "C Less of it is produced than of fresh water.",
+         "D It floats on the surface."
+        ],
+        "answer": "A",
+        "why": "Paragraph F: it sinks and can harm life on the seabed."
+       },
+       {
+        "n": 26,
+        "q": "Why do some cities maintain plants that they are not using?",
+        "options": [
+         "A It is cheaper than repairing pipes.",
+         "B The law requires it.",
+         "C It guards against future drought.",
+         "D The plants cannot be restarted otherwise."
+        ],
+        "answer": "C",
+        "why": "Paragraph G: 'as a form of insurance'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Should historic buildings be modernised?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "An old railway warehouse stands empty. Its brick walls are thick, its iron columns handsome, its windows small and draughty. Someone proposes turning it into flats, which will mean cutting larger openings, adding a floor to the roof and lining the walls with insulation. Objections arrive within a week. The building, say the objectors, is part of our history and should be left as it is. I understand the feeling, but I think it mistakes what we are trying to preserve. A building is not a painting. It was made to be occupied, and its value lies partly in the fact that people go on occupying it."
+     },
+     {
+      "label": "B",
+      "text": "Few buildings that we now admire have come down to us unchanged. A medieval church may have a tower from one century, windows from another and a heating system from our own. Houses were extended, divided and rearranged by every generation that lived in them. The idea that there is a single authentic state to which a structure belongs, and which we are duty bound to freeze, is relatively recent, and it is difficult to apply with any consistency. Which moment should we choose? To remove every later addition would destroy much that is interesting, and to keep every one would mean defending the cheap partitions of last decade along with the carved doorway of three centuries ago."
+     },
+     {
+      "label": "C",
+      "text": "The practical case for change is stronger still. A building without a use is a building in danger. Roofs leak, timbers rot and vandals move in, and the owner who is forbidden to adapt a property may simply wait for it to fall down. Rent from tenants, by contrast, pays for repairs. Conversion also saves the large quantity of energy and materials already contained in the walls, which demolition and rebuilding would throw away. Those who care about heritage should therefore welcome new uses, including some that the original builders would have found bewildering. Old chapels have become libraries, pumping stations have become restaurants and grain stores have become galleries, and most of them would otherwise be heaps of brick."
+     },
+     {
+      "label": "D",
+      "text": "Comfort matters too, although it is sometimes treated as a vulgar concern. People who live or work in old buildings are entitled to be warm, to reach the upper floors if they use a wheelchair and to get out safely in a fire. A lift or a second staircase may spoil an elegant hall. Excluding part of the population from that hall for ever seems to me the greater fault. Good architects can often find a discreet position for a lift, but where they cannot, I would still rather have the lift."
+     },
+     {
+      "label": "E",
+      "text": "None of this licenses doing whatever a developer pleases. Much damage has been done in the name of improvement: decorative ceilings hidden above plasterboard, sound wooden windows replaced by plastic ones, facades kept as a thin mask while everything behind them is destroyed. Some alterations are also harmful for technical reasons. Old walls often absorb moisture and release it again, and sealing them with modern materials can trap damp and cause decay that was never there before. Good intentions are no substitute for understanding how a building works. This is why I would want any major scheme to begin with a proper survey by someone trained in traditional construction, paid for by the developer and published before permission is granted."
+     },
+     {
+      "label": "F",
+      "text": "What, then, should guide us? I would suggest two tests. The first is to identify what actually makes a particular place significant. It might be its outline on the skyline, the craftsmanship of one room or its connection with the working life of a district. Those features deserve firm protection, while the rest can be treated more freely. The second is to prefer changes that can be undone. A partition that can be removed in fifty years, leaving the original fabric intact, asks far less of the future than a wall knocked down. Neither test will settle every dispute, but both force the parties to say what they value and why, which is more than can be said for a simple rule that nothing may be touched."
+     },
+     {
+      "label": "G",
+      "text": "I am less persuaded by the common demand that new additions should imitate the old. A copy of a Victorian wing, built today with today's methods, usually looks slightly wrong and confuses anyone trying to read the history of the site. A frankly modern extension, if it is modest and well made, can sit beside the original with dignity and make clear which is which. That is a matter on which reasonable people differ, and local authorities are right to judge it case by case. What I would ask of them is consistency in the questions they put, even if the answers differ from street to street."
+     },
+     {
+      "label": "H",
+      "text": "There remain a few buildings so rare or so complete that they should be kept much as they are, as records of how people once lived. They are exceptions, and the public purse should support them. For the great majority, the choice is rarely between change and preservation. It is between careful change and slow ruin."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for each of paragraphs B to H from the list of headings.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why disuse is the real threat"
+       },
+       {
+        "key": "ii",
+        "text": "A preference for additions that look their age"
+       },
+       {
+        "key": "iii",
+        "text": "Change has always been normal"
+       },
+       {
+        "key": "iv",
+        "text": "The harm that poorly judged work can cause"
+       },
+       {
+        "key": "v",
+        "text": "Meeting the needs of the people inside"
+       },
+       {
+        "key": "vi",
+        "text": "Two principles for deciding"
+       },
+       {
+        "key": "vii",
+        "text": "A small group that should stay as they are"
+       },
+       {
+        "key": "viii",
+        "text": "The falling cost of restoration"
+       },
+       {
+        "key": "ix",
+        "text": "Lessons from other countries"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "why": "Buildings were altered by every generation."
+       },
+       {
+        "n": 28,
+        "q": "Paragraph C",
+        "answer": "i",
+        "why": "An unused building decays; use pays for repairs."
+       },
+       {
+        "n": 29,
+        "q": "Paragraph D",
+        "answer": "v",
+        "why": "Warmth, access and fire safety."
+       },
+       {
+        "n": 30,
+        "q": "Paragraph E",
+        "answer": "iv",
+        "why": "Damage done in the name of improvement."
+       },
+       {
+        "n": 31,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "why": "'I would suggest two tests.'"
+       },
+       {
+        "n": 32,
+        "q": "Paragraph G",
+        "answer": "ii",
+        "why": "A modern extension is better than imitation."
+       },
+       {
+        "n": 33,
+        "q": "Paragraph H",
+        "answer": "vii",
+        "why": "Rare or complete buildings are exceptions."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if it contradicts them, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+      "items": [
+       {
+        "n": 34,
+        "q": "Converting an old building avoids wasting energy and materials already used.",
+        "answer": "YES",
+        "why": "Paragraph C: conversion saves what demolition would throw away."
+       },
+       {
+        "n": 35,
+        "q": "Keeping an elegant hall unaltered is more important than giving everyone access.",
+        "answer": "NO",
+        "why": "Paragraph D: excluding people is 'the greater fault'."
+       },
+       {
+        "n": 36,
+        "q": "Owners of listed buildings should receive tax reductions.",
+        "answer": "NOT GIVEN",
+        "why": "No view on tax reductions is given."
+       },
+       {
+        "n": 37,
+        "q": "New extensions ought to copy the style of the original.",
+        "answer": "NO",
+        "why": "Paragraph G: the writer is not persuaded by this demand."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 38,
+        "q": "What point is made about old walls?",
+        "options": [
+         "A They are usually too weak for extra floors.",
+         "B Sealing them can create damp problems.",
+         "C They lose less heat than modern ones.",
+         "D They should be replaced if wet."
+        ],
+        "answer": "B",
+        "why": "Paragraph E: modern materials can trap damp."
+       },
+       {
+        "n": 39,
+        "q": "According to the writer, a reversible change is preferable because it",
+        "options": [
+         "A is cheaper to carry out.",
+         "B is easier to get approved.",
+         "C leaves later generations free to restore the original.",
+         "D looks more traditional."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: it leaves the fabric intact and asks less of the future."
+       },
+       {
+        "n": 40,
+        "q": "Which best describes the writer's overall view?",
+        "options": [
+         "A Historic buildings should generally be adapted, with care.",
+         "B Developers should decide how buildings are used.",
+         "C Only public money can save old buildings.",
+         "D Most old buildings are not worth keeping."
+        ],
+        "answer": "A",
+        "why": "Paragraph H: the choice is between careful change and slow ruin."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The pie charts show the sources of tourism revenue in one region in 2005 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "pie",
+    "title": "Sources of tourism revenue",
+    "xLabel": "Source",
+    "yLabel": "Share of revenue",
+    "unit": "%",
+    "categories": [
+     "Accommodation",
+     "Food and drink",
+     "Shopping",
+     "Transport",
+     "Attractions",
+     "Other"
+    ],
+    "series": [
+     {
+      "name": "2005",
+      "values": [
+       38,
+       22,
+       18,
+       12,
+       6,
+       4
+      ]
+     },
+     {
+      "name": "2020",
+      "values": [
+       30,
+       27,
+       11,
+       12,
+       16,
+       4
+      ]
+     }
+    ]
+   },
+   "model": "The two pie charts compare how one region earned money from tourism in 2005 and in 2020, divided into six categories.\n\nOverall, accommodation remained the largest source of income in both years, although its share fell. Food and drink and attractions became considerably more important, while shopping declined.\n\nIn 2005, accommodation accounted for 38% of tourism revenue, well ahead of food and drink at 22% and shopping at 18%. Transport contributed 12%, and attractions only 6%.\n\nFifteen years later, the proportion spent on accommodation had dropped to 30%, only slightly more than food and drink, which had risen to 27%. The most striking change was in attractions, whose share increased from 6% to 16%, overtaking both shopping and transport. In contrast, shopping fell from 18% to 11%. Transport was unchanged at 12%, and the remaining sources made up 4% in both years.\n\nIn short, spending shifted away from places to stay and goods to buy, and towards meals and activities. These figures show proportions only, so they do not indicate whether total revenue changed.",
+   "modelNotes": [
+    "Task Achievement: the overview states the biggest category and the main directions of change.",
+    "Task Achievement: all six categories are covered, with minor ones dealt with briefly.",
+    "Coherence and Cohesion: one paragraph per year, with comparisons made in the second.",
+    "Lexical Resource: accounted for, contributed, overtaking and shifted avoid repetition.",
+    "Grammatical Range and Accuracy: past perfect and relative clauses are used correctly."
+   ]
+  },
+  "task2": {
+   "prompt": "Governments should spend money on sport for ordinary people rather than on training elite athletes. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Public money for sport is limited, and there is a lively debate about whether it should support champions or the general population. I largely agree that community sport deserves the larger share, although I do not think that elite athletes should be abandoned.\n\nThe main reason for favouring ordinary people is that the benefits are so much wider. When a town has an affordable swimming pool, safe football pitches and well-lit paths, thousands of residents can exercise regularly. This can reduce conditions such as heart disease and diabetes, which are extremely expensive for health services to treat. Local clubs also give young people a productive way to spend their evenings and help neighbours to know one another. By contrast, training a single Olympic competitor may cost a great deal while directly improving the life of only that person.\n\nSupporters of elite funding argue that successful athletes inspire the nation and encourage participation. There is some truth in this, as tennis courts often become busier after a famous tournament. However, such enthusiasm tends to fade quickly, particularly if people find that facilities are expensive, crowded or far away. Inspiration is of little use without somewhere to play.\n\nThat said, I would not remove support for top performers altogether. International success can create pride and unity, and talented children from poor families might never reach their potential without grants. A sensible approach would be to fund them modestly and encourage private sponsors, which many famous athletes are able to attract.\n\nIn conclusion, I believe governments should give priority to everyday sport because it improves health and community life for the greatest number, while keeping a smaller budget for exceptional talent.",
+   "modelNotes": [
+    "Task Response: a clear position of partial agreement is stated at the start and kept to the end.",
+    "Task Response: the opposing view is addressed and answered with a reason.",
+    "Coherence and Cohesion: ideas progress logically, using by contrast, however and that said.",
+    "Lexical Resource: participation, potential, sponsors and priority are used accurately.",
+    "Grammatical Range and Accuracy: varied complex sentences with very few errors."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Can you tell me about your hometown?",
+    "sample": "It's a medium-sized town near the coast, mostly known for its fish market. It's quiet in winter and packed in summer."
+   },
+   {
+    "q": "Are you usually on time?",
+    "sample": "I'd like to say yes, and for work I am. With friends I'm often five minutes late, I'm afraid."
+   },
+   {
+    "q": "Do you wear a watch?",
+    "sample": "I do, though I check my phone just as often. The watch was a present, so I wear it partly for that reason."
+   },
+   {
+    "q": "How do you remember appointments?",
+    "sample": "I put everything into the calendar on my phone with a reminder. If I don't, it simply doesn't happen."
+   },
+   {
+    "q": "Is there a time of day you particularly like?",
+    "sample": "Early evening, I think. Work's finished, and there's still time to do something enjoyable."
+   },
+   {
+    "q": "Do you like going to the theatre?",
+    "sample": "Occasionally. I went to see a comedy last month and enjoyed it more than I'd expected."
+   },
+   {
+    "q": "Do you prefer coffee shops or eating at home?",
+    "sample": "Home most of the time, because it's cheaper. A cafe's nice when I want to meet someone without any fuss."
+   },
+   {
+    "q": "What colours do you like wearing?",
+    "sample": "Mostly dark blue and grey. They're easy to match, though my sister says I should be braver."
+   },
+   {
+    "q": "Is water expensive where you live?",
+    "sample": "Not very, as far as I know. We pay a monthly bill, and people only really think about it during dry summers."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a time when you were late for something important.",
+   "points": [
+    "what you were late for",
+    "why you were late",
+    "what happened as a result",
+    "and explain how you felt about it"
+   ],
+   "sample": "The occasion that springs to mind is a job interview I had a couple of years ago, for a position at a laboratory on the other side of the city. The interview was at ten, and I'd planned it all quite carefully. I'd checked the train times and allowed an extra twenty minutes, which I thought was generous. What I hadn't done was check whether there were engineering works that weekend, and of course this was a Monday when they were still going on. So my train stopped two stations early and everyone was told to get on a replacement bus. The bus was slow, the traffic was awful, and my phone battery was nearly flat. I managed to ring the company just before it died, and I explained what had happened to a very calm receptionist. I eventually arrived about twenty-five minutes late, rather red in the face. To my surprise, they'd simply moved another candidate forward and saw me afterwards. One of the interviewers even said she used the same line and sympathised. I actually got the job, although I don't think being late helped. At the time I felt sick with worry and pretty cross with myself. Looking back, I'm mostly grateful that I rang, because if I'd just turned up late without a word, I doubt they'd have been so understanding.",
+   "notes": [
+    "Tells a clear story with a beginning, problem and outcome.",
+    "Past perfect and third conditional show grammatical range.",
+    "Phrases such as springs to mind and rather red in the face sound natural.",
+    "Ends by reflecting on feelings, which covers the final point fully."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why is punctuality more important in some cultures than others?",
+    "sample": "It seems to depend on how time is viewed. Where schedules are tight and people travel by timetable, lateness disrupts others. In more relaxed settings, the relationship may matter more than the exact minute, so arriving a bit late isn't taken personally."
+   },
+   {
+    "q": "Is it ever acceptable to keep people waiting?",
+    "sample": "Sometimes, if there's a good reason and you let them know. A doctor who's running late because a patient needed extra care has my sympathy. What's harder to forgive is someone who does it habitually and never apologises."
+   },
+   {
+    "q": "How has technology changed the way people manage time?",
+    "sample": "We can coordinate much more precisely, which is handy. On the other hand, it's made people more casual about arrangements, because you can send a message at the last moment. I also think constant notifications eat into our time without our noticing."
+   },
+   {
+    "q": "Do people today feel more pressed for time than in the past?",
+    "sample": "Many certainly say so. Machines save hours of housework, yet work messages follow us home, and there are more things competing for our attention. So it may be less about hours and more about never really switching off."
+   },
+   {
+    "q": "Should schools teach children to manage their time?",
+    "sample": "I'd say yes, though mainly through practice. Giving pupils a project with several stages and letting them plan it is more useful than a lecture. They'll probably leave it late the first time, and that's a lesson in itself."
+   }
+  ]
+ }
+}

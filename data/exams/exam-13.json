@@ -1,0 +1,1720 @@
+{
+ "id": "exam-13",
+ "title": "Exam 13",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a student asking a bank employee about opening a student account.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Bank employee",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Student",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon. What can I do for you today?"
+     },
+     {
+      "s": "B",
+      "t": "Hi. I've just arrived to start a course, and I need to open a student account. Have I come to the right desk?"
+     },
+     {
+      "s": "A",
+      "t": "You certainly have. I'm Priya. I'll go through a few questions, and then we can talk about what the account includes. Is that all right?"
+     },
+     {
+      "s": "B",
+      "t": "Sure. I tried doing it online last night, but the form kept freezing on me."
+     },
+     {
+      "s": "A",
+      "t": "You're not the first to say that this week. It's usually quicker face to face anyway, and you can ask questions as we go."
+     },
+     {
+      "s": "B",
+      "t": "That's fine. I've got about half an hour before my next class."
+     },
+     {
+      "s": "A",
+      "t": "Plenty of time. What's your full name?"
+     },
+     {
+      "s": "B",
+      "t": "Daniel Okafor. Okafor is spelled O-K-A-F-O-R."
+     },
+     {
+      "s": "A",
+      "t": "Thank you, Daniel. And which institution are you studying at?"
+     },
+     {
+      "s": "B",
+      "t": "Northgate University."
+     },
+     {
+      "s": "A",
+      "t": "And your course? We need it because the length of the course decides how long the account stays a student account."
+     },
+     {
+      "s": "B",
+      "t": "Well, I originally applied for chemistry, but I changed at the last minute. I'm doing pharmacy."
+     },
+     {
+      "s": "A",
+      "t": "Pharmacy. So that's four years?"
+     },
+     {
+      "s": "B",
+      "t": "That's right."
+     },
+     {
+      "s": "A",
+      "t": "Lovely. Now I need an address. Where are you living at the moment?"
+     },
+     {
+      "s": "B",
+      "t": "I'm in a student residence, but only until the end of the month. After that I'm moving into a shared house."
+     },
+     {
+      "s": "A",
+      "t": "We'd better use the new one, then, so your card doesn't go astray."
+     },
+     {
+      "s": "B",
+      "t": "Okay. It's thirty seven Linden Road. Linden is spelled L-I-N-D-E-N."
+     },
+     {
+      "s": "A",
+      "t": "Linden Road, number thirty seven. And a phone number?"
+     },
+     {
+      "s": "B",
+      "t": "I haven't got a local number yet. Can I give you my email?"
+     },
+     {
+      "s": "A",
+      "t": "That's fine for now. You can add a number later through the app. Next, identification. Have you brought your passport?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, here it is. I've also got my driving licence."
+     },
+     {
+      "s": "A",
+      "t": "The passport's enough for identity. What I also need is proof that you're studying. A student card would do."
+     },
+     {
+      "s": "B",
+      "t": "I don't get my card until next week. Would the offer letter be all right?"
+     },
+     {
+      "s": "A",
+      "t": "I'm afraid an offer only shows you were invited. We need an enrolment letter, which shows you've actually registered."
+     },
+     {
+      "s": "B",
+      "t": "I can print an enrolment letter from the student website."
+     },
+     {
+      "s": "A",
+      "t": "Perfect. Bring that in and we're set. Now, how much do you expect to pay in each month? It doesn't have to be exact."
+     },
+     {
+      "s": "B",
+      "t": "My parents send me 800, and I'm hoping to earn about another three hundred working in a cafe. But I can't count on the job yet, so just put 800."
+     },
+     {
+      "s": "A",
+      "t": "800 it is. Let me tell you about the features. There's no monthly fee for as long as you're a student."
+     },
+     {
+      "s": "B",
+      "t": "And is there an overdraft?"
+     },
+     {
+      "s": "A",
+      "t": "You can apply for one. In the first year the limit is 500 pounds, interest free. It goes up to a thousand in later years, but not straight away."
+     },
+     {
+      "s": "B",
+      "t": "500 is probably plenty. I saw a poster about a free gift for new students. Is that still going?"
+     },
+     {
+      "s": "A",
+      "t": "It is. Last year we offered a cinema pass, but this year it's a railcard, which gives you a third off most train tickets."
+     },
+     {
+      "s": "B",
+      "t": "Oh, that's really useful. My family are a long way away."
+     },
+     {
+      "s": "A",
+      "t": "Good. Now, your debit card will come by post."
+     },
+     {
+      "s": "B",
+      "t": "Could I pick it up here instead? Post goes missing in shared houses."
+     },
+     {
+      "s": "A",
+      "t": "We can't hand cards over at the counter, but we can send it to this branch in a sealed envelope. Actually, no, that service stopped recently. It'll have to be posted. It usually takes five working days, and the number you need to use it arrives separately."
+     },
+     {
+      "s": "B",
+      "t": "That's a bit of a worry. Could I let you know if it hasn't turned up?"
+     },
+     {
+      "s": "A",
+      "t": "Please do. If it isn't there after a week, call us and we'll cancel it and send another."
+     },
+     {
+      "s": "B",
+      "t": "All right. What about sending money abroad? I might need to send some to my sister."
+     },
+     {
+      "s": "A",
+      "t": "You can do that online. There's a fee for each transfer, but it's lower if you do it in the app than at the counter."
+     },
+     {
+      "s": "B",
+      "t": "I'll use the app. Is there anything else I should watch out for?"
+     },
+     {
+      "s": "A",
+      "t": "Using the card at machines overseas can be expensive, so check the charges before you travel. And never tell anyone your number, even someone who says they're calling from the bank."
+     },
+     {
+      "s": "B",
+      "t": "Got it. I'll be back with that letter tomorrow."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Student account application",
+      "items": [
+       {
+        "n": 1,
+        "before": "Name: Daniel",
+        "after": "",
+        "answers": [
+         "okafor"
+        ],
+        "why": "'Okafor is spelled O-K-A-F-O-R.'"
+       },
+       {
+        "n": 2,
+        "before": "Course:",
+        "after": "",
+        "answers": [
+         "pharmacy"
+        ],
+        "why": "He applied for chemistry but says 'I'm doing pharmacy'."
+       },
+       {
+        "n": 3,
+        "before": "Address: 37",
+        "after": "Road",
+        "answers": [
+         "linden"
+        ],
+        "why": "'It's thirty seven Linden Road. Linden is spelled L-I-N-D-E-N.'"
+       },
+       {
+        "n": 4,
+        "before": "Proof of study needed:",
+        "after": "letter",
+        "answers": [
+         "enrolment",
+         "enrollment"
+        ],
+        "why": "An offer letter is not enough: 'We need an enrolment letter.'"
+       },
+       {
+        "n": 5,
+        "before": "Expected monthly payments in: £",
+        "after": "",
+        "answers": [
+         "800"
+        ],
+        "why": "The cafe job is uncertain, so 'just put 800'."
+       },
+       {
+        "n": 6,
+        "before": "First-year overdraft limit: £",
+        "after": "",
+        "answers": [
+         "500"
+        ],
+        "why": "'In the first year the limit is 500 pounds.'"
+       },
+       {
+        "n": 7,
+        "before": "Free gift this year: a",
+        "after": "",
+        "answers": [
+         "railcard"
+        ],
+        "why": "Last year it was a cinema pass, 'but this year it's a railcard'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 8,
+        "q": "How will Daniel receive his debit card?",
+        "options": [
+         "A by post to his home",
+         "B at the counter",
+         "C at the branch in a sealed envelope"
+        ],
+        "answer": "A",
+        "why": "The branch service stopped, so 'It'll have to be posted.'"
+       },
+       {
+        "n": 9,
+        "q": "Sending money abroad is cheaper if it is done",
+        "options": [
+         "A at the counter.",
+         "B by telephone.",
+         "C in the app."
+        ],
+        "answer": "C",
+        "why": "'It's lower if you do it in the app than at the counter.'"
+       },
+       {
+        "n": 10,
+        "q": "What does the employee warn Daniel to check before travelling?",
+        "options": [
+         "A the exchange rate",
+         "B the charges for using machines overseas",
+         "C the expiry date of his card"
+        ],
+        "answer": "B",
+        "why": "'Using the card at machines overseas can be expensive, so check the charges.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear an organiser giving information to students at the start of a careers fair.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Organiser",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hi everybody, and welcome to this year's careers fair. My name is Marcus, and I work in the university's careers service. Before you head in, I'd like to take a few minutes to explain how today is organised, so that you can make the most of it."
+     },
+     {
+      "s": "A",
+      "t": "Please take a floor plan from the table by the door as you go in. It shows where each stand is, and there are volunteers in green shirts who can point you in the right direction if you get lost."
+     },
+     {
+      "s": "A",
+      "t": "First, some background. We've held this fair every spring for over a decade. Last year we had about sixty employers, and this year we have more than ninety. That isn't because we've moved somewhere bigger, although I know some of you heard that we were going to. We're still in the sports hall. The difference is that we're now spreading things across the neighbouring rooms as well."
+     },
+     {
+      "s": "A",
+      "t": "You'll find a real mix this year. There are the big engineering and finance firms that come every time, but also a good number of charities, local councils and small companies that you may never have heard of. Do talk to the smaller ones. They often have more varied jobs on offer, and there's usually a shorter queue."
+     },
+     {
+      "s": "A",
+      "t": "If there's one piece of advice I'd give you, it's this. Don't try to visit every stand. People who do that end up with a bag full of leaflets and no real conversations. It's much better to pick five or six organisations in advance and prepare a question for each. You'll find the list of employers in the app."
+     },
+     {
+      "s": "A",
+      "t": "And make it a good question. Asking what a company does tells them you haven't looked. Asking what a new starter did in their first month shows that you're interested, and the answer is far more useful to you."
+     },
+     {
+      "s": "A",
+      "t": "Many of you have asked whether you should bring a CV. You can, but most recruiters prefer not to collect paper these days. What they do want is for you to scan the code on their stand, which sends them your details."
+     },
+     {
+      "s": "A",
+      "t": "So it's worth making sure your online profile is up to date before you go round. It only takes a few minutes, and you can do it on your phone while you're waiting."
+     },
+     {
+      "s": "A",
+      "t": "Dress is relaxed. You certainly don't need a suit. Just look as though you've made a bit of an effort."
+     },
+     {
+      "s": "A",
+      "t": "The fair runs from ten until four. It's usually packed around lunchtime, between twelve and two. If you'd like a proper conversation, I'd come in the last hour, when the crowds have thinned out. The opening hour is busier than you might expect, because everyone has the same idea about getting here early."
+     },
+     {
+      "s": "A",
+      "t": "Two other things before I describe the rooms. Please don't eat in the sports hall, because we're not allowed to by the building managers. There's a cafe by the front doors. And if you have a few minutes on your way out, fill in our feedback form. Everyone who does will be entered in a draw to win a tablet computer. We used to give away book vouchers, but not many people seemed interested in those."
+     },
+     {
+      "s": "A",
+      "t": "Now let me tell you what's happening in each of the rooms. The Blue Room, which is just on your left, is where you can have your CV looked at. Our advisers will give you fifteen minutes each. In previous years this room was used for practice interviews, but those have moved."
+     },
+     {
+      "s": "A",
+      "t": "The practice interviews are now in the Green Room. You do need to book a slot, and they fill up quickly."
+     },
+     {
+      "s": "A",
+      "t": "Next, the Gallery, upstairs. A photographer will be there all day, taking portraits that you can use on your professional profile. It's free, which I think is a pretty good deal."
+     },
+     {
+      "s": "A",
+      "t": "There's no need to book for that one. Just go up, but expect a short wait, and maybe check your hair in a window first."
+     },
+     {
+      "s": "A",
+      "t": "The Library Annexe is where employers are giving short talks. There's one every half hour. You might think that's where you'd find information about further study, but postgraduate advice has its own area."
+     },
+     {
+      "s": "A",
+      "t": "That area is the Courtyard. Staff from several departments will be there to answer questions about master's degrees and funding."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the Red Room. If you're thinking of starting a business of your own, that's the place for you. Some recent graduates will talk about how they got going, and what they wish they'd known."
+     },
+     {
+      "s": "A",
+      "t": "They're very honest about the mistakes, which I think is the most valuable part."
+     },
+     {
+      "s": "A",
+      "t": "Right, that's everything from me. The doors are opening now. Good luck."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why are there more employers this year?",
+        "options": [
+         "A The fair has moved to a larger building.",
+         "B Additional rooms are being used.",
+         "C The fair now lasts longer."
+        ],
+        "answer": "B",
+        "why": "'We're now spreading things across the neighbouring rooms as well.'"
+       },
+       {
+        "n": 12,
+        "q": "What does Marcus advise students to do?",
+        "options": [
+         "A collect as many leaflets as possible",
+         "B visit every stand briefly",
+         "C choose a few employers beforehand"
+        ],
+        "answer": "C",
+        "why": "'It's much better to pick five or six organisations in advance.'"
+       },
+       {
+        "n": 13,
+        "q": "How do most recruiters want to receive students' details?",
+        "options": [
+         "A on paper",
+         "B by scanning a code",
+         "C by email after the fair"
+        ],
+        "answer": "B",
+        "why": "They want you 'to scan the code on their stand'."
+       },
+       {
+        "n": 14,
+        "q": "When does Marcus recommend coming for a long conversation?",
+        "options": [
+         "A at the start",
+         "B at lunchtime",
+         "C in the final hour"
+        ],
+        "answer": "C",
+        "why": "'I'd come in the last hour, when the crowds have thinned out.'"
+       },
+       {
+        "n": 15,
+        "q": "What can students win by completing the feedback form?",
+        "options": [
+         "A a tablet computer",
+         "B a book voucher",
+         "C a free photograph"
+        ],
+        "answer": "A",
+        "why": "They are 'entered in a draw to win a tablet computer'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What can students do in each room? Choose your answers from the box and write the correct letter, A to G, next to Questions 16 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "have a CV checked"
+       },
+       {
+        "key": "B",
+        "text": "practise for an interview"
+       },
+       {
+        "key": "C",
+        "text": "have a photograph taken"
+       },
+       {
+        "key": "D",
+        "text": "listen to employer presentations"
+       },
+       {
+        "key": "E",
+        "text": "ask about further study"
+       },
+       {
+        "key": "F",
+        "text": "learn about setting up a business"
+       },
+       {
+        "key": "G",
+        "text": "find out about working abroad"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "Blue Room",
+        "answer": "A",
+        "why": "'The Blue Room ... is where you can have your CV looked at.'"
+       },
+       {
+        "n": 17,
+        "q": "Gallery",
+        "answer": "C",
+        "why": "'A photographer will be there all day, taking portraits.'"
+       },
+       {
+        "n": 18,
+        "q": "Library Annexe",
+        "answer": "D",
+        "why": "'The Library Annexe is where employers are giving short talks.'"
+       },
+       {
+        "n": 19,
+        "q": "Courtyard",
+        "answer": "E",
+        "why": "Staff there answer 'questions about master's degrees and funding'."
+       },
+       {
+        "n": 20,
+        "q": "Red Room",
+        "answer": "F",
+        "why": "It is for those 'thinking of starting a business of your own'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two engineering students, Hannah and Raj, reviewing their footbridge design with their tutor.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Hannah",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Raj",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Right, let's look at this footbridge. Talk me through where you've got to since the last review."
+     },
+     {
+      "s": "B",
+      "t": "We've settled on a steel arch over the canal, with the deck hung from it on thin rods. The span is thirty four metres."
+     },
+     {
+      "s": "A",
+      "t": "And who's it for? Remind me."
+     },
+     {
+      "s": "C",
+      "t": "Pedestrians and cyclists. It links the new housing on the north bank with the school and the station on the south side, so it'll be busy first thing in the morning and again mid afternoon."
+     },
+     {
+      "s": "A",
+      "t": "Keep that pattern in mind. It matters for what we're about to discuss."
+     },
+     {
+      "s": "A",
+      "t": "Last time you were keen on a simple beam. What changed your minds?"
+     },
+     {
+      "s": "C",
+      "t": "The cost came out about the same, so it wasn't that. The beam would have needed to be so deep that there wasn't enough headroom for boats underneath."
+     },
+     {
+      "s": "B",
+      "t": "And the council's brief insists on keeping the navigation channel clear."
+     },
+     {
+      "s": "A",
+      "t": "Good. That's a proper reason. It's much stronger than saying the arch looks nicer, which I seem to remember was mentioned."
+     },
+     {
+      "s": "C",
+      "t": "That was me. I still think it does."
+     },
+     {
+      "s": "A",
+      "t": "It may well. Now, what's worrying you?"
+     },
+     {
+      "s": "B",
+      "t": "Vibration. Because the deck is so light, our model suggests that a group of people walking in step could make it bounce."
+     },
+     {
+      "s": "A",
+      "t": "How do you propose to deal with that?"
+     },
+     {
+      "s": "C",
+      "t": "I wanted to make the deck heavier, with a concrete slab."
+     },
+     {
+      "s": "B",
+      "t": "But that increases the load on the foundations, and the ground beside the canal is soft. So we're going to fit dampers under the deck instead. They're small, and they can be tuned after construction."
+     },
+     {
+      "s": "A",
+      "t": "Sensible. Though you should allow for someone actually measuring the movement once it's built."
+     },
+     {
+      "s": "B",
+      "t": "We've put a line about that in the report. We'd recommend testing it with a group of volunteers before it opens to the public."
+     },
+     {
+      "s": "A",
+      "t": "Good. Make sure you say who pays for it, too, because tests that nobody has budgeted for tend not to happen."
+     },
+     {
+      "s": "A",
+      "t": "What about your loading calculations? I had some comments."
+     },
+     {
+      "s": "C",
+      "t": "You said we'd only looked at the bridge when it was evenly full of people."
+     },
+     {
+      "s": "A",
+      "t": "Yes. An arch can behave quite badly when one half is loaded and the other is empty. Have you checked that?"
+     },
+     {
+      "s": "B",
+      "t": "Not yet. We've done the wind loading, and the temperature effects, but not that."
+     },
+     {
+      "s": "A",
+      "t": "Do it before anything else."
+     },
+     {
+      "s": "C",
+      "t": "Would a day or two be enough?"
+     },
+     {
+      "s": "A",
+      "t": "For a first pass, yes. If the results surprise you, you may need thicker sections, and that will change your cost estimate, so leave yourselves some time."
+     },
+     {
+      "s": "A",
+      "t": "Now, the drawings. There are two things I want added."
+     },
+     {
+      "s": "C",
+      "t": "The dimensions are all there."
+     },
+     {
+      "s": "A",
+      "t": "They are, and the materials list is fine. What I can't find is any drawing of how water drains off the deck. Standing water is what ruins steel bridges. And I'd like a view showing the ramps, because a wheelchair user has to get up to deck level somehow."
+     },
+     {
+      "s": "B",
+      "t": "We've calculated the ramp slope."
+     },
+     {
+      "s": "A",
+      "t": "Then draw it. A marker shouldn't have to take your word for it. What about maintenance?"
+     },
+     {
+      "s": "C",
+      "t": "The rods can be replaced one at a time without closing the bridge."
+     },
+     {
+      "s": "A",
+      "t": "Is that in the report?"
+     },
+     {
+      "s": "C",
+      "t": "Not yet."
+     },
+     {
+      "s": "A",
+      "t": "It should be. How did you find working with the software?"
+     },
+     {
+      "s": "B",
+      "t": "Honestly, the modelling package was easier than I expected. What took ages was checking its results by hand, to be sure they were reasonable."
+     },
+     {
+      "s": "B",
+      "t": "At one point it gave us a force about ten times bigger than it should have been, and it turned out we'd typed the units wrong."
+     },
+     {
+      "s": "A",
+      "t": "I'm delighted you checked. Many groups simply believe whatever the screen says. And teamwork? There were four of you at the start."
+     },
+     {
+      "s": "C",
+      "t": "Two people moved to the tunnel project. That's been manageable, because we divided it clearly. The hard part has been finding times when we can both be in the lab."
+     },
+     {
+      "s": "A",
+      "t": "Fair enough. For the presentation, what will you open with?"
+     },
+     {
+      "s": "B",
+      "t": "We thought the calculations."
+     },
+     {
+      "s": "A",
+      "t": "I wouldn't. Your audience will include people from the council. Start with the site and the problem you're solving. Show the structure after that, and keep the numbers for questions."
+     },
+     {
+      "s": "C",
+      "t": "Should we build a physical model?"
+     },
+     {
+      "s": "A",
+      "t": "Only if you have time, and I doubt you do. A good computer image will serve just as well. Send me the revised loading by Friday week."
+     },
+     {
+      "s": "B",
+      "t": "That gives us enough time. Is there anything you'd like before then?"
+     },
+     {
+      "s": "A",
+      "t": "Just a single page summary of your changes, so I can see at a glance what's moved on."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students reject a beam bridge?",
+        "options": [
+         "A It would have cost much more.",
+         "B It would have left too little room for boats.",
+         "C It would have looked unattractive."
+        ],
+        "answer": "B",
+        "why": "The beam would be so deep 'there wasn't enough headroom for boats'."
+       },
+       {
+        "n": 22,
+        "q": "What are the students most concerned about?",
+        "options": [
+         "A movement of the deck",
+         "B rust on the rods",
+         "C damage from wind"
+        ],
+        "answer": "A",
+        "why": "Asked what is worrying them, Hannah says 'Vibration'."
+       },
+       {
+        "n": 23,
+        "q": "How will they deal with this problem?",
+        "options": [
+         "A by adding a concrete slab",
+         "B by strengthening the foundations",
+         "C by fitting dampers"
+        ],
+        "answer": "C",
+        "why": "'We're going to fit dampers under the deck instead.'"
+       },
+       {
+        "n": 24,
+        "q": "Which situation have the students not yet analysed?",
+        "options": [
+         "A changes in temperature",
+         "B people on only one half of the bridge",
+         "C strong winds"
+        ],
+        "answer": "B",
+        "why": "They checked wind and temperature 'but not that', meaning half loading."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO drawings does the tutor ask the students to add?",
+        "options": [
+         "A the dimensions",
+         "B the drainage of the deck",
+         "C the foundations",
+         "D the ramps",
+         "E the lighting"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "He cannot find drainage drawings and also wants 'a view showing the ramps'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 27,
+        "q": "What took Hannah the most time?",
+        "options": [
+         "A learning to use the software",
+         "B checking the results by hand",
+         "C preparing the materials list"
+        ],
+        "answer": "B",
+        "why": "'What took ages was checking its results by hand.'"
+       },
+       {
+        "n": 28,
+        "q": "What has been most difficult about working together?",
+        "options": [
+         "A dividing up the tasks",
+         "B losing two group members",
+         "C finding times to meet in the laboratory"
+        ],
+        "answer": "C",
+        "why": "'The hard part has been finding times when we can both be in the lab.'"
+       },
+       {
+        "n": 29,
+        "q": "The tutor advises the students to begin their presentation with",
+        "options": [
+         "A the site and the problem.",
+         "B the calculations.",
+         "C the structure."
+        ],
+        "answer": "A",
+        "why": "'Start with the site and the problem you're solving.'"
+       },
+       {
+        "n": 30,
+        "q": "What does the tutor say about a physical model?",
+        "options": [
+         "A It is essential for the council.",
+         "B It is probably not worth making.",
+         "C It should be built by Friday."
+        ],
+        "answer": "B",
+        "why": "'Only if you have time, and I doubt you do.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture on the mathematics of traffic flow.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning. This week we're looking at something that all of you have sat in and probably sworn at, which is traffic. It may not seem an obvious subject for mathematics, but the study of traffic flow has occupied researchers since the nineteen thirties, and it turns out that some rather elegant ideas can explain a great deal of our frustration."
+     },
+     {
+      "s": "A",
+      "t": "I'll begin with some basic quantities, then look at two different ways of modelling traffic, and finish with what planners can actually do about congestion."
+     },
+     {
+      "s": "A",
+      "t": "We start with three quantities. The first is flow, meaning the number of vehicles passing a fixed point in an hour. The second is speed. The third is density, which is the number of vehicles occupying a given length of road, say one kilometre. These are linked by a very simple equation. Flow equals density multiplied by speed."
+     },
+     {
+      "s": "A",
+      "t": "Now think about what happens as you add cars to an empty road. At first, density is low, drivers travel as fast as they like, and flow rises steadily. But as the cars get closer together, people slow down. Beyond a certain point, the fall in speed more than cancels the rise in the number of vehicles, and flow begins to decline. The peak of that curve is what we call capacity. On a typical motorway it's around two thousand vehicles per lane per hour."
+     },
+     {
+      "s": "A",
+      "t": "The extreme case is what's known as jam density, where vehicles are bumper to bumper and nothing moves at all, so the flow is zero."
+     },
+     {
+      "s": "A",
+      "t": "So there are two quite different situations in which nothing gets past you: an empty road, and a completely full one. Everything interesting happens in between."
+     },
+     {
+      "s": "A",
+      "t": "In the nineteen fifties, two British mathematicians proposed treating traffic rather like a fluid. You don't follow individual cars. Instead you describe how density changes along the road over time. The great insight of this approach is that it predicts waves. When one driver brakes, the one behind brakes a little harder, and so on, and a region of slow traffic moves along the road. Curiously, it usually moves backwards, against the direction of travel. That's why you can find yourself stuck in a queue and then drive out of it without ever seeing any cause."
+     },
+     {
+      "s": "A",
+      "t": "A team in Japan demonstrated this beautifully. They asked drivers to go round a circular track, keeping a constant speed. There were no junctions and no obstacles. Yet after a few minutes, a jam appeared. The cause was nothing more than small variations in the drivers' reactions."
+     },
+     {
+      "s": "A",
+      "t": "If you watch the film of that experiment from above, you can see a knot of stationary cars working its way steadily round the ring while the drivers themselves move forward through it."
+     },
+     {
+      "s": "A",
+      "t": "This brings me to a second family of models, in which we simulate each vehicle separately. Each driver follows a few rules: accelerate if there's room, brake if the gap is too small, and occasionally hesitate for no reason. It's that last rule, the random hesitation, which produces realistic jams."
+     },
+     {
+      "s": "A",
+      "t": "What can engineers do with all this? One of the most successful tools is the variable speed limit. It seems odd that telling people to slow down could help, but if drivers approach a congested stretch more gently, the wave has a chance to dissolve. Another is ramp metering, which uses traffic lights on the slip roads to control how quickly new vehicles join."
+     },
+     {
+      "s": "A",
+      "t": "The most surprising result, though, concerns networks. In nineteen sixty eight a German mathematician showed that building a new road can make everybody's journey longer. This is known as a paradox, but it isn't a trick. It arises because each driver chooses the route that is quickest for themselves, without considering the delay they impose on others. There are real cities where closing a street has actually improved conditions."
+     },
+     {
+      "s": "A",
+      "t": "That same observation explains why widening roads so often disappoints. When a journey becomes easier, more people decide to make it, a phenomenon called induced demand, and within a few years the new lanes may be just as crowded as the old ones. For that reason, some economists argue that the only lasting remedy is charging, that is, making drivers pay according to when and where they travel. That is a political question as much as a mathematical one, and we'll return to it next week."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The mathematics of traffic flow",
+      "items": [
+       {
+        "n": 31,
+        "before": "Flow equals",
+        "after": "multiplied by speed",
+        "answers": [
+         "density"
+        ],
+        "why": "'Flow equals density multiplied by speed.'"
+       },
+       {
+        "n": 32,
+        "before": "The highest possible flow is known as",
+        "after": "",
+        "answers": [
+         "capacity"
+        ],
+        "why": "'The peak of that curve is what we call capacity.'"
+       },
+       {
+        "n": 33,
+        "before": "1950s model: traffic is treated like a",
+        "after": "",
+        "answers": [
+         "fluid"
+        ],
+        "why": "They proposed 'treating traffic rather like a fluid'."
+       },
+       {
+        "n": 34,
+        "before": "Areas of slow traffic usually travel",
+        "after": "",
+        "answers": [
+         "backwards",
+         "backward"
+        ],
+        "why": "'It usually moves backwards, against the direction of travel.'"
+       },
+       {
+        "n": 35,
+        "before": "Japanese experiment: a jam formed on a",
+        "after": "track",
+        "answers": [
+         "circular"
+        ],
+        "why": "Drivers were asked 'to go round a circular track'."
+       },
+       {
+        "n": 36,
+        "before": "Vehicle-by-vehicle models: random",
+        "after": "produces realistic jams",
+        "answers": [
+         "hesitation"
+        ],
+        "why": "'The random hesitation ... produces realistic jams.'"
+       },
+       {
+        "n": 37,
+        "before": "Ramp",
+        "after": ": lights control vehicles joining the road",
+        "answers": [
+         "metering"
+        ],
+        "why": "'Another is ramp metering.'"
+       },
+       {
+        "n": 38,
+        "before": "A new road can increase journey times: a well-known",
+        "after": "",
+        "answers": [
+         "paradox"
+        ],
+        "why": "'This is known as a paradox.'"
+       },
+       {
+        "n": 39,
+        "before": "Extra lanes fill up because of induced",
+        "after": "",
+        "answers": [
+         "demand"
+        ],
+        "why": "'A phenomenon called induced demand.'"
+       },
+       {
+        "n": 40,
+        "before": "A lasting solution suggested by some economists:",
+        "after": "drivers",
+        "answers": [
+         "charging"
+        ],
+        "why": "'The only lasting remedy is charging.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "The long stretch: a history of rubber",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Long before Europeans reached the Americas, people in what is now Mexico and Central America had discovered a remarkable material. When the bark of certain trees is cut, a milky fluid known as latex oozes out. By mixing this liquid with the juice of a particular climbing vine, craftsmen produced a solid that bounced. They used it to make balls for a ceremonial game, soles for sandals and bands for fixing axe heads to their handles. Several solid balls, preserved for more than three thousand years in waterlogged ground, have been recovered by archaeologists. Rubber was also burned as an offering and was demanded as tribute by rulers from the regions that produced it. It was, in short, a valued material with a place in economic and religious life."
+     },
+     {
+      "label": "B",
+      "text": "Spanish travellers of the sixteenth century described these bouncing balls with astonishment, but the material attracted little serious interest in Europe for another two hundred years. In the 1730s a French expedition to South America sent samples home, along with an account of how local people waterproofed cloth and shaped bottles from the sap. An English chemist later noticed that a small cube of the substance would remove pencil marks from paper, and the name rubber comes from this modest use. To Europeans the stuff seemed a curiosity. It could not easily be carried across the ocean in liquid form, because latex thickens and spoils within days, and the solid lumps that did arrive were difficult to shape."
+     },
+     {
+      "label": "C",
+      "text": "Early manufacturers soon found that the material had a serious defect. In hot weather it became sticky and foul-smelling, and in cold weather it turned hard and brittle. A Scottish inventor produced raincoats by pressing a layer of dissolved rubber between two pieces of fabric, and the garments sold well, although wearers complained about the smell near a fire. In the United States, a number of companies that had invested in rubber goods collapsed when customers returned melted products during a warm summer. Inventors tried mixing it with powders, oils and other additives in the hope of keeping it stable, but none of these recipes solved the problem. For a time it seemed that the material might remain a novelty, useful only for small articles that were never exposed to extremes of temperature."
+     },
+     {
+      "label": "D",
+      "text": "The solution came from an American who had spent years experimenting, often in great poverty. In 1839 Charles Goodyear found that rubber heated together with sulphur did not melt but instead became tough and elastic over a wide range of temperatures. The process was later named vulcanisation, after the Roman god of fire. Goodyear was slow to patent his discovery abroad, and an English manufacturer who had examined samples of his work secured the British rights first. Goodyear fought several court cases and died deeply in debt. The story that he stumbled on the answer by dropping a mixture onto a hot stove is often repeated, although he himself insisted that only a person who had spent years watching the material would have understood what he saw. The rubber he produced could be stretched repeatedly and still return to its original shape."
+     },
+     {
+      "label": "E",
+      "text": "Vulcanised rubber transformed industry. It sealed the joints of steam engines, insulated telegraph cables and, from the late 1880s, filled with air, cushioned the wheels of bicycles and then of motor cars. Demand soared. Nearly all the supply still came from wild trees in the Amazon basin, where merchants grew immensely rich and built an opera house in the jungle city of Manaus. The labourers who collected the latex were often trapped by debt and treated with terrible cruelty, and conditions in parts of central Africa, where rubber was gathered from vines, were worse still. Waterproof boots, hoses, belts for driving machinery and countless small washers all became ordinary objects. It is difficult to imagine the factories or the transport of the period working without them."
+     },
+     {
+      "label": "F",
+      "text": "The Amazon's dominance did not last. In 1876 an Englishman shipped some seventy thousand seeds of the rubber tree to London, where a few thousand were successfully germinated at Kew Gardens. Seedlings were sent on to Ceylon and Southeast Asia. Planted in neat rows, far from the leaf disease that attacks the tree in its homeland, they flourished. By the 1920s plantations in Malaya and neighbouring territories produced the great majority of the world's rubber, and the boom towns of the Amazon declined. The new estates could be managed efficiently: trees stood a short walk apart, so that a single worker could tap several hundred in a morning, whereas collectors in the forest had to travel long distances between them."
+     },
+     {
+      "label": "G",
+      "text": "Dependence on distant plantations alarmed governments, particularly in wartime. Chemists had been attempting to make artificial rubber since the early twentieth century, and when supplies from Asia were cut off during the Second World War, the United States built a large synthetic industry from oil within a few years. Today synthetic types account for more than half of world production. Natural rubber has nevertheless survived, because it copes with heat and repeated stress better than most substitutes, and aircraft tyres still contain a high proportion of it. Research continues into other plant sources, including a kind of dandelion, in case disease should one day reach the Asian plantations."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 1,
+        "before": "Early American craftsmen made latex solid by adding juice from a",
+        "after": ".",
+        "answers": [
+         "vine"
+        ],
+        "why": "Paragraph A: mixing the liquid with the juice of a climbing vine."
+       },
+       {
+        "n": 2,
+        "before": "The English name of the material comes from its ability to remove",
+        "after": "marks.",
+        "answers": [
+         "pencil"
+        ],
+        "why": "Paragraph B: it would remove pencil marks."
+       },
+       {
+        "n": 3,
+        "before": "The raincoats made by a Scottish inventor were criticised for their",
+        "after": ".",
+        "answers": [
+         "smell"
+        ],
+        "why": "Paragraph C: wearers complained about the smell."
+       },
+       {
+        "n": 4,
+        "before": "Goodyear discovered that heating rubber with",
+        "after": "made it far more stable.",
+        "answers": [
+         "sulphur",
+         "sulfur"
+        ],
+        "why": "Paragraph D: rubber heated together with sulphur."
+       },
+       {
+        "n": 5,
+        "before": "Wealthy traders in Manaus paid for the construction of an",
+        "after": "house.",
+        "answers": [
+         "opera"
+        ],
+        "why": "Paragraph E: built an opera house."
+       },
+       {
+        "n": 6,
+        "before": "Trees grown in Asia were safe from the leaf",
+        "after": "found in South America.",
+        "answers": [
+         "disease"
+        ],
+        "why": "Paragraph F: far from the leaf disease."
+       }
+      ]
+     },
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Ancient rubber balls have survived to the present day.",
+        "answer": "TRUE",
+        "why": "Paragraph A: balls over three thousand years old have been recovered."
+       },
+       {
+        "n": 8,
+        "q": "Europeans began making use of rubber as soon as they heard of it.",
+        "answer": "FALSE",
+        "why": "Paragraph B: little serious interest for another two hundred years."
+       },
+       {
+        "n": 9,
+        "q": "Some American rubber firms failed because their goods melted in warm weather.",
+        "answer": "TRUE",
+        "why": "Paragraph C: companies collapsed when customers returned melted products."
+       },
+       {
+        "n": 10,
+        "q": "Goodyear received a large payment from the English manufacturer.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D says the manufacturer secured the British rights but mentions no payment."
+       },
+       {
+        "n": 11,
+        "q": "Workers collecting latex in the Amazon were generally well rewarded.",
+        "answer": "FALSE",
+        "why": "Paragraph E: they were often trapped by debt and cruelly treated."
+       },
+       {
+        "n": 12,
+        "q": "Most of the seeds taken to London in 1876 grew successfully.",
+        "answer": "FALSE",
+        "why": "Paragraph F: only a few thousand of some seventy thousand germinated."
+       },
+       {
+        "n": 13,
+        "q": "Synthetic rubber is cheaper to produce than natural rubber.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph G compares performance and share of output, not cost."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Learning a second tongue in childhood",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A four-year-old who moves to a new country will often be chattering in the local language within a year or two, while her parents are still struggling to order a meal. Observations of this kind have convinced many people that children absorb languages effortlessly, like sponges. Researchers who study the process closely are more cautious. The child has certainly made progress, but what she needs to say is limited: the language of the playground is short, repetitive and supported by gestures. The adults, meanwhile, are trying to discuss leases and medical symptoms. Comparing the two is not straightforward. An adult who knew as much of the language as a typical five-year-old would probably be disappointed with himself. What looks like effortless success is partly a matter of modest goals and very long hours, since a child at school may hear the new language for most of the day."
+     },
+     {
+      "label": "B",
+      "text": "One influential account, popular in the middle of the last century, held that language is a set of habits. The learner imitates what she hears, is rewarded for getting it right and gradually builds up correct responses. On this view a first language is the main obstacle to a second, because old habits interfere with new ones. The theory led to classrooms full of drills. It could not easily explain, however, why children produce sentences they have never heard, or why many of their errors resemble those of children learning the same language as their mother tongue. Lessons of this kind asked pupils to repeat model sentences until they could produce them without thinking, and mistakes were corrected at once for fear that they would become fixed. Some learners did acquire accurate pronunciation this way, but many found themselves unable to say anything that had not been rehearsed."
+     },
+     {
+      "label": "C",
+      "text": "A rival view argued that human beings are born with a special capacity for grammar, which needs only exposure to get to work. Its supporters pointed out that learners from very different language backgrounds often acquire certain structures in much the same order. Some suggested that this capacity is fully available only during a critical period in early life, after which languages must be learned in the slower way that one learns mathematics or history. The idea was attractive because it explained how children could reach such complex knowledge from the incomplete and untidy speech around them. Critics replied that the evidence for a sharp cut-off age was weak, and that some adults reach a very high level."
+     },
+     {
+      "label": "D",
+      "text": "A third group of researchers placed the emphasis on conversation. Exposure alone, they argued, is not enough; a child needs to take part. When a listener fails to understand, the learner is pushed to rephrase, and the listener in turn simplifies, repeats and checks. It is in this negotiation, they maintained, that new words and forms become noticeable. A child who watches hours of television in an unfamiliar language typically picks up far less than one who plays with a neighbour who speaks it. Researchers working in this tradition recorded pairs of speakers completing tasks together, such as arranging pictures that only one of them could see, and counted how often each asked the other to clarify."
+     },
+     {
+      "label": "E",
+      "text": "Studies of immigrant families allow some of these ideas to be tested. A long-running project in Canada found that older children, aged around eight to ten at arrival, initially learned faster than younger ones, especially in vocabulary and in the language needed for schoolwork. Within several years, however, those who had arrived youngest had generally caught up, and they were more likely to be mistaken for native speakers. Early starting seems to matter more for pronunciation than for almost anything else. The researchers were careful to point out that the children differed in many ways besides age, including how much schooling they had had before moving and how often they used the new language outside class. Such factors can easily matter as much as the age of arrival itself."
+     },
+     {
+      "label": "F",
+      "text": "Many children pass through a silent period of weeks or months, during which they listen a great deal but say almost nothing. Teachers have sometimes mistaken this for a learning difficulty. It is now usually regarded as a normal stage in which the child is building up understanding. Forcing speech during this time can make a shy pupil more anxious, although gentle invitations to join in are helpful."
+     },
+     {
+      "label": "G",
+      "text": "Parents frequently worry that a second language will push out the first, or that a child who mixes the two is confused. Mixing is, in fact, ordinary among fluent bilingual adults and follows regular patterns. Loss of the first language is a more real danger, particularly when it is heard only from one tired parent at the end of the day. Families who want to keep it alive are generally advised to provide books, songs, visits and, above all, other people who speak it. A child who hears a language but is always allowed to reply in another may end up understanding it well while speaking it with difficulty."
+     },
+     {
+      "label": "H",
+      "text": "For schools, the practical conclusion is that conversational ease can be deceptive. A pupil who jokes confidently with friends may still need several more years before she can follow a science lesson or write a structured argument as well as her classmates. Withdrawing support too early, on the evidence of fluent chat, leaves many children to fall quietly behind. The language of textbooks uses longer sentences, more abstract words and fewer clues from the surrounding situation. Regular teaching of this kind of language, rather than mere exposure to it, appears to make a considerable difference."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Which paragraph, A to H, contains the following information?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       },
+       {
+        "key": "H",
+        "text": "Paragraph H"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "a reason why adults' and children's progress is hard to compare",
+        "answer": "A",
+        "why": "Paragraph A: the child's needs are far more limited than the adults'."
+       },
+       {
+        "n": 15,
+        "q": "a warning against ending extra help for pupils too soon",
+        "answer": "H",
+        "why": "Paragraph H: withdrawing support too early leaves children behind."
+       },
+       {
+        "n": 16,
+        "q": "a stage that has been wrongly seen as a sign of a problem",
+        "answer": "F",
+        "why": "Paragraph F: teachers mistook the silent period for a learning difficulty."
+       },
+       {
+        "n": 17,
+        "q": "suggestions for preserving the home language",
+        "answer": "G",
+        "why": "Paragraph G: books, songs, visits and other speakers."
+       },
+       {
+        "n": 18,
+        "q": "the area of language in which an early start gives the greatest advantage",
+        "answer": "E",
+        "why": "Paragraph E: early starting matters most for pronunciation."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Match each statement with the correct view of language learning, A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "the view that language is a set of habits"
+       },
+       {
+        "key": "B",
+        "text": "the view that people are born with a capacity for grammar"
+       },
+       {
+        "key": "C",
+        "text": "the view that emphasises conversation"
+       }
+      ],
+      "items": [
+       {
+        "n": 19,
+        "q": "Knowledge of one language gets in the way of learning another.",
+        "answer": "A",
+        "why": "Paragraph B: the first language is the main obstacle."
+       },
+       {
+        "n": 20,
+        "q": "Certain structures tend to be learned in a similar sequence by different learners.",
+        "answer": "B",
+        "why": "Paragraph C: learners acquire them in much the same order."
+       },
+       {
+        "n": 21,
+        "q": "Misunderstandings can help the learner to notice new forms.",
+        "answer": "C",
+        "why": "Paragraph D: forms become noticeable in negotiation."
+       },
+       {
+        "n": 22,
+        "q": "There may be an age limit on learning a language naturally.",
+        "answer": "B",
+        "why": "Paragraph C: a critical period in early life."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Age and arrival",
+      "items": [
+       {
+        "n": 23,
+        "before": "In a Canadian study, children who arrived when they were older made quicker early progress, particularly in",
+        "after": "and school language.",
+        "answers": [
+         "vocabulary"
+        ],
+        "why": "Paragraph E: especially in vocabulary."
+       },
+       {
+        "n": 24,
+        "before": "Later, the youngest arrivals had usually",
+        "after": "up.",
+        "answers": [
+         "caught"
+        ],
+        "why": "Paragraph E: had generally caught up."
+       },
+       {
+        "n": 25,
+        "before": "Many children also go through a",
+        "after": "period, when they mostly listen.",
+        "answers": [
+         "silent"
+        ],
+        "why": "Paragraph F: a silent period."
+       },
+       {
+        "n": 26,
+        "before": "Pushing them to talk then may make a shy pupil more",
+        "after": ".",
+        "answers": [
+         "anxious"
+        ],
+        "why": "Paragraph F: can make a shy pupil more anxious."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Should the lost be brought back?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A few years ago the idea of reviving a vanished species belonged to the cinema. Now several laboratories say that it is within reach, and investors have taken them at their word. Proposals have been made for a woolly elephant to roam the Arctic, for the return of a flightless bird from an island in the Indian Ocean and for the restoration of a striped hunting animal that died out in Tasmania in the last century. The science is impressive. Whether it should be used is a separate question, and one that deserves more attention than it has received. Newspaper reports tend to present each announcement as a simple triumph, illustrated with a dramatic picture of the animal in question, and the difficulties appear, if at all, in the final sentence."
+     },
+     {
+      "label": "B",
+      "text": "It helps to be clear about what is on offer. Ancient genetic material is broken into short fragments, and no one can simply switch a dead animal back on. The usual plan is to take the cells of a living relative and edit them so that they carry some of the lost creature's characteristics. The result might have long hair and a thick layer of fat, but it would be an elephant altered to resemble a mammoth. It would have no mother of its own kind to teach it how to behave, and the microbes in its gut would not be those of its ancestors. For some species even this is impossible, because no suitable relative survives, or because the remains are so old that too little genetic material is left to read. Dinosaurs, for all their popularity, are firmly in this group."
+     },
+     {
+      "label": "C",
+      "text": "Enthusiasts reply that exactness hardly matters if the animal does the job. Large grazers, they argue, once trampled snow and knocked down young trees, keeping the northern lands as open grassland which may help the frozen soil to stay cold. Restore the grazer and you restore the landscape. This is the strongest argument for the project, and it should not be dismissed. It is also untested on any meaningful scale, and it would require herds numbering many thousands, produced from animals that reproduce very slowly. The climate will not wait for them. Ecologists also point out that the lands concerned have changed a good deal since the last mammoths lived there, with different plants and a rapidly warming climate. An animal suited to one world will not necessarily thrive in another, and its effect on the soil may not be the one predicted."
+     },
+     {
+      "label": "D",
+      "text": "My chief objection concerns money and attention. Conservation is desperately underfunded. Thousands of species that are still alive could be saved by measures that are thoroughly understood: protecting habitat, controlling introduced predators and paying local people to act as guardians. A single revival programme can cost as much as many such efforts combined. Supporters say that private investors would never have given that money to ordinary conservation, and in some cases this is true. But governments and the public have limited patience, and a society that believes extinction can be reversed may feel less urgency about preventing it. Nor does the expense end when the first animal is born. A population must be bred, housed, monitored and protected for decades, and someone will have to pay for that long after the publicity has faded."
+     },
+     {
+      "label": "E",
+      "text": "Then there is the welfare of the animals themselves. Cloning and gene editing still produce many failed pregnancies and sickly young. Surrogate mothers, often members of endangered species, would bear the risk of carrying offspring that are larger or differently shaped than their own. A social animal raised alone in a laboratory may suffer in ways that we can predict perfectly well. To accept this for the sake of a spectacle would be difficult to justify. Zoos have learned, often painfully, how much young animals acquire from their parents, including what to eat and how to avoid danger. None of that knowledge is stored in a cell."
+     },
+     {
+      "label": "F",
+      "text": "Yet I would not ban the research. The techniques developed along the way have obvious value. A rare animal whose population has fallen to a few dozen individuals suffers from a shortage of genetic variety, and editing tools might allow useful genes to be recovered from museum specimens and returned to it. Scientists have already cloned a ferret from cells frozen more than thirty years earlier, adding a new bloodline to a tiny population. Helping the living in this way seems to me far easier to defend than recreating the dead. The same is true of work on resistance to disease, which might one day help frogs or birds that are being destroyed by infections for which there is at present no remedy."
+     },
+     {
+      "label": "G",
+      "text": "What is needed is a set of conditions agreed in advance. Before any revived animal is produced, there should be suitable habitat in which it could live, evidence that the original cause of its disappearance has been removed, the consent of the people who would have it as a neighbour and a plan for what happens if things go wrong. Few current proposals could pass all these tests. That is not a reason to lower the bar. Such rules would slow the work and would disappoint those who hope to see results within a few years. But an animal cannot be recalled like a faulty product, and it is far better to argue about these matters before it exists than afterwards."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A claimed benefit to the environment"
+       },
+       {
+        "key": "ii",
+        "text": "Valuable uses of the same methods for surviving species"
+       },
+       {
+        "key": "iii",
+        "text": "Why the revived creature would not be the original"
+       },
+       {
+        "key": "iv",
+        "text": "Public enthusiasm around the world"
+       },
+       {
+        "key": "v",
+        "text": "Suffering that the process may cause"
+       },
+       {
+        "key": "vi",
+        "text": "Requirements that should be met first"
+       },
+       {
+        "key": "vii",
+        "text": "A diversion of limited resources"
+       },
+       {
+        "key": "viii",
+        "text": "Legal ownership of new animals"
+       },
+       {
+        "key": "ix",
+        "text": "The history of cloning"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "why": "Paragraph B: the result would be an altered relative."
+       },
+       {
+        "n": 28,
+        "q": "Paragraph C",
+        "answer": "i",
+        "why": "Paragraph C: grazers might restore grassland and keep soil cold."
+       },
+       {
+        "n": 29,
+        "q": "Paragraph D",
+        "answer": "vii",
+        "why": "Paragraph D: money and attention would be drawn from conservation."
+       },
+       {
+        "n": 30,
+        "q": "Paragraph E",
+        "answer": "v",
+        "why": "Paragraph E concerns the welfare of the animals."
+       },
+       {
+        "n": 31,
+        "q": "Paragraph F",
+        "answer": "ii",
+        "why": "Paragraph F: the techniques could help rare living species."
+       },
+       {
+        "n": 32,
+        "q": "Paragraph G",
+        "answer": "vi",
+        "why": "Paragraph G sets out conditions to be agreed in advance."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 33,
+        "q": "The ethics of reviving species has been discussed enough.",
+        "answer": "NO",
+        "why": "Paragraph A: it deserves more attention than it has received."
+       },
+       {
+        "n": 34,
+        "q": "The argument that large grazers could protect northern lands deserves to be taken seriously.",
+        "answer": "YES",
+        "why": "Paragraph C: it should not be dismissed."
+       },
+       {
+        "n": 35,
+        "q": "Private investors have given more money to revival projects than governments have.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraphs A and D mention private investors and governments but never compare how much each has given to revival projects."
+       },
+       {
+        "n": 36,
+        "q": "Research into the revival of species ought to be prohibited.",
+        "answer": "NO",
+        "why": "Paragraph F: I would not ban the research."
+       },
+       {
+        "n": 37,
+        "q": "Most current revival proposals would satisfy the conditions the writer suggests.",
+        "answer": "NO",
+        "why": "Paragraph G: few current proposals could pass all these tests."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 38,
+        "q": "What point does the writer make about the usual method of revival?",
+        "options": [
+         "A It uses complete ancient genetic material.",
+         "B It changes the cells of a related living animal.",
+         "C It depends on finding a preserved mother.",
+         "D It has already produced a mammoth."
+        ],
+        "answer": "B",
+        "why": "Paragraph B: the cells of a living relative are edited."
+       },
+       {
+        "n": 39,
+        "q": "What does the writer see as a weakness in the case made in paragraph C?",
+        "options": [
+         "A Grazers would destroy the frozen soil.",
+         "B The necessary numbers could not be produced quickly enough.",
+         "C The northern lands are already grassland.",
+         "D The animals would not eat young trees."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: many thousands are needed and they reproduce slowly."
+       },
+       {
+        "n": 40,
+        "q": "The cloned ferret is mentioned as an example of",
+        "options": [
+         "A the revival of an extinct species.",
+         "B the dangers of using frozen cells.",
+         "C a technique helping a species that still exists.",
+         "D the high cost of cloning."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: it added a new bloodline to a tiny population."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The chart below shows investment in four types of renewable energy in one region in 2012, 2017 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "title": "Investment in renewable energy in one region",
+    "xLabel": "Type of energy",
+    "yLabel": "Investment",
+    "unit": "billion US dollars",
+    "categories": [
+     "Solar",
+     "Wind",
+     "Hydropower",
+     "Biofuels"
+    ],
+    "series": [
+     {
+      "name": "2012",
+      "values": [
+       20,
+       35,
+       30,
+       15
+      ]
+     },
+     {
+      "name": "2017",
+      "values": [
+       45,
+       50,
+       25,
+       10
+      ]
+     },
+     {
+      "name": "2022",
+      "values": [
+       95,
+       70,
+       20,
+       10
+      ]
+     }
+    ]
+   },
+   "model": "The bar chart illustrates how much money was invested in four forms of renewable energy in a particular region in 2012, 2017 and 2022, measured in billions of US dollars.\n\nOverall, total investment grew considerably, driven by solar and wind power, while spending on the other two sources declined or stagnated. By the end of the period, solar had replaced wind as the leading area.\n\nIn 2012, wind attracted the most funding, at 35 billion dollars, followed by hydropower at 30 billion. Solar received only 20 billion, and biofuels trailed with 15 billion. Five years later, investment in solar had more than doubled to 45 billion, while wind had risen to 50 billion and remained in first place.\n\nBetween 2017 and 2022, solar expenditure surged again, reaching 95 billion dollars, almost five times its original level. Wind also continued to climb, doubling its 2012 figure to 70 billion. In contrast, money for hydropower fell steadily to 20 billion, and biofuels, having dropped to 10 billion in 2017, stayed at that level.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the overall rise and the change of leader.",
+    "Task Achievement: key figures are accurate and comparisons such as almost five times add value.",
+    "Coherence and Cohesion: information is organised chronologically with clear time references.",
+    "Lexical Resource: varied verbs of change including surged, climbed, trailed and stagnated.",
+    "Grammatical Range and Accuracy: past perfect and participle clauses are used correctly."
+   ]
+  },
+  "task2": {
+   "prompt": "In many countries, the number of children being born is falling. What problems can this cause, and what measures could be taken to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Birth rates have dropped sharply in a large number of countries. This trend creates serious economic and social difficulties, although there are practical steps that governments can take in response.\n\nThe most pressing problem is that the population gradually ages. As fewer young people enter the workforce, there are fewer taxpayers to fund pensions and healthcare, just when the number of elderly citizens is rising. Employers may also struggle to fill vacancies, particularly in areas such as nursing. In addition, communities can suffer: in parts of Japan and southern Europe, village schools have closed and shops have disappeared because there are simply not enough residents to support them.\n\nOne solution is to make it easier for people to have the families they want. Many couples delay or limit parenthood because housing and childcare are so expensive. Subsidised nurseries, generous leave for both mothers and fathers and more affordable homes could all reduce this pressure, although the effects are likely to be modest and slow.\n\nFor this reason, governments also need to adapt to a smaller workforce. They could encourage older people to remain in employment by offering flexible hours and retraining. Carefully managed immigration can fill shortages relatively quickly, provided newcomers are helped to settle. Finally, investment in technology would allow each worker to produce more, so that a shrinking labour force does not necessarily mean a shrinking economy.\n\nIn conclusion, a falling birth rate threatens public finances, the supply of workers and the life of local communities. No single policy will solve these problems, but a combination of support for families and adjustment to an older society would greatly reduce their impact.",
+   "modelNotes": [
+    "Task Response: both parts of the question, problems and measures, are fully developed.",
+    "Coherence and Cohesion: the essay moves logically from problems to two kinds of solution.",
+    "Lexical Resource: precise topic language such as workforce, subsidised and public finances.",
+    "Grammatical Range and Accuracy: complex sentences with conditions and reasons are handled accurately.",
+    "Task Response: a concrete example supports the main idea without dominating it."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you have a favourite colour?",
+    "sample": "I've always liked dark green. It reminds me of forests, and it's calm without being dull."
+   },
+   {
+    "q": "Did you like the same colour when you were a child?",
+    "sample": "No, not at all. I was obsessed with bright orange and wanted everything in it, much to my mother's despair."
+   },
+   {
+    "q": "What colours do you usually wear?",
+    "sample": "Mostly navy, grey and black, I'm afraid. They're easy to match, which matters when I'm rushing in the morning."
+   },
+   {
+    "q": "Are there colours you would never wear?",
+    "sample": "Probably bright yellow. It looks cheerful on other people, but it makes me look as if I'm ill."
+   },
+   {
+    "q": "Do colours affect your mood?",
+    "sample": "I think they do, a bit. A grey day with grey walls can make me feel flat, whereas a sunny room lifts me."
+   },
+   {
+    "q": "What colour would you paint your bedroom?",
+    "sample": "Something soft, like a pale blue. I want a bedroom to feel restful, so I'd avoid anything too strong."
+   },
+   {
+    "q": "Do any colours have a special meaning in your culture?",
+    "sample": "Red is associated with celebration, especially at weddings. White is often linked with new beginnings."
+   },
+   {
+    "q": "Is it important to choose colours carefully when buying things?",
+    "sample": "For something expensive like a sofa or a car, yes. You'll be looking at it for years, so it's worth taking your time."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a piece of advice you have received.",
+   "points": [
+    "what the advice was",
+    "who gave it to you",
+    "in what situation you received it",
+    "and explain why it has been useful or not"
+   ],
+   "sample": "The advice I'd like to talk about came from my grandfather, and it was very simple: do the awkward thing first. He said it to me when I was about seventeen and in the middle of revising for my final school exams. I was spending hours making beautiful, colour-coded notes on the subjects I already understood, while completely avoiding chemistry, which terrified me. He'd been a joiner all his life, and he told me that on any job there was always one fiddly bit, and if he left it until the end of the day, he'd worry about it the whole time and then do it badly because he was tired. At first I didn't take it very seriously, to be honest. It sounded like the sort of thing older people say. But I was getting desperate, so the next morning I started with a chemistry paper before I'd even had breakfast. It was pretty grim, but by half past nine it was done, and the rest of the day felt much lighter. I've stuck with it ever since. At work, if there's a difficult phone call to make, I try to get it out of the way before I open my email. I don't always manage it, of course. But when I do, I'm far less stressed, so I'd say it's probably the most practical thing anyone's ever told me.",
+   "notes": [
+    "The advice is stated in a few memorable words at the start.",
+    "A short story about the grandfather gives colour and reasons.",
+    "The ending links past advice to present behaviour, with an honest qualification."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do young people sometimes ignore advice from older people?",
+    "sample": "I think it's partly about timing. Advice often arrives before you've had the problem, so it doesn't feel relevant. There's also the sense that the world has changed, and sometimes that's true. A lot of job hunting advice from parents, for instance, is a bit out of date."
+   },
+   {
+    "q": "What can older people learn from younger people?",
+    "sample": "Quite a lot, actually. Technology is the obvious example, but I'd also say attitudes. Younger people tend to talk more openly about stress, and I've seen older relatives benefit from that. It works best when nobody feels they're being lectured."
+   },
+   {
+    "q": "What is the best way to give advice?",
+    "sample": "Probably by asking questions first. People often already half know what they want to do, and they just need to hear themselves say it. If you jump straight in with solutions, you might be solving the wrong problem. Sharing your own mistakes helps too."
+   },
+   {
+    "q": "Is professional advice better than advice from family?",
+    "sample": "For specialist things like law or money, definitely. A relative may mean well and still be wrong. Family are better on the personal side, because they know what you're like. Ideally you'd use both and weigh them up."
+   },
+   {
+    "q": "Do you think people get too much advice nowadays?",
+    "sample": "I suspect they do, mainly online. You can find someone confidently recommending the opposite of whatever you just read. That can be paralysing. So the useful skill now is filtering, working out who actually knows what they're talking about."
+   }
+  ]
+ }
+}

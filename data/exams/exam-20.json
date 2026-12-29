@@ -1,0 +1,1757 @@
+{
+ "id": "exam-20",
+ "title": "Exam 20",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman telephoning a carpenter about having some shelves built.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Carpenter",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Martin's Joinery."
+     },
+     {
+      "s": "B",
+      "t": "Oh, hi. My neighbor gave me your number. You built a window seat for her last year, and I'm hoping you can put up some shelves for me."
+     },
+     {
+      "s": "A",
+      "t": "I remember that window seat. It had a curved front that nearly defeated me."
+     },
+     {
+      "s": "B",
+      "t": "She's still very pleased with it. Her cat has more or less moved in."
+     },
+     {
+      "s": "A",
+      "t": "That's what usually happens. I build a seat for people and an animal takes it over. Anyway, sure, I can do shelves. Can I get your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Teresa Quintero. That's Q, U, I, N, T, E, R, O."
+     },
+     {
+      "s": "A",
+      "t": "Q, U, I, N, T, E, R, O. Thank you. And the address?"
+     },
+     {
+      "s": "B",
+      "t": "It's eighteen Larch Close. Not Larch Road, which is the next one over. People's deliveries go there all the time."
+     },
+     {
+      "s": "A",
+      "t": "Eighteen Larch Close. Now, which room are we talking about?"
+     },
+     {
+      "s": "B",
+      "t": "I was originally going to say the living room, but we've moved the piano in there, so there's no wall left. It's the study I want them in."
+     },
+     {
+      "s": "A",
+      "t": "The study. Is it a proper office?"
+     },
+     {
+      "s": "B",
+      "t": "Not really. The room gets used for everything. I work from there two days a week, and it's where the ironing goes to be forgotten."
+     },
+     {
+      "s": "A",
+      "t": "So it needs to look reasonably smart behind you on video calls."
+     },
+     {
+      "s": "B",
+      "t": "Exactly. At the moment my colleagues can see a heap of boxes."
+     },
+     {
+      "s": "A",
+      "t": "And what are the shelves going to hold?"
+     },
+     {
+      "s": "B",
+      "t": "Mostly files at first, I thought, but really it's my husband's record collection. There are hundreds of them."
+     },
+     {
+      "s": "A",
+      "t": "Records are heavier than people think, so that matters. I'd want supports closer together than for ordinary books. How long is the wall?"
+     },
+     {
+      "s": "B",
+      "t": "I measured it at three hundred centimeters. Hold on, that was the whole wall, including the door. The part you could use is 240 centimeters."
+     },
+     {
+      "s": "A",
+      "t": "Two hundred and forty. And would you like the shelves fixed to the wall, or a freestanding unit?"
+     },
+     {
+      "s": "B",
+      "t": "Fixed, please. We've got a toddler who climbs."
+     },
+     {
+      "s": "A",
+      "t": "Very wise. Now, the material. The cheapest option is painted board. Then there's pine, and then oak, which is lovely but will roughly double your bill."
+     },
+     {
+      "s": "B",
+      "t": "I like the look of oak, but not the price. My neighbor's seat was pine, wasn't it? Let's do the same."
+     },
+     {
+      "s": "A",
+      "t": "Pine it is. Do you want it painted, or oiled?"
+     },
+     {
+      "s": "B",
+      "t": "Oiled, I think. Actually, no, the room's quite dark. Painted would be better. White."
+     },
+     {
+      "s": "A",
+      "t": "White paint. Is there anything on the wall I should know about? Radiators, sockets, windows?"
+     },
+     {
+      "s": "B",
+      "t": "There's an electrical socket about halfway along, quite low down. We still need to be able to get to it, because that's where the printer plugs in."
+     },
+     {
+      "s": "A",
+      "t": "I'll leave a gap for the socket. What's the wall made of, do you know? If you knock on it, does it sound solid or hollow?"
+     },
+     {
+      "s": "B",
+      "t": "I've no idea. The house was built in the nineteen thirties, if that helps."
+     },
+     {
+      "s": "A",
+      "t": "That suggests brick, which is good news. It'll hold a lot of weight."
+     },
+     {
+      "s": "B",
+      "t": "Good. Will the drilling make much of a mess?"
+     },
+     {
+      "s": "A",
+      "t": "There'll be some dust when I drill, there's no getting round that. I'll bring a sheet for the floor and I'll vacuum up afterwards, but I'd move anything delicate off the desk."
+     },
+     {
+      "s": "B",
+      "t": "So what sort of price are we looking at?"
+     },
+     {
+      "s": "A",
+      "t": "I can't give a firm figure until I've seen it, but for that length, in pine and painted, you'd be looking at somewhere around six hundred and fifty dollars, including fitting."
+     },
+     {
+      "s": "B",
+      "t": "Six hundred and fifty. That's within what we'd budgeted."
+     },
+     {
+      "s": "A",
+      "t": "If you decided you wanted a cupboard underneath with doors on, that would be a fair bit more, because doors take time to hang properly."
+     },
+     {
+      "s": "B",
+      "t": "Let's not. Open shelves are fine."
+     },
+     {
+      "s": "A",
+      "t": "Right, then I'll come and take a look. I don't charge for the visit. When are you at home?"
+     },
+     {
+      "s": "B",
+      "t": "Weekdays are tricky. Could you do Saturday?"
+     },
+     {
+      "s": "A",
+      "t": "I've got another job this Saturday, but I could come on Friday evening, about six."
+     },
+     {
+      "s": "B",
+      "t": "Friday at six would work."
+     },
+     {
+      "s": "A",
+      "t": "Good. Before then, could you do one thing for me? Take a photo of the wall and send it to this number, so I know what I'm walking into."
+     },
+     {
+      "s": "B",
+      "t": "Sure. And how soon could you actually do the work?"
+     },
+     {
+      "s": "A",
+      "t": "I'm fairly booked up. I'd say three weeks from when you confirm. The job itself only takes a day."
+     },
+     {
+      "s": "B",
+      "t": "That's fine. Do you need a deposit?"
+     },
+     {
+      "s": "A",
+      "t": "Just enough to cover the wood, which is usually thirty percent."
+     },
+     {
+      "s": "B",
+      "t": "Thirty percent. Great, I'll see you Friday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Martin's Joinery: enquiry",
+      "items": [
+       {
+        "n": 1,
+        "before": "Name: Teresa",
+        "after": "",
+        "answers": [
+         "quintero"
+        ],
+        "why": "She spells it: 'Q, U, I, N, T, E, R, O'."
+       },
+       {
+        "n": 2,
+        "before": "Address: 18 Larch",
+        "after": "",
+        "answers": [
+         "close"
+        ],
+        "why": "'It's eighteen Larch Close. Not Larch Road.'"
+       },
+       {
+        "n": 3,
+        "before": "Room for shelves:",
+        "after": "",
+        "answers": [
+         "study"
+        ],
+        "why": "'It's the study I want them in', not the living room."
+       },
+       {
+        "n": 4,
+        "before": "Main items to be stored:",
+        "after": "",
+        "answers": [
+         "records"
+        ],
+        "why": "'Really it's my husband's record collection ... Records are heavier than people think.'"
+       },
+       {
+        "n": 5,
+        "before": "Usable length of wall:",
+        "after": "centimetres",
+        "answers": [
+         "240"
+        ],
+        "why": "'The part you could use is 240 centimeters'; 300 was the whole wall."
+       },
+       {
+        "n": 6,
+        "before": "Wood:",
+        "after": "",
+        "answers": [
+         "pine"
+        ],
+        "why": "'Let's do the same ... Pine it is.'"
+       },
+       {
+        "n": 7,
+        "before": "Leave a gap for the",
+        "after": "",
+        "answers": [
+         "socket"
+        ],
+        "why": "'I'll leave a gap for the socket.'"
+       },
+       {
+        "n": 8,
+        "before": "Visit: ",
+        "after": "at 6 p.m.",
+        "answers": [
+         "friday"
+        ],
+        "why": "'I could come on Friday evening'; Saturday is not possible."
+       },
+       {
+        "n": 9,
+        "before": "Before the visit: send a",
+        "after": "of the wall",
+        "answers": [
+         "photo",
+         "photograph"
+        ],
+        "why": "'Take a photo of the wall and send it.'"
+       },
+       {
+        "n": 10,
+        "before": "Deposit:",
+        "after": "per cent",
+        "answers": [
+         "30",
+         "thirty"
+        ],
+        "why": "'Which is usually thirty percent.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear the manager of a shopping centre telling local residents about plans to redevelop it.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Centre manager",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good evening, and thank you for coming. I'm Louise Mbeki, and I manage the Riverside Shopping Centre. You'll have seen the drawings in the window. Tonight I want to explain why we're changing things, how the work will affect you, and where everything will end up."
+     },
+     {
+      "s": "A",
+      "t": "There's tea at the back, and the drawings are on the two tables by the door if you'd like a closer look afterwards. I'll speak for about ten minutes and then we'll have plenty of time for questions, including the awkward ones."
+     },
+     {
+      "s": "A",
+      "t": "First, why now? Some of you assume it's because shops have been closing, and we do have two empty units. But that's fairly typical for a centre of our size. The real trigger is that the roof, which was designed to last thirty years, is now well past forty, and repairing it would cost nearly as much as replacing it. Once you're replacing a roof, it makes sense to look at what's underneath."
+     },
+     {
+      "s": "A",
+      "t": "The work will be done in three stages over about eighteen months. We considered closing completely, which would have been quicker and cheaper, but several of our smaller traders told us they wouldn't survive it. So the centre stays open throughout."
+     },
+     {
+      "s": "A",
+      "t": "Stalls and shops affected by the building work will be moved into temporary units in the existing walkway, and we'll be putting up signs so that you can find your usual baker or cobbler wherever they've gone. Please do go on using them. A quiet year can be the end of a small business, even when the future looks bright."
+     },
+     {
+      "s": "A",
+      "t": "Stage one begins in January with the car park. During that time, the north entrance will be shut to vehicles, and you'll need to come in from Mill Lane. Buses won't be affected, and nor will anyone walking in."
+     },
+     {
+      "s": "A",
+      "t": "Spaces for blue badge holders will be moved next to the Mill Lane entrance for the duration, and there'll be a member of staff there on market days to help. Stage two covers the roof, and stage three is the inside fitting out. We'll send a newsletter before each one starts."
+     },
+     {
+      "s": "A",
+      "t": "We ran a survey last spring, and the results surprised me. I expected people to ask for more clothes shops. What came top was somewhere to sit that didn't involve buying a coffee. So there'll be far more seating, and it'll be free to use."
+     },
+     {
+      "s": "A",
+      "t": "We've also had concerns about rents. I can't promise they'll never rise. What I can say is that existing independent traders will have their current rent held for two years after the work finishes."
+     },
+     {
+      "s": "A",
+      "t": "That was something the traders' association negotiated with the owners, and I think they deserve the credit for it. It doesn't apply to the large chains, who have their own agreements."
+     },
+     {
+      "s": "A",
+      "t": "Now, the plan. You're looking at the ground floor of the finished centre. The main entrance is at the bottom, on the High Street side, and as you come in there's a new central square with a water feature."
+     },
+     {
+      "s": "A",
+      "t": "The supermarket stays the same size but moves. It currently sits by the main entrance, and it'll be going to the far end, taking the whole of the top right corner."
+     },
+     {
+      "s": "A",
+      "t": "In the opposite corner, top left, will be the library. It's moving out of its building on Station Road, which the council is selling."
+     },
+     {
+      "s": "A",
+      "t": "Between those two, in the middle of the top side, we're creating a food hall with seven or eight independent stalls."
+     },
+     {
+      "s": "A",
+      "t": "People often ask about the health centre. Early drawings put it upstairs, but doctors pointed out that patients shouldn't depend on a lift. So it's now on the ground floor, halfway down the right-hand side."
+     },
+     {
+      "s": "A",
+      "t": "The market traders, who've been in the car park on Fridays, get a permanent covered space. That's halfway down the left-hand side, with its own doors to the street so it can open early."
+     },
+     {
+      "s": "A",
+      "t": "The toilets, including a proper changing room for disabled adults, which we've never had, will be in the bottom right corner, immediately to the right of the main entrance."
+     },
+     {
+      "s": "A",
+      "t": "And the bottom left corner is for a community room that local groups can book at no charge on weekday mornings, and at a low rate otherwise."
+     },
+     {
+      "s": "A",
+      "t": "You may be wondering about the clock. Yes, the old clock is staying. It'll be restored over the winter and rehung in the new square."
+     },
+     {
+      "s": "A",
+      "t": "Finally, please don't just tell me your views tonight and assume they're recorded. Fill in one of the yellow cards, or send your comments through the website, by the end of next month. After that, the designs go to the council, and it becomes very much harder to change them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What is the main reason for the redevelopment?",
+        "options": [
+         "A the condition of the roof",
+         "B the number of empty shops",
+         "C a demand for more clothes shops"
+        ],
+        "answer": "A",
+        "why": "'The real trigger is that the roof ... is now well past forty.'"
+       },
+       {
+        "n": 12,
+        "q": "Why will the centre remain open during the work?",
+        "options": [
+         "A Closing would be more expensive.",
+         "B The council insisted on it.",
+         "C Small businesses could not cope with closure."
+        ],
+        "answer": "C",
+        "why": "'Several of our smaller traders told us they wouldn't survive it.'"
+       },
+       {
+        "n": 13,
+        "q": "During stage one, who will be unable to use the north entrance?",
+        "options": [
+         "A drivers",
+         "B bus passengers",
+         "C pedestrians"
+        ],
+        "answer": "A",
+        "why": "'The north entrance will be shut to vehicles.'"
+       },
+       {
+        "n": 14,
+        "q": "What did residents ask for most in the survey?",
+        "options": [
+         "A more places to eat",
+         "B lower parking charges",
+         "C free places to sit"
+        ],
+        "answer": "C",
+        "why": "'Somewhere to sit that didn't involve buying a coffee.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Write the correct letter, A to H, next to questions 15 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Riverside Centre: ground floor",
+       "notes": "entrance at bottom",
+       "shapes": [
+        {
+         "x": 2,
+         "y": 2,
+         "w": 26,
+         "h": 18,
+         "label": "A"
+        },
+        {
+         "x": 34,
+         "y": 2,
+         "w": 32,
+         "h": 14,
+         "label": "B"
+        },
+        {
+         "x": 72,
+         "y": 2,
+         "w": 26,
+         "h": 18,
+         "label": "C"
+        },
+        {
+         "x": 2,
+         "y": 26,
+         "w": 22,
+         "h": 18,
+         "label": "D"
+        },
+        {
+         "x": 76,
+         "y": 26,
+         "w": 22,
+         "h": 18,
+         "label": "E"
+        },
+        {
+         "x": 30,
+         "y": 20,
+         "w": 14,
+         "h": 12,
+         "label": "F"
+        },
+        {
+         "x": 2,
+         "y": 50,
+         "w": 26,
+         "h": 18,
+         "label": "G"
+        },
+        {
+         "x": 58,
+         "y": 50,
+         "w": 12,
+         "h": 12,
+         "label": "H"
+        },
+        {
+         "x": 38,
+         "y": 34,
+         "w": 24,
+         "h": 14,
+         "name": "Central square"
+        },
+        {
+         "x": 74,
+         "y": 50,
+         "w": 24,
+         "h": 18,
+         "name": "Toilets"
+        },
+        {
+         "x": 41,
+         "y": 66,
+         "w": 18,
+         "h": 4,
+         "name": "Main entrance"
+        }
+       ]
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "supermarket",
+        "answer": "C",
+        "why": "'Taking the whole of the top right corner.'"
+       },
+       {
+        "n": 16,
+        "q": "library",
+        "answer": "A",
+        "why": "'In the opposite corner, top left, will be the library.'"
+       },
+       {
+        "n": 17,
+        "q": "food hall",
+        "answer": "B",
+        "why": "'In the middle of the top side, we're creating a food hall.'"
+       },
+       {
+        "n": 18,
+        "q": "health centre",
+        "answer": "E",
+        "why": "'It's now on the ground floor, halfway down the right-hand side.'"
+       },
+       {
+        "n": 19,
+        "q": "covered market",
+        "answer": "D",
+        "why": "'Halfway down the left-hand side, with its own doors.'"
+       },
+       {
+        "n": 20,
+        "q": "community room",
+        "answer": "G",
+        "why": "'The bottom left corner is for a community room.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two journalism students, Hannah and Dev, discussing with their tutor how they fact-checked a newspaper article.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Mr Fraser",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Hannah",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Dev",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "So, your task was to take a published article and check every factual claim in it. You chose the piece about cycling injuries in the city."
+     },
+     {
+      "s": "B",
+      "t": "We did, and I'll admit it took much longer than we'd planned. We'd allowed three days and it was nearer two weeks."
+     },
+     {
+      "s": "C",
+      "t": "Mostly waiting for people to ring us back."
+     },
+     {
+      "s": "A",
+      "t": "That's normal. And why that article?"
+     },
+     {
+      "s": "B",
+      "t": "We nearly did one about school lunches, but almost every claim in it was opinion, so there wasn't much to check. The cycling article was full of numbers."
+     },
+     {
+      "s": "C",
+      "t": "And it had been shared thousands of times, though honestly that wasn't why we picked it. We only found that out afterwards."
+     },
+     {
+      "s": "A",
+      "t": "How did you begin?"
+     },
+     {
+      "s": "C",
+      "t": "I wanted to go straight to the official statistics. Hannah stopped me."
+     },
+     {
+      "s": "B",
+      "t": "I thought we should first go through the article line by line and separate the claims that could be tested from the ones that couldn't. Otherwise we'd have spent the whole week on the headline."
+     },
+     {
+      "s": "A",
+      "t": "Quite right. And the headline figure? This is the claim that the number of injured cyclists had doubled in five years, yes? It's the one that was repeated most widely."
+     },
+     {
+      "s": "C",
+      "t": "The number itself was correct. The police figures really did go from about two hundred to four hundred. But the way of recording changed halfway through the period, so that minor injuries reported online were counted for the first time."
+     },
+     {
+      "s": "A",
+      "t": "So was the claim false?"
+     },
+     {
+      "s": "B",
+      "t": "We argued about that. In the end we called it misleading, because every word was accurate but a reader would take away something that wasn't."
+     },
+     {
+      "s": "A",
+      "t": "I'd agree. What was hardest to verify?"
+     },
+     {
+      "s": "C",
+      "t": "Before she answers, I'd like to say we should have recorded our own phone calls. A couple of times we couldn't remember exactly what someone had told us."
+     },
+     {
+      "s": "A",
+      "t": "Ask permission first, but yes, or at least type up your notes the same day. Memory is a poor source, including your own."
+     },
+     {
+      "s": "B",
+      "t": "The hardest thing was the quotation from the surgeon. I assumed it'd be easy, since she's named. But the hospital wouldn't put us through, and in the end we found the words in a recording of a conference. She had said them, but about motorcyclists."
+     },
+     {
+      "s": "C",
+      "t": "That was the biggest mistake in the whole article."
+     },
+     {
+      "s": "A",
+      "t": "And did you contact the writer?"
+     },
+     {
+      "s": "C",
+      "t": "Yes. I expected to be ignored, or told off. Actually she replied the same day, thanked us, and said she'd had two hours to write it."
+     },
+     {
+      "s": "B",
+      "t": "Which doesn't excuse it, but it does explain some things."
+     },
+     {
+      "s": "A",
+      "t": "No, but it's worth understanding. Most errors in the news come from hurry rather than from any plan. You'll be working to the same deadlines before long."
+     },
+     {
+      "s": "A",
+      "t": "Now I want your verdict on some of the other claims. Take them one at a time. The statement that the city has fewer cycle lanes than similar cities?"
+     },
+     {
+      "s": "C",
+      "t": "We couldn't settle it. Different cities count lanes differently, so there's no fair comparison."
+     },
+     {
+      "s": "A",
+      "t": "The claim that most injured cyclists weren't wearing helmets?"
+     },
+     {
+      "s": "B",
+      "t": "Wrong. The data show that helmet use wasn't recorded in every case, but where it was, most were wearing one."
+     },
+     {
+      "s": "A",
+      "t": "The cost to the health service?"
+     },
+     {
+      "s": "C",
+      "t": "That one checked out. It matched the published figure."
+     },
+     {
+      "s": "A",
+      "t": "And that a new law on passing distance had been delayed?"
+     },
+     {
+      "s": "B",
+      "t": "Accurate. The minister's own letter confirms it."
+     },
+     {
+      "s": "A",
+      "t": "The last one, that children are the group most often hurt?"
+     },
+     {
+      "s": "C",
+      "t": "Not true. It's adults in their thirties."
+     },
+     {
+      "s": "A",
+      "t": "Good work. Now, for the written report, what will you do differently from your draft?"
+     },
+     {
+      "s": "B",
+      "t": "I'd put the verdict for each claim at the start, not after a page of explanation."
+     },
+     {
+      "s": "C",
+      "t": "And I wanted to include screenshots of every source, but that'd make it huge, so we'll list the links with the date we looked at each one, because pages change."
+     },
+     {
+      "s": "A",
+      "t": "One warning. Your draft calls the article dishonest. You've shown it was careless. You haven't shown anyone intended to deceive, and as journalists you need to hold yourselves to the same standard you're holding her to."
+     },
+     {
+      "s": "B",
+      "t": "We'll take the word out."
+     },
+     {
+      "s": "A",
+      "t": "Good. I'd also like a short paragraph on what you couldn't check, and why. Readers trust a fact check more when it admits its limits."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students choose the cycling article?",
+        "options": [
+         "A It had been widely shared.",
+         "B It contained many figures that could be tested.",
+         "C It was about schools."
+        ],
+        "answer": "B",
+        "why": "'The cycling article was full of numbers'; sharing was discovered afterwards."
+       },
+       {
+        "n": 22,
+        "q": "What did Hannah think they should do first?",
+        "options": [
+         "A consult official statistics",
+         "B check the headline",
+         "C sort testable claims from the others"
+        ],
+        "answer": "C",
+        "why": "'Separate the claims that could be tested from the ones that couldn't.'"
+       },
+       {
+        "n": 23,
+        "q": "Why did they call the headline figure misleading?",
+        "options": [
+         "A The method of counting had changed.",
+         "B The numbers were wrong.",
+         "C It came from an unreliable source."
+        ],
+        "answer": "A",
+        "why": "'The way of recording changed halfway through the period.'"
+       },
+       {
+        "n": 24,
+        "q": "What did they discover about the surgeon's quotation?",
+        "options": [
+         "A She had never said it.",
+         "B The wording had been altered.",
+         "C She was talking about a different group of road users."
+        ],
+        "answer": "C",
+        "why": "'She had said them, but about motorcyclists.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What was the students' verdict on each claim? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "supported by the evidence"
+       },
+       {
+        "key": "B",
+        "text": "contradicted by the evidence"
+       },
+       {
+        "key": "C",
+        "text": "impossible to decide"
+       }
+      ],
+      "items": [
+       {
+        "n": 25,
+        "q": "The city has fewer cycle lanes than similar cities.",
+        "answer": "C",
+        "why": "'We couldn't settle it.'"
+       },
+       {
+        "n": 26,
+        "q": "Most injured cyclists wore no helmet.",
+        "answer": "B",
+        "why": "Hannah: 'Wrong ... where it was, most were wearing one.'"
+       },
+       {
+        "n": 27,
+        "q": "The stated cost to the health service.",
+        "answer": "A",
+        "why": "'That one checked out.'"
+       },
+       {
+        "n": 28,
+        "q": "A new law has been delayed.",
+        "answer": "A",
+        "why": "'Accurate. The minister's own letter confirms it.'"
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         29,
+         30
+        ],
+        "q": "Which TWO things does the tutor ask the students to do in their report?",
+        "options": [
+         "A include pictures of every source",
+         "B stop suggesting the writer meant to deceive",
+         "C interview the surgeon",
+         "D explain what they were unable to verify",
+         "E shorten each verdict"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "'You haven't shown anyone intended to deceive' and 'a short paragraph on what you couldn't check'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a linguistics lecture about how languages borrow words.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "This morning's topic is borrowing. It's a slightly odd term, when you think about it, because nothing is given back and the lender loses nothing. But it's the one we've got. Borrowing means taking a word from one language into another, and there is no language we know of that hasn't done it."
+     },
+     {
+      "s": "A",
+      "t": "I'd like you to notice, as we go, that borrowing tells us about history. If you list the words one language has taken from another, you can often work out what kind of contact the speakers had, whether they were trading, ruling, worshipping together or simply living next door."
+     },
+     {
+      "s": "A",
+      "t": "Why does it happen? The most straightforward reason is need. A community meets an unfamiliar plant, animal or tool, and it's easier to take the existing name than to invent one. So the words for many foods travelled with the foods themselves. But need is only part of the story. Very often a language already has a perfectly good word and borrows another anyway, and the reason is usually prestige. After the Norman conquest, speakers of English who wanted to sound refined adopted French terms, which is why the animal in the field is a cow but the meat on the plate is beef."
+     },
+     {
+      "s": "A",
+      "t": "Now, what gets borrowed? Not everything is equally easy. Nouns move most readily, because they can be slotted into a sentence without disturbing its structure. Verbs are harder, since they usually have to take endings. The hardest to borrow are the small grammatical words. So it's striking that English did acquire the pronoun they from Old Norse, something which suggests very close and prolonged contact, probably within households."
+     },
+     {
+      "s": "A",
+      "t": "I should add that these are tendencies and not laws. You'll always find a community somewhere that has done the unexpected thing, especially where almost everyone grows up speaking two languages and moves between them in a single sentence."
+     },
+     {
+      "s": "A",
+      "t": "Borrowed words rarely stay as they were. Speakers reshape them to fit the sounds they already use. Japanese, which doesn't normally allow consonants to cluster together, adds vowels, so that the English word strike comes out with something like five syllables. Meanings shift too. A word may arrive with a wide sense and end up with a narrow one."
+     },
+     {
+      "s": "A",
+      "t": "This isn't carelessness. Every one of us hears foreign speech through the filter of our own sound system, and finds it very hard to produce a combination we never practised as small children."
+     },
+     {
+      "s": "A",
+      "t": "There is also a process I particularly enjoy, called folk etymology. When a foreign word makes no sense, people remodel it into something that seems to. The English word cockroach comes from a Spanish word which had nothing whatever to do with cockerels or fish, but English speakers heard two familiar pieces and used them."
+     },
+     {
+      "s": "A",
+      "t": "Sometimes the borrowing is invisible. Instead of taking the sound, a language translates the parts. The English word skyscraper has been copied in this way in a good many languages, each using its own words for sky and for scratching or scraping. We call that a calque, spelled C, A, L, Q, U, E."
+     },
+     {
+      "s": "A",
+      "t": "Words can also go out and come home again. French had a word for a small purse or pouch, which English took and applied to the money a government planned to spend. French has since borrowed it back, with the English pronunciation more or less, as budget."
+     },
+     {
+      "s": "A",
+      "t": "Not everyone welcomes all this. Some countries have official bodies that propose native replacements for foreign terms, especially in technology. Their record is mixed. A replacement tends to succeed if it's short and if it arrives early, before the foreign word has settled into daily speech. Once children are using the borrowed word, the battle is generally lost."
+     },
+     {
+      "s": "A",
+      "t": "The motives are not foolish. People want to be able to discuss science or computing in their own language without feeling that it's somehow inadequate, and a readable native term can help a reader who knows no other language to guess what is meant."
+     },
+     {
+      "s": "A",
+      "t": "I'd end with a warning about alarm. You will read that a language is being destroyed by borrowing. English has taken in a very large share of its vocabulary from elsewhere and is, as far as I can tell, in reasonable health. Languages die when parents stop speaking them to their children, not when they acquire a few new nouns."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "How languages borrow words",
+      "items": [
+       {
+        "n": 31,
+        "before": "Words are borrowed from need, but also for reasons of",
+        "after": "",
+        "answers": [
+         "prestige"
+        ],
+        "why": "'The reason is usually prestige.'"
+       },
+       {
+        "n": 32,
+        "before": "French-derived",
+        "after": "is the meat, while cow is the animal",
+        "answers": [
+         "beef"
+        ],
+        "why": "'The meat on the plate is beef.'"
+       },
+       {
+        "n": 33,
+        "before": "The easiest words to borrow are",
+        "after": "",
+        "answers": [
+         "nouns"
+        ],
+        "why": "'Nouns move most readily.'"
+       },
+       {
+        "n": 34,
+        "before": "Grammatical words are rarely borrowed, but Old Norse gave English a",
+        "after": ", suggesting close contact",
+        "answers": [
+         "pronoun"
+        ],
+        "why": "'English did acquire the pronoun they from Old Norse.'"
+       },
+       {
+        "n": 35,
+        "before": "Japanese adds",
+        "after": "to break up groups of consonants",
+        "answers": [
+         "vowels"
+        ],
+        "why": "'Japanese ... adds vowels.'"
+       },
+       {
+        "n": 36,
+        "before": "Folk etymology: the word",
+        "after": "was reshaped from a Spanish term",
+        "answers": [
+         "cockroach"
+        ],
+        "why": "'The English word cockroach comes from a Spanish word.'"
+       },
+       {
+        "n": 37,
+        "before": "Translating the parts of a word creates a",
+        "after": "",
+        "answers": [
+         "calque"
+        ],
+        "why": "'We call that a calque, spelled C, A, L, Q, U, E.'"
+       },
+       {
+        "n": 38,
+        "before": "French took back an English word now written as",
+        "after": "",
+        "answers": [
+         "budget"
+        ],
+        "why": "'French has since borrowed it back ... as budget.'"
+       },
+       {
+        "n": 39,
+        "before": "A native replacement is more likely to succeed if it is",
+        "after": "and early",
+        "answers": [
+         "short"
+        ],
+        "why": "'If it's short and if it arrives early.'"
+       },
+       {
+        "n": 40,
+        "before": "Languages die when",
+        "after": "stop speaking them to children",
+        "answers": [
+         "parents"
+        ],
+        "why": "'Languages die when parents stop speaking them to their children.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Carrying the word: a history of the postal service",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Rulers needed to send messages long before ordinary people did. The Persian empire of the sixth and fifth centuries BC maintained a chain of stations along its principal highway, each a day's ride apart, where a fresh horse and rider waited to take a dispatch onward. A Greek historian admired the system, remarking that neither snow nor rain nor darkness kept these couriers from completing their stage. The Romans built something similar, and in the thirteenth century the Mongols operated a relay network of thousands of posts across Asia. All of these served the state. A private person who wished to send a letter had to find a traveller willing to carry it. The stations were costly to maintain, since each needed stabling, feed and staff whether or not a message arrived that day, and the burden often fell on the people who happened to live nearby. Only a strong central government could keep such a chain in working order, and when states collapsed their posts tended to disappear with them."
+     },
+     {
+      "label": "B",
+      "text": "In Europe the gap was filled gradually by merchants, universities and religious houses, which organised their own messengers. In the late fifteenth and early sixteenth centuries one family, originally from northern Italy, obtained the right to run the imperial post of the Habsburgs and began, for a fee, to accept letters from the public. Other governments followed, not entirely out of generosity. A postal monopoly raised revenue, and it also gave officials the opportunity to open correspondence. Several states maintained secret offices where suspect letters were steamed open, copied and resealed."
+     },
+     {
+      "label": "C",
+      "text": "By the early nineteenth century the British system had become expensive and absurdly complicated. Charges depended on the distance travelled and the number of sheets, and were normally paid by the recipient. Poor families might refuse a letter they could not afford, sometimes after reading a prearranged mark on the outside which told them all they needed to know. Members of Parliament could send mail free, and their signatures were widely borrowed by friends. Rates were also so high that there was a lively illegal trade, with letters hidden in parcels or carried by coachmen for a few coins. Every such letter was revenue lost, yet the authorities responded mainly by tightening inspection, not by asking why honest people were prepared to break the law."
+     },
+     {
+      "label": "D",
+      "text": "The reformer Rowland Hill argued in 1837 that the actual cost of carrying a letter was tiny and hardly varied with distance; most of the expense lay in calculating and collecting the charge. He proposed a single low rate, paid in advance by the sender. Officials predicted financial ruin. When the change came in 1840, with the first adhesive postage stamp, the number of letters more than doubled within a year, although it took several decades for the revenue to recover its former level. Other countries soon copied the idea, and in 1874 an international agreement meant that a stamp bought in one member country would carry a letter to any other. Hill was not a postal employee but a schoolteacher with an interest in administrative reform, and his pamphlet was at first received coldly within the department. Merchants, who paid large postal bills, campaigned on his behalf and were probably decisive in persuading Parliament."
+     },
+     {
+      "label": "E",
+      "text": "Cheap post altered daily life in ways its designers had not foreseen. Families separated by migration stayed in touch. Seed companies, booksellers and eventually large retailers sold goods to customers they never met, which was especially important in thinly populated regions. In big cities there were several deliveries a day, so that a note posted in the morning could receive a reply by afternoon. The greeting card and the picture postcard became small industries. Literacy benefited too, since there was now a practical reason for people of modest means to learn to write."
+     },
+     {
+      "label": "F",
+      "text": "The service was also a large employer, and often an early one for women, who were taken on as sorters and telegraph clerks, generally at lower pay than men and sometimes on condition that they left on marriage. Getting mail through difficult country required ingenuity: dog sledges, camels, river steamers and, in the twentieth century, aircraft, whose early development owed a good deal to government contracts for carrying letters."
+     },
+     {
+      "label": "G",
+      "text": "Since the 1990s the number of personal letters has fallen steeply as electronic messages have replaced them. Many postal organisations have been reorganised or sold, and some have reduced the number of delivery days. Yet the volume of parcels has risen sharply with online shopping. The obligation to reach every address at a uniform price, which Hill's reform made normal, is now the point of dispute, since private firms can choose the profitable routes and leave the remote farm to others. Governments have so far answered it in different ways, some paying a subsidy to preserve rural deliveries and others allowing the standard of service to decline."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Ordinary Persians were allowed to use the royal relay stations.",
+        "answer": "FALSE",
+        "why": "Paragraph A: 'All of these served the state' and private people had to find a traveller."
+       },
+       {
+        "n": 2,
+        "q": "The Mongol network was faster than the Roman one.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph A mentions both but does not compare their speed."
+       },
+       {
+        "n": 3,
+        "q": "Governments opened postal services to the public purely to help their citizens.",
+        "answer": "FALSE",
+        "why": "Paragraph B: 'not entirely out of generosity'."
+       },
+       {
+        "n": 4,
+        "q": "Under the old British system, the person receiving a letter usually paid for it.",
+        "answer": "TRUE",
+        "why": "Paragraph C: charges 'were normally paid by the recipient'."
+       },
+       {
+        "n": 5,
+        "q": "Some people obtained information from a letter without paying for it.",
+        "answer": "TRUE",
+        "why": "Paragraph C: they refused it after reading a mark on the outside."
+       },
+       {
+        "n": 6,
+        "q": "Postal revenue returned to its previous level within a year of the reform.",
+        "answer": "FALSE",
+        "why": "Paragraph D: it took 'several decades' to recover."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "layout": "notes",
+      "title": "Effects and later developments",
+      "items": [
+       {
+        "n": 7,
+        "before": "Hill: most of the cost came from working out and collecting the",
+        "after": "",
+        "answers": [
+         "charge"
+        ],
+        "why": "Paragraph D: 'calculating and collecting the charge'."
+       },
+       {
+        "n": 8,
+        "before": "Retailers could sell by post, which mattered in",
+        "after": "regions",
+        "answers": [
+         "thinly populated"
+        ],
+        "why": "Paragraph E: 'especially important in thinly populated regions'."
+       },
+       {
+        "n": 9,
+        "before": "The picture",
+        "after": "developed into a small industry",
+        "answers": [
+         "postcard"
+        ],
+        "why": "Paragraph E: 'the picture postcard became small industries'."
+       },
+       {
+        "n": 10,
+        "before": "Some women lost their jobs as a result of",
+        "after": "",
+        "answers": [
+         "marriage"
+        ],
+        "why": "Paragraph F: 'on condition that they left on marriage'."
+       },
+       {
+        "n": 11,
+        "before": "Early aviation was helped by",
+        "after": "for carrying mail",
+        "answers": [
+         "government contracts",
+         "contracts"
+        ],
+        "why": "Paragraph F: 'owed a good deal to government contracts'."
+       },
+       {
+        "n": 12,
+        "before": "Online shopping has increased the number of",
+        "after": "",
+        "answers": [
+         "parcels"
+        ],
+        "why": "Paragraph G: 'the volume of parcels has risen sharply'."
+       },
+       {
+        "n": 13,
+        "before": "Companies in the private sector can select",
+        "after": "and ignore isolated homes",
+        "answers": [
+         "profitable routes"
+        ],
+        "why": "Paragraph G: they 'can choose the profitable routes'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The physics of musical instruments",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Every musical sound begins with something that vibrates and disturbs the surrounding air, producing rapid variations in pressure that travel to the ear. The rate of these variations, the frequency, determines the pitch we perceive. Yet a violin and a flute playing the same note are instantly distinguishable, and explaining why requires a closer look at what an object does when it vibrates. It does not simply move back and forth at one rate. It moves in several ways at once. Physicists describe this by saying that the object has several modes of vibration, each with its own frequency. What reaches us is the sum of them, and the ear and brain sort out the mixture with remarkable speed."
+     },
+     {
+      "label": "B",
+      "text": "A stretched string, fixed at both ends, can swing as a single arc, which gives the lowest frequency, known as the fundamental. It can also vibrate in two halves, in three thirds and so on, producing frequencies that are two, three or more times that of the fundamental. These are called harmonics. All are normally present together, in differing strengths, and the particular mixture gives an instrument much of its characteristic tone. A string plucked near one end produces a brighter sound than one plucked at the middle, because the position favours the higher members of the series."
+     },
+     {
+      "label": "C",
+      "text": "A string by itself is almost inaudible, since it is so thin that it slips through the air without shifting much of it. The violin solves this problem with its wooden body. The vibration passes through a small bridge to the top plate, which, having a large surface, pushes far more air. The body is not a neutral loudspeaker, however. It has frequencies at which it responds especially strongly, and so it boosts some harmonics and suppresses others. Makers have traditionally judged plates by tapping them and listening; laboratory measurements show that small changes in thickness can move these favoured frequencies considerably. A small wooden rod, the soundpost, stands inside the instrument between the top and back plates, and moving it by less than a millimetre can noticeably change the sound. Repairers treat its adjustment as one of the most sensitive tasks they perform."
+     },
+     {
+      "label": "D",
+      "text": "In wind instruments the vibrating object is the column of air inside a tube. The player's breath, a reed or the lips provide energy, but the length of the column largely decides the pitch, which is why pressing keys or valves, or moving a slide, changes the note. The shape of the tube matters as much as its length. A flute behaves as a tube open at both ends and supports the whole series of harmonics. A clarinet is closed at the mouthpiece, and a cylindrical tube of this kind favours only the odd-numbered ones. It also sounds almost an octave lower than a flute of similar length, and it gives the instrument its hollow quality in the low register. Temperature has an effect as well, since sound travels faster in warm air, and a wind instrument therefore rises in pitch as it is played. Orchestras tune after warming up for this reason."
+     },
+     {
+      "label": "E",
+      "text": "Percussion is different again. A drumskin or a metal bar also vibrates in many ways at once, but the resulting frequencies are not simple multiples of the lowest one. The ear therefore finds it hard to assign a definite pitch, which is why a cymbal sounds like a crash and not a note. Some instruments are deliberately shaped to overcome this. The bars of a xylophone have a curve cut from the underside, adjusted until the overtones fall into a more musical relationship, and the central patch of paste on certain Indian drums achieves a similar effect."
+     },
+     {
+      "label": "F",
+      "text": "Lastly, what we hear is not solely a matter of what is in the air. If the upper harmonics of a low note are present but the fundamental is weak or missing, the brain supplies it, and we hear the low pitch nonetheless. Small loudspeakers that cannot reproduce deep sounds exploit this. The first fraction of a second also carries a surprising amount of information. When researchers removed the opening of recorded notes, listeners often confused instruments that they would otherwise have identified easily. The scrape of a bow or the puff of breath before the tone settles is, it seems, part of the signature. Musicians have long made use of such effects without needing to explain them, and instrument design advanced for centuries by trial and error before the measurements existed to show why a particular shape succeeded."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has six paragraphs, A to F. Choose the correct heading for each paragraph from the list of headings.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Why some instruments lack a clear pitch"
+       },
+       {
+        "key": "ii",
+        "text": "Many frequencies from a single string"
+       },
+       {
+        "key": "iii",
+        "text": "The influence of a tube's dimensions and ends"
+       },
+       {
+        "key": "iv",
+        "text": "The search for better materials"
+       },
+       {
+        "key": "v",
+        "text": "The same note, a different voice"
+       },
+       {
+        "key": "vi",
+        "text": "How training changes a musician's hearing"
+       },
+       {
+        "key": "vii",
+        "text": "Making a faint vibration louder"
+       },
+       {
+        "key": "viii",
+        "text": "The listener's part in the sound"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "v",
+        "why": "Paragraph A raises the puzzle of why instruments playing one pitch sound different."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "Paragraph B explains the set of frequencies a string produces together."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "why": "Paragraph C describes how the body makes the string audible and colours it."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "iii",
+        "why": "Paragraph D shows that the air column's length and shape control the sound."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "i",
+        "why": "Paragraph E concerns instruments whose overtones are not simple multiples."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "viii",
+        "why": "Paragraph F discusses what the brain adds and relies on."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Match each statement with the correct instrument, A to E. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "violin"
+       },
+       {
+        "key": "B",
+        "text": "flute"
+       },
+       {
+        "key": "C",
+        "text": "clarinet"
+       },
+       {
+        "key": "D",
+        "text": "xylophone"
+       },
+       {
+        "key": "E",
+        "text": "cymbal"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "Parts of its structure strengthen certain frequencies more than others.",
+        "answer": "A",
+        "why": "Paragraph C: the violin body 'boosts some harmonics and suppresses others'."
+       },
+       {
+        "n": 21,
+        "q": "Its tube produces mainly odd-numbered harmonics.",
+        "answer": "C",
+        "why": "Paragraph D: the clarinet 'favours only the odd-numbered ones'."
+       },
+       {
+        "n": 22,
+        "q": "Material is taken away from it to make its overtones more musical.",
+        "answer": "D",
+        "why": "Paragraph E: xylophone bars 'have a curve cut from the underside'."
+       },
+       {
+        "n": 23,
+        "q": "Its sound is heard as a crash rather than a definite note.",
+        "answer": "E",
+        "why": "Paragraph E: 'a cymbal sounds like a crash'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Hearing and the listener",
+      "items": [
+       {
+        "n": 24,
+        "before": "When the",
+        "after": "of a low note is weak or absent,",
+        "answers": [
+         "fundamental"
+        ],
+        "why": "Paragraph F: 'the fundamental is weak or missing'."
+       },
+       {
+        "n": 25,
+        "before": "the",
+        "after": "fills it in, a fact used by the designers of small loudspeakers.",
+        "answers": [
+         "brain"
+        ],
+        "why": "Paragraph F: 'the brain supplies it'."
+       },
+       {
+        "n": 26,
+        "before": "The start of a note also matters: when it was removed, people often",
+        "after": "instruments that they would normally have recognised.",
+        "answers": [
+         "confused"
+        ],
+        "why": "Paragraph F: 'listeners often confused instruments'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Can the economy grow without costing the earth?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few arguments about the environment are as stubborn as the one over economic growth. On one side are those who hold that an economy which grows for ever on a finite planet is a contradiction, and that rich countries must deliberately produce and consume less. On the other are advocates of what is called green growth, who maintain that technology will allow output to rise while the damage falls. I find neither position satisfactory as usually stated, partly because each treats as settled something that is still very much open. The disagreement matters because it shapes what governments are urged to do, and because people who are told that only one of two dramatic courses is possible may reasonably decide that neither is, and give up."
+     },
+     {
+      "label": "B",
+      "text": "The optimists have a real achievement to point to. In a number of wealthy countries, carbon dioxide emissions have declined over a period in which national income has increased, and the decline survives even when the emissions embodied in imported goods are counted. This is what economists call absolute decoupling, and twenty years ago some serious people doubted that it could happen at all. The fall in the price of solar panels and batteries has been faster than almost any official forecast. To dismiss all this as an accounting trick is simply wrong. Much of the change has come from cleaner electricity, helped by public policy that once looked expensive and now looks far-sighted."
+     },
+     {
+      "label": "C",
+      "text": "It does not follow that the problem is solved. The rates of reduction so far achieved are, in most cases, far slower than would be needed to meet the targets that governments have themselves announced. Carbon is, moreover, the easiest case, since there are substitutes for fossil fuel. The record for the extraction of materials, the loss of habitats and the pressure on fresh water is much less encouraging. A country can cut its emissions while still clearing forest. There is also the familiar difficulty that gains in efficiency may be spent on doing more: a cheaper journey is often a longer one."
+     },
+     {
+      "label": "D",
+      "text": "Their opponents are right to press these points, but their remedy raises difficulties that are too quickly passed over. A planned reduction in production would have to be sustained for decades by elected governments, whose pensions, health services and public debts are all arranged on the assumption of a rising income. It may be possible to redesign those arrangements. I have yet to see a detailed account of how it would be done, or of why voters would choose it. Nor is it reasonable to ask countries where many people lack reliable electricity to forgo growth, and most serious critics of growth, to their credit, do not. Proposals such as a shorter working week are interesting and may well be worth having, but they do not by themselves show how a smaller economy would pay for the care of an ageing population."
+     },
+     {
+      "label": "E",
+      "text": "The quarrel seems to me to be conducted largely over the wrong quantity. National income is a measure of what is bought and sold. It was not designed to show whether people are flourishing or whether the natural systems on which they depend are being run down, and it can rise when a polluted river has to be cleaned. Making it the goal of policy is a mistake, but so is making its decline the goal. What we have reason to care about are specific things, such as emissions, species, soil, health and housing, and each can be given a target of its own. Whether income then rises or falls is something we would discover, not something we need to decide in advance. A list of separate targets is admittedly less tidy than a single figure, and it forces politicians to say openly which aims they will put first when two of them collide. I regard that as an advantage."
+     },
+     {
+      "label": "F",
+      "text": "This position will strike some readers as evasive. I think it is merely honest about our ignorance. No one has yet observed a large economy cutting every important environmental pressure fast enough while continuing to grow; no one has observed one shrinking by design while remaining politically stable either. A government that prices pollution properly, protects what cannot be replaced, and invests heavily in clean infrastructure would be acting sensibly under either forecast. That these measures are so widely agreed upon and so feebly carried out ought to trouble us far more than the label under which they are pursued."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Both of the usual positions on growth assume certainty where there is none.",
+        "answer": "YES",
+        "why": "Paragraph A: each 'treats as settled something that is still very much open'."
+       },
+       {
+        "n": 28,
+        "q": "Reported falls in emissions disappear once imported goods are included.",
+        "answer": "NO",
+        "why": "Paragraph B: the decline 'survives' when imports are counted."
+       },
+       {
+        "n": 29,
+        "q": "Most solar panels are now manufactured outside the countries that use them.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph B mentions the falling price of solar panels but says nothing about where they are made."
+       },
+       {
+        "n": 30,
+        "q": "Progress on carbon is a reliable guide to progress on other environmental problems.",
+        "answer": "NO",
+        "why": "Paragraph C: carbon is 'the easiest case' and other records are much less encouraging."
+       },
+       {
+        "n": 31,
+        "q": "Critics of growth generally want poorer countries to stop growing.",
+        "answer": "NO",
+        "why": "Paragraph D: most serious critics 'do not' ask this."
+       },
+       {
+        "n": 32,
+        "q": "Public opinion in poorer countries has become more concerned about the environment.",
+        "answer": "NOT GIVEN",
+        "why": "No paragraph discusses public opinion there."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "What point does the writer make by saying a cheaper journey is often a longer one?",
+        "options": [
+         "A Transport is the main source of emissions.",
+         "B Savings from efficiency can be cancelled out by greater use.",
+         "C Cheap travel encourages economic growth.",
+         "D Efficiency is harder to improve than expected."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: gains 'may be spent on doing more'."
+       },
+       {
+        "n": 34,
+        "q": "What is the writer's attitude to planned reductions in production?",
+        "options": [
+         "A They are clearly impossible.",
+         "B They are already being carried out successfully.",
+         "C The practical and political case has not yet been set out.",
+         "D They would be welcomed by most voters."
+        ],
+        "answer": "C",
+        "why": "Paragraph D: 'I have yet to see a detailed account'."
+       },
+       {
+        "n": 35,
+        "q": "Why does the writer refer to cleaning a polluted river?",
+        "options": [
+         "A to show that national income can rise for undesirable reasons",
+         "B to argue that rivers should be a priority",
+         "C to show that pollution is becoming cheaper to treat",
+         "D to praise government spending"
+        ],
+        "answer": "A",
+        "why": "Paragraph E: national income 'can rise when a polluted river has to be cleaned'."
+       },
+       {
+        "n": 36,
+        "q": "Which statement best summarises the writer's proposal?",
+        "options": [
+         "A Governments should aim for income to fall.",
+         "B Governments should wait for better technology.",
+         "C Income should be replaced by one new overall index.",
+         "D Separate goals should be set for the things that matter, whatever happens to income."
+        ],
+        "answer": "D",
+        "why": "Paragraph E: specific things 'can be given a target of its own'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "The writer's conclusion",
+      "items": [
+       {
+        "n": 37,
+        "before": "The writer rejects the charge of being",
+        "after": "and says the position reflects what we do not yet know.",
+        "answers": [
+         "evasive"
+        ],
+        "why": "Paragraph F: 'This position will strike some readers as evasive.'"
+       },
+       {
+        "n": 38,
+        "before": "Governments should put a proper price on",
+        "after": ", guard what is irreplaceable",
+        "answers": [
+         "pollution"
+        ],
+        "why": "Paragraph F: 'prices pollution properly'."
+       },
+       {
+        "n": 39,
+        "before": "and spend heavily on clean",
+        "after": "",
+        "answers": [
+         "infrastructure"
+        ],
+        "why": "Paragraph F: 'clean infrastructure'."
+       },
+       {
+        "n": 40,
+        "before": "The real cause for concern is that agreed measures are so",
+        "after": "put into practice.",
+        "answers": [
+         "feebly"
+        ],
+        "why": "Paragraph F: 'so widely agreed upon and so feebly carried out'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The table below shows the amount of money spent on space exploration by five government space programmes in 2005, 2015 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "table",
+    "title": "Annual government spending on space exploration",
+    "xLabel": "Programme",
+    "yLabel": "US dollars (billions)",
+    "unit": "US$ bn",
+    "categories": [
+     "Country A",
+     "Country B",
+     "Country C",
+     "Country D",
+     "Country E"
+    ],
+    "series": [
+     {
+      "name": "2005",
+      "values": [
+       16.0,
+       2.5,
+       3.0,
+       0.7,
+       1.8
+      ]
+     },
+     {
+      "name": "2015",
+      "values": [
+       18.0,
+       6.0,
+       3.2,
+       1.2,
+       2.6
+      ]
+     },
+     {
+      "name": "2023",
+      "values": [
+       25.0,
+       14.0,
+       3.0,
+       1.9,
+       4.5
+      ]
+     }
+    ]
+   },
+   "model": "The table compares government expenditure on space exploration in five countries in 2005, 2015 and 2023.\n\nOverall, Country A spent considerably more than any other nation in all three years. Spending rose in four of the five countries, with Country B recording by far the fastest growth, while the budget of Country C remained almost unchanged.\n\nIn 2005, Country A allocated 16 billion dollars, more than five times as much as Country C, which ranked second with 3 billion. Its budget increased modestly to 18 billion in 2015 and then more substantially to 25 billion in 2023.\n\nCountry B, which had been in third place with 2.5 billion, more than doubled its spending in the first ten years and reached 14 billion by 2023, overtaking Country C. In contrast, Country C's figure fluctuated only slightly, between 3 and 3.2 billion.\n\nThe remaining two countries had smaller programmes. Country E's budget rose from 1.8 to 4.5 billion, passing that of Country C, whereas Country D, although its spending almost tripled from 0.7 to 1.9 billion, stayed at the bottom throughout.",
+   "modelNotes": [
+    "Task Achievement: the overview gives the leader, the fastest growth and the exception.",
+    "Task Achievement: changes in ranking are identified, not just listed figures.",
+    "Coherence and Cohesion: paragraphs group countries by size and trend.",
+    "Lexical Resource: 'expenditure', 'allocated' and 'overtaking' avoid repeating 'spent'.",
+    "Grammatical Range and Accuracy: relative and concessive clauses are used correctly."
+   ]
+  },
+  "task2": {
+   "prompt": "Many people now get their news mainly from social media. Some believe that this has made the public better informed. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Social media has become the first source of news for millions of people. Although it has made information faster and easier to reach, I largely disagree that the public is better informed as a result.\n\nIt is true that these platforms have brought certain gains. Events can be reported within minutes, often by people who are there, and stories that traditional editors might ignore, such as a flood in a remote district, can attract national attention. Young people who would never buy a newspaper at least come across headlines while chatting with friends.\n\nHowever, coming across news is not the same as understanding it. Most users see a headline or a short clip and move on, so complicated issues such as tax reform are reduced to slogans. A more serious problem is the way content is selected. Because platforms tend to show people material similar to what they have already enjoyed, many rarely meet a well-argued opposing view, and may wrongly assume that almost everyone agrees with them. Finally, false claims can travel widely before anyone checks them. Had a newspaper printed such claims, it could have been forced to publish a correction, whereas an anonymous account faces few consequences.\n\nThat said, the outcome depends partly on the individual. Someone who follows reliable organisations and reads full articles may well know more than readers did in the past. In my view, though, such people are not the majority.\n\nIn conclusion, social media has widened access to news, but speed and quantity have not produced better understanding. Teaching pupils to check sources would help to close this gap.",
+   "modelNotes": [
+    "Task Response: a clear degree of disagreement is stated and maintained.",
+    "Task Response: the opposing view is acknowledged and then answered with developed reasons.",
+    "Coherence and Cohesion: each paragraph has one controlling idea and clear linking such as 'However' and 'That said'.",
+    "Lexical Resource: precise collocations such as 'widened access' and 'well-argued opposing view'.",
+    "Grammatical Range and Accuracy: includes an inverted conditional and several complex sentences."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Are you good with numbers?",
+    "sample": "I'm reasonably good with everyday figures, like working out a bill. Anything more advanced, though, and I'd have to sit down with a pen and paper."
+   },
+   {
+    "q": "Did you like maths at school?",
+    "sample": "On and off. I enjoyed it when the teacher showed what it was for, but pages of equations with no purpose lost me quickly."
+   },
+   {
+    "q": "Do you have a favourite number?",
+    "sample": "Not seriously, although I tend to pick seven if someone asks. I couldn't tell you why, it just feels friendlier than the others."
+   },
+   {
+    "q": "What numbers do you have to remember?",
+    "sample": "A few passwords, my bank code and a couple of birthdays. I've given up on phone numbers, since my phone stores them all."
+   },
+   {
+    "q": "Do you use a calculator often?",
+    "sample": "Yes, more than I'd like to admit. It's always there in my pocket, so I reach for it even for quite simple sums."
+   },
+   {
+    "q": "Is there a number that's important in your culture?",
+    "sample": "There are a few that people consider lucky or unlucky. Some of my relatives would avoid holding a wedding on certain dates for that reason."
+   },
+   {
+    "q": "Do you think children should learn mental arithmetic?",
+    "sample": "I do. It helps you notice when an answer is obviously wrong, which a machine won't do for you if you've typed it in badly."
+   },
+   {
+    "q": "Are numbers used too much to judge things?",
+    "sample": "Sometimes, yes. A rating out of five is handy, but it can't really tell you whether you'd enjoy a book."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a competition you took part in.",
+   "points": [
+    "what the competition was",
+    "why you decided to enter",
+    "what happened",
+    "and explain how you felt about the result"
+   ],
+   "sample": "I'm going to describe a baking competition at my workplace, which may not sound very dramatic, but it certainly felt it at the time. It was about two years ago, and it was organised to raise money for a local charity. Staff paid a small fee to enter, and then everyone else paid to taste the results and vote. To be honest, I hadn't intended to take part. A colleague had written my name on the list as a joke, and I was too proud to cross it off. My baking experience consisted of one reliable banana loaf, so I decided to be ambitious and make a layered lemon cake instead, which, looking back, was asking for trouble. I practised twice at the weekend. The first attempt sank in the middle and the second was fine. On the night before the event, though, the top layer slid off sideways, and I held it in place with three wooden sticks and a great deal of icing. There were eleven entries, some of them really professional looking. Mine leaned noticeably. I came fourth, which I was absurdly pleased about. What I enjoyed wasn't really the ranking, though. People from departments I'd never spoken to came over to ask about the recipe, and one of them is now a good friend. So I'd say I gained far more than I expected, although I haven't entered anything since.",
+   "notes": [
+    "Humour and honest detail make the story engaging.",
+    "It moves clearly from background to events to feelings.",
+    "Varied past forms, including 'hadn't intended' and 'was asking for trouble', show range.",
+    "The ending reflects on the result instead of simply reporting it."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do some people enjoy competing?",
+    "sample": "I suppose it gives them a clear goal and a way of measuring progress. There's also the excitement of not knowing what'll happen. For others it's mainly social, being part of a team."
+   },
+   {
+    "q": "Should schools encourage competition between children?",
+    "sample": "A certain amount is healthy, because life includes winning and losing. The trouble comes when the same few children always win. I'd mix it with activities where the aim is to beat your own previous best."
+   },
+   {
+    "q": "Does competition in business benefit customers?",
+    "sample": "Usually it does, since firms have to keep prices reasonable and improve their service. But it isn't automatic. If companies compete only on price, quality and working conditions can suffer."
+   },
+   {
+    "q": "Is cooperation more important than competition?",
+    "sample": "In most daily work I'd say cooperation matters more. Very little gets done by one person alone. Still, the two often exist together, as when a team cooperates in order to win."
+   },
+   {
+    "q": "Do international sporting events have a positive effect?",
+    "sample": "On balance, I think so, because they bring together people who'd otherwise never meet. They can also become a matter of national pride in an unhealthy way, and the cost of hosting them is often hard to justify."
+   },
+   {
+    "q": "How might losing be useful?",
+    "sample": "It shows you where your weak points are, which success tends to hide. It also teaches you that a bad result isn't the end of anything, although that's easier to say afterwards than at the time."
+   }
+  ]
+ }
+}

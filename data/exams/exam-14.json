@@ -1,0 +1,1836 @@
+{
+ "id": "exam-14",
+ "title": "Exam 14",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man telephoning to book a boat trip.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Booking clerk",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Caller",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Harbour Boat Trips. This is Kelly. How can I help?"
+     },
+     {
+      "s": "B",
+      "t": "Hi there. We're visiting for a few days, and someone at our hotel said you do trips along the coast. I'd like to find out about them and probably book one."
+     },
+     {
+      "s": "A",
+      "t": "You've rung at a good time. The weather has been kind this week and we've still got plenty of seats."
+     },
+     {
+      "s": "B",
+      "t": "That's lucky. I was afraid everything would be full."
+     },
+     {
+      "s": "A",
+      "t": "Not at all. We've got three trips running this month. There's the harbour tour, which is about an hour, the lighthouse cruise, and the seal island trip, which takes most of the afternoon."
+     },
+     {
+      "s": "B",
+      "t": "What would you recommend for a family?"
+     },
+     {
+      "s": "A",
+      "t": "They're all popular. The harbour tour is good if anyone gets bored easily, and the lighthouse cruise has the best views, but there's more wildlife on the longer one."
+     },
+     {
+      "s": "B",
+      "t": "My daughter's been talking about nothing but seals all week, so it had better be that one."
+     },
+     {
+      "s": "A",
+      "t": "The seal island trip it is. What day were you thinking of?"
+     },
+     {
+      "s": "B",
+      "t": "We were going to say Wednesday, but I've just seen the forecast and it looks awful. Could we do Friday?"
+     },
+     {
+      "s": "A",
+      "t": "Friday's fine. It leaves at half past one."
+     },
+     {
+      "s": "B",
+      "t": "And what time would we get back?"
+     },
+     {
+      "s": "A",
+      "t": "Around five, depending on the tide. So you'd still be in time for dinner."
+     },
+     {
+      "s": "B",
+      "t": "Perfect. So, half past one on Friday. And where does it go from? The main pier?"
+     },
+     {
+      "s": "A",
+      "t": "Most people assume so, but the island boat is too small for the main pier. It goes from the old jetty, next to the fish market."
+     },
+     {
+      "s": "B",
+      "t": "Next to the fish market. We shouldn't have any trouble finding that. Just follow our noses."
+     },
+     {
+      "s": "A",
+      "t": "Exactly. How many of you will there be?"
+     },
+     {
+      "s": "B",
+      "t": "There's me, my wife, our daughter, and my mother. So four. Oh, wait. My mother's decided she'd rather visit the gardens, so it's just the three of us."
+     },
+     {
+      "s": "A",
+      "t": "Three. Is your daughter under twelve?"
+     },
+     {
+      "s": "B",
+      "t": "She's nine."
+     },
+     {
+      "s": "A",
+      "t": "Then that's two adults and one child. Adults are thirty two dollars and children are eighteen, so 82 dollars altogether."
+     },
+     {
+      "s": "B",
+      "t": "Is there a family ticket?"
+     },
+     {
+      "s": "A",
+      "t": "There is, but it covers two adults and two children, and it costs ninety, so you'd be paying more."
+     },
+     {
+      "s": "B",
+      "t": "Okay, we'll stick with the separate tickets."
+     },
+     {
+      "s": "A",
+      "t": "Can I take a name for the booking?"
+     },
+     {
+      "s": "B",
+      "t": "Sure. It's Martin Lindqvist. I'd better spell that. L-I-N-D-Q-V-I-S-T."
+     },
+     {
+      "s": "A",
+      "t": "Lindqvist. Thank you. And a contact number, in case we have to cancel?"
+     },
+     {
+      "s": "B",
+      "t": "It's 0 4 7 double 3, 9 1 8."
+     },
+     {
+      "s": "A",
+      "t": "Got it. Now, a few things to bring. It's a lot colder out on the water than in town, so I'd pack a warm jacket, whatever the weather looks like."
+     },
+     {
+      "s": "B",
+      "t": "Should we bring food?"
+     },
+     {
+      "s": "A",
+      "t": "We sell hot drinks and cakes on board, but no meals, so you might want a sandwich. The other thing people forget is binoculars. You'll see the seals pretty well without them, but the seabirds are a long way up the cliffs."
+     },
+     {
+      "s": "B",
+      "t": "We haven't got any with us."
+     },
+     {
+      "s": "A",
+      "t": "You can hire a pair from us for five dollars."
+     },
+     {
+      "s": "B",
+      "t": "We'll do that."
+     },
+     {
+      "s": "A",
+      "t": "Some people also like to bring something for seasickness. It's usually calm inside the bay, but it can roll a bit once we're past the point."
+     },
+     {
+      "s": "B",
+      "t": "My wife isn't a great sailor, so I'll mention that."
+     },
+     {
+      "s": "B",
+      "t": "Does the boat actually land on the island? My daughter's hoping to walk right up to them."
+     },
+     {
+      "s": "A",
+      "t": "I'm afraid not. It used to, but the island is now a protected area, so we stay about thirty metres off. The captain stops the engine so that you can watch and listen."
+     },
+     {
+      "s": "B",
+      "t": "She'll survive. Is there a guide?"
+     },
+     {
+      "s": "A",
+      "t": "There is. On weekdays it's usually a student from the marine college, and they're very keen on questions."
+     },
+     {
+      "s": "B",
+      "t": "Do they do anything for children?"
+     },
+     {
+      "s": "A",
+      "t": "They hand out a sheet of animals to spot, and anyone who finds five gets a sticker. It sounds simple, but they take it very seriously."
+     },
+     {
+      "s": "B",
+      "t": "Great. And what if it's too rough on Friday?"
+     },
+     {
+      "s": "A",
+      "t": "We'd phone you by ten o'clock that morning. You can choose another day or have your money back."
+     },
+     {
+      "s": "B",
+      "t": "And if my daughter's ill and we have to cancel?"
+     },
+     {
+      "s": "A",
+      "t": "As long as you let us know a day before, you get a full refund."
+     },
+     {
+      "s": "B",
+      "t": "That seems fair. Do I pay now?"
+     },
+     {
+      "s": "A",
+      "t": "You can pay when you collect the tickets. Just go to the green kiosk at least twenty minutes before we sail."
+     },
+     {
+      "s": "B",
+      "t": "Green kiosk, twenty minutes early. Thank you very much, Kelly."
+     },
+     {
+      "s": "A",
+      "t": "You're welcome. Enjoy the seals."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Boat trip booking",
+      "items": [
+       {
+        "n": 1,
+        "before": "Trip: to",
+        "after": "Island",
+        "answers": [
+         "seal"
+        ],
+        "why": "'The seal island trip it is.'"
+       },
+       {
+        "n": 2,
+        "before": "Day:",
+        "after": "",
+        "answers": [
+         "friday"
+        ],
+        "why": "Wednesday's forecast is bad, so 'Could we do Friday?'"
+       },
+       {
+        "n": 3,
+        "before": "Departs from the old jetty beside the",
+        "after": "market",
+        "answers": [
+         "fish"
+        ],
+        "why": "'It goes from the old jetty, next to the fish market.'"
+       },
+       {
+        "n": 4,
+        "before": "Total price: $",
+        "after": "",
+        "answers": [
+         "82"
+        ],
+        "why": "Two adults and one child come to '82 dollars altogether'; the family ticket is rejected."
+       },
+       {
+        "n": 5,
+        "before": "Name: Martin",
+        "after": "",
+        "answers": [
+         "lindqvist"
+        ],
+        "why": "'L-I-N-D-Q-V-I-S-T.'"
+       },
+       {
+        "n": 6,
+        "before": "Bring a warm",
+        "after": "",
+        "answers": [
+         "jacket"
+        ],
+        "why": "'I'd pack a warm jacket.'"
+       },
+       {
+        "n": 7,
+        "before": "Can be hired:",
+        "after": "",
+        "answers": [
+         "binoculars"
+        ],
+        "why": "'You can hire a pair from us', referring to binoculars."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Why does the boat not land on the island?",
+        "options": [
+         "A The jetty there is damaged.",
+         "B The island is now protected.",
+         "C The boat is too large."
+        ],
+        "answer": "B",
+        "why": "'The island is now a protected area.'"
+       },
+       {
+        "n": 9,
+        "q": "In bad weather, the company will telephone",
+        "options": [
+         "A the evening before.",
+         "B by ten o'clock on the day.",
+         "C twenty minutes before sailing."
+        ],
+        "answer": "B",
+        "why": "'We'd phone you by ten o'clock that morning.'"
+       },
+       {
+        "n": 10,
+        "q": "Where should the caller collect the tickets?",
+        "options": [
+         "A on the boat",
+         "B at the fish market",
+         "C at a green kiosk"
+        ],
+        "answer": "C",
+        "why": "'Just go to the green kiosk.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear the manager of a farmers' market talking to new volunteers.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Manager",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, and thank you all for giving up your Saturday. My name's George, and I manage the Millbrook Farmers' Market. Before the stallholders start arriving, I want to tell you a bit about how we work and show you round the site."
+     },
+     {
+      "s": "A",
+      "t": "I'll try to keep it short, because the vans will be here at half past seven and it gets noisy very quickly. If you can't hear me, do come closer."
+     },
+     {
+      "s": "A",
+      "t": "The market began twelve years ago with just seven stalls. People often imagine the council set it up, but it was actually started by a group of growers who were tired of selling to supermarkets at whatever price they were offered. The council came on board later, when it let us use this car park."
+     },
+     {
+      "s": "A",
+      "t": "For the first couple of years we didn't have toilets or running water, and on wet days you'd be lucky to see thirty customers. Some of those original growers are still here, so do talk to them. They have wonderful stories."
+     },
+     {
+      "s": "A",
+      "t": "We have one rule that matters more than any other. Everything sold here must have been grown or made by the person selling it, within fifty miles of the town. It doesn't have to be organic. Some of our farms are, and many aren't. But nobody is allowed to buy goods from a wholesaler and resell them."
+     },
+     {
+      "s": "A",
+      "t": "We visit every new producer before they're accepted, to see the fields or the kitchen for ourselves. It sounds strict, but it's the reason people trust us, and it's the reason they're willing to get up early on a Saturday."
+     },
+     {
+      "s": "A",
+      "t": "Over the last year, we've grown a lot. The number of stalls has gone up only slightly, because we're short of space. What has really increased is the number of visitors, particularly young families, and that's why we now need volunteers."
+     },
+     {
+      "s": "A",
+      "t": "You'll each be given an orange bib, so that people can spot you. Please hand it back at the end of the day. We lose several every summer."
+     },
+     {
+      "s": "A",
+      "t": "Your main job will be helping people find things and keeping the walkways clear. You won't be handling money for stallholders, and please don't offer to look after a stall, even for five minutes, because our insurance doesn't cover it."
+     },
+     {
+      "s": "A",
+      "t": "If a child gets separated from an adult, bring them straight to me or to whoever's on duty, and don't go wandering off with them to search."
+     },
+     {
+      "s": "A",
+      "t": "The thing we get most complaints about is parking. Prices hardly ever come up, and nor does the weather, since there's not much I can do about that. But people drive round and round looking for a space, so do tell them about the free car park behind the station."
+     },
+     {
+      "s": "A",
+      "t": "Now, if you look at your plan. The main entrance is at the bottom, on the High Street side. As you walk in, the information desk is right in the middle of the site, and that's where you'll come if you have a problem."
+     },
+     {
+      "s": "A",
+      "t": "The toilets are the first thing people ask for. They're in the far corner, at the top left as you look at the plan."
+     },
+     {
+      "s": "A",
+      "t": "Hot food is popular, and the smoke used to drift into everyone's faces when those stalls were near the entrance. So this year we've put hot food at the top right, where the wind carries it away."
+     },
+     {
+      "s": "A",
+      "t": "The cheese stall needs to stay cool, so it's on the left hand side, level with the information desk, under the big tree."
+     },
+     {
+      "s": "A",
+      "t": "Fresh bread is always the first thing to sell out. The bread stall is right by the entrance, on your right as you come in."
+     },
+     {
+      "s": "A",
+      "t": "We've got a children's corner for the first time, with seed planting and face painting. I wanted it away from the road, so it's at the top of the site, in the middle, directly beyond the information desk."
+     },
+     {
+      "s": "A",
+      "t": "And the plant stall. It's on the right hand side, halfway up, opposite the cheese. People tend to buy plants last, so they don't have to carry them round."
+     },
+     {
+      "s": "A",
+      "t": "Finally, some timings. We open to the public at nine and close at one. Volunteers should stay until two to help fold up the tables. There's a free lunch for you afterwards, which I'm told is the real reason most people sign up. Any questions?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Who started the market?",
+        "options": [
+         "A the local council",
+         "B a group of growers",
+         "C a supermarket"
+        ],
+        "answer": "B",
+        "why": "'It was actually started by a group of growers.'"
+       },
+       {
+        "n": 12,
+        "q": "What is required of all goods sold at the market?",
+        "options": [
+         "A They must be organic.",
+         "B They must be produced locally by the seller.",
+         "C They must be cheaper than in shops."
+        ],
+        "answer": "B",
+        "why": "Goods must be grown or made 'by the person selling it, within fifty miles'."
+       },
+       {
+        "n": 13,
+        "q": "What has increased most in the past year?",
+        "options": [
+         "A the number of stalls",
+         "B the number of visitors",
+         "C the size of the site"
+        ],
+        "answer": "B",
+        "why": "'What has really increased is the number of visitors.'"
+       },
+       {
+        "n": 14,
+        "q": "Volunteers must not",
+        "options": [
+         "A give directions.",
+         "B look after a stall.",
+         "C move tables."
+        ],
+        "answer": "B",
+        "why": "'Please don't offer to look after a stall.'"
+       },
+       {
+        "n": 15,
+        "q": "What do visitors complain about most?",
+        "options": [
+         "A parking",
+         "B prices",
+         "C the weather"
+        ],
+        "answer": "A",
+        "why": "'The thing we get most complaints about is parking.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Write the correct letter, A to G, next to Questions 16 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Millbrook Farmers' Market",
+       "shapes": [
+        {
+         "x": 39,
+         "y": 30,
+         "w": 22,
+         "h": 11,
+         "name": "Information desk"
+        },
+        {
+         "x": 38,
+         "y": 63,
+         "w": 24,
+         "h": 7,
+         "name": "Main entrance"
+        },
+        {
+         "x": 3,
+         "y": 4,
+         "w": 18,
+         "h": 13,
+         "label": "A"
+        },
+        {
+         "x": 41,
+         "y": 4,
+         "w": 18,
+         "h": 13,
+         "label": "B"
+        },
+        {
+         "x": 79,
+         "y": 4,
+         "w": 18,
+         "h": 13,
+         "label": "C"
+        },
+        {
+         "x": 3,
+         "y": 29,
+         "w": 18,
+         "h": 13,
+         "label": "D"
+        },
+        {
+         "x": 79,
+         "y": 29,
+         "w": 18,
+         "h": 13,
+         "label": "E"
+        },
+        {
+         "x": 12,
+         "y": 54,
+         "w": 18,
+         "h": 13,
+         "label": "F"
+        },
+        {
+         "x": 70,
+         "y": 54,
+         "w": 18,
+         "h": 13,
+         "label": "G"
+        }
+       ],
+       "notes": "High Street is along the bottom of the plan."
+      },
+      "items": [
+       {
+        "n": 16,
+        "q": "hot food",
+        "answer": "C",
+        "why": "'We've put hot food at the top right.'"
+       },
+       {
+        "n": 17,
+        "q": "cheese stall",
+        "answer": "D",
+        "why": "It is 'on the left hand side, level with the information desk'."
+       },
+       {
+        "n": 18,
+        "q": "bread stall",
+        "answer": "G",
+        "why": "It is 'right by the entrance, on your right as you come in'."
+       },
+       {
+        "n": 19,
+        "q": "children's corner",
+        "answer": "B",
+        "why": "It is 'at the top of the site, in the middle'."
+       },
+       {
+        "n": 20,
+        "q": "plant stall",
+        "answer": "E",
+        "why": "It is 'on the right hand side, halfway up, opposite the cheese'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Chloe and Sam, discussing with their tutor a critique of a nutrition study.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Chloe",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Sam",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "So you've both read the paper on breakfast and concentration. What's your first reaction? Sam?"
+     },
+     {
+      "s": "C",
+      "t": "I wanted it to be true, because I never skip breakfast. But the more I read, the less convinced I was."
+     },
+     {
+      "s": "B",
+      "t": "I thought it was very readable, which made me slightly suspicious."
+     },
+     {
+      "s": "A",
+      "t": "Let's get the design straight first. What did the researchers actually do?"
+     },
+     {
+      "s": "B",
+      "t": "They took about two hundred secondary school pupils and asked them whether they usually ate breakfast. Then they gave everyone a concentration test and compared the scores."
+     },
+     {
+      "s": "C",
+      "t": "And the breakfast eaters did better."
+     },
+     {
+      "s": "B",
+      "t": "By about eight per cent, on average. That's what got into the headlines."
+     },
+     {
+      "s": "A",
+      "t": "And is eight per cent a lot?"
+     },
+     {
+      "s": "C",
+      "t": "It sounds it, but the range of scores in each group was huge. Plenty of pupils who'd had nothing did better than plenty who'd eaten."
+     },
+     {
+      "s": "A",
+      "t": "And what's the problem with concluding that breakfast caused it?"
+     },
+     {
+      "s": "C",
+      "t": "They didn't assign anyone to eat or not eat. So the two groups might be different in other ways."
+     },
+     {
+      "s": "A",
+      "t": "Such as?"
+     },
+     {
+      "s": "B",
+      "t": "Our first thought was family income, but to be fair, they did collect that and adjust for it. What they didn't record was how long the pupils had slept. Someone who's up late is likely to miss breakfast and also to be tired in the test."
+     },
+     {
+      "s": "A",
+      "t": "Good. That's the most serious gap, in my view."
+     },
+     {
+      "s": "C",
+      "t": "It's funny, because it seems obvious once you say it."
+     },
+     {
+      "s": "A",
+      "t": "The obvious things are often the ones that get missed. It's a good habit to ask what else these two groups might not have in common."
+     },
+     {
+      "s": "A",
+      "t": "What about the measurement of breakfast itself?"
+     },
+     {
+      "s": "C",
+      "t": "They relied on the pupils' own reports. And they asked about a usual week, not about that morning."
+     },
+     {
+      "s": "B",
+      "t": "Also, anything counted. A bowl of porridge and a can of fizzy drink were both recorded as breakfast."
+     },
+     {
+      "s": "A",
+      "t": "So what exactly is the study comparing?"
+     },
+     {
+      "s": "C",
+      "t": "Something versus nothing, I suppose, which isn't much use if you want to advise schools what to serve."
+     },
+     {
+      "s": "A",
+      "t": "Yes. And the sample?"
+     },
+     {
+      "s": "C",
+      "t": "Two hundred seemed quite a reasonable number to me."
+     },
+     {
+      "s": "A",
+      "t": "The number is adequate. The difficulty is where they came from."
+     },
+     {
+      "s": "B",
+      "t": "All from one school. And only volunteers, so probably the keener ones."
+     },
+     {
+      "s": "A",
+      "t": "Precisely. Now, is there anything the study does well? A critique shouldn't just be a list of complaints."
+     },
+     {
+      "s": "C",
+      "t": "The concentration test was a standard one, used a lot, and they gave it at the same time of day to everyone."
+     },
+     {
+      "s": "B",
+      "t": "And they were quite honest in the discussion. They admit they can't show cause and effect. It's the newspaper article that claimed breakfast makes you cleverer."
+     },
+     {
+      "s": "A",
+      "t": "That's a useful point to make. How would you improve the study?"
+     },
+     {
+      "s": "C",
+      "t": "Give breakfast to half of them and not the other half?"
+     },
+     {
+      "s": "A",
+      "t": "You might struggle to get ethical approval for making children go hungry."
+     },
+     {
+      "s": "B",
+      "t": "Could you offer a free breakfast at school to half the classes, and leave the others as they are?"
+     },
+     {
+      "s": "A",
+      "t": "That's much better. Nobody loses anything."
+     },
+     {
+      "s": "B",
+      "t": "We'd need to make sure the two sets of classes were similar to start with."
+     },
+     {
+      "s": "A",
+      "t": "Yes, so test them all before the breakfasts begin."
+     },
+     {
+      "s": "C",
+      "t": "And run it over a whole term, rather than testing once."
+     },
+     {
+      "s": "A",
+      "t": "Good. Now, your written critique. It's limited to a thousand words, so be selective. What will you leave out?"
+     },
+     {
+      "s": "B",
+      "t": "Probably the statistics. Their methods seemed fine."
+     },
+     {
+      "s": "A",
+      "t": "I agree. Don't spend space on things that aren't a problem. Start with a brief summary, and then take the weaknesses in order of importance, not in the order they appear in the paper. Many students just go through it page by page."
+     },
+     {
+      "s": "C",
+      "t": "Should we include other studies?"
+     },
+     {
+      "s": "A",
+      "t": "One or two that used a different design would help. Don't try to review the whole field."
+     },
+     {
+      "s": "B",
+      "t": "And the deadline's the twentieth?"
+     },
+     {
+      "s": "A",
+      "t": "It was. Because of the holiday, it's now the twenty seventh. Send me an outline before then if you want comments."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What was Sam's reaction to the paper?",
+        "options": [
+         "A He was persuaded immediately.",
+         "B He became more doubtful as he read.",
+         "C He thought it was irrelevant to him."
+        ],
+        "answer": "B",
+        "why": "'The more I read, the less convinced I was.'"
+       },
+       {
+        "n": 22,
+        "q": "Which factor did the researchers fail to record?",
+        "options": [
+         "A family income",
+         "B hours of sleep",
+         "C age"
+        ],
+        "answer": "B",
+        "why": "Income was adjusted for; 'what they didn't record was how long the pupils had slept'."
+       },
+       {
+        "n": 23,
+        "q": "What does the tutor say is wrong with the sample?",
+        "options": [
+         "A It was too small.",
+         "B It came from a single source.",
+         "C It included too many age groups."
+        ],
+        "answer": "B",
+        "why": "The number is adequate, but 'the difficulty is where they came from'."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         24,
+         25
+        ],
+        "q": "Which TWO strengths of the study do the students identify?",
+        "options": [
+         "A the large number of schools",
+         "B a well established concentration test",
+         "C accurate records of what was eaten",
+         "D an honest discussion of its limits",
+         "E a long period of testing"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "Sam praises the standard test and Chloe says the authors were honest in the discussion."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 26,
+        "q": "According to Chloe, the claim that breakfast makes you cleverer came from",
+        "options": [
+         "A the researchers.",
+         "B the school.",
+         "C a newspaper."
+        ],
+        "answer": "C",
+        "why": "'It's the newspaper article that claimed breakfast makes you cleverer.'"
+       },
+       {
+        "n": 27,
+        "q": "Which improvement does the tutor approve of?",
+        "options": [
+         "A preventing half the pupils from eating breakfast",
+         "B offering free breakfast to some classes",
+         "C testing pupils in the afternoon"
+        ],
+        "answer": "B",
+        "why": "She says of the free breakfast idea, 'That's much better.'"
+       },
+       {
+        "n": 28,
+        "q": "What will the students probably leave out of their critique?",
+        "options": [
+         "A the statistical methods",
+         "B the summary",
+         "C the weaknesses"
+        ],
+        "answer": "A",
+        "why": "'Probably the statistics. Their methods seemed fine.'"
+       },
+       {
+        "n": 29,
+        "q": "The tutor advises them to present the weaknesses",
+        "options": [
+         "A in the order they appear in the paper.",
+         "B in order of importance.",
+         "C before the summary."
+        ],
+        "answer": "B",
+        "why": "'Take the weaknesses in order of importance.'"
+       },
+       {
+        "n": 30,
+        "q": "When is the critique now due?",
+        "options": [
+         "A the seventeenth",
+         "B the twentieth",
+         "C the twenty seventh"
+        ],
+        "answer": "C",
+        "why": "'Because of the holiday, it's now the twenty seventh.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture on the history of public parks.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today we're going to trace the history of something that most city dwellers take for granted, the public park. The idea that a government should set aside land, simply so that ordinary people can enjoy it, is surprisingly recent."
+     },
+     {
+      "s": "A",
+      "t": "I'll take the story roughly in order, and as we go I want you to notice how the reasons people gave for having parks kept changing. That, to me, is the most interesting part."
+     },
+     {
+      "s": "A",
+      "t": "For most of history, large green spaces belonged to the powerful. The word park originally meant an enclosed area where deer were kept for hunting. In Europe these belonged to kings and nobles, and anyone who entered without permission could be severely punished. Ordinary people did have open land, the commons, where they could graze animals and hold fairs, but that was a matter of custom and was not designed for leisure."
+     },
+     {
+      "s": "A",
+      "t": "And over the centuries much of that common land was fenced off for private farming, so by the time towns began to grow, many people had lost even that."
+     },
+     {
+      "s": "A",
+      "t": "Some royal owners did begin to open their grounds to visitors. In London, certain royal parks admitted the public from the seventeenth century. But entry could be withdrawn at any time, and there were often rules about dress, which in practice kept out the poor."
+     },
+     {
+      "s": "A",
+      "t": "The real change came with industrial cities in the nineteenth century. Towns grew at extraordinary speed, and working families were crowded into narrow streets with polluted air and very little light. Disease spread quickly. Reformers began to argue that open spaces would act as the lungs of the city. This was, at first, mainly an argument about health."
+     },
+     {
+      "s": "A",
+      "t": "A government committee reported that in several large towns there was nowhere at all for people to walk on their one free day, apart from the street."
+     },
+     {
+      "s": "A",
+      "t": "There were other motives too. Some employers and politicians hoped that parks would offer an alternative to the public house, and encourage what they regarded as better behaviour. Others were nervous about social unrest, and believed that different classes strolling on the same paths would come to respect one another."
+     },
+     {
+      "s": "A",
+      "t": "Early parks therefore came with plenty of regulations. Visitors might be forbidden to walk on the grass, to play games on Sundays or to hold political meetings, and uniformed keepers were there to see that they didn't."
+     },
+     {
+      "s": "A",
+      "t": "A landmark was the park at Birkenhead, near Liverpool, which opened in eighteen forty seven and was paid for with public money. Its designer, Joseph Paxton, arranged winding paths, lakes and clumps of trees so as to look natural, although almost every feature had been constructed. Part of the cost was recovered by selling building plots around the edge, since houses overlooking a park could be sold at a higher price."
+     },
+     {
+      "s": "A",
+      "t": "An American visitor to Birkenhead, Frederick Law Olmsted, was deeply impressed. He later designed Central Park in New York with his partner Calvert Vaux. One of their clever ideas was to sink the roads that crossed the park into trenches, so that traffic was hidden from people walking."
+     },
+     {
+      "s": "A",
+      "t": "Olmsted believed that looking at natural scenery calmed the mind, and that a tired office clerk needed this every bit as much as a wealthy family with a house in the country."
+     },
+     {
+      "s": "A",
+      "t": "In the early twentieth century, ideas shifted again. Instead of places for quiet strolling, many people now wanted places to be active. Playgrounds, sports pitches and swimming pools appeared. This was often called the reform movement, and it particularly aimed to get children off the streets."
+     },
+     {
+      "s": "A",
+      "t": "The middle of the century was less kind. As cars multiplied and city budgets shrank, many parks were neglected. Bandstands rusted, keepers were dismissed, and some spaces gained a reputation for crime. Sometimes a park was simply cut in two by a new highway."
+     },
+     {
+      "s": "A",
+      "t": "Since the nineteen eighties there has been a revival. Some of the most admired new parks have been created on abandoned industrial land, such as old gasworks, docks and even a disused elevated railway. We also value parks for new reasons. Their trees lower summer temperatures, their soil absorbs rainwater, and they provide a habitat for wildlife. The difficulty that remains is money. A park is relatively cheap to open and expensive to maintain, and that's why many cities now depend on volunteers."
+     },
+     {
+      "s": "A",
+      "t": "These projects often have to deal with polluted ground, and the designers sometimes choose to keep rusting machinery and old walls as a reminder of what was there before."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The history of public parks",
+      "items": [
+       {
+        "n": 31,
+        "before": "Originally a park was an enclosure for keeping",
+        "after": "",
+        "answers": [
+         "deer"
+        ],
+        "why": "'An enclosed area where deer were kept for hunting.'"
+       },
+       {
+        "n": 32,
+        "before": "Royal parks: rules about",
+        "after": "often excluded the poor",
+        "answers": [
+         "dress"
+        ],
+        "why": "'There were often rules about dress.'"
+       },
+       {
+        "n": 33,
+        "before": "Reformers described open spaces as the",
+        "after": "of the city",
+        "answers": [
+         "lungs"
+        ],
+        "why": "'Open spaces would act as the lungs of the city.'"
+       },
+       {
+        "n": 34,
+        "before": "Some hoped that different",
+        "after": "would learn mutual respect",
+        "answers": [
+         "classes"
+        ],
+        "why": "They believed 'different classes strolling on the same paths would come to respect one another'."
+       },
+       {
+        "n": 35,
+        "before": "Birkenhead: costs partly met by selling building",
+        "after": "",
+        "answers": [
+         "plots"
+        ],
+        "why": "'By selling building plots around the edge.'"
+       },
+       {
+        "n": 36,
+        "before": "Central Park: roads placed in",
+        "after": "to hide traffic",
+        "answers": [
+         "trenches"
+        ],
+        "why": "They chose to 'sink the roads that crossed the park into trenches'."
+       },
+       {
+        "n": 37,
+        "before": "Early 1900s: new facilities aimed especially at",
+        "after": "",
+        "answers": [
+         "children"
+        ],
+        "why": "'It particularly aimed to get children off the streets.'"
+       },
+       {
+        "n": 38,
+        "before": "Mid-century: some parks were divided by a new",
+        "after": "",
+        "answers": [
+         "highway"
+        ],
+        "why": "'A park was simply cut in two by a new highway.'"
+       },
+       {
+        "n": 39,
+        "before": "Recent benefit: trees reduce summer",
+        "after": "",
+        "answers": [
+         "temperatures"
+        ],
+        "why": "'Their trees lower summer temperatures.'"
+       },
+       {
+        "n": 40,
+        "before": "Many cities now rely on",
+        "after": "for upkeep",
+        "answers": [
+         "volunteers"
+        ],
+        "why": "'Many cities now depend on volunteers.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Catching the wind: windmills through the ages",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "People had harnessed the wind to drive boats for thousands of years before anyone used it to turn a millstone. The earliest windmills for which there is reliable evidence were built in eastern Persia more than a thousand years ago, in a region where a strong, dry wind blows steadily from the north for months at a time. These mills looked nothing like the ones on modern postcards. Their sails, made of bundles of reeds or of cloth, turned around an upright shaft, rather like a revolving door. Walls built on one side shielded half of the sails, so that the wind pushed only those on the other. Some mills of this type were still grinding grain in the twentieth century. The design was simple enough to be built from local materials and repaired by the miller himself, which helps to explain why it lasted so long."
+     },
+     {
+      "label": "B",
+      "text": "The windmill that appeared in northern Europe in the twelfth century worked on a different principle, with sails turning in a vertical plane on an almost horizontal shaft. Whether the idea travelled from Asia or was invented independently is still debated, though many historians lean towards the second view, pointing out that European millers already understood the gearing of watermills. The first European design was the post mill. The whole wooden body, containing the machinery, was balanced on a single massive post, and the miller pushed it round by means of a long pole so that the sails faced the wind. Turning the mill in this way was heavy work, and it had to be done whenever the wind shifted, sometimes in the middle of the night. Even so, post mills spread rapidly, and they appear in manuscript drawings and stained glass of the following centuries."
+     },
+     {
+      "label": "C",
+      "text": "Post mills were limited in size, since the entire structure had to be moved, and a violent gale could blow one over. The tower mill solved both problems. Its body was a fixed tower of brick or stone, and only the cap on top, carrying the sails, needed to turn. This allowed taller buildings, longer sails and several floors for storage. A wooden version with sloping sides, usually eight-sided, became known as the smock mill because its shape recalled the loose garment worn by farm workers. A tower mill was a serious investment, often paid for by a landowner who then required tenants to bring their grain to it and took a share as payment. Millers consequently occupied an uneasy position in village life, necessary but not always trusted."
+     },
+     {
+      "label": "D",
+      "text": "Nowhere did the windmill shape a landscape more completely than in the Netherlands. Much of the country lies at or below sea level, and from the fifteenth century mills were used to lift water out of marshes and lakes into channels that carried it away. A single mill could raise water only a modest height, so they were often arranged in rows, each passing the water up to the next. The Dutch also put mills to work sawing timber, pressing oil from seeds and grinding pigments for paint. Hundreds of such machines worked together in some districts, and their owners were organised into boards that decided when pumping should take place. The arrangement of the sails when a mill was at rest could even be used to send messages to neighbours."
+     },
+     {
+      "label": "E",
+      "text": "Millers were always at the mercy of the weather, and much ingenuity went into reducing their labour. In 1745 an English blacksmith patented the fantail, a small wheel of blades mounted at the back of the cap at right angles to the main sails. When the wind changed direction it caught the fantail, which turned gears that moved the cap until the sails faced the wind once more. Later inventors replaced the cloth on the sails with rows of hinged shutters that could open by themselves in a strong gust. Improvements of this kind meant that one person could look after a large mill that might previously have needed two, and that the machinery was less likely to be damaged by sudden squalls."
+     },
+     {
+      "label": "F",
+      "text": "The steam engine, which could work on a still day, gradually made most European windmills uneconomic, and thousands were demolished or left to rot during the nineteenth century. In the American West, however, a new type flourished at the same time. A small wheel with many narrow blades, mounted on a slender steel or wooden tower, pumped water from deep wells for cattle, homesteads and the boilers of railway locomotives. It needed little attention, which mattered greatly where the nearest neighbour might be a day's ride away. Several million of these wind pumps were eventually manufactured, and many are still turning on farms in America, Australia and South Africa."
+     },
+     {
+      "label": "G",
+      "text": "The same decades saw the first attempts to make electricity from the wind. An American inventor built an enormous machine in his garden in 1888 to light his house, and a Danish physics teacher soon afterwards carried out careful experiments which showed that a few fast-moving blades were far more efficient than many slow ones. That finding underlies the design of the tall three-bladed turbines of today, which are descendants of the old mills in purpose if not in appearance. For much of the twentieth century, cheap coal and oil meant that these experiments attracted limited interest. It was only when fuel prices rose sharply in the 1970s that governments began to pay for serious research."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Wind was used for sailing long before it was used for milling.",
+        "answer": "TRUE",
+        "why": "Paragraph A: boats used the wind thousands of years earlier."
+       },
+       {
+        "n": 2,
+        "q": "The sails of the Persian mills rotated around a vertical shaft.",
+        "answer": "TRUE",
+        "why": "Paragraph A: the sails turned around an upright shaft."
+       },
+       {
+        "n": 3,
+        "q": "It has been proved that European windmills were copied from Asian ones.",
+        "answer": "FALSE",
+        "why": "Paragraph B: the question is still debated."
+       },
+       {
+        "n": 4,
+        "q": "Post mills remained in use for longer than tower mills.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraphs B and C compare their size and design, not how long they stayed in use."
+       },
+       {
+        "n": 5,
+        "q": "Dutch windmills were used only for draining land.",
+        "answer": "FALSE",
+        "why": "Paragraph D: they also sawed timber, pressed oil and ground pigments."
+       },
+       {
+        "n": 6,
+        "q": "The inventor of the fantail became wealthy from his patent.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph E mentions the patent but not his finances."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Later developments",
+      "items": [
+       {
+        "n": 7,
+        "before": "Post mill: the miller used a long",
+        "after": "to turn the body",
+        "answers": [
+         "pole"
+        ],
+        "why": "Paragraph B: by means of a long pole."
+       },
+       {
+        "n": 8,
+        "before": "Tower mill: only the",
+        "after": "had to rotate",
+        "answers": [
+         "cap"
+        ],
+        "why": "Paragraph C: only the cap on top needed to turn."
+       },
+       {
+        "n": 9,
+        "before": "Sails later fitted with hinged",
+        "after": "that opened in gusts",
+        "answers": [
+         "shutters"
+        ],
+        "why": "Paragraph E: rows of hinged shutters."
+       },
+       {
+        "n": 10,
+        "before": "Decline in Europe was caused by the",
+        "after": "engine",
+        "answers": [
+         "steam"
+        ],
+        "why": "Paragraph F: the steam engine made windmills uneconomic."
+       },
+       {
+        "n": 11,
+        "before": "American mills raised water from",
+        "after": "",
+        "answers": [
+         "wells"
+        ],
+        "why": "Paragraph F: pumped water from deep wells."
+       },
+       {
+        "n": 12,
+        "before": "1888: an American built a large machine to",
+        "after": "his house",
+        "answers": [
+         "light"
+        ],
+        "why": "Paragraph G: an enormous machine built to light his house."
+       },
+       {
+        "n": 13,
+        "before": "Danish experiments: a few fast",
+        "after": "work better than many slow ones",
+        "answers": [
+         "blades"
+        ],
+        "why": "Paragraph G: a few fast-moving blades were far more efficient."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Champions of memory",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "At an international memory competition, a young woman stares at a freshly shuffled pack of cards for less than a minute, sets it aside and then recites all fifty-two in order. Others in the hall are memorising strings of several hundred digits, or the names belonging to a sheet of unfamiliar faces. Spectators tend to assume that they are watching people born with extraordinary brains. The competitors themselves usually deny it. Most say that they had perfectly ordinary memories until they learned a handful of techniques and practised them. Competitions of this kind have been held since the early 1990s, and the records set at them have been broken repeatedly, often by wide margins, as methods have been shared and refined."
+     },
+     {
+      "label": "B",
+      "text": "The oldest of these techniques is credited to a Greek poet who, according to a well-known story, stepped outside a banquet just before the roof fell in. The victims could not be recognised, but he was able to name them by recalling where each had been sitting. From this he concluded that orderly places are a powerful aid to memory. Roman teachers of public speaking developed the idea into a method for remembering long speeches, and it is still the one most competitors rely on. Orators were advised to fix in their minds a large building with many distinct features and to leave at each one a reminder of the next point they wished to make. Medieval scholars later adapted the same approach to religious texts."
+     },
+     {
+      "label": "C",
+      "text": "In its modern form it is often called the memory palace. The user chooses a building or route that is very familiar, such as the rooms of a childhood home, and places an image of each item to be remembered at a particular point along it. To recall the list, he or she simply takes an imaginary walk and looks at what is there. The images work best when they are vivid, absurd or emotional: a giraffe wearing slippers in the bath is far harder to forget than the word giraffe on a page. Because the route is already known, it supplies the order for free. A person who has placed twenty items along the way from the front door to the bedroom can recite them backwards as easily as forwards, simply by reversing the walk."
+     },
+     {
+      "label": "D",
+      "text": "Numbers and cards present a special difficulty, since they are abstract and look much alike. Competitors therefore build a private code in advance, in which every two-digit number, or every card, stands for a particular person, action or object. Several can then be combined into a single scene. Constructing such a system may take months, but once it is automatic, a long string of digits becomes a short and rather strange film. A competitor might decide, for instance, that one number is a famous footballer and another is the act of sweeping, so that the pair together produce a footballer with a broom."
+     },
+     {
+      "label": "E",
+      "text": "Is there anything different about these people? A team of neuroscientists in London scanned the brains of leading competitors and compared them with those of volunteers matched for age and measured ability. They found no structural differences and no sign of superior intelligence. What did differ was activity: when memorising, the champions made greater use of areas associated with finding one's way through space, which is just what one would expect of people taking imaginary walks. The champions did not all use exactly the same system, but nearly all reported placing images along routes, including some who had never heard of the Greek or Roman origins of what they were doing."
+     },
+     {
+      "label": "F",
+      "text": "A later study went further by training beginners. Participants practised the palace method for half an hour a day over six weeks. On a test of recalling lists of words, their average score more than doubled, and much of the gain remained when they were tested four months afterwards, although most had stopped practising. A comparison group who did a different kind of memory exercise improved only slightly. The improvement was not confined to young participants, and the researchers noted that those who had practised most regularly tended to gain the most."
+     },
+     {
+      "label": "G",
+      "text": "The limits of the method deserve equal attention. Those who can recite a thousand digits still forget where they have left their keys. The techniques help with material that the learner deliberately sets out to store; they do nothing for the things that slip past unnoticed. Nor do they produce understanding. A medical student might use vivid images to learn the names of the bones of the wrist, but knowing the names in order is not the same as knowing how the joint moves. Nor is there convincing evidence that practising with cards or digits sharpens memory in general, as some commercial training programmes have suggested."
+     },
+     {
+      "label": "H",
+      "text": "For most people, then, the lesson is modest but useful. Attention is the first requirement, since nothing can be recalled that was never properly noticed. Linking new information to something already known helps, as does testing oneself at increasing intervals rather than reading the same page again and again. A memory palace for the weekly shopping may be more trouble than a list, but for an examination or a speech without notes it can be well worth building. Sleep matters too, and so does interest: people remember with little effort the details of a subject they care about, whether it is football statistics or the names of garden plants."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Which paragraph, A to H, contains the following information?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       },
+       {
+        "key": "H",
+        "text": "Paragraph H"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "the kind of images that are easiest to remember",
+        "answer": "C",
+        "why": "Paragraph C: vivid, absurd or emotional images."
+       },
+       {
+        "n": 15,
+        "q": "evidence that the effects of training lasted",
+        "answer": "F",
+        "why": "Paragraph F: much of the gain remained four months later."
+       },
+       {
+        "n": 16,
+        "q": "a distinction between remembering something and understanding it",
+        "answer": "G",
+        "why": "Paragraph G: knowing the bone names is not knowing how the joint moves."
+       },
+       {
+        "n": 17,
+        "q": "a mistaken belief held by those who watch competitions",
+        "answer": "A",
+        "why": "Paragraph A: spectators assume competitors were born with extraordinary brains."
+       },
+       {
+        "n": 18,
+        "q": "an explanation of how abstract items can be made memorable",
+        "answer": "D",
+        "why": "Paragraph D: a private code turning numbers and cards into people and objects."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "Origins and brain research",
+      "items": [
+       {
+        "n": 19,
+        "before": "The method is said to date from a Greek",
+        "after": "who remembered where the guests at a meal had sat.",
+        "answers": [
+         "poet"
+        ],
+        "why": "Paragraph B: credited to a Greek poet."
+       },
+       {
+        "n": 20,
+        "before": "Romans later used it to remember long",
+        "after": ".",
+        "answers": [
+         "speeches"
+        ],
+        "why": "Paragraph B: for remembering long speeches."
+       },
+       {
+        "n": 21,
+        "before": "Brain scans of champions showed no sign of superior",
+        "after": ".",
+        "answers": [
+         "intelligence"
+        ],
+        "why": "Paragraph E: no sign of superior intelligence."
+       },
+       {
+        "n": 22,
+        "before": "They did, however, use regions linked to moving through",
+        "after": "more than other people did.",
+        "answers": [
+         "space"
+        ],
+        "why": "Paragraph E: finding one's way through space."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 23,
+        "before": "Beginners in one study trained for six weeks and were tested on recalling lists of",
+        "after": ".",
+        "answers": [
+         "words"
+        ],
+        "why": "Paragraph F: recalling lists of words."
+       },
+       {
+        "n": 24,
+        "before": "Champions may still be unable to remember where their",
+        "after": "are.",
+        "answers": [
+         "keys"
+        ],
+        "why": "Paragraph G: they forget where they have left their keys."
+       },
+       {
+        "n": 25,
+        "before": "The writer says that without",
+        "after": ", information cannot be recalled later.",
+        "answers": [
+         "attention"
+        ],
+        "why": "Paragraph H: attention is the first requirement."
+       },
+       {
+        "n": 26,
+        "before": "Testing yourself at growing",
+        "after": "is more helpful than rereading.",
+        "answers": [
+         "intervals"
+        ],
+        "why": "Paragraph H: testing oneself at increasing intervals."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Does foreign aid work?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few questions in public policy are argued with such confidence on both sides. One camp holds that aid saves lives and that richer countries have a plain duty to give far more. The other replies that vast sums have been transferred over more than half a century, that many recipients remain poor and that the money has propped up bad governments. Each can produce striking examples. The trouble is that the question, as usually put, cannot be answered, because aid is not one thing. Politicians tend to choose whichever examples suit them, and the public is left with the impression that one side or the other must simply be wrong."
+     },
+     {
+      "label": "B",
+      "text": "The word covers a vaccine delivered to a village clinic, a loan to build a motorway, emergency food after an earthquake, scholarships, military training and the cancellation of old debts. Some of it is chosen to reduce poverty; some to reward allies or to win contracts for firms in the donor country. To add these together and then ask whether the total has made economies grow is rather like asking whether spending, in general, is good for a household. Even the figures published by governments are not straightforward, since some count money spent inside the donor country, for example on looking after refugees, and others do not."
+     },
+     {
+      "label": "C",
+      "text": "Where the aim is narrow and measurable, the record is often impressive. The campaign that eliminated smallpox was financed in part by international assistance, and deaths from several childhood diseases have fallen steeply with the help of donated vaccines and simple treatments. These are not small achievements. A child who survives is a result in itself, whatever happens to the national income figures, and I find it odd that this is so often treated as beside the point. The same might be said of efforts to get children into school, where the numbers enrolled have risen greatly, although the quality of the teaching they receive is often a separate and more stubborn problem."
+     },
+     {
+      "label": "D",
+      "text": "The case against deserves a fair hearing all the same. A government that receives much of its budget from abroad has less reason to collect taxes, and therefore less reason to answer to taxpayers. Skilled officials can spend their days writing reports for dozens of separate donors, each with its own rules. Well-meant deliveries of free food or clothing can ruin local farmers and tailors. None of this is imaginary, and critics have done a service by insisting that good intentions are no guarantee of good effects. There is also the matter of timing. When promised money arrives late, or is suddenly withdrawn because of a political change in the donor country, a health ministry that has hired nurses on the strength of it is left in an impossible position."
+     },
+     {
+      "label": "E",
+      "text": "Over the past twenty years some economists have tried to settle particular disputes by experiment, offering a programme to some randomly chosen communities and not yet to others. The results have overturned several assumptions. Small charges for items such as mosquito nets, once defended on the grounds that people value what they pay for, were found to discourage many families from obtaining them at all, while those given nets free generally used them. Such trials cannot tell us how to run a national economy, but they can tell us which of two ways of spending a sum does more good. The method has its critics, who argue that a result obtained in one district may not hold in another, and that the questions which are easy to test are not always the most important ones. These are sensible warnings rather than reasons to stop testing."
+     },
+     {
+      "label": "F",
+      "text": "One of the more interesting developments is simply to give poor households money, with no conditions, and let them decide what they need. The predictable fear was that it would be wasted on drink or would persuade people to stop working. Studies in several African countries have found little support for either fear; recipients commonly spend on roofs, livestock, school costs and small businesses. I would not claim that cash can replace a water system or a court of law, which no family can buy for itself. It does, however, set a useful test: a project should be able to show that it is worth more to people than the money it costs. In some places there were even signs that neighbouring households benefited, because the new spending brought extra trade to local shops and craftsmen."
+     },
+     {
+      "label": "G",
+      "text": "What follows for a donor? Not, I think, that aid should be abandoned, nor that doubling it would double the good done. It should be directed towards things that can be checked, co-ordinated with other givers and planned over enough years for a ministry to rely on it. It should also be modest about its own importance. Countries that have escaped poverty have done so mainly through their own politics and through trade. Outsiders can help at the margin, and the margin, for the people living on it, matters a great deal. This is less dramatic than the language of most fundraising appeals, but it is more honest, and in the long run honesty is likely to keep public support more securely than promises that cannot be kept."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Testing one approach against another"
+       },
+       {
+        "key": "ii",
+        "text": "Too many different things under one name"
+       },
+       {
+        "key": "iii",
+        "text": "Ways in which help can do damage"
+       },
+       {
+        "key": "iv",
+        "text": "Why public support for aid is falling"
+       },
+       {
+        "key": "v",
+        "text": "Success where goals are clearly defined"
+       },
+       {
+        "key": "vi",
+        "text": "Handing over money directly"
+       },
+       {
+        "key": "vii",
+        "text": "Guidance for those who give"
+       },
+       {
+        "key": "viii",
+        "text": "The role of charities in disasters"
+       },
+       {
+        "key": "ix",
+        "text": "Repaying loans"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "Paragraph B lists very different activities all called aid."
+       },
+       {
+        "n": 28,
+        "q": "Paragraph C",
+        "answer": "v",
+        "why": "Paragraph C: an impressive record where the aim is narrow and measurable."
+       },
+       {
+        "n": 29,
+        "q": "Paragraph D",
+        "answer": "iii",
+        "why": "Paragraph D describes harmful effects."
+       },
+       {
+        "n": 30,
+        "q": "Paragraph E",
+        "answer": "i",
+        "why": "Paragraph E describes randomised trials comparing ways of spending."
+       },
+       {
+        "n": 31,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "why": "Paragraph F concerns unconditional cash."
+       },
+       {
+        "n": 32,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "why": "Paragraph G sets out what donors should do."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "Why does the writer say the usual question about aid cannot be answered?",
+        "options": [
+         "A Reliable figures do not exist.",
+         "B Aid consists of many unlike activities.",
+         "C Both sides refuse to give examples.",
+         "D Recipients do not report honestly."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: aid is not one thing."
+       },
+       {
+        "n": 34,
+        "q": "The comparison with household spending is used to show that",
+        "options": [
+         "A families manage money better than governments.",
+         "B judging the total of different kinds of aid makes little sense.",
+         "C aid should be counted as a household expense.",
+         "D economic growth is unimportant."
+        ],
+        "answer": "B",
+        "why": "Paragraph B compares it to asking whether spending in general is good."
+       },
+       {
+        "n": 35,
+        "q": "What did trials involving mosquito nets show?",
+        "options": [
+         "A Free nets were usually left unused.",
+         "B Paying for nets made people value them more.",
+         "C Even a small price stopped many families getting them.",
+         "D Nets did not prevent disease."
+        ],
+        "answer": "C",
+        "why": "Paragraph E: small charges discouraged many families."
+       },
+       {
+        "n": 36,
+        "q": "According to paragraph F, cash transfers provide a way of",
+        "options": [
+         "A replacing public services.",
+         "B judging whether other projects give good value.",
+         "C persuading people to start work.",
+         "D reducing the number of donors."
+        ],
+        "answer": "B",
+        "why": "Paragraph F: a project should show it is worth more than the money it costs."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Saving children's lives is worthwhile even if it does not raise national income.",
+        "answer": "YES",
+        "why": "Paragraph C: a child who survives is a result in itself."
+       },
+       {
+        "n": 38,
+        "q": "Critics of aid have contributed nothing useful to the debate.",
+        "answer": "NO",
+        "why": "Paragraph D: critics have done a service."
+       },
+       {
+        "n": 39,
+        "q": "Private charities spend money more efficiently than governments do.",
+        "answer": "NOT GIVEN",
+        "why": "The passage does not compare charities with governments."
+       },
+       {
+        "n": 40,
+        "q": "Aid is the main reason why some countries have escaped poverty.",
+        "answer": "NO",
+        "why": "Paragraph G: mainly through their own politics and trade."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The graph below shows the percentage of all retail sales that were made online in four countries between 2011 and 2023. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Online share of retail sales",
+    "xLabel": "Year",
+    "yLabel": "Share of retail sales",
+    "unit": "%",
+    "categories": [
+     "2011",
+     "2014",
+     "2017",
+     "2020",
+     "2023"
+    ],
+    "series": [
+     {
+      "name": "Country A",
+      "values": [
+       8,
+       12,
+       17,
+       28,
+       27
+      ]
+     },
+     {
+      "name": "Country B",
+      "values": [
+       5,
+       9,
+       14,
+       21,
+       23
+      ]
+     },
+     {
+      "name": "Country C",
+      "values": [
+       2,
+       6,
+       12,
+       20,
+       26
+      ]
+     },
+     {
+      "name": "Country D",
+      "values": [
+       3,
+       4,
+       5,
+       9,
+       8
+      ]
+     }
+    ]
+   },
+   "model": "The line graph shows the proportion of retail purchases made over the internet in four countries from 2011 to 2023.\n\nOverall, online shopping became considerably more popular in all four nations, although Country D lagged far behind the others. Growth was generally fastest up to 2020, after which the trend slowed or slightly reversed, except in Country C.\n\nIn 2011, Country A had the highest figure, at 8%, followed by Country B at 5%, while online sales in Countries C and D accounted for only 2% and 3% respectively. Over the next six years, Country A's share rose to 17% and Country B's to 14%. Country C climbed even more sharply, reaching 12%, whereas Country D edged up to just 5%.\n\nBy 2020, the figure for Country A had jumped to 28%, with Country B at 21% and Country C close behind at 20%. Country D rose to 9%. In the final three years, Country A dipped to 27% and Country D to 8%, while Country B inched up to 23%. Country C, however, continued to grow strongly to 26%, almost drawing level with the leader.",
+   "modelNotes": [
+    "Task Achievement: the overview captures the general rise, the laggard and the change after 2020.",
+    "Task Achievement: data is selected at key years and compared between countries.",
+    "Coherence and Cohesion: paragraphs follow periods of time, so the trends are easy to track.",
+    "Lexical Resource: precise movement verbs such as edged up, jumped, dipped and inched up.",
+    "Grammatical Range and Accuracy: whereas, while and with structures link comparisons accurately."
+   ]
+  },
+  "task2": {
+   "prompt": "In some countries, many young people take a year off between finishing school and starting university, in order to work or travel. What are the advantages and disadvantages of doing this? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "It has become common in some countries for school leavers to spend a year working or travelling before they begin a degree. Although this break carries certain risks, it can bring considerable benefits if it is used well.\n\nThe main advantage is that young people gain maturity. A job in a shop, a factory or a care home teaches them to arrive on time, deal with difficult customers and manage a wage. Those who travel or volunteer abroad often learn to solve problems without their parents' help. A further benefit is that they have time to reflect. A student who has worked for some months in a hospital, for instance, will have a much clearer idea of whether nursing really suits them, and is therefore less likely to abandon the course later. Earnings can also reduce the need to borrow.\n\nOn the other hand, a year away from study has drawbacks. Some people find it hard to return to reading and examinations after a long interval, particularly in subjects such as mathematics, where skills fade without practice. There is also the danger that the time will be wasted; a young person with no plan may simply drift between casual jobs. Cost matters too, since extended travel is expensive and is realistic mainly for those whose families can support them. Finally, students who delay will graduate and start their careers a year later than their friends.\n\nIn conclusion, a gap year can produce more confident and better motivated students, but it can equally become a costly pause. Its value depends largely on whether the individual sets clear goals before it begins.",
+   "modelNotes": [
+    "Task Response: advantages and disadvantages are both developed with reasons and examples.",
+    "Coherence and Cohesion: one paragraph each for the two sides, with a clear summary at the end.",
+    "Lexical Resource: natural collocations such as school leavers, gain maturity and casual jobs.",
+    "Grammatical Range and Accuracy: relative clauses and conditionals are varied and accurate.",
+    "Task Response: the conclusion draws a judgement from the discussion without adding new ideas."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Which public holiday do you enjoy most?",
+    "sample": "I'm fondest of the new year holiday. Everyone's off at the same time, so it's the one chance to get the whole family round a table."
+   },
+   {
+    "q": "What do people usually do on public holidays in your country?",
+    "sample": "It depends on the holiday, but a lot of people visit relatives or head to the coast. The roads get absolutely jammed."
+   },
+   {
+    "q": "How did you celebrate holidays as a child?",
+    "sample": "We'd usually go to my grandmother's. She cooked far too much, and the children were sent into the garden until it was ready."
+   },
+   {
+    "q": "Do you prefer to stay at home or go away during holidays?",
+    "sample": "Stay at home, mostly. Travelling when everyone else is travelling doesn't feel very restful to me."
+   },
+   {
+    "q": "Do you think there are enough public holidays where you live?",
+    "sample": "I wouldn't say no to one or two more, especially in winter when there's a long stretch without any."
+   },
+   {
+    "q": "Should shops open on public holidays?",
+    "sample": "Some of them should, like chemists. But I think it's nice if most people who work in shops get the day off too."
+   },
+   {
+    "q": "Have the ways of celebrating changed in recent years?",
+    "sample": "A bit, yes. People are more likely to go out to eat now, rather than spending two days cooking."
+   },
+   {
+    "q": "Is there a holiday you'd like to experience in another country?",
+    "sample": "I'd love to see a lantern festival somewhere. The photos look magical, though I imagine the crowds are enormous."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a website that you use often.",
+   "points": [
+    "what the website is",
+    "how you found out about it",
+    "what you use it for",
+    "and explain why you find it useful"
+   ],
+   "sample": "The website I'd like to describe is one that I use to learn to cook. It's a recipe site run by a small group of home cooks, and I came across it about two years ago, completely by accident. I had half a cabbage and some chickpeas in the fridge and not much else, so I typed those two words into a search engine, and this site came up near the top. What I mainly use it for now is planning the week. There's a feature where you can tick the ingredients you already have, and it suggests things you can make, which has cut down a lot on the food I throw away. I also read the comments, which might sound odd. People say things like, I used less water and it was fine, or this needs twice the garlic, and honestly they're often more helpful than the recipe itself. The reason I find it so useful is that it doesn't assume you know what you're doing. Each step has a photo, and there are no long stories before you get to the instructions. It's not perfect. There are quite a few adverts, and they can be annoying on a phone when your hands are covered in flour. But it's taken me from someone who lived on toast to someone who can actually invite friends round for dinner.",
+   "notes": [
+    "A specific story about discovering the site makes the answer memorable.",
+    "Each point is linked smoothly with phrases such as what I mainly use it for.",
+    "A mild criticism adds balance and allows a wider range of language."
+   ]
+  },
+  "part3": [
+   {
+    "q": "How has the internet changed the way people learn?",
+    "sample": "Hugely, I'd say. You can watch someone repair a tap or explain algebra whenever you like, at your own speed. The downside is that it's easy to mistake watching for learning. You still have to try it yourself."
+   },
+   {
+    "q": "Do you think information found online can be trusted?",
+    "sample": "Some of it can, but you have to be choosy. I look at who's behind it and whether they've got something to sell. If something important only appears on one site, I'm suspicious. I don't think schools spend enough time on that skill."
+   },
+   {
+    "q": "Are there any disadvantages of relying on the internet?",
+    "sample": "Definitely. When the connection goes down, a lot of people can't pay for things or even find their way home. There's also the effect on attention. I notice I find it harder to read a long book than I used to."
+   },
+   {
+    "q": "Should everyone have a right to internet access?",
+    "sample": "I think so, because so much now assumes you're online, from applying for jobs to seeing a doctor. If you can't get on, you're shut out. Whether it should be free is another matter. At the very least, libraries ought to offer it."
+   },
+   {
+    "q": "How might the internet change in the future?",
+    "sample": "I expect we'll talk to it more and type less. It'll probably be built into all sorts of objects around the house. What I'm less sure about is privacy. People might start pushing back and demanding more control over their data."
+   }
+  ]
+ }
+}

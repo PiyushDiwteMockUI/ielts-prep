@@ -1,0 +1,1802 @@
+{
+ "id": "exam-17",
+ "title": "Exam 17",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man telephoning a cookery school to book a class.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Receptionist",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Caller",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, The Copper Pan Cookery School, this is Dana. How can I help you?"
+     },
+     {
+      "s": "B",
+      "t": "Hi, Dana. I'd like to book a cooking class. It's partly a present to myself, because I've been living on toast for about a month."
+     },
+     {
+      "s": "A",
+      "t": "Well, we can certainly do something about that."
+     },
+     {
+      "s": "B",
+      "t": "I'm hoping so. My sister came to one of your evenings last year and she hasn't stopped talking about it, so I thought it was time I found out what the fuss was about."
+     },
+     {
+      "s": "A",
+      "t": "That's nice to hear. We keep the groups small, no more than a dozen people, so everyone gets a proper turn at the stove rather than just watching."
+     },
+     {
+      "s": "A",
+      "t": "Do you know which class you're interested in?"
+     },
+     {
+      "s": "B",
+      "t": "I saw two on your website, the Italian one and the Thai one. I was leaning toward Italian, since I love pasta."
+     },
+     {
+      "s": "A",
+      "t": "The Italian evenings are popular, but I'm afraid the next one is fully booked. The Thai class has places."
+     },
+     {
+      "s": "B",
+      "t": "Okay, let's do Thai. I can always learn pasta later."
+     },
+     {
+      "s": "A",
+      "t": "You can indeed. And before you ask, you'll learn to make a fresh curry paste from the beginning, which most people find is the part they use again and again at home."
+     },
+     {
+      "s": "A",
+      "t": "Now, the Thai class runs on Saturdays. There's one this weekend and another on the 24th."
+     },
+     {
+      "s": "B",
+      "t": "This weekend's too soon. The 24th would work."
+     },
+     {
+      "s": "A",
+      "t": "The 24th it is. It starts at 10 in the morning and finishes around 2, and you eat what you've made at the end."
+     },
+     {
+      "s": "B",
+      "t": "10 o'clock. Is it suitable for someone who really doesn't know what he's doing?"
+     },
+     {
+      "s": "A",
+      "t": "Absolutely. We label our classes as beginner, intermediate and advanced, and this one's for beginners."
+     },
+     {
+      "s": "B",
+      "t": "So nobody's going to shout at me if I cut the onions the wrong way?"
+     },
+     {
+      "s": "A",
+      "t": "Not a soul. Our chef, Marco, starts every beginners' session by showing people how to hold a knife safely, and he's extremely patient."
+     },
+     {
+      "s": "B",
+      "t": "That's a relief. What does it cost?"
+     },
+     {
+      "s": "A",
+      "t": "It's usually 80 dollars, but for bookings made more than two weeks ahead, it's 65."
+     },
+     {
+      "s": "B",
+      "t": "65. And today counts as more than two weeks?"
+     },
+     {
+      "s": "A",
+      "t": "It does, by a few days. So, can I take your name?"
+     },
+     {
+      "s": "B",
+      "t": "Sure. It's Paul Castellano."
+     },
+     {
+      "s": "A",
+      "t": "Could you spell the last name, please?"
+     },
+     {
+      "s": "B",
+      "t": "C-A-S-T-E-L-L-A-N-O."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. And do you have any food allergies or anything you can't eat? Thai cooking uses some ingredients that cause problems for people."
+     },
+     {
+      "s": "B",
+      "t": "I'm fine with nuts, which I know is the usual one. But shellfish doesn't agree with me at all."
+     },
+     {
+      "s": "A",
+      "t": "No shellfish. I'll ask the chef to set aside some chicken for you instead. The recipes work well either way."
+     },
+     {
+      "s": "B",
+      "t": "That's kind. Do I need to bring anything? A knife, an apron?"
+     },
+     {
+      "s": "A",
+      "t": "We provide knives and all the equipment, and you'll borrow one of our aprons. What we do ask you to bring is a container, because there's nearly always food left over to take home."
+     },
+     {
+      "s": "B",
+      "t": "A container. I like the sound of leftovers. Anything about clothing?"
+     },
+     {
+      "s": "A",
+      "t": "Just wear comfortable shoes, as you'll be on your feet the whole time. And if you have long hair, please tie it back."
+     },
+     {
+      "s": "B",
+      "t": "No danger of that in my case."
+     },
+     {
+      "s": "A",
+      "t": "And we'd ask you to arrive about ten minutes early, so you can wash your hands, find your bench and have a coffee before things get busy."
+     },
+     {
+      "s": "B",
+      "t": "Coffee included? Better and better."
+     },
+     {
+      "s": "A",
+      "t": "And where did you hear about us? We like to know."
+     },
+     {
+      "s": "B",
+      "t": "A colleague mentioned you, but actually I first noticed a leaflet at my dentist's. Put down the leaflet."
+     },
+     {
+      "s": "A",
+      "t": "Leaflet, lovely. Now, to hold your place we need a deposit of 20 dollars today, and the rest on the morning of the class."
+     },
+     {
+      "s": "B",
+      "t": "No problem. Can I pay by card over the phone?"
+     },
+     {
+      "s": "A",
+      "t": "Yes, I'll take the details in a moment. You'll then get a confirmation by email."
+     },
+     {
+      "s": "B",
+      "t": "What happens if something comes up and I can't make it?"
+     },
+     {
+      "s": "A",
+      "t": "If you let us know at least a week beforehand, we'll move you to another date at no charge. You're also welcome to send a friend in your place."
+     },
+     {
+      "s": "B",
+      "t": "And how do I find you? Is there parking?"
+     },
+     {
+      "s": "A",
+      "t": "We're at the top end of Mill Street, above the bakery. There's no parking right outside, but you can use the church car park, which is free on Saturdays."
+     },
+     {
+      "s": "B",
+      "t": "The church car park. Got it. And is there a way to get in if the bakery's busy?"
+     },
+     {
+      "s": "A",
+      "t": "You don't need to go through the shop. Use the blue door at the side and go up the stairs."
+     },
+     {
+      "s": "B",
+      "t": "Blue door. Perfect. I'm looking forward to it."
+     },
+     {
+      "s": "A",
+      "t": "So are we, Paul. Let me just take that card number."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+       {
+        "n": 1,
+        "before": "Type of cookery:",
+        "after": "",
+        "answers": [
+         "thai"
+        ],
+        "why": "The Italian class is full, so he says \"let's do Thai\"."
+       },
+       {
+        "n": 2,
+        "before": "Date: Saturday the",
+        "after": "",
+        "answers": [
+         "24th",
+         "24"
+        ],
+        "why": "He chooses \"the 24th\" because this weekend is too soon."
+       },
+       {
+        "n": 3,
+        "before": "Price of class:",
+        "after": "dollars",
+        "answers": [
+         "65"
+        ],
+        "why": "Booking early, \"it's 65\", not the usual 80."
+       },
+       {
+        "n": 4,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "castellano"
+        ],
+        "why": "He spells it: \"C-A-S-T-E-L-L-A-N-O\"."
+       },
+       {
+        "n": 5,
+        "before": "Cannot eat:",
+        "after": "",
+        "answers": [
+         "shellfish"
+        ],
+        "why": "He is fine with nuts but \"shellfish doesn't agree with me\"."
+       },
+       {
+        "n": 6,
+        "before": "Bring a",
+        "after": "for leftover food",
+        "answers": [
+         "container"
+        ],
+        "why": "\"What we do ask you to bring is a container.\""
+       },
+       {
+        "n": 7,
+        "before": "Heard about the school from a",
+        "after": "",
+        "answers": [
+         "leaflet"
+        ],
+        "why": "\"Put down the leaflet\", although a colleague also mentioned it."
+       },
+       {
+        "n": 8,
+        "before": "Deposit payable today:",
+        "after": "dollars",
+        "answers": [
+         "20",
+         "twenty"
+        ],
+        "why": "\"We need a deposit of 20 dollars today.\""
+       },
+       {
+        "n": 9,
+        "before": "Free parking at the",
+        "after": "car park",
+        "answers": [
+         "church"
+        ],
+        "why": "\"You can use the church car park.\""
+       },
+       {
+        "n": 10,
+        "before": "Enter by the",
+        "after": "door at the side",
+        "answers": [
+         "blue"
+        ],
+        "why": "\"Use the blue door at the side.\""
+       }
+      ],
+      "title": "Cookery class booking"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a member of staff welcoming visitors to a behind the scenes tour of an aquarium.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hello, everyone, and welcome behind the scenes. Most people who visit the aquarium only ever see the glass. This morning you're going to see what goes on at the other side of it. Before we go through the staff door, I'll use this plan to show you where everything is."
+     },
+     {
+      "s": "A",
+      "t": "We're standing at the entrance, at the bottom of the plan. In the middle is the main tank, which you'll have walked through on your way in. All the working rooms are arranged around it, and a service corridor links them."
+     },
+     {
+      "s": "A",
+      "t": "Please stay together in the corridor. It's quite narrow, and there are hoses and buckets about, because someone is always in the middle of a job. If you hear a loud beep, don't worry, it's only a timer reminding us to check something. And if you have a question as we go, just shout it out, since the machinery can make it hard to hear."
+     },
+     {
+      "s": "A",
+      "t": "First, the food preparation room. If you go left from the entrance, you'll pass one room in the corner, and the food room is the next one, halfway up the left side, level with the main tank. It has to be close to the big tank, because that's where most of the food ends up. And yes, it smells exactly as you'd expect."
+     },
+     {
+      "s": "A",
+      "t": "Every morning the team weighs out fish, shellfish and chopped vegetables, and each tank has its own chart showing who gets what. The turtles, in case you wondered, are particularly fond of lettuce and will ignore nearly everything else if there's any going."
+     },
+     {
+      "s": "A",
+      "t": "Next, the pumps. People often guess they're underneath the tank. They're not. They're in the room directly behind it, at the top of the plan, in the centre. It's extremely noisy in there, so we'll only look through the window."
+     },
+     {
+      "s": "A",
+      "t": "Those pumps move the entire contents of the main tank through a set of filters roughly once every hour, day and night. If they stop, we have a very short time to act, so there's a backup generator and someone on call at all hours."
+     },
+     {
+      "s": "A",
+      "t": "Any new animal has to spend about six weeks in quarantine before it joins the others, so that it can't pass on disease. You might think we'd put that next to the entrance for deliveries, but we keep it as far from the public as we can, in the top right hand corner."
+     },
+     {
+      "s": "A",
+      "t": "Then there's the clinic, where our vet works two days a week. It used to be in the top left corner, which is now a storeroom. The clinic moved to the right hand side, halfway down, opposite the food room, on the other side of the main tank."
+     },
+     {
+      "s": "A",
+      "t": "And the last room I want to point out is the nursery, where we raise young fish and baby seahorses. It's the warmest place in the building, and it's in the bottom left corner, just beside where we're standing."
+     },
+     {
+      "s": "A",
+      "t": "The seahorses are tiny when they arrive, shorter than your fingernail, and they need feeding several times a day. Volunteers often say it's the most rewarding job we have, although it does take very steady hands."
+     },
+     {
+      "s": "A",
+      "t": "Now a few practical points. You'll be given a pair of rubber boots, because the floors are wet. You don't need gloves, since you won't be handling any animals. Please do remove any loose jewellery, especially earrings, because a dropped earring in a tank can be swallowed."
+     },
+     {
+      "s": "A",
+      "t": "Photography is welcome in most places. The only thing we ask is that you switch off your flash, which startles the fish. There's no need to turn your phones off."
+     },
+     {
+      "s": "A",
+      "t": "I'd also ask you not to tap on any tank walls, however tempting it is to get someone's attention. The sound travels through water far better than through air."
+     },
+     {
+      "s": "A",
+      "t": "People often ask what takes up most of our time. It isn't feeding, and it isn't looking after sick animals. By a long way it's cleaning. The glass alone takes a diver two hours every morning."
+     },
+     {
+      "s": "A",
+      "t": "Where do our animals come from? A few were rescued, and a few were caught locally, under licence. But the majority were bred in aquariums, either here or elsewhere, and we swap them with other collections."
+     },
+     {
+      "s": "A",
+      "t": "Finally, if you enjoy today, you might think about our adoption scheme. The money doesn't go on your ticket or on the building. It supports a project restoring sea grass along the coast, which is where many young fish shelter. Right, boots are by the door. Find a pair that fits and we'll get started."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "items": [
+       {
+        "n": 11,
+        "q": "Food preparation room",
+        "answer": "B",
+        "why": "It is \"halfway up the left side, level with the main tank\"."
+       },
+       {
+        "n": 12,
+        "q": "Pump room",
+        "answer": "D",
+        "why": "The pumps are \"in the room directly behind it, at the top of the plan, in the centre\"."
+       },
+       {
+        "n": 13,
+        "q": "Quarantine room",
+        "answer": "E",
+        "why": "It is kept \"in the top right hand corner\"."
+       },
+       {
+        "n": 14,
+        "q": "Clinic",
+        "answer": "F",
+        "why": "It moved \"to the right hand side, halfway down\"; the top left corner is its old position."
+       },
+       {
+        "n": 15,
+        "q": "Nursery",
+        "answer": "A",
+        "why": "It is \"in the bottom left corner\"."
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 100,
+       "title": "Aquarium service area",
+       "notes": "Entrance at the bottom. The main tank is in the middle.",
+       "shapes": [
+        {
+         "x": 4,
+         "y": 76,
+         "w": 26,
+         "h": 19,
+         "label": "A"
+        },
+        {
+         "x": 4,
+         "y": 40,
+         "w": 22,
+         "h": 24,
+         "label": "B"
+        },
+        {
+         "x": 4,
+         "y": 5,
+         "w": 26,
+         "h": 21,
+         "label": "C"
+        },
+        {
+         "x": 37,
+         "y": 5,
+         "w": 26,
+         "h": 19,
+         "label": "D"
+        },
+        {
+         "x": 70,
+         "y": 5,
+         "w": 26,
+         "h": 21,
+         "label": "E"
+        },
+        {
+         "x": 74,
+         "y": 40,
+         "w": 22,
+         "h": 24,
+         "label": "F"
+        },
+        {
+         "x": 70,
+         "y": 76,
+         "w": 26,
+         "h": 19,
+         "label": "G"
+        },
+        {
+         "x": 32,
+         "y": 70,
+         "w": 14,
+         "h": 10,
+         "label": "H"
+        },
+        {
+         "x": 32,
+         "y": 34,
+         "w": 36,
+         "h": 30,
+         "name": "Main tank"
+        },
+        {
+         "x": 40,
+         "y": 86,
+         "w": 20,
+         "h": 10,
+         "name": "Entrance"
+        }
+       ]
+      }
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 16,
+        "q": "What must visitors do before the tour?",
+        "options": [
+         "A put on gloves",
+         "B take off loose jewellery",
+         "C switch off their phones"
+        ],
+        "answer": "B",
+        "why": "\"Please do remove any loose jewellery, especially earrings.\""
+       },
+       {
+        "n": 17,
+        "q": "What does the guide say about photographs?",
+        "options": [
+         "A They are not allowed.",
+         "B Flash must not be used.",
+         "C Phones may not be used to take them."
+        ],
+        "answer": "B",
+        "why": "\"Switch off your flash, which startles the fish.\""
+       },
+       {
+        "n": 18,
+        "q": "What takes up most of the staff's time?",
+        "options": [
+         "A feeding the animals",
+         "B treating sick animals",
+         "C cleaning"
+        ],
+        "answer": "C",
+        "why": "\"By a long way it's cleaning.\""
+       },
+       {
+        "n": 19,
+        "q": "Most of the animals at the aquarium",
+        "options": [
+         "A were rescued",
+         "B were caught nearby",
+         "C were bred in aquariums"
+        ],
+        "answer": "C",
+        "why": "\"The majority were bred in aquariums.\""
+       },
+       {
+        "n": 20,
+        "q": "Money from the adoption scheme is used for",
+        "options": [
+         "A restoring sea grass",
+         "B improving the building",
+         "C reducing ticket prices"
+        ],
+        "answer": "A",
+        "why": "\"It supports a project restoring sea grass along the coast.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two education students, Hana and Joel, planning a science lesson with their tutor.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Hana",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Joel",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Right, Hana, Joel. You're teaching a lesson on evaporation to a class of nine year olds next week. Talk me through where you've got to."
+     },
+     {
+      "s": "B",
+      "t": "We've got a rough plan, but we keep changing it."
+     },
+     {
+      "s": "C",
+      "t": "Mainly because I wanted to fit too much in."
+     },
+     {
+      "s": "A",
+      "t": "Nothing wrong with that, as long as the changes are for a reason. You've got fifty minutes, is that right?"
+     },
+     {
+      "s": "B",
+      "t": "Just under, by the time they've come in from break and settled down."
+     },
+     {
+      "s": "A",
+      "t": "Then call it forty, and you'll be closer to the truth."
+     },
+     {
+      "s": "A",
+      "t": "Now, what did you notice when you observed the class?"
+     },
+     {
+      "s": "B",
+      "t": "Well, we'd been told they were noisy, but they weren't especially. And their reading was about what you'd expect."
+     },
+     {
+      "s": "C",
+      "t": "Two things did stand out. They're very keen to talk in pairs, almost too keen. And quite a few wait to see what others write before they write anything."
+     },
+     {
+      "s": "B",
+      "t": "Yes, they don't want to be wrong. That was definitely the second thing."
+     },
+     {
+      "s": "C",
+      "t": "I'd have said they were short of concentration, but watching them build their models, they stuck at it for half an hour."
+     },
+     {
+      "s": "A",
+      "t": "So, keen to talk, and afraid of being wrong."
+     },
+     {
+      "s": "A",
+      "t": "That's useful, because it affects how you ask questions. If you put a question to the whole room, you'll hear from the same four children. Give them a minute to discuss it first, and the quieter ones have something ready to say."
+     },
+     {
+      "s": "C",
+      "t": "We could do that. It would use the talking instead of fighting it."
+     },
+     {
+      "s": "A",
+      "t": "What will the lesson aim to do?"
+     },
+     {
+      "s": "B",
+      "t": "Originally it was for them to use the word evaporation correctly, and to know the water cycle."
+     },
+     {
+      "s": "A",
+      "t": "The water cycle in one lesson, as well?"
+     },
+     {
+      "s": "C",
+      "t": "That's gone. We also dropped measuring temperature, because reading a thermometer is a whole skill in itself."
+     },
+     {
+      "s": "B",
+      "t": "So the two aims now are that they can predict what will speed up drying, and that they understand the water hasn't disappeared, it's gone into the air."
+     },
+     {
+      "s": "C",
+      "t": "The vocabulary will come up, but we're not treating it as an aim."
+     },
+     {
+      "s": "A",
+      "t": "Much better."
+     },
+     {
+      "s": "B",
+      "t": "We were a bit worried it looked thin, just two aims."
+     },
+     {
+      "s": "A",
+      "t": "Not at all. A lesson with two clear aims that the children actually reach is worth far more than one with five that nobody remembers. And you can tell the class what they are in ordinary language at the start."
+     },
+     {
+      "s": "A",
+      "t": "Now, let's go through the activities, and tell me what each one is for. You start with wet handprints on the board?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, they watch them fade. That's really just to get them curious. We're not expecting them to explain anything yet."
+     },
+     {
+      "s": "A",
+      "t": "And the quick drawing that follows?"
+     },
+     {
+      "s": "C",
+      "t": "Each child draws where they think the water went. That's so we can find out what they already believe, before we teach anything."
+     },
+     {
+      "s": "A",
+      "t": "Good. Don't correct the drawings."
+     },
+     {
+      "s": "B",
+      "t": "Even if they draw something completely wrong? One boy told me last week that puddles leak down to the middle of the Earth."
+     },
+     {
+      "s": "A",
+      "t": "Especially then. It's a perfectly logical idea if you've never been shown anything else, and he'll enjoy discovering what really happens."
+     },
+     {
+      "s": "A",
+      "t": "Then the paper towels?"
+     },
+     {
+      "s": "B",
+      "t": "Groups hang wet towels in different places. The point is for them to practise a fair test, changing only one thing."
+     },
+     {
+      "s": "C",
+      "t": "At first I saw it as a way of teaching teamwork, but Hana persuaded me that the fair test matters more."
+     },
+     {
+      "s": "A",
+      "t": "And while you're waiting for the towels to dry?"
+     },
+     {
+      "s": "B",
+      "t": "A short video about washing lines and salt farms. It connects the idea to life outside school."
+     },
+     {
+      "s": "C",
+      "t": "And it fills the gap usefully."
+     },
+     {
+      "s": "A",
+      "t": "Then what?"
+     },
+     {
+      "s": "B",
+      "t": "A card sorting task, where pairs put statements into true and false piles. They have to say why, so it gets them explaining their reasoning aloud."
+     },
+     {
+      "s": "C",
+      "t": "And at the end, they go back to their first drawing and change it in a different colour."
+     },
+     {
+      "s": "A",
+      "t": "Why a different colour?"
+     },
+     {
+      "s": "C",
+      "t": "So they can see for themselves how their thinking has moved on. So can we, of course, but it's mainly for them."
+     },
+     {
+      "s": "A",
+      "t": "I like that. Now, what about timing? My one worry is the towels. If it's a cool day, they may not dry at all."
+     },
+     {
+      "s": "B",
+      "t": "We hadn't thought of that. We could put one near the heater."
+     },
+     {
+      "s": "A",
+      "t": "Do. And try it in the room the day before."
+     },
+     {
+      "s": "C",
+      "t": "And if it still doesn't work on the day?"
+     },
+     {
+      "s": "A",
+      "t": "Then you've got a real result to discuss. Ask them why they think the towel stayed wet. Now, send me the revised plan by Monday, with the timings written beside each activity, and I'll come and watch the second half."
+     }
+    ],
+    "groups": [
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         21,
+         22
+        ],
+        "q": "Which TWO features of the class do the students mention?",
+        "options": [
+         "A they are unusually noisy",
+         "B they like talking in pairs",
+         "C their reading is weak",
+         "D they are afraid of being wrong",
+         "E they cannot concentrate for long"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "They agree the children are keen to talk in pairs and do not want to be wrong."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         23,
+         24
+        ],
+        "q": "Which TWO aims do the students now have for the lesson?",
+        "options": [
+         "A to use scientific vocabulary correctly",
+         "B to describe the whole water cycle",
+         "C to predict what affects how fast things dry",
+         "D to read a thermometer",
+         "E to understand that the water goes into the air"
+        ],
+        "answers": [
+         "C",
+         "E"
+        ],
+        "why": "Hana says the two aims are predicting what speeds drying and knowing the water has gone into the air."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What is the main purpose of each activity? Choose the correct letter, A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "to link the topic to everyday life"
+       },
+       {
+        "key": "B",
+        "text": "to let pupils see their own progress"
+       },
+       {
+        "key": "C",
+        "text": "to arouse interest"
+       },
+       {
+        "key": "D",
+        "text": "to develop teamwork"
+       },
+       {
+        "key": "E",
+        "text": "to practise fair testing"
+       },
+       {
+        "key": "F",
+        "text": "to discover existing ideas"
+       },
+       {
+        "key": "G",
+        "text": "to encourage pupils to explain their reasoning"
+       }
+      ],
+      "items": [
+       {
+        "n": 25,
+        "q": "wet handprints",
+        "answer": "C",
+        "why": "\"That's really just to get them curious.\""
+       },
+       {
+        "n": 26,
+        "q": "first drawing",
+        "answer": "F",
+        "why": "\"So we can find out what they already believe.\""
+       },
+       {
+        "n": 27,
+        "q": "paper towels",
+        "answer": "E",
+        "why": "\"The point is for them to practise a fair test\"; teamwork was Joel's first idea."
+       },
+       {
+        "n": 28,
+        "q": "video",
+        "answer": "A",
+        "why": "\"It connects the idea to life outside school.\""
+       },
+       {
+        "n": 29,
+        "q": "card sorting",
+        "answer": "G",
+        "why": "\"It gets them explaining their reasoning aloud.\""
+       },
+       {
+        "n": 30,
+        "q": "changing the drawing",
+        "answer": "B",
+        "why": "\"So they can see for themselves how their thinking has moved on.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a sociology lecture about queues and waiting.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "This afternoon's topic is something you have all done today, probably more than once, and probably without much pleasure. I mean waiting in line. Sociologists are interested in queues because they are small social systems. Strangers, with no leader and no written rules, manage to organise themselves, and when the system breaks down, people can become remarkably upset."
+     },
+     {
+      "s": "A",
+      "t": "They are also useful to study because they're so easy to watch. You don't need a laboratory or any special equipment, only patience and a notebook, and the people being observed are behaving entirely naturally. In the next fifty minutes I'll cover the rules of queuing, the experience of waiting, and finally what happens when money enters the picture."
+     },
+     {
+      "s": "A",
+      "t": "What holds a queue together? The central principle is fairness, and specifically the idea that those who arrive first should be served first. This is such a strong expectation that someone who pushes in is treated as having done something morally wrong, even though the actual cost to each person behind may be only a few seconds."
+     },
+     {
+      "s": "A",
+      "t": "Notice, too, how much tolerance there is for certain exceptions. A friend joining someone who's holding a place is often accepted, and so is a person who explains that they're about to miss a train. What matters is that a reason is offered. People are far less forgiving of someone who simply behaves as if the others weren't there."
+     },
+     {
+      "s": "A",
+      "t": "One well known line of research had people deliberately push into lines at ticket offices and railway stations. The most striking finding was how often nothing happened. When there was an objection, it usually came from the person immediately behind the intruder. It seems that each place in the queue carries a kind of responsibility for guarding the point just in front of it. And objections were much more likely when two people pushed in together than when one did."
+     },
+     {
+      "s": "A",
+      "t": "I should say that experiments of this sort would need careful ethical thought today, since the people in the line haven't agreed to take part."
+     },
+     {
+      "s": "A",
+      "t": "Queues can also develop their own government. Where people must wait for days, for example to buy tickets for a major sporting final, informal arrangements appear. Early arrivals may draw up a list of names, and hold a roll call at certain hours. Members are allowed short absences, so long as they return in time. Some groups even hand out numbers, written on the back of the hand."
+     },
+     {
+      "s": "A",
+      "t": "Anyone who misses the roll call may be crossed off, and the others can be quite strict about it. What I find interesting is that no official has given them this power. It exists because everyone present accepts it."
+     },
+     {
+      "s": "A",
+      "t": "Now, how long a wait feels is not the same as how long it is. Time spent with nothing to do seems longer than occupied time. This is why some buildings have mirrors beside the lifts. People look at themselves, and the complaints fall, although the lifts are no faster. Uncertainty also stretches time. A passenger told that a train will arrive in eight minutes is generally calmer than one told nothing, even if the second waits less."
+     },
+     {
+      "s": "A",
+      "t": "And the end of a wait matters more than the beginning. If the line suddenly speeds up near the front, people tend to remember the whole experience more kindly."
+     },
+     {
+      "s": "A",
+      "t": "Managers make use of all this. A sign estimating the remaining time, a screen showing something to watch, or a form to fill in while you stand there can each make the same delay feel shorter. Whether that is kindness or manipulation is something you might like to argue about."
+     },
+     {
+      "s": "A",
+      "t": "What about the design of queues? A single line feeding several counters is usually judged fairer than a separate line at each, because nobody can be overtaken by someone who arrived later. The average wait may be much the same. What disappears is the annoyance of having chosen badly."
+     },
+     {
+      "s": "A",
+      "t": "Then there is the question of who does not have to queue. Many theme parks and airlines now sell priority, so that money, rather than time, buys a place at the front. Some people regard this as perfectly reasonable, a service like any other. Others feel that it damages the one area of life where rich and poor stood on equal terms. Attitudes seem to depend partly on visibility: customers object less when the priority entrance is out of sight."
+     },
+     {
+      "s": "A",
+      "t": "Finally, do cultures differ? There are certainly different habits. In some places people stand in a neat line, while in others they cluster, yet still know perfectly well who is next, perhaps by asking who was last. So the absence of a visible line should not be taken to mean the absence of order. For your seminar, I'd like you to observe one queue this week and note what rules people appear to be following."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 31,
+        "before": "The central principle of a queue is",
+        "after": "",
+        "answers": [
+         "fairness"
+        ],
+        "why": "\"The central principle is fairness.\""
+       },
+       {
+        "n": 32,
+        "before": "Objections usually came from the person directly behind the",
+        "after": "",
+        "answers": [
+         "intruder"
+        ],
+        "why": "They came from \"the person immediately behind the intruder\"."
+       },
+       {
+        "n": 33,
+        "before": "In long queues, a list is kept and a roll",
+        "after": "is held",
+        "answers": [
+         "call"
+        ],
+        "why": "Early arrivals \"hold a roll call at certain hours\"."
+       },
+       {
+        "n": 34,
+        "before": "Some groups write a number on the back of each person's",
+        "after": "",
+        "answers": [
+         "hand"
+        ],
+        "why": "Numbers are \"written on the back of the hand\"."
+       },
+       {
+        "n": 35,
+        "before": "Placing",
+        "after": "near lifts reduces complaints",
+        "answers": [
+         "mirrors"
+        ],
+        "why": "\"Some buildings have mirrors beside the lifts.\""
+       },
+       {
+        "n": 36,
+        "before": "",
+        "after": "makes a wait seem longer",
+        "answers": [
+         "uncertainty"
+        ],
+        "why": "\"Uncertainty also stretches time.\""
+       },
+       {
+        "n": 37,
+        "before": "A single line prevents the annoyance of having",
+        "after": "badly",
+        "answers": [
+         "chosen"
+        ],
+        "why": "\"What disappears is the annoyance of having chosen badly.\""
+       },
+       {
+        "n": 38,
+        "before": "Theme parks and airlines now sell",
+        "after": "",
+        "answers": [
+         "priority"
+        ],
+        "why": "They \"now sell priority\"."
+       },
+       {
+        "n": 39,
+        "before": "Customers mind less when the special entrance is out of",
+        "after": "",
+        "answers": [
+         "sight"
+        ],
+        "why": "They \"object less when the priority entrance is out of sight\"."
+       },
+       {
+        "n": 40,
+        "before": "People who cluster may find their turn by asking who was",
+        "after": "",
+        "answers": [
+         "last"
+        ],
+        "why": "They may know who is next \"by asking who was last\"."
+       }
+      ],
+      "title": "The sociology of queues"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Finding the way by the stars",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For most of human history, a sailor out of sight of land had no instrument that could say where the ship was. There were no beacons to steer by on the open ocean, only the sky, the sea and the memory of the crew. Yet people crossed very large distances with confidence, and the sky was central to how they did it. The methods that grew up in different parts of the world vary greatly, but they rest on the same observation: the stars move in regular and predictable ways, and what an observer sees depends on where that observer is standing on the Earth. It is easy to underestimate how much can be read from a clear night by someone who has watched it closely for years, particularly when that knowledge has been refined over many generations."
+     },
+     {
+      "label": "B",
+      "text": "Among the most impressive of these traditions is that of the Pacific islanders, who settled lands separated by thousands of kilometres of water. Their navigators memorised the points on the horizon where particular stars rose and set. A given star always rises at the same bearing from a given latitude, so it could be used as a direction marker soon after it appeared. As it climbed too high to be useful, the navigator switched to the next star rising at the same place. Knowledge of this kind was passed on by word of mouth, over many years of training, and was combined with close attention to ocean swells, the flight of birds and the clouds that gather over islands. A skilled navigator could keep a mental picture of dozens of such points and of the islands that lay beneath each path. Some are said to have judged the direction of swells while lying in the hull, feeling the motion of the boat through their bodies."
+     },
+     {
+      "label": "C",
+      "text": "In the northern hemisphere, sailors had the advantage of a star that barely appears to move. The Pole Star lies almost directly above the North Pole, and its height above the horizon is roughly equal to the observer's latitude. A sailor who knew the height of the star at the home port could sail north or south until it matched, and then turn east or west and hold that height until land appeared. Arab navigators in the Indian Ocean measured such heights with a small wooden board attached to a knotted cord, held at arm's length, or simply with the width of their fingers. The method, sometimes called running down the latitude, was slow, because it did not take the shortest route, but it was dependable. A ship that reached the correct height a long way from shore could simply keep going until it sighted the coast."
+     },
+     {
+      "label": "D",
+      "text": "European sailors later adopted instruments from astronomy, among them the quadrant and the astrolabe, both of which used a hanging line or weight to find the vertical. On a rolling deck this was a serious weakness. Early versions of these instruments had been designed for scholars working on solid ground, and seamen often found the simpler cross-staff, a rod with a sliding crosspiece, more practical, although using it meant looking directly towards the sun. The sextant, developed in the eighteenth century, solved much of the problem by using mirrors to bring the image of a star or the sun down to the horizon, so that the two could be seen together. The observer could then read the angle even while the ship moved, with an error of a small fraction of a degree."
+     },
+     {
+      "label": "E",
+      "text": "Latitude, then, could be found with reasonable ease. Longitude, the position east or west, was far harder. Because the Earth turns, the difference between local time and the time at a known place reveals how far round the globe one has travelled. Local time can be judged from the sun. The difficulty was knowing the time somewhere else, since pendulum clocks did not work at sea. One solution was to treat the Moon as a clock hand moving against the background of the stars, and to consult printed tables, but the calculations could take several hours. The other was to build a clock that would keep accurate time through changes of temperature and the motion of the ship. An English craftsman, John Harrison, devoted decades to this and eventually succeeded with a device not much larger than a big pocket watch. The consequences of getting it wrong were severe. Ships could run onto rocks that the crew believed were far away, and governments offered large rewards to whoever could find a reliable answer."
+     },
+     {
+      "label": "F",
+      "text": "Even with a good clock, a navigator needed clear skies. When cloud hid the stars, crews relied on dead reckoning, estimating position from speed, direction and time elapsed. Crews measured speed by throwing a piece of wood on a knotted line over the side and counting the knots that ran out, which is why speed at sea is still given in knots. Errors accumulated day by day, and a single accurate sight could correct them. Satellite positioning has now made these skills unnecessary for daily use. Nevertheless, several navies have restored some instruction in celestial navigation, on the reasoning that satellite signals can be blocked or falsified, whereas the stars cannot. Meanwhile, in parts of the Pacific, voyagers have revived the older methods and sailed long routes without instruments, partly to show what their ancestors could do."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "Different navigation traditions share a basic idea about how the sky appears from different places.",
+        "answer": "TRUE",
+        "why": "Paragraph A says they rest on the same observation."
+       },
+       {
+        "n": 2,
+        "q": "Pacific navigators relied on written charts to record where stars rose.",
+        "answer": "FALSE",
+        "why": "Paragraph B says they memorised these points and passed knowledge on by word of mouth."
+       },
+       {
+        "n": 3,
+        "q": "Pacific navigators followed one star throughout the night.",
+        "answer": "FALSE",
+        "why": "Paragraph B: they switched to the next star as one climbed too high."
+       },
+       {
+        "n": 4,
+        "q": "The height of the Pole Star gives an approximate measure of latitude.",
+        "answer": "TRUE",
+        "why": "Paragraph C says it is roughly equal to latitude."
+       },
+       {
+        "n": 5,
+        "q": "Arab navigators learned the use of the knotted cord from Chinese sailors.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C describes the board and cord but not where it came from."
+       },
+       {
+        "n": 6,
+        "q": "The sextant could be used while a ship was moving.",
+        "answer": "TRUE",
+        "why": "Paragraph D says the angle could be read while the ship moved."
+       },
+       {
+        "n": 7,
+        "q": "The sextant was cheaper to make than the astrolabe.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D compares accuracy, not cost."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "summary",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 8,
+        "before": "Longitude can be worked out by comparing local",
+        "after": "with the time at a known place.",
+        "answers": [
+         "time"
+        ],
+        "why": "Paragraph E: the difference between local time and time elsewhere."
+       },
+       {
+        "n": 9,
+        "before": "However,",
+        "after": "clocks could not be used on a ship.",
+        "answers": [
+         "pendulum"
+        ],
+        "why": "Paragraph E: pendulum clocks did not work at sea."
+       },
+       {
+        "n": 10,
+        "before": "One method used the",
+        "after": "as a kind of clock hand,",
+        "answers": [
+         "moon"
+        ],
+        "why": "Paragraph E: treat the Moon as a clock hand."
+       },
+       {
+        "n": 11,
+        "before": "though this required printed",
+        "after": "and long calculations.",
+        "answers": [
+         "tables"
+        ],
+        "why": "Paragraph E: consult printed tables."
+       },
+       {
+        "n": 12,
+        "before": "Harrison's solution was a device similar in size to a large pocket",
+        "after": "",
+        "answers": [
+         "watch"
+        ],
+        "why": "Paragraph E: not much larger than a big pocket watch."
+       },
+       {
+        "n": 13,
+        "before": "When the sky was covered by",
+        "after": ", navigators had to estimate their position instead.",
+        "answers": [
+         "cloud",
+         "clouds"
+        ],
+        "why": "Paragraph F: when cloud hid the stars."
+       }
+      ],
+      "title": "The problem of longitude"
+     }
+    ]
+   },
+   {
+    "title": "How vaccines are developed",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A vaccine works by giving the immune system a preview of a disease-causing organism, so that it can respond quickly if the real thing arrives. The preview may take several forms: a weakened version of a virus, a killed one, a single protein from its surface, or genetic instructions that lead the body's own cells to produce that protein for a short period. Choosing among these is the first major decision in development. A live weakened virus often gives long-lasting protection but may be unsuitable for people whose immune systems are impaired. A single protein is generally safer but may need an added ingredient, called an adjuvant, to provoke a strong enough response. Newer approaches that deliver genetic instructions have attracted attention partly because a design can be changed quickly once the method itself is established."
+     },
+     {
+      "label": "B",
+      "text": "Before anyone receives a candidate vaccine, it is tested in the laboratory and usually in animals. Researchers look for signs that it produces antibodies and other immune defences, and that it does no obvious harm. Many candidates fail here. The animals chosen are those whose reaction resembles that of humans as closely as possible, but the resemblance is never perfect, and a result that looks promising in mice may not be repeated in people. Scientists also use this stage to work out how the product might be made consistently in larger quantities, since a vaccine that can only be prepared in tiny amounts in one laboratory is of little practical use."
+     },
+     {
+      "label": "C",
+      "text": "Trials in humans are conventionally divided into three phases. The first involves a small number of healthy adults, often fewer than a hundred, and is chiefly concerned with safety and dose. The second enlarges the group to several hundred, including people of the ages for whom the vaccine is intended, and examines the immune response in more detail. The third may enrol tens of thousands. Participants are assigned by chance to receive either the vaccine or a comparison injection, and neither they nor the staff assessing them know which. Scientists then wait to see whether fewer cases of the disease occur in the vaccinated group. If the disease is rare at the time, this wait can be long. Volunteers keep a record of any soreness, fever or other effects, and an independent committee reviews the data while the trial is running. It has the power to halt the study if it sees cause for concern, or if the benefit is already so clear that it would be wrong to leave the comparison group unprotected."
+     },
+     {
+      "label": "D",
+      "text": "Regulators examine the evidence independently before granting a licence. They study not only the trial results but the manufacturing process, since a vaccine is a biological product that can be altered by small changes in the way it is made. Factories are inspected, and samples from each batch may be tested before release. This process may involve requests for further information, and a licence usually specifies precisely which age groups may receive the vaccine, how many doses are needed and how far apart they should be given."
+     },
+     {
+      "label": "E",
+      "text": "Approval is not the end of scrutiny. A side effect that occurs once in a hundred thousand doses is unlikely to appear in a trial of thirty thousand people. Surveillance systems therefore collect reports from doctors and patients, and researchers compare health records of vaccinated and unvaccinated populations. When a genuine risk is identified, the advice on who should receive the vaccine can be changed. It is important to distinguish events that follow vaccination by coincidence from those that are caused by it. With millions of people being vaccinated, some will fall ill shortly afterwards for reasons that have nothing to do with the injection, so the question is whether an illness is more common than would otherwise be expected."
+     },
+     {
+      "label": "F",
+      "text": "Development has traditionally taken ten years or more, partly because each stage waited for the previous one to finish. During recent emergencies the timetable was greatly compressed. Phases were run so that one overlapped the next, governments paid for large-scale manufacture before knowing whether a product would work, and regulators reviewed data as it arrived. The financial risk rose considerably, but, according to those involved, the standards of evidence required for approval did not fall. Much of the work also drew on research carried out over many previous years on related viruses, which is easily forgotten when only the final months are counted. Without that foundation, the speed achieved would have been impossible."
+     },
+     {
+      "label": "G",
+      "text": "Getting a licensed vaccine to people presents its own problems. Many must be kept within a narrow temperature range from the factory to the point of injection, an arrangement known as the cold chain. In places with unreliable electricity or poor roads, this can be the hardest part of all, and it has encouraged research into forms that survive heat, including dried powders and small patches applied to the skin. Even with good equipment, success depends on trained staff, accurate records and the confidence of local communities, who need clear answers to their questions before they will come forward."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs A to F from the list below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Choosing what the immune system will be shown"
+       },
+       {
+        "key": "ii",
+        "text": "Checks carried out before any human is involved"
+       },
+       {
+        "key": "iii",
+        "text": "Testing on progressively larger groups"
+       },
+       {
+        "key": "iv",
+        "text": "Why some people refuse to be vaccinated"
+       },
+       {
+        "key": "v",
+        "text": "Official examination of results and production"
+       },
+       {
+        "key": "vi",
+        "text": "Continuing to watch for rare problems"
+       },
+       {
+        "key": "vii",
+        "text": "Doing several stages at once"
+       },
+       {
+        "key": "viii",
+        "text": "The difficulty of delivery"
+       },
+       {
+        "key": "ix",
+        "text": "The price of a dose in different countries"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "i",
+        "why": "It describes the forms the preview can take and the choice between them."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "It covers laboratory and animal testing."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "iii",
+        "why": "It sets out three phases with growing numbers."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "v",
+        "why": "Regulators study results and manufacturing."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "why": "Surveillance looks for side effects too rare for trials."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "vii",
+        "why": "It explains how the timetable was compressed by overlapping phases."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Which paragraph contains the following information? Choose the correct letter, A to G.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "a reason why a group of people might not be given a particular kind of vaccine",
+        "answer": "A",
+        "why": "Paragraph A: live vaccines may be unsuitable for people with impaired immunity."
+       },
+       {
+        "n": 21,
+        "q": "a mention of public money being spent before success was certain",
+        "answer": "F",
+        "why": "Paragraph F: governments paid for manufacture in advance."
+       },
+       {
+        "n": 22,
+        "q": "a method that prevents participants knowing what they have received",
+        "answer": "C",
+        "why": "Paragraph C: neither participants nor staff know which injection was given."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "items": [
+       {
+        "n": 23,
+        "before": "A protein vaccine may require an added ingredient known as an",
+        "after": "to produce a sufficient response.",
+        "answers": [
+         "adjuvant"
+        ],
+        "why": "Paragraph A: an added ingredient called an adjuvant."
+       },
+       {
+        "n": 24,
+        "before": "The first human phase mainly studies safety and",
+        "after": "",
+        "answers": [
+         "dose"
+        ],
+        "why": "Paragraph C: chiefly concerned with safety and dose."
+       },
+       {
+        "n": 25,
+        "before": "The system for keeping vaccines at the right temperature is called the",
+        "after": "",
+        "answers": [
+         "cold chain"
+        ],
+        "why": "Paragraph G: known as the cold chain."
+       },
+       {
+        "n": 26,
+        "before": "Researchers are developing dried powders and skin",
+        "after": "that can withstand heat.",
+        "answers": [
+         "patches"
+        ],
+        "why": "Paragraph G: small patches applied to the skin."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Can machines be creative?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A painting produced by a computer program sells at auction, a piece of software writes a passable sonnet, and the question returns with new urgency: can machines be creative? Many people answer at once that they cannot, because a machine only does what it is told. I think this reply is too quick, but I also think that the enthusiasts who announce a new age of artificial artists have skipped something important. Both camps, it seems to me, are arguing about a word without first deciding what it should cover."
+     },
+     {
+      "label": "B",
+      "text": "Consider the claim that machines merely follow instructions. It was reasonable when programs consisted of rules written line by line. Modern systems are different. They adjust millions of internal settings by processing very large collections of examples, and their designers often cannot predict or fully explain what they will produce. One may still say that everything they make is derived from what they were given. But the same is true of a composer, who learns harmony from other people's music and whose most original work has visible ancestors. If borrowing disqualified a work from being creative, very little human art would survive the test. Nor is it obvious that being able to explain a process is a requirement. Many artists are unable to say where an idea came from, and we do not withhold the word from them on that account."
+     },
+     {
+      "label": "C",
+      "text": "A useful starting point is to ask what we mean by the word. A common definition requires that a product be both new and valuable. By that standard, some machine output clearly qualifies. A program used in the design of antennae has arrived at odd, twisted shapes that no engineer would have drawn and that performed well. In board games, software has made moves that experts at first took for errors and later studied with admiration. To call these results uncreative, one must add further conditions to the definition, and it is fair to ask whether the conditions are being chosen simply to keep machines out. Researchers in chemistry report similar surprises, with programs proposing structures that specialists had dismissed or simply not considered."
+     },
+     {
+      "label": "D",
+      "text": "Nevertheless, there is a condition that seems to me reasonable. When a novelist crosses out a paragraph, she does so because it fails to say what she is reaching for. She has something at stake and a sense, however vague, of what would count as getting it right. Current systems can generate a thousand variations, but the judgement that one of them matters usually comes from a person. Much of the most admired machine art is, on inspection, the product of someone who chose the training material, rewrote the instructions many times and discarded almost everything. The creativity is real; the question is where it is located. This is not a criticism of the people involved, whose judgement and persistence can be considerable. It is a reminder that the finished image on a screen hides a long series of human choices, rather as a photograph hides the decision about where to stand."
+     },
+     {
+      "label": "E",
+      "text": "Some reply that this does not matter, since audiences respond to the work and not to its history. I doubt that. In experiments, people shown the same poem tend to rate it lower when told that a computer wrote it. This is sometimes dismissed as prejudice. I see it differently. Art is partly a message from someone, and learning that there is no one there changes what the words are, just as discovering that a letter of sympathy was a printed form would change what it meant. Listeners who learn that a moving song had no singer behind it may feel they have been addressed by nobody, and that feeling is part of their response and not a mistake to be corrected."
+     },
+     {
+      "label": "F",
+      "text": "The practical consequences concern me more than the philosophical ones. Illustrators and musicians who produce work for advertising, games and films are already competing with systems trained in part on their own output, frequently without their permission. Whether or not we call the results creative, this is a question of fairness, and it should not wait until philosophers agree. Consent and payment can be arranged by law. Some companies have begun to license material and to pay for it, which shows that it can be done. Others appear to be waiting to see whether the courts will require them to."
+     },
+     {
+      "label": "G",
+      "text": "I expect the arguments to continue for a long time, and I doubt that any single demonstration will end them, because what people are really defending is an idea of what makes their own efforts worthwhile. So can machines be creative? In the limited sense of producing what is new and useful, yes. In the fuller sense of meaning something by it, I see no good evidence that they are, though I would not claim that no machine ever could. The more interesting possibility lies between, in people and programs working together, where a tool that suggests the unexpected may draw out ideas that the person would not otherwise have had. Cameras were once said to threaten painting. Painting changed, and continued."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Saying that machines only obey instructions is an inadequate answer.",
+        "answer": "YES",
+        "why": "Paragraph A: this reply is too quick."
+       },
+       {
+        "n": 28,
+        "q": "A work cannot be creative if it draws on earlier works.",
+        "answer": "NO",
+        "why": "Paragraph B: by that test very little human art would survive."
+       },
+       {
+        "n": 29,
+        "q": "Machine-designed antennae are now more common than human designs.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C says they performed well but not how common they are."
+       },
+       {
+        "n": 30,
+        "q": "Lower ratings for computer poems are simply a form of prejudice.",
+        "answer": "NO",
+        "why": "Paragraph E: the writer says \"I see it differently\"."
+       },
+       {
+        "n": 31,
+        "q": "Questions of consent and payment should be settled without waiting for philosophical agreement.",
+        "answer": "YES",
+        "why": "Paragraph F: it should not wait until philosophers agree."
+       },
+       {
+        "n": 32,
+        "q": "Musicians are more threatened by these systems than illustrators are.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F mentions both without comparing them."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "because a person usually decides which result is worth keeping."
+       },
+       {
+        "key": "B",
+        "text": "that experts initially believed to be mistakes."
+       },
+       {
+        "key": "C",
+        "text": "because it has been trained on more examples than any composer."
+       },
+       {
+        "key": "D",
+        "text": "is not fully understood even by their designers."
+       },
+       {
+        "key": "E",
+        "text": "because it can be produced at very low cost."
+       },
+       {
+        "key": "F",
+        "text": "that artists and programs might achieve more jointly."
+       }
+      ],
+      "items": [
+       {
+        "n": 33,
+        "q": "Present-day systems differ from older programs in that their behaviour",
+        "answer": "D",
+        "why": "Paragraph B: designers often cannot predict or explain them."
+       },
+       {
+        "n": 34,
+        "q": "Game software has made moves",
+        "answer": "B",
+        "why": "Paragraph C: experts at first took them for errors."
+       },
+       {
+        "n": 35,
+        "q": "The writer questions where creativity lies in machine art",
+        "answer": "A",
+        "why": "Paragraph D: the judgement that one matters usually comes from a person."
+       },
+       {
+        "n": 36,
+        "q": "In the final paragraph, the writer suggests",
+        "answer": "F",
+        "why": "Paragraph G: the interesting possibility is people and programs working together."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "Why does the writer mention a composer?",
+        "options": [
+         "A to show that music is harder to imitate",
+         "B to argue that human work also depends on earlier examples",
+         "C to suggest that composers dislike new technology",
+         "D to prove that machines can write music"
+        ],
+        "answer": "B",
+        "why": "Paragraph B compares learning from others."
+       },
+       {
+        "n": 38,
+        "q": "The writer suggests that adding conditions to the definition of creativity",
+        "options": [
+         "A may be a way of excluding machines unfairly",
+         "B is necessary for all human art",
+         "C has been done by engineers",
+         "D makes the word impossible to use"
+        ],
+        "answer": "A",
+        "why": "Paragraph C: conditions may be chosen simply to keep machines out."
+       },
+       {
+        "n": 39,
+        "q": "The example of a letter of sympathy is used to show that",
+        "options": [
+         "A printed forms are unkind",
+         "B the origin of a work affects its meaning",
+         "C audiences cannot judge quality",
+         "D poetry should be signed"
+        ],
+        "answer": "B",
+        "why": "Paragraph E: knowing no one is there changes what the words are."
+       },
+       {
+        "n": 40,
+        "q": "What is the writer's purpose in mentioning cameras?",
+        "options": [
+         "A to show that an art form can adapt to new technology",
+         "B to argue that photography is not creative",
+         "C to show that painters were right to worry",
+         "D to compare the cost of two tools"
+        ],
+        "answer": "A",
+        "why": "Paragraph G: painting changed, and continued."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The chart below shows the distances that people living in three types of area travel to work in one country. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "title": "Commuting distance by place of residence",
+    "xLabel": "Distance to work",
+    "yLabel": "Share of commuters",
+    "unit": "%",
+    "categories": [
+     "Under 5 km",
+     "5 to 15 km",
+     "16 to 30 km",
+     "Over 30 km"
+    ],
+    "series": [
+     {
+      "name": "City centre",
+      "values": [
+       46,
+       38,
+       12,
+       4
+      ]
+     },
+     {
+      "name": "Suburbs",
+      "values": [
+       18,
+       44,
+       29,
+       9
+      ]
+     },
+     {
+      "name": "Rural areas",
+      "values": [
+       22,
+       17,
+       28,
+       33
+      ]
+     }
+    ]
+   },
+   "model": "The bar chart compares how far residents of city centres, suburbs and rural areas travel to their workplaces, using four distance bands.\n\nOverall, people in city centres tend to make the shortest journeys, while those in rural areas are much more likely to travel long distances. Suburban commuters mostly fall in between.\n\nAlmost half of city centre residents, 46%, work less than 5 km from home, and a further 38% travel between 5 and 15 km. Only 4% of this group commute more than 30 km.\n\nIn the suburbs, the most common distance is 5 to 15 km, accounting for 44%, followed by 16 to 30 km with 29%. Trips under 5 km are far less usual than in the centre, at 18%.\n\nThe pattern for rural areas is quite different. The largest group, a third, travel over 30 km, which is more than three times the suburban figure. Interestingly, however, 22% work within 5 km, slightly more than in the suburbs, whereas the 5 to 15 km band is the least common at 17%.",
+   "modelNotes": [
+    "Task Achievement: the overview captures the contrast between areas without listing figures.",
+    "Task Achievement: the unexpected rural figure for short trips is noticed and compared.",
+    "Coherence and Cohesion: one paragraph is given to each type of area in a logical order.",
+    "Lexical Resource: commute, travel, journeys and trips vary the key idea.",
+    "Grammatical Range and Accuracy: comparative structures and contrast linkers are accurate."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people think that governments should spend money supporting the arts, while others believe that artists should be paid only by those who enjoy their work. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Public funding for theatres, galleries and orchestras is often questioned, particularly when budgets are tight. While there is a fair argument for leaving the arts to their audiences, I believe that governments should provide some support.\n\nThose who oppose subsidies point out that money is limited and that hospitals and schools have a more urgent claim on it. They also argue that it is unfair to make a factory worker pay, through taxes, for an opera that he will never attend and that may be enjoyed mainly by wealthier people. In addition, artists who depend on ticket sales have a strong reason to produce work that the public actually wants.\n\nOn the other side, many valuable activities would not survive on sales alone. A small museum in a rural town, for instance, may never cover its costs, yet it preserves local history and gives children a chance to see real objects. Public money can also keep prices low, which answers the complaint that culture is only for the rich. Furthermore, new or unusual work often takes years to find an audience, and a system based purely on popularity would discourage experiments.\n\nIn my view, the second argument is stronger, provided that the funding is targeted. Grants should go chiefly to organisations that widen access, such as free school visits or touring companies, rather than to events whose audiences could easily pay more. This approach respects taxpayers while protecting things that the market tends to neglect.\n\nIn conclusion, although it is reasonable to expect people to pay for their entertainment, a modest and carefully directed amount of public support benefits society as a whole.",
+   "modelNotes": [
+    "Task Response: both views are developed fairly and the writer's position is explicit.",
+    "Task Response: the rural museum example makes an abstract point concrete.",
+    "Coherence and Cohesion: clear paragraphing with referencing such as this approach.",
+    "Lexical Resource: subsidies, urgent claim, targeted and widen access are apt.",
+    "Grammatical Range and Accuracy: conditionals, relative clauses and concession are well controlled."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Can you tell me about the town or city you come from?",
+    "sample": "I grew up in a medium-sized town inland. It isn't famous for anything, but there's a lively market and you can walk almost everywhere."
+   },
+   {
+    "q": "Has it changed much since you were a child?",
+    "sample": "Yes, quite a lot. There are far more flats than there used to be, and the old cinema has turned into a supermarket."
+   },
+   {
+    "q": "Would you recommend it to visitors?",
+    "sample": "For a day, perhaps. The countryside around it is really pretty, so I'd suggest using it as a base for walking."
+   },
+   {
+    "q": "Do you often write by hand?",
+    "sample": "Not as often as I used to. It's mainly shopping lists and the odd note stuck on the fridge."
+   },
+   {
+    "q": "Is your handwriting easy to read?",
+    "sample": "It depends how rushed I am. If I take my time it's fine, but my meeting notes are a mystery even to me."
+   },
+   {
+    "q": "How did you learn to write as a child?",
+    "sample": "We copied letters over and over in lined books. I remember being very proud when I was finally allowed to use a pen."
+   },
+   {
+    "q": "Do you think handwriting is still important?",
+    "sample": "I think so. It helps me remember things better than typing does, and a handwritten card still feels more personal."
+   },
+   {
+    "q": "Have you ever received a handwritten letter?",
+    "sample": "Yes, my aunt still sends one on my birthday. I've kept a few of them, which I certainly wouldn't do with an email."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a person who is good at their job.",
+   "points": [
+    "who this person is",
+    "what job they do",
+    "how you know about their work",
+    "and explain why you think they are good at it"
+   ],
+   "sample": "I'm going to talk about a man called Ravi, who repairs shoes and bags in a tiny shop near the station where I catch my train.\n\nI first went to him about four years ago, when the strap on my work bag broke. I'd assumed I'd have to throw it away, but a colleague said I should try the man by the station, so I did. Since then I've been back probably a dozen times, and so has most of my family.\n\nWhat makes him so good? Partly it's obviously his skill. His stitching is so neat that you honestly can't tell where the damage was. But I think it's more the way he treats people. He looks at the thing carefully, turns it over in his hands, and then tells you truthfully whether it's worth mending. Once I brought him some cheap boots, and he said the repair would cost more than they had, and sent me away without charging anything.\n\nHe's also very reliable. If he says Thursday, it'll be ready on Thursday. And he remembers people, so he'll ask how the bag is holding up months later.\n\nI suppose I admire him because he clearly takes pride in small things, even when nobody would notice if he cut a corner. That's something I'd like to be able to say about my own work.",
+   "notes": [
+    "Picks a specific, ordinary person, which makes the detail believable.",
+    "Uses an anecdote about the boots as evidence for the claim.",
+    "Good range of tenses, including present perfect and conditional.",
+    "Ends by linking the description to the speaker's own values."
+   ]
+  },
+  "part3": [
+   {
+    "q": "What makes someone good at their job?",
+    "sample": "Technical skill matters, obviously, but I don't think it's enough. The people I'd call really good also care how the result affects others. They're willing to admit when they don't know something, too. That honesty makes you trust the rest of what they say."
+   },
+   {
+    "q": "Which skills are most important for work today?",
+    "sample": "I'd put adaptability near the top, since the tools keep changing. Being able to explain things clearly is another one, especially when teams are spread across different places. Specialist knowledge still counts, but it goes out of date faster than it used to."
+   },
+   {
+    "q": "Should schools focus more on practical skills?",
+    "sample": "I think there's room for more, yes. Plenty of young people leave school able to write an essay but not to manage a budget. At the same time, I wouldn't want school to become job training, because education has wider purposes than that."
+   },
+   {
+    "q": "Do employers have a responsibility to train their staff?",
+    "sample": "To a large extent they do, as they benefit directly from it. If companies only hire people who are already trained, nobody gets a first chance. Employees also need to make an effort, though, otherwise the training is wasted."
+   },
+   {
+    "q": "Is it better to have one skill or many?",
+    "sample": "It depends on the field. A surgeon clearly needs great depth in one area, whereas someone running a small business has to be a bit of everything. Ideally I'd have one real strength and enough of the others to work with people who do them better."
+   }
+  ]
+ }
+}

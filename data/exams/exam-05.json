@@ -1,0 +1,332 @@
+{"id":"exam-05","title":"Exam 5",
+"listening":{"parts":[
+{"part":1,"context":"You will hear a woman arranging a guided walking holiday with a travel company.","accent":"en-GB",
+"speakers":[{"id":"A","name":"Adviser","gender":"m"},{"id":"B","name":"Customer","gender":"f"}],
+"script":[
+{"s":"A","t":"Good morning, Highpath Walking Holidays, this is Owen. How can I help?"},
+{"s":"B","t":"Hello. I've been looking at your guided walking holidays and I think I'd like to book one, but I've got a few questions first."},
+{"s":"A","t":"Of course. Let me start a booking form as we go, and nothing's confirmed until you pay a deposit."},
+{"s":"B","t":"That's good to know. A friend of mine travelled with you a couple of years ago and hasn't stopped talking about it."},
+{"s":"A","t":"That's always nice to hear. Do you remember where she went?"},
+{"s":"B","t":"Somewhere in Scotland, I believe, but we don't want to go quite that far this time."},
+{"s":"A","t":"Well, let's see what we can find you. Can I take your name?"},
+{"s":"B","t":"It's Ruth Penhallow."},
+{"s":"A","t":"Is that spelled the way it sounds?"},
+{"s":"B","t":"Not quite. It's P, E, N, H, A, L, L, O, W. Penhallow."},
+{"s":"A","t":"Thank you. It's a lovely name. Cornish?"},
+{"s":"B","t":"On my father's side, yes."},
+{"s":"A","t":"And which holiday had you got your eye on?"},
+{"s":"B","t":"The one in the Lake District, or possibly the Yorkshire Dales. I'd like to go with my sister, and she's only free at certain times."},
+{"s":"A","t":"Do you know when?"},
+{"s":"B","t":"She teaches, so August would be easiest, but I'd hate the crowds. We've settled on September. She can take a week off then."},
+{"s":"A","t":"September's a good choice. The weather's often settled. In that month the Lake District tour is already full, but I've got places in the Dales."},
+{"s":"B","t":"What's the weather likely to be like, though?"},
+{"s":"A","t":"You can get anything in the hills, but we usually have several clear days, and the light is beautiful at that time of year."},
+{"s":"B","t":"The Dales it is. How long is the trip?"},
+{"s":"A","t":"There are two versions. The short one is four days, and the full one is six days of walking."},
+{"s":"B","t":"We'll do the six. If we're travelling all that way we may as well."},
+{"s":"A","t":"Fine. Now, we grade our walks as gentle, moderate or challenging. How much walking do you normally do?"},
+{"s":"A","t":"It's worth thinking carefully about this, because swapping grades once the holiday has started is difficult."},
+{"s":"B","t":"I walk most weekends, but my sister's less keen. I don't want her to be miserable, though gentle sounds a bit too easy."},
+{"s":"A","t":"Then I'd suggest moderate. You'll cover about 14 kilometres a day, with some steady climbs but nothing that needs scrambling."},
+{"s":"B","t":"Moderate, then. 14 kilometres sounds manageable. Where do we stay? I saw something about hotels."},
+{"s":"A","t":"On the gentle tours we use hotels. On this one you stay in a farmhouse, which most people find much friendlier."},
+{"s":"B","t":"Is it a working farm?"},
+{"s":"A","t":"It is. There are sheep all round, and the owners have converted one of the old barns into bedrooms, each with its own shower. Guests often say the evenings there are the best part."},
+{"s":"B","t":"A farmhouse sounds much nicer. Are meals included?"},
+{"s":"A","t":"Breakfast and dinner are, and you get a packed lunch. Do either of you have any dietary requirements?"},
+{"s":"B","t":"My sister's vegetarian. She isn't vegan, though, so eggs and cheese are fine."},
+{"s":"A","t":"I'll note vegetarian. Now, during the day you only carry a small pack. Halfway through the week you move to a second farmhouse at the far end of the valley, and your main luggage is taken there for you by van."},
+{"s":"B","t":"By van. That's a relief. What should we make sure we bring?"},
+{"s":"A","t":"Waterproofs, naturally. The thing people most often get wrong is footwear. Trainers aren't enough, so please bring proper walking boots, and wear them in beforehand."},
+{"s":"A","t":"Weather changes quickly up there, so bring a warm layer even if the forecast is good, and a hat and sun cream too."},
+{"s":"B","t":"Boots. I've got some. My sister will have to buy a pair. What about walking poles?"},
+{"s":"A","t":"We can lend you poles free of charge, so don't buy those."},
+{"s":"B","t":"Excellent. And how big is the group?"},
+{"s":"A","t":"We take no more than 12 people with each guide."},
+{"s":"A","t":"Our guides are all qualified in first aid and have walked these routes for years. If someone's tired, there's usually a way of cutting the day short."},
+{"s":"B","t":"Good, I don't like trailing along in a crowd. So what's the damage?"},
+{"s":"A","t":"The full price is 690 pounds per person. To hold your places, I need a deposit of 90 pounds each today, and the rest is due eight weeks before you travel."},
+{"s":"B","t":"90 pounds each. That's fine. Is there anything else I should do?"},
+{"s":"A","t":"We strongly advise you to take out insurance, in case you have to cancel. You can buy it anywhere you like."},
+{"s":"B","t":"I'll sort that out this week. Let me just find my card."},
+{"s":"A","t":"No rush, take your time. I'll send you a confirmation by email this afternoon, together with a map of the meeting point and a list of suggested things to pack."},
+{"s":"B","t":"Lovely. My sister's going to be so pleased."}
+],
+"groups":[
+{"type":"gap","instructions":"Complete the booking form. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"Highpath Walking Holidays: booking","items":[
+{"n":1,"before":"Surname:","after":"","answers":["penhallow"],"why":"She spells it: P, E, N, H, A, L, L, O, W."},
+{"n":2,"before":"Month of travel:","after":"","answers":["september"],"why":"'We've settled on September'; August was rejected because of crowds."},
+{"n":3,"before":"Length of holiday:","after":"days","answers":["6","six"],"why":"'We'll do the six'; four days is the short version."},
+{"n":4,"before":"Walking grade:","after":"","answers":["moderate"],"why":"'Moderate, then.'"},
+{"n":5,"before":"Daily distance: about","after":"km","answers":["14","fourteen"],"why":"'You'll cover about 14 kilometres a day.'"},
+{"n":6,"before":"Accommodation: a","after":"","answers":["farmhouse"],"why":"'On this one you stay in a farmhouse'; hotels are for gentle tours."},
+{"n":7,"before":"Sister's diet:","after":"","answers":["vegetarian"],"why":"'My sister's vegetarian. She isn't vegan.'"},
+{"n":8,"before":"Luggage moved by","after":"","answers":["van"],"why":"'It's taken there for you by van.'"},
+{"n":9,"before":"Must bring: walking","after":"","answers":["boots"],"why":"'Please bring proper walking boots'; poles can be borrowed."},
+{"n":10,"before":"Deposit per person: £","after":"","answers":["90","ninety"],"why":"'I need a deposit of 90 pounds each today'; 690 is the full price."}
+]}
+]},
+{"part":2,"context":"You will hear a council officer explaining changes to a town's recycling scheme.","accent":"en-AU",
+"speakers":[{"id":"A","name":"Officer","gender":"m"}],
+"script":[
+{"s":"A","t":"Good evening, everyone. It's great to see such a good turnout. My name's Craig and I look after waste services for the council. I'm going to explain what's changing from the first of July, and then take your questions."},
+{"s":"A","t":"I know some of you have come straight from work, so I'll try not to go on too long, and there's tea and coffee at the back."},
+{"s":"A","t":"Let me start with why we're doing this, because there have been some rumours. It isn't that the government has ordered us to, and although it will save some money in the long run, that's not the main reason either. The simple fact is that the landfill site we've used for thirty years is nearly full, and there's nowhere suitable nearby to open another."},
+{"s":"A","t":"I've heard several theories in the supermarket queue, so I'm glad to have the chance to clear this up."},
+{"s":"A","t":"The biggest change is to how often we call. Your recycling will still be collected every fortnight, as it is now. Food and garden waste will move to every week, which it needs to, especially in summer. The general rubbish bin, the one with the red lid, will go from weekly to fortnightly."},
+{"s":"A","t":"I'd suggest sticking the new calendar on your fridge, at least for the first couple of months, until the pattern becomes familiar."},
+{"s":"A","t":"I know that last one worries some of you. We ran a trial in the Northfield area for six months last year. People told us beforehand that their red bins would overflow. In fact, the great majority had room to spare, because so much of what used to go in there was food. What did cause complaints in the trial was the little kitchen caddy, which people found fiddly, so we've chosen a bigger one with a better lid."},
+{"s":"A","t":"Now, the caddy. You don't need to do anything to get it. You won't have to collect it from the library or order it online. Someone will leave one on your doorstep during the last two weeks of June, along with a roll of liners and a calendar."},
+{"s":"A","t":"The liners are compostable, so you can drop the whole thing, liner and all, straight into the outdoor bin. When the roll runs out, you can use newspaper to line it instead, which works perfectly well and costs nothing."},
+{"s":"A","t":"If your household is large, or someone has a medical condition that creates extra waste, you can apply for a second or bigger red bin. There's no charge, but you do need to fill in a form, and one of our staff will come round to talk it through before it's approved."},
+{"s":"A","t":"Right, let's go through some things people often get wrong. We've got four places for your waste: the blue bin, which is recycling, the green bin, for garden waste and food, the red bin, for general rubbish, and then the drop off centre on Quarry Road, for things we can't pick up from the kerb."},
+{"s":"A","t":"If in doubt, please don't just drop it in the recycling and hope for the best. One wrong item can spoil a whole load, and then all of it ends up in landfill, which is exactly what we're trying to avoid."},
+{"s":"A","t":"Pizza boxes. I get asked about these constantly. If a box is greasy and stuck with cheese, people assume it belongs in the red bin. It doesn't. Tear it up and put it in the green bin, where it'll rot down nicely."},
+{"s":"A","t":"Glass jars and bottles go in the blue bin, rinsed, with the lids on. That's straightforward."},
+{"s":"A","t":"Soft plastics, meaning bread bags, cling film and crisp packets. These mustn't go in the blue bin, because they jam the sorting machines. For the time being, I'm afraid they go in the red bin. We're hoping to add them to the drop off centre next year, but we're not there yet."},
+{"s":"A","t":"Batteries should never go in any of your bins, as they can start fires in the trucks. Please take them to Quarry Road."},
+{"s":"A","t":"And finally, coffee capsules. Some brands say they're recyclable, and the metal ones are, but not through your blue bin, they're simply too small. Save them up and take them to the drop off centre."},
+{"s":"A","t":"Everything I've said is on the council website, and there's a printed guide by the door for anyone who'd like one."},
+{"s":"A","t":"We'll also have people on a stall at the Saturday market throughout June, so if you think of something later, or your neighbours couldn't make it tonight, do send them along. Now, who'd like to go first?"}
+],
+"groups":[
+{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
+{"n":11,"q":"What is the main reason for the changes?","options":["A a government requirement","B the need to save money","C a shortage of landfill space"],"answer":"C","why":"'The landfill site we've used for thirty years is nearly full.'"},
+{"n":12,"q":"Which collection will become less frequent?","options":["A general rubbish","B recycling","C food and garden waste"],"answer":"A","why":"'The general rubbish bin ... will go from weekly to fortnightly.'"},
+{"n":13,"q":"In the trial, people complained about","options":["A full rubbish bins.","B the kitchen caddy.","C missed collections."],"answer":"B","why":"'What did cause complaints in the trial was the little kitchen caddy.'"},
+{"n":14,"q":"How will residents get the new caddy?","options":["A by ordering it online","B by collecting it from the library","C by having it delivered"],"answer":"C","why":"'Someone will leave one on your doorstep.'"},
+{"n":15,"q":"What must happen before a household gets a larger rubbish bin?","options":["A A fee must be paid.","B A member of staff must visit.","C A doctor must write a letter."],"answer":"B","why":"'One of our staff will come round to talk it through before it's approved.'"}
+]},
+{"type":"match","instructions":"Where should each item go? Choose the correct letter, A, B, C or D. You may use any letter more than once.","reuse":true,"options":[
+{"key":"A","text":"blue bin"},{"key":"B","text":"green bin"},{"key":"C","text":"red bin"},{"key":"D","text":"drop-off centre"}],
+"items":[
+{"n":16,"q":"greasy pizza boxes","answer":"B","why":"'Tear it up and put it in the green bin.'"},
+{"n":17,"q":"glass jars","answer":"A","why":"'Glass jars and bottles go in the blue bin.'"},
+{"n":18,"q":"soft plastics","answer":"C","why":"'For the time being, I'm afraid they go in the red bin.'"},
+{"n":19,"q":"batteries","answer":"D","why":"'Please take them to Quarry Road', where the drop off centre is."},
+{"n":20,"q":"metal coffee capsules","answer":"D","why":"'Save them up and take them to the drop off centre.'"}
+]}
+]},
+{"part":3,"context":"You will hear three students, Mia, Leo and Sam, dividing the work for a group project on storing renewable energy.","accent":"en-US",
+"speakers":[{"id":"A","name":"Mia","gender":"f"},{"id":"B","name":"Leo","gender":"m"},{"id":"C","name":"Sam","gender":"m"}],
+"script":[
+{"s":"A","t":"Okay, we've got five weeks, a report and a presentation. Before we split anything up, can we agree on what we're actually doing? Storing renewable energy is enormous."},
+{"s":"C","t":"And no extensions. I asked, just in case."},
+{"s":"B","t":"Of course you did."},
+{"s":"A","t":"Well, it's better to know. I'd hate to be relying on an extra week that isn't coming."},
+{"s":"B","t":"I thought batteries. There's so much in the news about them."},
+{"s":"C","t":"So will half the class. When I spoke to the lecturer, she suggested taking three methods: batteries, pumping water uphill, and maybe compressed air."},
+{"s":"A","t":"Not hydrogen? I've seen a lot about that."},
+{"s":"C","t":"I asked. She said it's too new for us to find reliable costs, so I'd leave it out. And I really don't want to do batteries on their own, because she told me the marks come from comparing things, not from describing one of them."},
+{"s":"A","t":"Did she say anything about originality? I'd hate to hand in something that reads like a list from a textbook."},
+{"s":"C","t":"She said nobody expects new research from second years. What she wants is a clear argument about which option suits a particular situation, and honest reasons for it."},
+{"s":"B","t":"Fine, I can live with that, as long as we compare them for one particular use. Otherwise it's apples and oranges."},
+{"s":"A","t":"Good point. What use? A single house, or the whole grid?"},
+{"s":"C","t":"A house would rule out the water and air methods straight away."},
+{"s":"A","t":"Then what about an island community? Big enough for all three, small enough that we can get figures."},
+{"s":"B","t":"I like that. My only concern is data. The reading list is mostly about national grids."},
+{"s":"C","t":"There are a few island projects that publish what they spend and how much they generate. I came across a couple while I was looking for something else."},
+{"s":"B","t":"If you can send me those, that would help a lot."},
+{"s":"A","t":"The thing that bothers me more is that the articles disagree about costs. One says pumped water is cheapest, another says batteries."},
+{"s":"C","t":"Because they're measuring over different lengths of time. A dam lasts for decades, a battery doesn't. If we don't state the period, our comparison means nothing."},
+{"s":"A","t":"Right, so we fix the time period at the start and say so clearly."},
+{"s":"B","t":"Twenty years, say? That's long enough to need a new set of batteries at least once, so the difference will show up."},
+{"s":"A","t":"That works. We can explain the choice in the introduction."},
+{"s":"B","t":"And the presentation? Last term mine overran badly."},
+{"s":"C","t":"She's strict about ten minutes. She also said she doesn't want all three of us doing a chunk each if it means repeating ourselves."},
+{"s":"B","t":"Ten minutes for three methods isn't much."},
+{"s":"A","t":"Then we'll have to leave things out. One chart comparing all three would probably say more than a lot of text."},
+{"s":"A","t":"She also told us there's a mark for how we handle questions, so we should each understand the whole thing, not just our own bit."},
+{"s":"B","t":"That means we'd better meet every week to explain our sections to one another. A shared document isn't enough."},
+{"s":"C","t":"Agreed. So, jobs. Who wants to collect the technical figures, like efficiency and lifetime?"},
+{"s":"C","t":"Let's be realistic about what each one involves. The technical part means a lot of reading, and the costs will mean building a spreadsheet."},
+{"s":"B","t":"I'd quite like the costs, actually."},
+{"s":"A","t":"Leo, you're the engineer among us. You'd understand the efficiency data far better than I would."},
+{"s":"B","t":"All right, I'll take the technical side. Who's doing the money?"},
+{"s":"A","t":"I will. I did an economics module, so I'm less scared of it."},
+{"s":"C","t":"Then what's left is the environmental impact, the slides and editing the report."},
+{"s":"B","t":"Sam, didn't you write about river habitats last year?"},
+{"s":"C","t":"I did, so I'm happy to cover the environmental effects."},
+{"s":"A","t":"Slides?"},
+{"s":"C","t":"Not me, mine always look dreadful."},
+{"s":"B","t":"I'd volunteer, but with the technical section as well, I'll be stretched."},
+{"s":"A","t":"I'll do the slides. But then I really can't edit the report too."},
+{"s":"B","t":"I'll do the final edit. It's mainly at the end, when my figures will be long finished."},
+{"s":"C","t":"Great. When's our first meeting?"},
+{"s":"B","t":"I've got a lab on Tuesday and Thursday afternoons, and I work at weekends."},
+{"s":"C","t":"Monday straight after the lecture, then?"},
+{"s":"A","t":"Monday. Bring whatever you've found, even if it's messy."}
+],
+"groups":[
+{"type":"multi","instructions":"Choose TWO letters, A to E.","items":[
+{"n":[21,22],"q":"Which TWO storage methods, apart from batteries, will the group study?","options":["A pumped water","B heated sand","C compressed air","D spinning wheels","E hydrogen gas"],"answers":["A","C"],"why":"The lecturer suggested 'batteries, pumping water uphill, and maybe compressed air'; Sam says to leave hydrogen out."}
+]},
+{"type":"mcq","instructions":"Choose the correct letter, A, B or C.","items":[
+{"n":23,"q":"Why does Sam not want to write only about batteries?","options":["A There is too little information on them.","B The lecturer rewards comparison.","C He has studied them before."],"answer":"B","why":"'She told me the marks come from comparing things, not from describing one of them.'"},
+{"n":24,"q":"The students decide to base their comparison on","options":["A a single house.","B a national grid.","C an island community."],"answer":"C","why":"'What about an island community?' and Leo agrees."},
+{"n":25,"q":"According to Sam, why do the articles disagree about costs?","options":["A They cover different periods of time.","B Some of them are out of date.","C They use different currencies."],"answer":"A","why":"'Because they're measuring over different lengths of time.'"},
+{"n":26,"q":"Why do they agree to meet every week?","options":["A to practise keeping to ten minutes","B to make sure each of them understands all the material","C to check their progress with the lecturer"],"answer":"B","why":"'We should each understand the whole thing ... meet every week to explain our sections to one another.'"}
+]},
+{"type":"match","instructions":"Who will do each task? Choose the correct letter, A, B or C. You may use any letter more than once.","reuse":true,"options":[{"key":"A","text":"Mia"},{"key":"B","text":"Leo"},{"key":"C","text":"Sam"}],
+"items":[
+{"n":27,"q":"collecting technical figures","answer":"B","why":"Leo says 'I'll take the technical side.'"},
+{"n":28,"q":"researching environmental effects","answer":"C","why":"Sam says 'I'm happy to cover the environmental effects.'"},
+{"n":29,"q":"preparing the slides","answer":"A","why":"Mia says 'I'll do the slides.'"},
+{"n":30,"q":"editing the report","answer":"B","why":"Leo says 'I'll do the final edit.'"}
+]}
+]},
+{"part":4,"context":"You will hear part of a psychology lecture about how habits are formed.","accent":"en-GB",
+"speakers":[{"id":"A","name":"Lecturer","gender":"f"}],
+"script":[
+{"s":"A","t":"Today we're looking at habits. I'd like you to think back over this morning. Did you decide which shoe to put on first, or which hand to hold your toothbrush in? Almost certainly not. A surprising share of what we do each day, some researchers put it at around forty per cent, is repeated in the same place with very little conscious thought."},
+{"s":"A","t":"Which side of the bed did you get out of? Did you choose your route here, or did your feet simply take you?"},
+{"s":"A","t":"Let me define the term, because in ordinary speech it's used loosely. To a psychologist, a habit is an action that has become automatic through repetition and is set off by something in our surroundings. That something is called a cue. It might be a place, a time of day, another person, or the action that has just finished."},
+{"s":"A","t":"Why would the brain work this way? Essentially, to save effort. Attention is limited. If a routine can run on its own, the mind is free to deal with whatever is new. As an action is practised, activity gradually shifts away from the areas at the front of the brain that are involved in planning, towards deeper structures known as the basal ganglia."},
+{"s":"A","t":"Imagine having to concentrate on every movement involved in tying your laces or locking your front door. You'd be exhausted before lunch."},
+{"s":"A","t":"The classic studies were done with animals. A rat learns to press a lever to get a pellet of food. At first, if you make the food unattractive, the rat stops pressing. But after very long training, it carries on pressing even though it no longer wants what it gets. The behaviour has come loose from its reward. That's why strong habits can persist after they've stopped doing us any good."},
+{"s":"A","t":"I should say that these experiments have been repeated and refined many times, and the general pattern holds up well."},
+{"s":"A","t":"How long does a habit take to form? You may have heard the figure of twenty one days. It seems to come from a surgeon's casual remark about how long patients took to adjust to their new appearance, and it has no real scientific basis. In one study that followed volunteers as they adopted a new daily behaviour, the average was 66 days, and the range was enormous. Drinking a glass of water became automatic quite quickly, whereas exercise took much longer. In general, the more complex the action, the longer it needs. The same study also found that missing a single day made very little difference, which is encouraging."},
+{"s":"A","t":"So what helps? The first thing is to link the new action to an existing routine. Instead of saying I'll stretch more, you decide that after you put the kettle on, you'll stretch. The second is to change the environment, so that the behaviour you want is easy. Leave a bowl of fruit on the table and keep the biscuits on a high shelf. Psychologists talk about friction here: every extra step between you and an action makes it less likely. The third is consistency. The same action in the same context teaches the brain far faster than a varied one."},
+{"s":"A","t":"And breaking a habit? Willpower alone is a poor tool, especially when we're tired. It tends to work better to avoid the cue, or to keep the cue and substitute a different response. A particularly good moment for change is when life is already disrupted, for example after moving house, because the old cues have simply disappeared."},
+{"s":"A","t":"People often assume that those with good habits must have enormous self control. There's some evidence that it's the other way round: they arrange their lives so that they're rarely tempted in the first place."},
+{"s":"A","t":"One final caution. None of this means people are machines. Habits interact with goals, moods and other people, and much of the research relies on individuals reporting their own behaviour, which isn't always accurate. Still, the broad lesson is a hopeful one. If you want to behave differently, it may be more effective to redesign your surroundings than to keep promising to try harder."},
+{"s":"A","t":"Next week we'll look at how these ideas have been applied in public health, with mixed results, so please do the reading before you come."}
+],
+"groups":[
+{"type":"gap","instructions":"Complete the notes. Write ONE WORD AND/OR A NUMBER for each answer.","wordLimit":"ONE WORD AND/OR A NUMBER","layout":"notes","title":"The psychology of habits","items":[
+{"n":31,"before":"A habit is triggered by a","after":"in the surroundings","answers":["cue"],"why":"'That something is called a cue.'"},
+{"n":32,"before":"Habits save effort because","after":"is limited","answers":["attention"],"why":"'Attention is limited.'"},
+{"n":33,"before":"Animal studies: after long training, behaviour continues separately from its","after":"","answers":["reward"],"why":"'The behaviour has come loose from its reward.'"},
+{"n":34,"before":"In one study, a new habit took","after":"days on average","answers":["66"],"why":"'The average was 66 days'; twenty one has no scientific basis."},
+{"n":35,"before":"Actions such as","after":"took much longer to become automatic","answers":["exercise"],"why":"'Whereas exercise took much longer.'"},
+{"n":36,"before":"Link the new action to an existing","after":"","answers":["routine"],"why":"'Link the new action to an existing routine.'"},
+{"n":37,"before":"Change the","after":"to make the wanted behaviour easy","answers":["environment"],"why":"'The second is to change the environment.'"},
+{"n":38,"before":"Each extra step creates","after":", making an action less likely","answers":["friction"],"why":"'Psychologists talk about friction here.'"},
+{"n":39,"before":"A good time to change is after moving","after":"","answers":["house"],"why":"'When life is already disrupted, for example after moving house.'"},
+{"n":40,"before":"A limitation: much research depends on people","after":"their own behaviour","answers":["reporting"],"why":"'Relies on individuals reporting their own behaviour.'"}
+]}
+]}
+]},
+"reading":{"passages":[
+{"title":"From forest leaf to global crop: growing tea","paragraphs":[
+{"label":"A","text":"Apart from water, tea is often said to be the most widely consumed drink on earth, and all of it, whether green, black or any shade between, comes from a single species of evergreen plant, Camellia sinensis. Left to itself the plant grows into a small tree. In cultivation it is pruned to roughly waist height, which keeps the young leaves within easy reach and encourages the bush to send out new shoots. Two main varieties are grown. One, with small, tough leaves, tolerates cold and is associated with China. The other, with much larger leaves, prefers heat and heavy rain and is associated with the Assam region of India. A healthy bush may go on producing for many decades, but it will not give a worthwhile harvest until it is about three years old, so planting tea is a long-term investment."},
+{"label":"B","text":"The plant's original home is thought to lie in the hill country where south-western China meets northern Myanmar and north-eastern India. A well-known legend tells of an ancient emperor who discovered the drink when leaves drifted into a pot of boiling water, but the tale cannot be tested. What is clear is that leaves were being used in China more than two thousand years ago, at first perhaps as a medicine or a food. By the eighth century tea drinking had become sufficiently refined for a writer named Lu Yu to devote an entire book to it, covering everything from soil to the proper choice of bowl. The book also shows strong opinions, ranking different sources of water and criticising the habit of adding other ingredients to the pot."},
+{"label":"C","text":"Buddhist monks, who valued tea as an aid to staying alert during long periods of meditation, played an important part in carrying seeds to Japan. There the drink became the centre of an elaborate ceremony. Elsewhere it travelled mainly as a traded product, compressed into bricks that could be loaded on to pack animals and, in some mountain regions, used as a form of money. Europeans came to it late. Dutch ships brought the first regular cargoes in the early seventeenth century, and for many decades it remained expensive enough to be kept in locked boxes. Coffee houses in London began selling it in the middle of that century, advertising it as a healthful novelty from the East."},
+{"label":"D","text":"The British became particularly attached to it, and by the nineteenth century they were uneasy about depending on China for their supply. Plantations were established in Assam in the 1830s using the local variety. In 1848 the East India Company sent a Scottish plant collector, Robert Fortune, into inland China, where he travelled in disguise to obtain plants and, just as importantly, to learn how they were processed. Thousands of young plants were eventually shipped to India in sealed glass cases. Within a few decades, India and Ceylon, now Sri Lanka, had overtaken China as suppliers to the British market. The change reshaped landscapes across South Asia, where forests were cleared and large numbers of labourers were moved, often under harsh conditions, to work on the estates."},
+{"label":"E","text":"Good tea depends heavily on where and how it is grown. The bushes need acidic soil that drains freely, since their roots rot if they stand in water. Plants at high altitude grow slowly in the cool, misty air, and this slow growth tends to concentrate the compounds that give flavour, although yields are lower. Picking is often still done by hand, because the finest teas use only the bud and the two youngest leaves at the tip of each shoot. Machines are faster but cannot easily distinguish these from older, coarser foliage. A skilled picker must therefore combine speed with judgement, returning to the same bush every week or two during the growing season."},
+{"label":"F","text":"The difference between the major types arises after picking. As soon as a leaf is bruised, substances inside it react with oxygen, turning it brown in much the same way as a cut apple. For green tea, this is prevented by heating the leaves quickly, either by steaming them or by tossing them in hot pans. For black tea, the leaves are first left to wither, then rolled to break their cells and allowed to oxidise fully before being dried. Oolong occupies the middle ground, being only partly oxidised. Timing matters greatly, and an experienced maker judges it largely by smell."},
+{"label":"G","text":"Today the industry faces serious pressures. Changing rainfall patterns and hotter summers threaten harvests in several producing countries, and pests are spreading to areas that were once too cool for them. Much of the work remains poorly paid, and younger people in some districts are leaving for towns. Growers are responding by planting shade trees, breeding bushes that cope better with drought and, in some cases, selling directly to buyers who will pay more for tea of known origin."}
+],
+"groups":[
+{"type":"tfng","instructions":"Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.","items":[
+{"n":1,"q":"Green tea and black tea come from different species of plant.","answer":"FALSE","why":"Paragraph A: all types come 'from a single species'."},
+{"n":2,"q":"The large-leaved variety copes with cold better than the small-leaved one.","answer":"FALSE","why":"Paragraph A: it is the small-leaved variety that 'tolerates cold'."},
+{"n":3,"q":"Lu Yu's book was widely read outside China during his lifetime.","answer":"NOT GIVEN","why":"Paragraph B says he wrote a book but nothing about its readership abroad."},
+{"n":4,"q":"In certain areas, compressed tea served as currency.","answer":"TRUE","why":"Paragraph C: tea bricks were 'used as a form of money'."},
+{"n":5,"q":"Robert Fortune concealed his identity while in inland China.","answer":"TRUE","why":"Paragraph D: he 'travelled in disguise'."},
+{"n":6,"q":"Tea grown at high altitude produces larger harvests.","answer":"FALSE","why":"Paragraph E: 'yields are lower'."}
+]},
+{"type":"gap","instructions":"Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"notes","title":"Cultivation and processing","items":[
+{"n":7,"before":"Bushes are","after":"to keep them at a convenient height","answers":["pruned"],"why":"Paragraph A: 'it is pruned to roughly waist height'."},
+{"n":8,"before":"Soil must be acidic and well drained, or the","after":"will decay","answers":["roots"],"why":"Paragraph E: 'their roots rot'."},
+{"n":9,"before":"Best teas: a","after":"and two young leaves are picked","answers":["bud"],"why":"Paragraph E: 'only the bud and the two youngest leaves'."},
+{"n":10,"before":"Browning is caused by a reaction with","after":"","answers":["oxygen"],"why":"Paragraph F: substances 'react with oxygen'."},
+{"n":11,"before":"Green tea: leaves are heated by","after":"them or by using hot pans","answers":["steaming"],"why":"Paragraph F: 'either by steaming them or by tossing them in hot pans'."},
+{"n":12,"before":"Black tea: leaves are left to","after":"before rolling","answers":["wither"],"why":"Paragraph F: 'first left to wither'."},
+{"n":13,"before":"One response to current problems: planting","after":"trees","answers":["shade"],"why":"Paragraph G: 'by planting shade trees'."}
+]}
+]},
+{"title":"Tools for the deep ocean","paragraphs":[
+{"label":"A","text":"The deep sea begins about two hundred metres down, where sunlight becomes too weak to support plants, and it extends to nearly eleven thousand metres in the deepest trenches. It is the largest living space on the planet, yet only a small part of its floor has been mapped in fine detail. The obstacles are formidable. Pressure rises by about one atmosphere for every ten metres of depth, the water is close to freezing, and it is completely dark. Radio waves and satellite signals, on which exploration elsewhere depends, penetrate only a very short distance. Each generation of technology has been a way of getting round these limits. No single machine does this in every respect, and research expeditions usually carry several, choosing each for what it does best and what it costs to run."},
+{"label":"B","text":"For centuries the only way to find the depth of the ocean was to lower a weighted line, a task that could take hours for a single measurement. Sonar changed this. A ship sends a pulse of sound downwards and times the echo. Modern multibeam systems send out a whole fan of pulses at once, charting a broad strip of seabed as the vessel moves. The resulting maps show mountains, canyons and even large wrecks. Their weakness is that detail decreases with depth: from the surface, an object the size of a car on the deep floor is likely to go unnoticed. The method also says little about what the bottom is made of or what lives there, so maps from a ship are usually the starting point for closer study rather than the end of it."},
+{"label":"C","text":"To see the bottom for themselves, people have had to go there inside a thick-walled sphere. In 1960 two men reached the deepest known trench in a vessel called a bathyscaphe. Today's crewed submersibles typically carry a pilot and one or two scientists. Those who have used them argue that a trained observer looking through a window notices things that a camera misses. The drawbacks are cost and time. Such craft need a specially equipped mother ship, and much of each dive is spent simply travelling down and back. A dive may last eight or nine hours, of which only a few are available for work, in a space too small to stand up in."},
+{"label":"D","text":"A remotely operated vehicle, or ROV, removes the need to put anyone at risk. It is connected to a ship by a cable that supplies power and carries video back to the surface. Because the power does not run out, it can work on the seabed for days, with teams of operators taking turns. Its mechanical arms can collect samples or repair equipment. The cable, however, is also its main limitation: it restricts how far the vehicle can roam, and the ship must hold its position above it throughout. In rough weather that can be difficult, and operations may have to be suspended until the sea calms."},
+{"label":"E","text":"Autonomous underwater vehicles, or AUVs, have no cable at all. They are programmed before launch, follow a planned route, often a series of parallel lines, and return to be recovered. Flying a few tens of metres above the bottom, they can produce maps far sharper than anything obtained from a ship, while the ship itself is free to do other work. Since they cannot send large amounts of data through water, scientists usually do not know what an AUV has found until it is back on deck. Occasionally one fails to return, and weeks of planning are lost with it."},
+{"label":"F","text":"Some of the simplest devices have proved surprisingly useful. A lander is a frame carrying cameras, sensors and often a bag of bait, which is dropped over the side and sinks freely to the bottom. After a set period it releases a weight and floats back up. Landers are cheap enough for several to be deployed together, and it was with baited cameras of this kind that some of the deepest-living fish were first filmed. They can, of course, observe only the spot where they happen to settle. Yet by leaving them at the same site for repeated periods, researchers can learn how the animals there change with the seasons."},
+{"label":"G","text":"Robotic floats and gliders take patience to its limit. They have no propellers. By changing their buoyancy they rise and sink, gliders using wings to move forwards as they do so, and they can remain at sea for months, surfacing from time to time to report temperature and salt content by satellite. Most operate in the upper two thousand metres. The next step, many researchers believe, is to combine these tools, so that a ship might map an area, send out autonomous craft to survey it closely and then direct an ROV to the places of greatest interest."}
+],
+"groups":[
+{"type":"match","instructions":"Match each statement with the correct technology, A to F. You may use any letter more than once.","reuse":true,"options":[{"key":"A","text":"multibeam sonar"},{"key":"B","text":"crewed submersibles"},{"key":"C","text":"remotely operated vehicles"},{"key":"D","text":"autonomous underwater vehicles"},{"key":"E","text":"landers"},{"key":"F","text":"gliders"}],
+"items":[
+{"n":14,"q":"Its findings are generally unknown until it has been retrieved.","answer":"D","why":"Paragraph E: results are usually not known until the AUV 'is back on deck'."},
+{"n":15,"q":"It can stay working on the seabed for days because power comes from above.","answer":"C","why":"Paragraph D: the cable supplies power, so it can work for days."},
+{"n":16,"q":"It is less able to show small objects as the water gets deeper.","answer":"A","why":"Paragraph B: 'detail decreases with depth'."},
+{"n":17,"q":"It allows a person to observe the deep directly.","answer":"B","why":"Paragraph C: a trained observer looks through a window."},
+{"n":18,"q":"It is inexpensive enough to be used in groups.","answer":"E","why":"Paragraph F: cheap enough for 'several to be deployed together'."},
+{"n":19,"q":"It travels forward with the help of wings.","answer":"F","why":"Paragraph G: gliders use wings to move forwards."}
+]},
+{"type":"gap","instructions":"Answer the questions below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the passage for each answer.","wordLimit":"NO MORE THAN TWO WORDS AND/OR A NUMBER","layout":"short","items":[
+{"n":20,"before":"What is absent below about two hundred metres in sufficient strength to support plants?","after":"","answers":["sunlight"],"why":"Paragraph A: 'where sunlight becomes too weak to support plants'."},
+{"n":21,"before":"What was lowered to measure depth before sonar?","after":"","answers":["weighted line","line"],"why":"Paragraph B: 'to lower a weighted line'."},
+{"n":22,"before":"In which year did two men reach the deepest known trench?","after":"","answers":["1960"],"why":"Paragraph C: 'In 1960 two men reached the deepest known trench'."},
+{"n":23,"before":"Which parts of an ROV are used to gather samples?","after":"","answers":["mechanical arms","arms"],"why":"Paragraph D: 'Its mechanical arms can collect samples'."},
+{"n":24,"before":"What pattern does an AUV's planned route often consist of?","after":"","answers":["parallel lines"],"why":"Paragraph E: 'often a series of parallel lines'."},
+{"n":25,"before":"What is often placed on a lander to attract animals?","after":"","answers":["bait"],"why":"Paragraph F: 'often a bag of bait'."},
+{"n":26,"before":"What do gliders change in order to rise and sink?","after":"","answers":["buoyancy","their buoyancy"],"why":"Paragraph G: 'By changing their buoyancy they rise and sink'."}
+]}
+]},
+{"title":"What do standardised tests really measure?","paragraphs":[
+{"label":"A","text":"Every year millions of people sit examinations that are set in the same form, under the same conditions and marked in the same way for everyone. Such tests decide who enters universities, professions and sometimes countries. Their critics say that they measure little except the ability to take tests; their defenders reply that they are the fairest instrument we have. Both claims seem to me overstated. A good standardised test measures something real and useful. The mistake lies in treating that something as if it were the whole of a person's ability. The argument matters because the decisions based on these results are hard to reverse. A young person refused a place may never apply again."},
+{"label":"B","text":"Consider what the alternative has usually been. Before common examinations, places were often awarded through interviews, letters of recommendation and the reputation of a candidate's school. Each of these favours people who already know how to present themselves to those in power. A test paper does not know who your parents are. There are well-documented cases of able students from unregarded schools whose scores brought them to the notice of institutions that would otherwise never have looked at them. Those who propose abolishing tests owe us an account of what would replace them, and why it would be less open to influence. School grades, often suggested as a substitute, depend heavily on the standards and generosity of individual teachers, which differ widely. Personal statements are no better, since adults can help to write them."},
+{"label":"C","text":"Yet the neutrality of the paper is not the neutrality of the result. Families with money can buy tutoring, practice materials and the chance to sit a test more than once. Scores therefore reflect, in part, the opportunities a candidate has had. This does not show that the test is measuring wrongly: a student who has been taught more mathematics may well know more mathematics. It does show that a score is a description of present performance, not a reading of some fixed inner quantity, and it is dishonest to present it as the latter. Testing organisations usually say as much in their technical documents. The message tends to get lost between those documents and the headlines, where a single number is treated as a verdict on a child's mind."},
+{"label":"D","text":"Then there is the question of what can be tested at all. Questions that must be answered quickly and marked consistently lend themselves to some skills better than others. Vocabulary, calculation and the close reading of short texts are captured reasonably well. The capacity to spend three months on a stubborn problem, to change one's mind in the light of criticism or to work with other people is not, and these matter a great deal in most kinds of work. A high score is evidence about certain abilities; it is silent about the rest. It is sometimes answered that people who do well in tests also tend to do well later. There is something in this, but a tendency across thousands of candidates says rather little about any one of them."},
+{"label":"E","text":"The most serious harm, to my mind, comes from the use to which results are put. When schools are ranked by their pupils' scores, teachers understandably concentrate on whatever is examined. Practice papers push out experiments, discussion and extended writing. A measure that was informative when nobody was aiming at it becomes less so once everyone is, because scores can rise through familiarity with the format while the underlying learning stays where it was. The fault here is not in the test itself but in the weight placed upon it. Pupils notice this quickly. Many come to believe that whatever is not on the paper is not worth knowing, a lesson that no school intends to teach and that is difficult to unlearn afterwards."},
+{"label":"F","text":"I would therefore neither abolish these examinations nor leave them as sole judge. Admissions staff can read a score alongside the circumstances in which it was achieved, so that a moderate result from a poorly resourced school counts for more than the bare number suggests. They can add evidence of sustained work, such as a project, while remembering that projects can be bought too. And they can be candid about the margin of error: two candidates a few points apart have not been shown to differ. None of this is as tidy as a league table. It is, however, closer to the truth. Fairness, in my view, lies in using several imperfect sources of evidence and admitting what each of them cannot show."}
+],
+"groups":[
+{"type":"ynng","instructions":"Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.","items":[
+{"n":27,"q":"Standardised tests measure nothing more than skill at taking tests.","answer":"NO","why":"Paragraph A: 'A good standardised test measures something real and useful'."},
+{"n":28,"q":"Interviews and references tend to advantage people who are used to dealing with the powerful.","answer":"YES","why":"Paragraph B: each 'favours people who already know how to present themselves to those in power'."},
+{"n":29,"q":"Tests marked by computer are more reliable than those marked by people.","answer":"NOT GIVEN","why":"The writer never compares computer and human marking."},
+{"n":30,"q":"The effect of tutoring proves that the tests give inaccurate information.","answer":"NO","why":"Paragraph C: 'This does not show that the test is measuring wrongly'."},
+{"n":31,"q":"Universities in some countries rely on tests more than those in others.","answer":"NOT GIVEN","why":"No comparison between countries is made."},
+{"n":32,"q":"The ability to cooperate with others is important in most jobs but poorly captured by tests.","answer":"YES","why":"Paragraph D says it is not captured and matters 'a great deal in most kinds of work'."}
+]},
+{"type":"mcq","instructions":"Choose the correct letter, A, B, C or D.","items":[
+{"n":33,"q":"What does the writer say in paragraph B about people who want to abolish tests?","options":["A They usually come from privileged families.","B They should explain what fairer method would be used instead.","C They have misunderstood how interviews work.","D They are mostly teachers at unregarded schools."],"answer":"B","why":"Paragraph B: they 'owe us an account of what would replace them'."},
+{"n":34,"q":"According to paragraph C, a test score should be understood as","options":["A a measure of natural intelligence.","B a guide to family income.","C an account of how someone performs at present.","D a prediction of future earnings."],"answer":"C","why":"Paragraph C: 'a description of present performance'."},
+{"n":35,"q":"In paragraph E, the writer argues that rising scores","options":["A may not mean that pupils have learned more.","B show that teaching has improved.","C are caused by easier questions.","D lead schools to drop practice papers."],"answer":"A","why":"Paragraph E: scores can rise 'while the underlying learning stays where it was'."},
+{"n":36,"q":"Which of the following would the writer support?","options":["A replacing all examinations with projects","B ranking schools by average score","C treating small differences in score as decisive","D considering a candidate's background when reading a score"],"answer":"D","why":"Paragraph F: read a score 'alongside the circumstances in which it was achieved'."}
+]},
+{"type":"gap","instructions":"Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.","wordLimit":"ONE WORD ONLY","layout":"summary","title":"A middle way","items":[
+{"n":37,"before":"The writer accepts that well-off families can pay for","after":"and other advantages.","answers":["tutoring"],"why":"Paragraph C: 'Families with money can buy tutoring'."},
+{"n":38,"before":"However, the writer does not want examinations to act as the only","after":"of a candidate.","answers":["judge"],"why":"Paragraph F: nor 'leave them as sole judge'."},
+{"n":39,"before":"Evidence of long-term effort, for example a","after":", could also be considered.","answers":["project"],"why":"Paragraph F: 'evidence of sustained work, such as a project'."},
+{"n":40,"before":"Staff should also be open about the margin of","after":"in any result.","answers":["error"],"why":"Paragraph F: 'candid about the margin of error'."}
+]}
+]}
+]},
+"writing":{
+"task1":{"prompt":"The bar chart below shows the percentage of adults in one city who used three different modes of transport to travel to work, in two age groups. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"chart":{"type":"bar","title":"Main mode of travel to work by age group","xLabel":"Mode of transport","yLabel":"Percentage of adults","unit":"%","categories":["Car","Public transport","Cycling or walking"],
+"series":[{"name":"Aged 18 to 34","values":[42,33,19]},{"name":"Aged 35 to 64","values":[61,22,11]}]},
+"model":"The bar chart compares how adults in two age groups, those aged 18 to 34 and those aged 35 to 64, travelled to work in a particular city, using three means of transport.\n\nOverall, the car was the most popular choice for both groups. However, older adults depended on it far more heavily, whereas younger people were more likely to use public transport or to cycle or walk.\n\nAmong those aged 35 to 64, 61% drove to work, compared with 42% of the younger group, a difference of 19 percentage points. Car use in the older group was in fact almost three times as high as their figure for public transport, which stood at 22%.\n\nBy contrast, a third of people aged 18 to 34 relied on public transport, making it their second most common option. Cycling and walking were the least popular methods for both age groups, although the proportion of younger adults who travelled in this way, at 19%, was noticeably higher than the 11% recorded for their older counterparts.",
+"modelNotes":["Task Achievement: the overview gives the main pattern and the key contrast between the age groups.","Task Achievement: all six figures are reported with direct comparisons and no speculation about causes.","Coherence and Cohesion: one paragraph covers car use and another the two other modes.","Lexical Resource: useful comparison language such as almost three times as high and older counterparts.","Grammatical Range and Accuracy: comparative forms and relative clauses are used accurately."]},
+"task2":{"prompt":"In many parts of the world, large numbers of people are moving from the countryside to cities. Why is this happening? Do you think it is a positive or a negative development? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+"model":"Across much of the world, villages are losing residents as cities continue to expand. This essay will explain the main reasons for this movement and argue that, on balance, it is a positive development, provided that it is properly managed.\n\nThe principal cause is economic. Farming offers uncertain and often modest earnings, and as machines replace manual labour, fewer workers are needed on the land. Cities, by contrast, concentrate factories, offices and service businesses, so a young person has a far better chance of finding regular paid work there. Education and health care are further attractions. A family in a remote area may have to travel for hours to reach a secondary school or a hospital, whereas in a city both are likely to be close at hand.\n\nThere are undoubtedly costs. When people arrive faster than homes can be built, rents soar and informal settlements appear, often without clean water. Villages, meanwhile, can be left with ageing populations and declining services. Nevertheless, I believe the advantages are greater. Urban life gives many people, particularly women, opportunities for study and employment that they would not otherwise have. It is also cheaper to provide electricity, transport and medical care to people who live close together. In my own country, for example, many relatives who remain in rural areas are supported by money sent home by family members working in town.\n\nIn conclusion, people move mainly in search of work and better services. I regard this trend as largely beneficial, although governments must invest in housing and must not neglect those who stay behind.",
+"modelNotes":["Task Response: both questions are answered directly and the opinion is clear from the introduction.","Task Response: the drawbacks are acknowledged before the writer explains why benefits outweigh them.","Coherence and Cohesion: reasons, evaluation and conclusion are set out in separate, linked paragraphs.","Lexical Resource: topic vocabulary such as informal settlements, ageing populations and rents soar.","Grammatical Range and Accuracy: varied sentence forms, including conditionals and contrast clauses."]}
+},
+"speaking":{
+"part1":[
+{"q":"What piece of technology do you use most?","sample":"My phone, without a doubt. I use it for messages, maps, banking and my alarm, so I'd be fairly lost without it."},
+{"q":"Do you find it easy to learn how to use new devices?","sample":"Generally, yes. I just press things until I work it out, although I did struggle with our new television."},
+{"q":"Is there any technology you would rather live without?","sample":"I could happily do without constant notifications. They break my concentration, so I've switched most of them off."},
+{"q":"How did you use computers when you were younger?","sample":"Mainly for games and the odd bit of homework. We had one computer in the living room and my brother and I were always arguing over it."},
+{"q":"Do you enjoy shopping?","sample":"It depends what for. I love browsing in bookshops, but shopping for clothes wears me out after about half an hour."},
+{"q":"Do you prefer shopping online or in person?","sample":"Online for boring things like printer ink, because it saves time. For food I like to go in person and choose it myself."},
+{"q":"Who does most of the shopping in your home?","sample":"We share it. I usually do the big weekly shop, and my flatmate picks up fresh things on the way home."},
+{"q":"Have the shops near you changed recently?","sample":"Quite a lot. A few small shops have closed, and there seem to be more cafes and places offering services, like nail bars."}
+],
+"part2":{"topic":"Describe a goal you are working towards.","points":["what the goal is","when you decided on it","what you are doing to achieve it","and explain why it is important to you"],
+"sample":"The goal I'd like to talk about is being able to swim a kilometre without stopping. That might not sound very impressive, but I only learned to swim properly as an adult.\n\nI decided on it about eight months ago. We'd gone to a lake for a friend's birthday, and everyone swam out to a little wooden platform in the middle. I stayed on the shore looking after the towels and pretending I didn't fancy it. On the way home I was really annoyed with myself, and I signed up for lessons the following week.\n\nAt the moment I go to the pool three mornings a week before work. On Mondays I concentrate on technique, mostly my breathing, which was the thing that kept letting me down. The other two days I just try to add a couple of lengths. I write the number down in a notebook, because progress is so slow that I wouldn't notice it otherwise. I'm up to about seven hundred metres now.\n\nAs for why it matters, part of it is safety and part of it is health, since I sit at a desk all day. But honestly, the main reason is that I'd always told myself I wasn't a sporty person. Each extra length is a bit of evidence that it wasn't true. If I manage the kilometre by the summer, I'm going back to that lake, and somebody else can mind the towels.",
+"notes":["Every point on the card is addressed, and the last one is developed most fully.","A concrete incident explains the decision, which keeps the talk personal and fluent.","A mix of tenses: past for the decision, present for the routine, future for the plan.","The ending links back to the story, giving the talk a natural close."]},
+"part3":[
+{"q":"Do you think it is important for people to have ambitions?","sample":"I think it helps, because an ambition gives you a reason to make an effort when things are dull. It doesn't have to be anything grand, though. Wanting to run a good family business is just as valid as wanting to be famous. The problem comes when people feel they ought to have an enormous goal and don't."},
+{"q":"How do young people's ambitions differ from those of their parents?","sample":"From what I can see, many younger people care more about flexibility. Their parents often wanted a secure job and a house. Young people would still like those things, but they may see them as harder to get, so they focus on enjoying their work or having time for themselves."},
+{"q":"How should success be measured?","sample":"Personally, I wouldn't measure it only by money. Income is easy to compare, which is probably why people use it. I'd ask whether someone has good relationships and does something they can be proud of. Those are much harder to count, but they seem to matter more in the long run."},
+{"q":"Can too much ambition be a bad thing?","sample":"Certainly. If someone's so focused on getting ahead that they neglect their health or treat colleagues badly, the cost is high. There's also the danger of never feeling satisfied, because as soon as one target is reached there's another. A bit of contentment isn't the same as laziness."},
+{"q":"What role do schools play in helping children succeed?","sample":"They do more than teach subjects. A good school helps children discover what they're interested in and lets them fail at things without feeling ashamed. Teachers who show real belief in a pupil can make an enormous difference. That said, what happens at home counts for a lot too."}
+]
+}
+}

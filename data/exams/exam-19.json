@@ -1,0 +1,1688 @@
+{
+ "id": "exam-19",
+ "title": "Exam 19",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman asking a choir organiser about joining.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Organiser",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Caller",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hello, Gavin speaking."
+     },
+     {
+      "s": "B",
+      "t": "Hi Gavin. I got your number from a poster about the community choir, and I'm interested in joining. Is this a good time?"
+     },
+     {
+      "s": "A",
+      "t": "It's perfect, I've just put the kettle on. Let me take a few details while we chat. What's your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Helen Kowalczyk. I'd better spell the surname. K, O, W, A, L, C, Z, Y, K."
+     },
+     {
+      "s": "A",
+      "t": "K, O, W, A, L, C, Z, Y, K. Got it. Have you sung in a choir before, Helen?"
+     },
+     {
+      "s": "B",
+      "t": "Only at school, and that was a long while ago. I don't really read music. Is that going to be a problem?"
+     },
+     {
+      "s": "A",
+      "t": "Not at all. About half of our members can't. We send everyone recordings of their own part, so you can learn by ear."
+     },
+     {
+      "s": "B",
+      "t": "My daughter says I sing in the car all the time, so I suppose that's a sort of practice."
+     },
+     {
+      "s": "A",
+      "t": "It's the best sort. Nobody's listening critically in a car. Do you have any hearing or mobility needs we should know about? The hall has a ramp at the side door."
+     },
+     {
+      "s": "B",
+      "t": "No, nothing like that, but it's good to know, because my neighbour might come with me and she uses a walking frame."
+     },
+     {
+      "s": "A",
+      "t": "She'd be very welcome. We've got several people who sit down to sing."
+     },
+     {
+      "s": "B",
+      "t": "That's a relief. When do you rehearse?"
+     },
+     {
+      "s": "A",
+      "t": "We used to meet on Mondays, but the hall put a yoga class in, so since August we've met on Thursdays."
+     },
+     {
+      "s": "B",
+      "t": "Thursdays are fine. What time?"
+     },
+     {
+      "s": "A",
+      "t": "Doors open at quarter to seven for a cup of tea, and we start singing at seven. We finish at nine."
+     },
+     {
+      "s": "B",
+      "t": "And where's the hall? The poster just said the town centre."
+     },
+     {
+      "s": "A",
+      "t": "We're not in the town hall, though people often go there by mistake. We rehearse in the Methodist church hall on Bramble Street."
+     },
+     {
+      "s": "B",
+      "t": "Bramble Street. I know it. Is there parking?"
+     },
+     {
+      "s": "A",
+      "t": "There's very little on the street. Most people use the car park behind the chemist, which is free after six."
+     },
+     {
+      "s": "B",
+      "t": "Great. Now, how much does it cost?"
+     },
+     {
+      "s": "A",
+      "t": "The fee is paid by the term. It's sixty dollars. It was fifty-five last year, but the rent went up."
+     },
+     {
+      "s": "B",
+      "t": "Sixty dollars a term. Do I have to pay straight away?"
+     },
+     {
+      "s": "A",
+      "t": "No, your first two sessions are free, so you can see whether you like us."
+     },
+     {
+      "s": "B",
+      "t": "Lovely. Is there an audition?"
+     },
+     {
+      "s": "A",
+      "t": "Nothing formal. Our director, Mrs Obi, will just ask you to sing a few notes after your first rehearsal, to work out which section suits you."
+     },
+     {
+      "s": "B",
+      "t": "I've always thought I was a soprano."
+     },
+     {
+      "s": "A",
+      "t": "You might be, but I should warn you we've got plenty of sopranos. What we're really short of at the moment is altos."
+     },
+     {
+      "s": "B",
+      "t": "Well, I don't mind singing alto if my voice can manage it. What kind of music do you do?"
+     },
+     {
+      "s": "A",
+      "t": "A mixture. Last term was mostly pop songs. This term we've started on folk songs from around the world."
+     },
+     {
+      "s": "B",
+      "t": "That sounds fun. And do you perform?"
+     },
+     {
+      "s": "A",
+      "t": "We do, though nobody is forced to stand in the front row."
+     },
+     {
+      "s": "B",
+      "t": "I'd be quite happy hiding at the back for my first one."
+     },
+     {
+      "s": "A",
+      "t": "Most people say that, and by the second concert they're asking for a solo."
+     },
+     {
+      "s": "B",
+      "t": "How often are the concerts?"
+     },
+     {
+      "s": "A",
+      "t": "Twice a year, usually. Our next concert is in December, and it's at the hospital this time. We normally sing in the library courtyard, but they're doing building work."
+     },
+     {
+      "s": "B",
+      "t": "The hospital. That's a nice idea. Is there anything I need to bring to rehearsals?"
+     },
+     {
+      "s": "A",
+      "t": "We'll lend you the music, but please bring a folder to keep it in, because loose pages end up everywhere. Don't worry about water, there's a tap and plenty of cups."
+     },
+     {
+      "s": "B",
+      "t": "A folder. Anything about what to wear for concerts?"
+     },
+     {
+      "s": "A",
+      "t": "Black trousers or a black skirt, and then a shirt or top in one colour. For years it was red, but everyone voted to change, so now it's blue."
+     },
+     {
+      "s": "B",
+      "t": "Blue. I've got something that'll do."
+     },
+     {
+      "s": "A",
+      "t": "Good. Oh, and one more thing. Twice a term someone brings biscuits or cake, and there's a list on the wall. No pressure at all to sign it in your first month."
+     },
+     {
+      "s": "B",
+      "t": "I quite like baking, so I expect I'll end up on it."
+     },
+     {
+      "s": "A",
+      "t": "You'll be popular very quickly."
+     },
+     {
+      "s": "B",
+      "t": "I'll do my best. So how do I register?"
+     },
+     {
+      "s": "A",
+      "t": "I'll send you a form by email. Fill it in and bring it along. There's a question about emergency contacts, and one asking how you heard about us."
+     },
+     {
+      "s": "B",
+      "t": "I'll put the poster. It was in the window of the bakery."
+     },
+     {
+      "s": "A",
+      "t": "Oh, good, I wondered whether anybody had seen that one. We look forward to seeing you on Thursday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the form. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Community choir: new member",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "kowalczyk"
+        ],
+        "why": "She spells it: 'K, O, W, A, L, C, Z, Y, K'."
+       },
+       {
+        "n": 2,
+        "before": "Rehearsal day:",
+        "after": "",
+        "answers": [
+         "thursday",
+         "thursdays"
+        ],
+        "why": "'Since August we've met on Thursdays'; Mondays was the old day."
+       },
+       {
+        "n": 3,
+        "before": "Singing starts at (p.m.):",
+        "after": "",
+        "answers": [
+         "7",
+         "seven"
+        ],
+        "why": "'We start singing at seven'; quarter to seven is for tea."
+       },
+       {
+        "n": 4,
+        "before": "Venue: church hall on",
+        "after": "Street",
+        "answers": [
+         "bramble"
+        ],
+        "why": "'The Methodist church hall on Bramble Street.'"
+       },
+       {
+        "n": 5,
+        "before": "Fee per term: $",
+        "after": "",
+        "answers": [
+         "60",
+         "sixty"
+        ],
+        "why": "'It's sixty dollars. It was fifty-five last year.'"
+       },
+       {
+        "n": 6,
+        "before": "Section most in need of singers:",
+        "after": "",
+        "answers": [
+         "altos",
+         "alto"
+        ],
+        "why": "'What we're really short of at the moment is altos.'"
+       },
+       {
+        "n": 7,
+        "before": "This term's music:",
+        "after": "songs",
+        "answers": [
+         "folk"
+        ],
+        "why": "'This term we've started on folk songs.'"
+       },
+       {
+        "n": 8,
+        "before": "Next concert venue: the",
+        "after": "",
+        "answers": [
+         "hospital"
+        ],
+        "why": "'It's at the hospital this time.'"
+       },
+       {
+        "n": 9,
+        "before": "Bring to rehearsals: a",
+        "after": "",
+        "answers": [
+         "folder"
+        ],
+        "why": "'Please bring a folder to keep it in.'"
+       },
+       {
+        "n": 10,
+        "before": "Colour of concert shirt:",
+        "after": "",
+        "answers": [
+         "blue"
+        ],
+        "why": "'Everyone voted to change, so now it's blue.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a volunteer coordinator at a wildlife rescue centre talking to new volunteers.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Coordinator",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, and welcome to Fernbank Wildlife Rescue. I'm Ros, the volunteer coordinator. Before anyone picks up a bucket, I want to explain what we do and what we'll be asking of you."
+     },
+     {
+      "s": "A",
+      "t": "You've all had a look round the car park and the hut, I hope, and found the kettle. We'll do the full tour after this talk, and you'll meet some of the longer-serving volunteers, a few of whom have been coming every week for more than a decade."
+     },
+     {
+      "s": "A",
+      "t": "People often imagine we were set up by a vet, or by the council. In fact Fernbank began in a kitchen. A retired postman started taking in injured hedgehogs, neighbours began bringing him other creatures, and within five years there were so many that he had to raise money for a proper building."
+     },
+     {
+      "s": "A",
+      "t": "Today we treat around three thousand animals a year. What brings them in? Most people guess road accidents, and those are certainly common, but the largest single cause is attacks by pet cats. Litter, especially fishing line, comes third."
+     },
+     {
+      "s": "A",
+      "t": "Our aim is always release. That affects everything you do. The hardest rule for new volunteers is not to talk to the animals. It isn't that the noise is bad for them. It's that they mustn't get used to human voices, or they won't be safe back in the wild."
+     },
+     {
+      "s": "A",
+      "t": "I know that's difficult. When a young owl looks up at you, it's very natural to say hello. You'll also find that we don't give the animals names. They get a number on a card, and the card travels with them from arrival to release. It sounds cold, but it helps everyone remember that these aren't pets."
+     },
+     {
+      "s": "A",
+      "t": "If a member of the public arrives with an animal, please don't take the lid off the box to have a look. Don't offer it food or water either, however kind that seems. Write down exactly where it was found, because we try to return each animal to the same spot."
+     },
+     {
+      "s": "A",
+      "t": "People are often anxious when they arrive, so be kind to them too. Thank them, take a telephone number, and tell them they can ring in a few days to hear how things went. Some of our most generous supporters started out as someone carrying a shoebox."
+     },
+     {
+      "s": "A",
+      "t": "Now, a word about clothing. We provide gloves and aprons. You need to supply your own boots, ideally rubber ones that can be disinfected. Please don't wear perfume."
+     },
+     {
+      "s": "A",
+      "t": "As for shifts, we ask for a minimum of four hours a week. Mornings are when we're most stretched, though evenings are lovely and quiet if that suits you better."
+     },
+     {
+      "s": "A",
+      "t": "If you can't make a shift, please let us know the day before if you possibly can. We plan feeding around the numbers, and an unexpected gap means somebody goes without a lunch break, usually me. We'd also ask you to sign the book when you arrive and when you leave, so that we know who's on site in an emergency."
+     },
+     {
+      "s": "A",
+      "t": "Let me tell you about the different areas, since each has its own particular job for volunteers, and you'll rotate between them."
+     },
+     {
+      "s": "A",
+      "t": "The nursery is where orphaned young animals are kept warm. Your main task there is preparing food, because some of the birds need feeding every half hour. You won't be doing the feeding yourselves until you've had further training."
+     },
+     {
+      "s": "A",
+      "t": "In the hedgehog ward, the job is weighing. Every hedgehog is weighed each morning, and a drop in weight is often the first sign that something's wrong."
+     },
+     {
+      "s": "A",
+      "t": "The waterfowl yard has pools for swans and ducks. You'll mainly be cleaning those. It's wet, smelly and, I'm afraid, endless."
+     },
+     {
+      "s": "A",
+      "t": "In reception, we need people to answer the telephone. We get dozens of calls a day in spring, many from people who've found a baby bird that doesn't actually need rescuing."
+     },
+     {
+      "s": "A",
+      "t": "The long aviary is where birds build up their flying strength before release. Your job is simply to watch from the hide and record which birds are flying well. It sounds restful, and it is, but the notes really matter."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the outdoor pens, where foxes and badgers recover. You won't go inside. What we need there is help with repairs, because the animals are expert at digging and chewing."
+     },
+     {
+      "s": "A",
+      "t": "Two last things. You'll each need an up-to-date tetanus injection before you start, so check with your doctor. And your first shift will be alongside an experienced volunteer, not with me, as I'll be at our open day. Any questions?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Who started the rescue centre?",
+        "options": [
+         "A a former postal worker",
+         "B a vet",
+         "C a local council"
+        ],
+        "answer": "A",
+        "why": "'A retired postman started taking in injured hedgehogs.'"
+       },
+       {
+        "n": 12,
+        "q": "What is the most common reason animals are brought in?",
+        "options": [
+         "A road accidents",
+         "B harm caused by litter",
+         "C attacks by cats"
+        ],
+        "answer": "C",
+        "why": "'The largest single cause is attacks by pet cats.'"
+       },
+       {
+        "n": 13,
+        "q": "Why must volunteers not talk to the animals?",
+        "options": [
+         "A The animals should not become used to people.",
+         "B Noise slows their recovery.",
+         "C It disturbs other volunteers' records."
+        ],
+        "answer": "A",
+        "why": "'They mustn't get used to human voices.'"
+       },
+       {
+        "n": 14,
+        "q": "What should volunteers do when the public bring in an animal?",
+        "options": [
+         "A record where it was discovered",
+         "B give it some water",
+         "C check its injuries"
+        ],
+        "answer": "A",
+        "why": "'Write down exactly where it was found'; looking and watering are both ruled out."
+       },
+       {
+        "n": 15,
+        "q": "What must volunteers bring themselves?",
+        "options": [
+         "A gloves",
+         "B boots",
+         "C an apron"
+        ],
+        "answer": "B",
+        "why": "'You need to supply your own boots.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What is the volunteers' main task in each area? Choose FIVE answers from the box and write the correct letter, A to G, next to questions 16 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "cleaning"
+       },
+       {
+        "key": "B",
+        "text": "feeding animals"
+       },
+       {
+        "key": "C",
+        "text": "preparing food"
+       },
+       {
+        "key": "D",
+        "text": "giving medicine"
+       },
+       {
+        "key": "E",
+        "text": "observing and recording"
+       },
+       {
+        "key": "F",
+        "text": "weighing"
+       },
+       {
+        "key": "G",
+        "text": "carrying out repairs"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "nursery",
+        "answer": "C",
+        "why": "'Your main task there is preparing food'; feeding needs further training."
+       },
+       {
+        "n": 17,
+        "q": "hedgehog ward",
+        "answer": "F",
+        "why": "'In the hedgehog ward, the job is weighing.'"
+       },
+       {
+        "n": 18,
+        "q": "waterfowl yard",
+        "answer": "A",
+        "why": "'You'll mainly be cleaning those' pools."
+       },
+       {
+        "n": 19,
+        "q": "long aviary",
+        "answer": "E",
+        "why": "'Watch from the hide and record which birds are flying well.'"
+       },
+       {
+        "n": 20,
+        "q": "outdoor pens",
+        "answer": "G",
+        "why": "'What we need there is help with repairs.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two chemistry students, Priya and Callum, reviewing the safety of a practical with their supervisor.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Dr Lindqvist",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Priya",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Callum",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Right, you've both run the practical through once, and before the first years do it next month I want your view on safety. Where are the problems?"
+     },
+     {
+      "s": "B",
+      "t": "We went through it on Monday, one of us doing the steps and the other watching and taking notes, and then we swapped over."
+     },
+     {
+      "s": "C",
+      "t": "It was actually quite odd being watched. You notice yourself cutting corners."
+     },
+     {
+      "s": "B",
+      "t": "The thing I noticed first wasn't the acid, actually. It was the space. With thirty people, there are two students at each bench end, and they keep passing behind one another carrying glassware."
+     },
+     {
+      "s": "A",
+      "t": "So what would you change?"
+     },
+     {
+      "s": "C",
+      "t": "We thought about splitting the group into two sessions, but the timetable won't allow it. So we'd suggest laying out the chemicals at three points in the room instead of one, to stop everyone walking to the front."
+     },
+     {
+      "s": "A",
+      "t": "Sensible and cheap. What about the hazards of the reagents themselves?"
+     },
+     {
+      "s": "B",
+      "t": "The acid is quite dilute, so a splash is unpleasant rather than serious, as long as people wear goggles. I'm more worried about the solvent we use for rinsing. It's very flammable, and in the current instructions it's used while the burners are still lit."
+     },
+     {
+      "s": "C",
+      "t": "I missed that completely the first time."
+     },
+     {
+      "s": "B",
+      "t": "I only saw it because I knocked the bottle with my sleeve. Nothing spilled, but it gave me a fright."
+     },
+     {
+      "s": "A",
+      "t": "Then write that down as well. A near miss is useful information, and students are often too embarrassed to report them."
+     },
+     {
+      "s": "C",
+      "t": "Should we suggest a different solvent altogether?"
+     },
+     {
+      "s": "B",
+      "t": "We looked, and the obvious alternative costs more and doesn't clean the glass as well, so changing the order of the steps seems the better answer."
+     },
+     {
+      "s": "A",
+      "t": "It's the most important thing you've said. And the written instructions, how did you find them?"
+     },
+     {
+      "s": "C",
+      "t": "Accurate, but the warnings are all collected on the last page. By the time you read them, you've already done the step."
+     },
+     {
+      "s": "B",
+      "t": "I'd put each warning next to the step it belongs to."
+     },
+     {
+      "s": "A",
+      "t": "Agreed. Now, what did you make of last year's accident records?"
+     },
+     {
+      "s": "B",
+      "t": "I expected burns to be the biggest category. Actually it was cuts, mostly from pushing glass tubing into rubber stoppers."
+     },
+     {
+      "s": "C",
+      "t": "And nearly all of those happened in the first quarter of an hour, when people were setting up."
+     },
+     {
+      "s": "A",
+      "t": "Which tells you what?"
+     },
+     {
+      "s": "C",
+      "t": "That the demonstration needs to come before anyone touches the equipment, not while they're already doing it."
+     },
+     {
+      "s": "A",
+      "t": "Good. Let's go through who's fixing what. There are several jobs. I'll take some, but not many. The risk assessment form itself needs rewriting."
+     },
+     {
+      "s": "C",
+      "t": "Before we do, is there a deadline?"
+     },
+     {
+      "s": "A",
+      "t": "The department wants everything signed off a week before the first class, so let's say the end of this month."
+     },
+     {
+      "s": "B",
+      "t": "I'll rewrite the form. I've filled one in for my own project."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. The instruction sheet?"
+     },
+     {
+      "s": "C",
+      "t": "I'll redo it, with the warnings moved."
+     },
+     {
+      "s": "A",
+      "t": "Someone needs to check the eyewash station and the fire blanket."
+     },
+     {
+      "s": "B",
+      "t": "Isn't that the technician's job?"
+     },
+     {
+      "s": "A",
+      "t": "It is, yes. I'll ask her, you needn't do anything. Next, the demonstration of how to fit glass tubing."
+     },
+     {
+      "s": "C",
+      "t": "Could we film it, so every group sees the same thing?"
+     },
+     {
+      "s": "B",
+      "t": "I'll film it if Callum's the one on camera."
+     },
+     {
+      "s": "C",
+      "t": "Deal, but Priya's doing the actual work there, I'm just the hands."
+     },
+     {
+      "s": "A",
+      "t": "So I'll put Priya down for the video. And the waste containers need new labels."
+     },
+     {
+      "s": "C",
+      "t": "I can do those when I'm doing the sheet."
+     },
+     {
+      "s": "A",
+      "t": "Finally, someone has to brief the postgraduate helpers on the day before."
+     },
+     {
+      "s": "B",
+      "t": "Would you do that, Dr Lindqvist? They'll listen to you."
+     },
+     {
+      "s": "A",
+      "t": "All right, that one's mine."
+     },
+     {
+      "s": "C",
+      "t": "Is there anything else you'd want in our report?"
+     },
+     {
+      "s": "A",
+      "t": "Keep it short, two pages at most. Give the problems in order of seriousness, not in the order you happened to notice them. And for each one, say how we'd know whether your change had worked. A report that just lists dangers isn't much use to anybody."
+     },
+     {
+      "s": "B",
+      "t": "So for the solvent, we'd say the burners must be off, and a helper checks before the bottle is opened."
+     },
+     {
+      "s": "A",
+      "t": "Precisely. That's something a person can actually observe."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What did Priya notice first about the practical?",
+        "options": [
+         "A the strength of the acid",
+         "B the lack of room",
+         "C the shortage of goggles"
+        ],
+        "answer": "B",
+        "why": "'The thing I noticed first wasn't the acid, actually. It was the space.'"
+       },
+       {
+        "n": 22,
+        "q": "What change do the students suggest to reduce movement?",
+        "options": [
+         "A running two separate sessions",
+         "B reducing the number of benches",
+         "C placing chemicals in several locations"
+        ],
+        "answer": "C",
+        "why": "'Laying out the chemicals at three points in the room instead of one.'"
+       },
+       {
+        "n": 23,
+        "q": "What is wrong with the current instructions, according to Callum?",
+        "options": [
+         "A They contain inaccurate information.",
+         "B They are too long to read in the session.",
+         "C The warnings are in the wrong place."
+        ],
+        "answer": "C",
+        "why": "'The warnings are all collected on the last page.'"
+       },
+       {
+        "n": 24,
+        "q": "What did last year's records show was the commonest injury?",
+        "options": [
+         "A cuts",
+         "B burns",
+         "C eye damage"
+        ],
+        "answer": "A",
+        "why": "'Actually it was cuts, mostly from pushing glass tubing.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will carry out each task? Choose the correct letter, A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Priya"
+       },
+       {
+        "key": "B",
+        "text": "Callum"
+       },
+       {
+        "key": "C",
+        "text": "Dr Lindqvist"
+       }
+      ],
+      "items": [
+       {
+        "n": 25,
+        "q": "rewrite the risk assessment form",
+        "answer": "A",
+        "why": "Priya: 'I'll rewrite the form. I've filled one in for my own project.'"
+       },
+       {
+        "n": 26,
+        "q": "produce the demonstration video",
+        "answer": "A",
+        "why": "Dr Lindqvist: 'I'll put Priya down for the video.'"
+       },
+       {
+        "n": 27,
+        "q": "label the waste containers",
+        "answer": "B",
+        "why": "Callum: 'I can do those.'"
+       },
+       {
+        "n": 28,
+        "q": "brief the postgraduate helpers",
+        "answer": "C",
+        "why": "'All right, that one's mine.'"
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         29,
+         30
+        ],
+        "q": "Which TWO things does Dr Lindqvist want in the students' report?",
+        "options": [
+         "A a list of costs",
+         "B problems ranked by how serious they are",
+         "C photographs of the laboratory",
+         "D a way of judging whether each change works",
+         "E comments from first-year students"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "'Give the problems in order of seriousness' and 'say how we'd know whether your change had worked.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture about the design of everyday objects.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning. This course is about design, and I want to begin with things you probably didn't think about once on your way here: door handles, light switches, the cap on your water bottle. When an everyday object is well designed, we don't notice it. That's both the achievement and the difficulty of studying it."
+     },
+     {
+      "s": "A",
+      "t": "If a chair collapses, everybody has an opinion. If it simply lets you get on with your work, you forget it's there. So a designer's best efforts tend to go unnoticed, and we have to train ourselves to look."
+     },
+     {
+      "s": "A",
+      "t": "Let's start with doors. Many of you will have pushed a door that needed pulling, and felt slightly foolish. I'd argue the fault is rarely yours. A flat metal plate invites you to push, because there's nothing else you can do with it. A vertical bar invites you to grasp and pull. Designers call this kind of clue an affordance, meaning what an object appears to let you do. If a door needs a printed sign to tell you how to open it, something has gone wrong."
+     },
+     {
+      "s": "A",
+      "t": "The second idea is mapping, which is the relationship between a control and the thing it affects. The classic example is a cooker. You have four rings arranged in a square, and four knobs in a straight line. Which knob works which ring? You end up reading tiny diagrams. If the knobs are arranged in the same square pattern as the rings, the question simply disappears."
+     },
+     {
+      "s": "A",
+      "t": "You see the same thing with rows of light switches in a lecture hall like this one. I've taught here for six years and I still turn off the wrong lights about half the time. A small drawing of the room beside the switches would cost almost nothing."
+     },
+     {
+      "s": "A",
+      "t": "Third, feedback. When you press a button, you need to know that something has happened. It might be a click, a light, or a small movement. Without it, people press again, and often cancel what they've just asked for. Manufacturers of electric cars have found that their vehicles are so quiet that pedestrians don't hear them coming, and so artificial sound is added. That too is feedback, but for someone outside the machine."
+     },
+     {
+      "s": "A",
+      "t": "Now, where does good design come from? There's a popular picture of a brilliant individual with a sketchbook. In reality, it usually comes from watching people. One kitchen tool company famously began with a new vegetable peeler, after its founder saw how his wife, who had arthritis, struggled with the narrow metal handle. The new version had a thick handle made of soft rubber. What's interesting is that it sold well to people with no difficulty at all. This is often called universal design: solving a problem for people at the edges tends to improve things for everyone. The dropped kerb, introduced for wheelchair users, is now used by parents with pushchairs and travelers with suitcases."
+     },
+     {
+      "s": "A",
+      "t": "What people say they do and what they actually do are often quite different. Ask someone how they make breakfast and you'll get a tidy account. Stand in their kitchen and you'll see them holding the fridge door open with a foot, or using a knife handle to loosen a jar lid. Those little improvisations are gold, because each one points to something the object fails to do."
+     },
+     {
+      "s": "A",
+      "t": "Designers also work with constraints, and by that I mean limits that prevent mistakes. A memory card only goes into a camera one way. The nozzle for diesel fuel is wider than the opening on many gasoline cars, so it won't fit. These are far more reliable than warnings, because they don't depend on anyone paying attention."
+     },
+     {
+      "s": "A",
+      "t": "Of course, design involves compromise. A medicine bottle that children can't open may also defeat an elderly adult. A thinner phone looks elegant but has a smaller battery. There's rarely a perfect answer, only a choice about whose needs come first."
+     },
+     {
+      "s": "A",
+      "t": "Which brings me to testing. The cheapest time to discover that something doesn't work is before it's manufactured, so good teams build rough models out of cardboard or foam and hand them to strangers. The rule is that you mustn't help. You sit quietly and watch, and where the person hesitates, you have found your problem. For next week, I'd like each of you to find one object at home that annoys you, and bring in a photograph."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "The design of everyday objects",
+      "items": [
+       {
+        "n": 31,
+        "before": "A flat metal",
+        "after": "on a door suggests pushing",
+        "answers": [
+         "plate"
+        ],
+        "why": "'A flat metal plate invites you to push.'"
+       },
+       {
+        "n": 32,
+        "before": "A cooker with knobs in a line shows a problem of",
+        "after": "",
+        "answers": [
+         "mapping"
+        ],
+        "why": "'The second idea is mapping ... The classic example is a cooker.'"
+       },
+       {
+        "n": 33,
+        "before": "Feedback: without it, people may",
+        "after": "what they asked for",
+        "answers": [
+         "cancel"
+        ],
+        "why": "'People press again, and often cancel what they've just asked for.'"
+       },
+       {
+        "n": 34,
+        "before": "Electric cars have artificial",
+        "after": "added to warn pedestrians",
+        "answers": [
+         "sound",
+         "sounds"
+        ],
+        "why": "'So artificial sound is added.'"
+       },
+       {
+        "n": 35,
+        "before": "A new peeler had a thick handle of soft",
+        "after": "",
+        "answers": [
+         "rubber"
+        ],
+        "why": "'A thick handle made of soft rubber.'"
+       },
+       {
+        "n": 36,
+        "before": "Dropped kerbs, made for",
+        "after": "users, now help many others",
+        "answers": [
+         "wheelchair"
+        ],
+        "why": "'Introduced for wheelchair users.'"
+       },
+       {
+        "n": 37,
+        "before": "A diesel",
+        "after": "will not fit many petrol cars",
+        "answers": [
+         "nozzle"
+        ],
+        "why": "'The nozzle for diesel fuel is wider than the opening.'"
+       },
+       {
+        "n": 38,
+        "before": "A thinner phone has a smaller",
+        "after": "",
+        "answers": [
+         "battery"
+        ],
+        "why": "'A thinner phone looks elegant but has a smaller battery.'"
+       },
+       {
+        "n": 39,
+        "before": "Early models can be made from foam or",
+        "after": "",
+        "answers": [
+         "cardboard"
+        ],
+        "why": "'Rough models out of cardboard or foam.'"
+       },
+       {
+        "n": 40,
+        "before": "Homework: bring a",
+        "after": "of an annoying object",
+        "answers": [
+         "photograph",
+         "photo"
+        ],
+        "why": "'Find one object at home that annoys you, and bring in a photograph.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Silk and the roads it travelled",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Silk begins with a caterpillar. The larva of the silk moth, fed almost entirely on mulberry leaves, spins around itself a cocoon made of a single thread that may be several hundred metres long. If the moth is allowed to emerge, it breaks the thread into short pieces, so producers kill the insect inside with steam or hot air before this can happen. The cocoons are then placed in hot water to soften the gum which holds them together, and the threads from several of them are reeled together to make one strand strong enough to weave. The process demands a great deal of labour: thousands of cocoons are needed for a single garment. Rearing the insects is itself delicate work. The larvae need a steady temperature, must be supplied with fresh leaves several times a day and night, and are easily upset by noise, damp or strong smells. In traditional households this task usually fell to women, who also did much of the reeling and weaving."
+     },
+     {
+      "label": "B",
+      "text": "The technique was developed in China, where fragments of woven silk have been found that are several thousand years old. For centuries the Chinese kept the method to themselves, and the export of silkworm eggs was forbidden. Cloth, however, could be sold, and it was. Silk served not only as clothing but as a form of payment: soldiers on the western frontier received part of their wages in bolts of it, and it was given to neighbouring peoples to buy peace."
+     },
+     {
+      "label": "C",
+      "text": "The routes by which silk moved west are now usually called the Silk Road, but the name was not used at the time. It was popularised by a German geographer in the nineteenth century, and it is misleading in two ways. There was no single road, only a shifting web of tracks linking oasis towns across deserts and mountain passes, with branches running south towards India. Nor was silk the only cargo. Horses, glass, silver, spices and paper all moved along the same paths. Very few people travelled the whole distance. A bale might change hands a dozen times, its price rising at each exchange, and those who finally bought it often had only the vaguest idea of where it had been made. Towns along the way grew prosperous by supplying water, food, shelter and fresh animals, and by taxing what passed through. Ideas travelled with the merchants: Buddhism reached China largely along these paths, and so did new musical instruments and foods."
+     },
+     {
+      "label": "D",
+      "text": "In Rome, silk became a luxury so desirable that some writers complained it was draining the empire of gold. Others objected on moral grounds that the thin fabric was indecent. The Romans did not at first understand what it was, and one widely repeated belief held that it was combed from the leaves of trees. Much of the trade passed through the hands of Persian merchants, who had every reason to keep the western buyers ignorant of its source and to protect their position as intermediaries."
+     },
+     {
+      "label": "E",
+      "text": "Land was not the only way. Ships carrying goods around South and Southeast Asia, using the seasonal monsoon winds, could move bulky cargoes far more cheaply than camels could, and in later centuries the sea routes became the more important of the two. A wrecked ship found off an Indonesian island was carrying tens of thousands of ceramic bowls, a load that would have been unthinkable overland. Sailors could not set out whenever they pleased, since the winds blew from one direction for part of the year and then reversed, so merchants often spent months in foreign ports waiting to return. Many settled there, and their communities became important links in the chain."
+     },
+     {
+      "label": "F",
+      "text": "The secret of production did not remain in China. Silk was being made in Korea, Japan and India long before the Mediterranean world obtained it. According to a well-known account, in the sixth century two monks brought silkworm eggs to the Byzantine emperor concealed inside hollow canes. Whatever the truth of the story, a silk industry grew up in Byzantium, and later spread to Italy and France. In the nineteenth century a disease of silkworms devastated European farms, and the scientist Louis Pasteur spent several years working out how to identify healthy eggs. Knowing how to raise the insects was not enough by itself. Mulberry trees had to be planted and allowed to mature, and workers needed years to acquire the skill of reeling an even thread, so new centres of production took a long while to rival the old ones."
+     },
+     {
+      "label": "G",
+      "text": "Today most raw silk again comes from China, with India the second largest producer. Artificial fibres have taken over many of its former uses, such as stockings, yet silk has found new ones. Because the body tolerates it well, it has long been used to stitch wounds, and laboratories are now testing it as a framework on which damaged tissue might regrow."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Producing silk thread",
+      "items": [
+       {
+        "n": 1,
+        "before": "Silkworms eat mainly",
+        "after": "leaves",
+        "answers": [
+         "mulberry"
+        ],
+        "why": "Paragraph A: 'fed almost entirely on mulberry leaves'."
+       },
+       {
+        "n": 2,
+        "before": "Each cocoon consists of one long",
+        "after": "",
+        "answers": [
+         "thread"
+        ],
+        "why": "Paragraph A: 'a cocoon made of a single thread'."
+       },
+       {
+        "n": 3,
+        "before": "The insect is killed using",
+        "after": "or hot air",
+        "answers": [
+         "steam"
+        ],
+        "why": "Paragraph A: 'with steam or hot air'."
+       },
+       {
+        "n": 4,
+        "before": "Hot water softens the",
+        "after": "in the cocoon",
+        "answers": [
+         "gum"
+        ],
+        "why": "Paragraph A: 'to soften the gum'."
+       },
+       {
+        "n": 5,
+        "before": "The export of silkworm",
+        "after": "was not allowed",
+        "answers": [
+         "eggs"
+        ],
+        "why": "Paragraph B: 'the export of silkworm eggs was forbidden'."
+       },
+       {
+        "n": 6,
+        "before": "In China, soldiers were partly paid in silk and it was used to secure",
+        "after": "",
+        "answers": [
+         "peace"
+        ],
+        "why": "Paragraph B: 'to buy peace'."
+       }
+      ]
+     },
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Write TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 7,
+        "q": "Traders at the time referred to their routes as the Silk Road.",
+        "answer": "FALSE",
+        "why": "Paragraph C: 'the name was not used at the time'."
+       },
+       {
+        "n": 8,
+        "q": "Most merchants accompanied their goods from China to Rome.",
+        "answer": "FALSE",
+        "why": "Paragraph C: 'Very few people travelled the whole distance'."
+       },
+       {
+        "n": 9,
+        "q": "Romans paid more for silk than for spices.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D describes silk as a luxury but does not compare its price with spices."
+       },
+       {
+        "n": 10,
+        "q": "Persian merchants benefited from Roman ignorance about silk.",
+        "answer": "TRUE",
+        "why": "Paragraph D: they had 'every reason to keep the western buyers ignorant' to protect their position."
+       },
+       {
+        "n": 11,
+        "q": "Transport by sea was cheaper for heavy loads than transport by camel.",
+        "answer": "TRUE",
+        "why": "Paragraph E: ships 'could move bulky cargoes far more cheaply than camels could'."
+       },
+       {
+        "n": 12,
+        "q": "Pasteur's work led French silk production to exceed its earlier level.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F says he worked on identifying healthy eggs but says nothing about later production levels."
+       },
+       {
+        "n": 13,
+        "q": "Silk is no longer used for any medical purpose.",
+        "answer": "FALSE",
+        "why": "Paragraph G: it 'has long been used to stitch wounds' and is being tested further."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "How wetlands clean water",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For much of the twentieth century, marshes, swamps and bogs were regarded as waste ground, breeding places for insects that would be better drained and farmed. Large areas disappeared in this way. It is only relatively recently that engineers and ecologists have come to appreciate that a wetland does, free of charge, several things that are expensive to do by machinery, and that among the most valuable of these is the removal of pollutants from water. Drainage was often encouraged with public money, and a farmer who turned a bog into pasture was generally thought to have improved it. Downstream communities, who later faced dirtier water and more frequent floods, were rarely consulted."
+     },
+     {
+      "label": "B",
+      "text": "The first mechanism is purely physical. A river entering a marsh spreads out across a broad, shallow area and slows down abruptly, held back by the dense stems of reeds and rushes. Water that is moving slowly cannot keep particles in suspension, so sand, silt and clay sink to the bottom. This matters for more than clarity. Many harmful substances, including phosphorus and some metals, cling to fine particles, and so are deposited along with them. The effect is strongest where the vegetation is thick and the ground nearly level. In a narrow channel cut straight through a marsh, by contrast, water can race from one end to the other having scarcely touched the plants at all, and very little is removed."
+     },
+     {
+      "label": "C",
+      "text": "The second is chemical and biological, and depends on an unusual feature of wetland soil. Because it is saturated, oxygen penetrates only a thin layer at the surface. Below that, conditions are airless. Nitrogen washed from fertilised fields usually arrives as nitrate. In the airless mud, certain bacteria use nitrate in place of oxygen and convert it into nitrogen gas, which escapes harmlessly into the atmosphere. Unlike the trapping of sediment, this removes the pollutant from the system altogether. The rate depends on temperature and also on a supply of carbon, which the bacteria need as food and which decaying plant matter provides."
+     },
+     {
+      "label": "D",
+      "text": "Plants play a part that is often misunderstood. It is true that they absorb nitrogen and phosphorus as they grow, but if they are left to die and rot, much of what they took up returns to the water. Their greater contribution is indirect. Their roots leak a little oxygen into the surrounding mud, creating tiny zones where different kinds of microbe can live side by side, and their stems and dead leaves provide an enormous surface on which bacteria form thin films."
+     },
+     {
+      "label": "E",
+      "text": "Knowledge of these processes has led to the building of artificial wetlands. A typical design consists of a series of shallow lined beds filled with gravel and planted with reeds, through which wastewater is allowed to trickle. Such systems are now used to treat sewage from villages, runoff from motorways and waste from farms and food factories. They need little electricity and can be maintained by people without specialist training. At one site serving a small rural community, engineers reported that the running costs were less than a third of those of the mechanical plant that had previously been proposed. They also attract birds and amphibians, a benefit no concrete tank can offer. Design still matters a great deal. If the gravel clogs, or if water finds a short route across a bed, performance falls sharply, so the inlets need to be checked regularly and the reeds cut back from time to time."
+     },
+     {
+      "label": "F",
+      "text": "The limitations are real. Wetlands require far more land than conventional treatment works, which rules them out in many cities. Their performance varies with the seasons, since bacteria work more slowly in cold water. They can also become overloaded. Phosphorus, unlike nitrogen, has no route into the air; it simply accumulates, and after some years the sediments may hold as much as they can, at which point the wetland can begin to release it again. The answer is periodically to dig out the accumulated material, which can sometimes be returned to farmland. Nor are wetlands suited to every pollutant: some industrial chemicals pass through almost unchanged. A sudden storm presents a further difficulty, since a great volume of water rushing through leaves too little time for any of these processes, and may even wash settled material out again."
+     },
+     {
+      "label": "G",
+      "text": "For these reasons few specialists present them as a replacement for modern treatment. The more persuasive argument is that they should be seen as one stage in a sequence, polishing water that has already been partly treated, or intercepting farm runoff before it reaches a river. It is also considerably cheaper to protect a natural wetland that already does this work than to build a new one after it has been destroyed. Restored sites can take decades to perform as well as those that were never drained, and some never do."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? Write the correct letter, A to G. You may use any letter only once.",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "a description of a process that permanently removes a pollutant as a gas",
+        "answer": "C",
+        "why": "Paragraph C: bacteria turn nitrate into 'nitrogen gas, which escapes'."
+       },
+       {
+        "n": 15,
+        "q": "a financial comparison between two ways of treating sewage",
+        "answer": "E",
+        "why": "Paragraph E: running costs 'less than a third' of a mechanical plant."
+       },
+       {
+        "n": 16,
+        "q": "a former attitude that led to the loss of wetlands",
+        "answer": "A",
+        "why": "Paragraph A: they were 'regarded as waste ground' and drained."
+       },
+       {
+        "n": 17,
+        "q": "why a reduction in speed causes material to settle",
+        "answer": "B",
+        "why": "Paragraph B: slow water 'cannot keep particles in suspension'."
+       },
+       {
+        "n": 18,
+        "q": "a warning that rebuilt sites may never match untouched ones",
+        "answer": "G",
+        "why": "Paragraph G: restored sites can take decades and 'some never do'."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "layout": "sentences",
+      "title": "",
+      "items": [
+       {
+        "n": 19,
+        "before": "Phosphorus is often carried on",
+        "after": "which settle in the marsh.",
+        "answers": [
+         "fine particles",
+         "particles"
+        ],
+        "why": "Paragraph B: substances including phosphorus 'cling to fine particles'."
+       },
+       {
+        "n": 20,
+        "before": "Oxygen reaches only a",
+        "after": "at the top of saturated soil.",
+        "answers": [
+         "thin layer"
+        ],
+        "why": "Paragraph C: 'only a thin layer at the surface'."
+       },
+       {
+        "n": 21,
+        "before": "A little oxygen escapes from plant",
+        "after": "into the mud.",
+        "answers": [
+         "roots"
+        ],
+        "why": "Paragraph D: 'Their roots leak a little oxygen'."
+       },
+       {
+        "n": 22,
+        "before": "Artificial systems usually have beds containing",
+        "after": "and planted with reeds.",
+        "answers": [
+         "gravel"
+        ],
+        "why": "Paragraph E: 'filled with gravel'."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 23,
+        "q": "What does the writer say about nutrients absorbed by plants?",
+        "options": [
+         "A Most are converted into gas.",
+         "B They may return to the water when the plants decay.",
+         "C They are stored permanently in the roots.",
+         "D They are of no importance to bacteria."
+        ],
+        "answer": "B",
+        "why": "Paragraph D: if left to rot, much 'returns to the water'."
+       },
+       {
+        "n": 24,
+        "q": "Which is mentioned as a drawback of wetlands?",
+        "options": [
+         "A They require specialist staff.",
+         "B They use much electricity.",
+         "C They work less well in cold conditions.",
+         "D They discourage wildlife."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: 'bacteria work more slowly in cold water'."
+       },
+       {
+        "n": 25,
+        "q": "Why can a wetland eventually start releasing phosphorus?",
+        "options": [
+         "A The sediment can hold no more of it.",
+         "B Bacteria turn it into nitrate.",
+         "C Digging disturbs the plants.",
+         "D The water becomes too airless."
+        ],
+        "answer": "A",
+        "why": "Paragraph F: sediments 'may hold as much as they can'."
+       },
+       {
+        "n": 26,
+        "q": "What role does the writer suggest is most convincing for wetlands?",
+        "options": [
+         "A replacing modern treatment works",
+         "B handling industrial chemicals",
+         "C supplying drinking water to cities",
+         "D forming one step in a longer treatment process"
+        ],
+        "answer": "D",
+        "why": "Paragraph G: they should be 'one stage in a sequence'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Do open-access journals improve science?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "For more than three centuries the results of research have been shared mainly through journals that readers, or their libraries, pay to see. Over the past twenty-five years an alternative has grown rapidly, in which articles are free for anyone to read and the costs are met in some other way, frequently by a charge paid by the author or the author's funder. Supporters present open access as self-evidently good for science. I agree that free reading is a real gain. Whether it has made science better, as opposed to more available, is a different question, and the two are too often run together. The movement began among scientists who were frustrated that their own universities could not afford to buy back the work they had written and reviewed without payment, and it has since been taken up by many governments and charities."
+     },
+     {
+      "label": "B",
+      "text": "The benefits of availability should not be understated. A doctor in a small clinic, a teacher, or a researcher at a university with a modest library budget can read work that was previously out of reach, and much of that work was paid for by taxpayers who had, absurdly, no right to see it. During a recent disease outbreak, when many publishers temporarily removed their barriers, the speed with which findings were passed around was remarkable. It is hard to believe that anyone was harmed by this. Patient groups, in particular, have argued that people living with a rare illness often become remarkably well informed about it, and that there is something insulting in asking them to pay a fee to read a single article about their own condition."
+     },
+     {
+      "label": "C",
+      "text": "But reading is not the same as checking. The quality of published research depends chiefly on how studies are designed and how carefully they are reviewed, and neither is altered by the price of the journal. A weak study does not become stronger when more people can download it. It is sometimes claimed that open articles are cited more often, and several analyses report this. Yet authors who can afford publication charges may be those with large grants and strong findings in the first place, and when comparisons take such differences into account, the advantage shrinks, in some cases almost to nothing. In any event, citation is a poor measure of whether something is true. Peer review, for all its faults, is carried out by much the same people, usually unpaid, whichever kind of journal they are working for. Errors of design that are missed in one will be missed in the other, and a striking claim will attract attention in either."
+     },
+     {
+      "label": "D",
+      "text": "The method of payment creates difficulties of its own. A subscription journal that accepts poor papers risks losing subscribers. A journal that is paid for each article it accepts has, on the face of it, an incentive to accept more. Some publishers have followed that incentive shamelessly, sending flattering invitations to researchers and printing almost anything for a fee. It would be quite unfair to treat these as typical; many open-access journals are run to the highest standards. The incentive nevertheless exists, and good intentions are a fragile defence against it. There is also a new kind of exclusion. A scientist who could once publish at no cost, but struggled to read, may now read freely but be unable to afford to publish. Fee waivers help, though they are applied unevenly and often cover only the poorest countries, leaving many researchers in the middle with nothing."
+     },
+     {
+      "label": "E",
+      "text": "What would actually improve science are practices that open access can accompany but does not guarantee: making data and computer code available so that others can test the results; publishing the reviewers' comments alongside the article; and registering the plan of a study before it begins, so that authors cannot quietly change their question once they have seen the answer. These are matters of openness in a deeper sense. A free article whose data are locked away tells us little more than an expensive one. None of these is free of cost. Preparing data so that a stranger can understand them takes weeks, some information about patients cannot safely be released, and researchers who gain no credit for the work have little reason to do it well."
+     },
+     {
+      "label": "F",
+      "text": "I would therefore resist both camps. Those who defend the old system on grounds of quality must explain why a barrier to readers should protect standards, and I have not seen a convincing explanation. Those who treat open access as a cure should recognise that it solves the problem of who may read, which was well worth solving, and leaves largely untouched the problem of what deserves to be believed. Funders who now insist on free publication would achieve more if they were equally insistent about data, and if they stopped rewarding researchers for the sheer number of papers they produce."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Write YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Making articles free to read is a worthwhile change.",
+        "answer": "YES",
+        "why": "Paragraph A: 'I agree that free reading is a real gain'."
+       },
+       {
+        "n": 28,
+        "q": "Taxpayers should not necessarily be able to read research they have funded.",
+        "answer": "NO",
+        "why": "Paragraph B: it was absurd that taxpayers 'had ... no right to see it'."
+       },
+       {
+        "n": 29,
+        "q": "Open articles are cited more mainly because they are better checked.",
+        "answer": "NO",
+        "why": "Paragraph C: differences in grants and findings explain much of it, and review is not altered by price."
+       },
+       {
+        "n": 30,
+        "q": "Most researchers would prefer to publish in subscription journals.",
+        "answer": "NOT GIVEN",
+        "why": "No paragraph reports researchers' preferences."
+       },
+       {
+        "n": 31,
+        "q": "Poor practice by some publishers is representative of open access as a whole.",
+        "answer": "NO",
+        "why": "Paragraph D: 'quite unfair to treat these as typical'."
+       },
+       {
+        "n": 32,
+        "q": "Subscription prices have risen faster than library budgets.",
+        "answer": "NOT GIVEN",
+        "why": "The passage mentions modest library budgets but not the rate of price rises."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "Why does the writer mention a disease outbreak in paragraph B?",
+        "options": [
+         "A to show the danger of unreviewed findings",
+         "B to criticise publishers for acting late",
+         "C to illustrate the value of removing barriers",
+         "D to explain why author charges began"
+        ],
+        "answer": "C",
+        "why": "Paragraph B: findings spread with remarkable speed when barriers were removed."
+       },
+       {
+        "n": 34,
+        "q": "What problem with author charges does the writer describe?",
+        "options": [
+         "A Journals may be encouraged to accept more papers.",
+         "B Libraries must pay twice.",
+         "C Reviewers expect to be paid.",
+         "D Articles take longer to appear."
+        ],
+        "answer": "A",
+        "why": "Paragraph D: 'an incentive to accept more'."
+       },
+       {
+        "n": 35,
+        "q": "What does the writer say about fee waivers?",
+        "options": [
+         "A They have removed the difficulty.",
+         "B They are offered mainly to senior staff.",
+         "C They leave some researchers unprotected.",
+         "D They reduce the quality of journals."
+        ],
+        "answer": "C",
+        "why": "Paragraph D: they leave 'many researchers in the middle with nothing'."
+       },
+       {
+        "n": 36,
+        "q": "What is the purpose of registering a study plan in advance?",
+        "options": [
+         "A to prevent the research question being altered afterwards",
+         "B to attract funding",
+         "C to allow reviewers to be named",
+         "D to stop others copying the idea"
+        ],
+        "answer": "A",
+        "why": "Paragraph E: so authors 'cannot quietly change their question'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "should admit that it does not settle which findings are reliable."
+       },
+       {
+        "key": "B",
+        "text": "are hardly more informative when they are free."
+       },
+       {
+        "key": "C",
+        "text": "ought to abolish peer review."
+       },
+       {
+        "key": "D",
+        "text": "have yet to show how charging readers maintains quality."
+       },
+       {
+        "key": "E",
+        "text": "are cited less often than any others."
+       },
+       {
+        "key": "F",
+        "text": "should be as firm about data as about free publication."
+       }
+      ],
+      "items": [
+       {
+        "n": 37,
+        "q": "Articles without accessible data",
+        "answer": "B",
+        "why": "Paragraph E: they tell us 'little more than an expensive one'."
+       },
+       {
+        "n": 38,
+        "q": "Defenders of subscription journals",
+        "answer": "D",
+        "why": "Paragraph F: they 'must explain why a barrier to readers should protect standards'."
+       },
+       {
+        "n": 39,
+        "q": "Enthusiasts for open access",
+        "answer": "A",
+        "why": "Paragraph F: they should recognise it leaves belief-worthiness 'largely untouched'."
+       },
+       {
+        "n": 40,
+        "q": "Research funders",
+        "answer": "F",
+        "why": "Paragraph F: they would achieve more if 'equally insistent about data'."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The chart below shows the number of books sold in one country in three different formats in 2014, 2018 and 2022. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "title": "Book sales by format",
+    "xLabel": "Format",
+    "yLabel": "Copies sold (millions)",
+    "unit": "million",
+    "categories": [
+     "Printed books",
+     "E-books",
+     "Audiobooks"
+    ],
+    "series": [
+     {
+      "name": "2014",
+      "values": [
+       180,
+       45,
+       8
+      ]
+     },
+     {
+      "name": "2018",
+      "values": [
+       165,
+       60,
+       20
+      ]
+     },
+     {
+      "name": "2022",
+      "values": [
+       190,
+       55,
+       42
+      ]
+     }
+    ]
+   },
+   "model": "The bar chart illustrates how many printed books, e-books and audiobooks were sold in a particular country in three years between 2014 and 2022.\n\nOverall, printed books remained by far the most popular format throughout. Audiobooks showed the most dramatic growth, although they were still the smallest category at the end of the period.\n\nIn 2014, sales of printed books stood at 180 million copies, four times the figure for e-books, which was 45 million. The printed total then dipped to 165 million in 2018 before recovering strongly to reach a high of 190 million in 2022.\n\nE-books followed the opposite pattern. Their sales rose to 60 million in 2018 but fell back slightly, to 55 million, four years later. Audiobooks, by contrast, climbed steadily and steeply. Only 8 million were sold in the first year, but this figure increased to 20 million in 2018 and then more than doubled to 42 million. As a result, the gap between audiobooks and e-books narrowed considerably, from 37 million copies to just 13 million.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the dominant format and the biggest change.",
+    "Task Achievement: accurate figures and useful calculations such as the narrowing gap.",
+    "Coherence and Cohesion: each format is dealt with in turn and linked by contrast phrases.",
+    "Lexical Resource: varied movement language, for example 'dipped', 'recovering strongly' and 'climbed steadily'.",
+    "Grammatical Range and Accuracy: relative clauses and passive forms are controlled."
+   ]
+  },
+  "task2": {
+   "prompt": "An increasing number of students choose to study at universities outside their own country. Do the advantages of this trend outweigh the disadvantages? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "More young people than ever now leave their home country to take a degree. Although this brings real difficulties, I believe that the benefits are considerably greater.\n\nThe drawbacks are not trivial. Studying abroad is expensive, and fees for overseas students are often several times higher than those paid by local people, which can put families into debt. There is also the personal cost. A nineteen-year-old who is studying in a second language, far from friends and relatives, may feel isolated, and some struggle academically as a result. In addition, poorer countries can lose talented graduates who decide not to return.\n\nNevertheless, the gains tend to be greater and longer lasting. Students can follow courses that may not exist at home, in areas such as marine engineering or renewable energy, and many gain access to better laboratories and libraries. Living in another culture also develops independence and fluency in a foreign language, qualities that employers value highly. The advantages extend beyond the individual, too. Host universities benefit from extra income and a wider range of views in seminars, while those who go back take new methods and international contacts with them. A doctor trained abroad, for example, may introduce techniques that improve care in an entire hospital.\n\nIn conclusion, although cost, loneliness and the loss of skilled people are serious concerns, I think they are outweighed by the knowledge and confidence that international study provides. Scholarships that require graduates to work at home for a period could reduce the main disadvantage still further.",
+   "modelNotes": [
+    "Task Response: a clear position is stated at the start and kept to the end.",
+    "Task Response: both sides are developed with specific examples before weighing them.",
+    "Coherence and Cohesion: logical paragraphs with signposts such as 'Nevertheless' and 'too'.",
+    "Lexical Resource: precise phrases such as 'put families into debt' and 'loss of skilled people'.",
+    "Grammatical Range and Accuracy: complex sentences with concession and relative clauses."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Are you interested in art?",
+    "sample": "I am, in an amateur sort of way. I couldn't tell you much about art history, but I enjoy looking at paintings, especially landscapes."
+   },
+   {
+    "q": "Did you enjoy art lessons at school?",
+    "sample": "I liked them, although I wasn't very good. It was the one lesson where the room was relaxed and you could chat while you worked."
+   },
+   {
+    "q": "Do you ever draw or paint now?",
+    "sample": "Only occasionally. I sometimes sketch when I'm on holiday, but the results stay firmly in my notebook."
+   },
+   {
+    "q": "How often do you visit galleries?",
+    "sample": "Perhaps two or three times a year. I tend to go when there's a special exhibition, or when friends are visiting and it's raining."
+   },
+   {
+    "q": "What kind of pictures do you have at home?",
+    "sample": "Mainly photographs of family, plus one large print of a harbour that I bought years ago. It makes a small room feel bigger."
+   },
+   {
+    "q": "Is art an important subject for children?",
+    "sample": "I think so. It gets them to look carefully and to try things without worrying about a single correct answer."
+   },
+   {
+    "q": "Has your taste in art changed?",
+    "sample": "Quite a bit. I used to think modern art was a waste of space, and now some of it really interests me."
+   },
+   {
+    "q": "Would you like to own an original painting?",
+    "sample": "Yes, I would, though not a famous one, as I'd be too nervous. Something by a local painter would suit me perfectly."
+   }
+  ],
+  "part2": {
+   "topic": "Describe something you would like to learn to do in the future.",
+   "points": [
+    "what it is",
+    "how you became interested in it",
+    "how you would learn it",
+    "and explain why you would like to learn it"
+   ],
+   "sample": "Something I'd really like to learn is how to repair and reupholster old furniture, chairs in particular. The interest started a couple of years ago when my grandmother moved into a smaller flat and gave me an armchair that had been in the family for as long as I can remember. The frame is perfectly solid, but the fabric is torn and the seat sinks so low that you practically need help to get out of it. I took it to a professional, and the price he quoted was far more than I could afford, so it's been sitting in the spare room under a sheet ever since. Then last winter I watched a neighbour working on a dining chair in her garage, and I was fascinated by how many layers there are inside. How would I go about it? There's an evening course at a college not far from me, which runs one night a week for about twenty weeks, and I think I'd do that rather than rely on videos, because I need someone to tell me when I'm pulling something too tight. As for why, partly it's the armchair, obviously. But I also spend all day in front of a screen, and I like the idea of finishing something I can actually touch. And I hate seeing good furniture thrown away just because the covering has worn out.",
+   "notes": [
+    "A personal story about the armchair gives a clear reason for the interest.",
+    "It covers the four points and uses a question to move between them naturally.",
+    "Specific vocabulary such as 'reupholster', 'frame' and 'covering' is used with ease.",
+    "A range of tenses describes past events, the present situation and future plans."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do some adults continue to learn new things?",
+    "sample": "For some it's about work, because jobs change and they need new qualifications. But a lot of people do it for pleasure, or to meet others. Retired people in particular often say a class gives their week some shape."
+   },
+   {
+    "q": "What makes learning harder as we get older?",
+    "sample": "Mostly time, I think. There may be some decline in memory, but adults also have jobs and families. And they're often more afraid of looking silly than children are."
+   },
+   {
+    "q": "Should employers pay for staff to study?",
+    "sample": "I think it's in their interest when the subject is relevant. People who are learning tend to stay longer and do their jobs better. I wouldn't expect a firm to fund a pottery class, though."
+   },
+   {
+    "q": "Is online learning as effective as classroom learning?",
+    "sample": "It depends on the skill. For facts or theory it can be excellent, since you can go at your own pace. For something practical, I'd want a person beside me correcting my mistakes."
+   },
+   {
+    "q": "How can governments encourage lifelong learning?",
+    "sample": "Cheap evening courses in local buildings would be a good start. Some people can't travel far, so it needs to be close by. Advertising matters too, as many don't know what's available."
+   },
+   {
+    "q": "Will people need to retrain more often in future?",
+    "sample": "Almost certainly. Machines are taking over routine tasks, and I suspect many of us will change career at least once. Being willing to be a beginner again may be the most useful quality."
+   }
+  ]
+ }
+}

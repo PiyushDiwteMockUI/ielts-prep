@@ -1,0 +1,1807 @@
+{
+ "id": "exam-01",
+ "title": "Exam 1",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "A man telephones a community sports centre to ask about becoming a member.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Receptionist",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Caller",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Riverside Community Sports Centre. How can I help you?"
+     },
+     {
+      "s": "B",
+      "t": "Oh, hello. I've just moved into the area and I'm interested in joining. Could you tell me how membership works?"
+     },
+     {
+      "s": "A",
+      "t": "Of course. I can take some details now and set up a provisional record, if that's all right, and you can finish everything when you come in."
+     },
+     {
+      "s": "B",
+      "t": "That sounds ideal."
+     },
+     {
+      "s": "A",
+      "t": "Lovely. Can I start with your name?"
+     },
+     {
+      "s": "B",
+      "t": "It's Daniel Okafor."
+     },
+     {
+      "s": "A",
+      "t": "Could you spell your surname for me?"
+     },
+     {
+      "s": "B",
+      "t": "Yes, it's Okafor. That's O-K-A-F-O-R."
+     },
+     {
+      "s": "A",
+      "t": "Thank you. And your address?"
+     },
+     {
+      "s": "B",
+      "t": "Flat 3, number 27, Mallory Road. Mallory is M-A-double L-O-R-Y."
+     },
+     {
+      "s": "A",
+      "t": "Got it. And a phone number?"
+     },
+     {
+      "s": "B",
+      "t": "You're best to use my mobile. It's oh seven seven double oh, nine double one, three five two."
+     },
+     {
+      "s": "A",
+      "t": "Thanks. Now, what sort of activities are you mainly interested in?"
+     },
+     {
+      "s": "B",
+      "t": "Well, I used to play a lot of tennis, but my shoulder isn't great these days. So swimming is what I really want to do, mostly before work."
+     },
+     {
+      "s": "A",
+      "t": "Swimming, fine. The pool opens early on weekdays. It used to be seven o'clock, but since September we've opened at half past six, so you've got plenty of time."
+     },
+     {
+      "s": "B",
+      "t": "Brilliant. And how much is it per month?"
+     },
+     {
+      "s": "A",
+      "t": "There are two main options. Full membership covers everything, including the gym and all the classes, and that's 48 pounds a month. Or there's the off peak one at 33 pounds, but that only lets you in between nine and four."
+     },
+     {
+      "s": "B",
+      "t": "That's no good to me if I want to swim before work. I'll go for the full one, at 48."
+     },
+     {
+      "s": "A",
+      "t": "Right. There's also a joining fee, which is normally 25 pounds. But at the moment we're reducing it to 10 pounds for anyone who lives within two miles, and Mallory Road certainly does."
+     },
+     {
+      "s": "B",
+      "t": "So just 10 pounds. That's good. Can I just check, is there a minimum contract? I was caught out by that at my last gym."
+     },
+     {
+      "s": "A",
+      "t": "No, there isn't. You can cancel whenever you like, as long as you give us a month's notice in writing. An email is fine."
+     },
+     {
+      "s": "A",
+      "t": "Do you think you'd use any of the classes? They're included."
+     },
+     {
+      "s": "B",
+      "t": "Possibly. Do you do yoga?"
+     },
+     {
+      "s": "A",
+      "t": "We do, although the yoga sessions are completely full just now. There are spaces in pilates, and that's very good for shoulder problems, actually."
+     },
+     {
+      "s": "B",
+      "t": "All right, put me down for pilates. Which day is it?"
+     },
+     {
+      "s": "A",
+      "t": "There's one on Monday lunchtime and one on Thursday evening."
+     },
+     {
+      "s": "B",
+      "t": "Monday's no use. It'll have to be Thursday."
+     },
+     {
+      "s": "A",
+      "t": "Thursday it is. Now, before anyone uses the gym, we ask them to have an induction. It takes about an hour."
+     },
+     {
+      "s": "B",
+      "t": "Do I need to bring anything for that?"
+     },
+     {
+      "s": "A",
+      "t": "Just suitable clothes and a towel. We do ask that you wear trainers, not sandals or anything open. And for your first visit, please bring proof of your address."
+     },
+     {
+      "s": "B",
+      "t": "Would my passport do?"
+     },
+     {
+      "s": "A",
+      "t": "I'm afraid a passport doesn't show where you live. A recent bank statement would be perfect."
+     },
+     {
+      "s": "B",
+      "t": "Fine, I'll bring a bank statement. And what about parking? I might drive sometimes."
+     },
+     {
+      "s": "A",
+      "t": "The car park at the front is quite small and it's pay and display. But members can park free behind the library, which is just next door."
+     },
+     {
+      "s": "B",
+      "t": "Behind the library. That's useful to know."
+     },
+     {
+      "s": "A",
+      "t": "Just remember to give your car registration at the desk, or you might get a ticket."
+     },
+     {
+      "s": "B",
+      "t": "Will do. And are there lockers in the changing rooms, or should I leave valuables in the car?"
+     },
+     {
+      "s": "A",
+      "t": "There are lockers, and you just need a coin, which you get back afterwards. I wouldn't leave anything on show in the car."
+     },
+     {
+      "s": "B",
+      "t": "Great. So when can I come in?"
+     },
+     {
+      "s": "A",
+      "t": "I can book your induction now. We have Friday morning or Saturday afternoon."
+     },
+     {
+      "s": "B",
+      "t": "I'm working on Friday, so Saturday, please."
+     },
+     {
+      "s": "A",
+      "t": "Saturday at two o'clock. You'll be seeing one of our instructors, called Priya. That's P-R-I-Y-A. Just ask for her at reception."
+     },
+     {
+      "s": "B",
+      "t": "Priya. Lovely. Oh, one last thing. How did you want me to pay?"
+     },
+     {
+      "s": "A",
+      "t": "The monthly fee is taken by direct debit, and you can pay the joining fee by card on the day."
+     },
+     {
+      "s": "B",
+      "t": "That all sounds straightforward. Thanks very much for your help."
+     },
+     {
+      "s": "A",
+      "t": "You're very welcome, Mr Okafor. We'll see you on Saturday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "Membership enquiry",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "okafor"
+        ],
+        "why": "The caller spells it: \"O-K-A-F-O-R\"."
+       },
+       {
+        "n": 2,
+        "before": "Address: Flat 3, 27",
+        "after": "Road",
+        "answers": [
+         "mallory"
+        ],
+        "why": "He says \"Mallory Road\" and spells Mallory."
+       },
+       {
+        "n": 3,
+        "before": "Main activity:",
+        "after": "",
+        "answers": [
+         "swimming"
+        ],
+        "why": "He says \"swimming is what I really want to do\"; tennis is what he used to play."
+       },
+       {
+        "n": 4,
+        "before": "Full membership: £",
+        "after": "per month",
+        "answers": [
+         "48"
+        ],
+        "why": "Full membership is \"48 pounds a month\"; 33 pounds is the off peak rate, which he rejects."
+       },
+       {
+        "n": 5,
+        "before": "Joining fee today: £",
+        "after": "",
+        "answers": [
+         "10",
+         "ten"
+        ],
+        "why": "\"Normally 25 pounds\", but reduced \"to 10 pounds\" for people living nearby."
+       },
+       {
+        "n": 6,
+        "before": "Class chosen:",
+        "after": "on Thursday evenings",
+        "answers": [
+         "pilates"
+        ],
+        "why": "Yoga is full, so he says \"put me down for pilates\"."
+       },
+       {
+        "n": 7,
+        "before": "Bring a recent bank",
+        "after": "as proof of address",
+        "answers": [
+         "statement"
+        ],
+        "why": "\"A recent bank statement would be perfect\"; a passport is not accepted."
+       },
+       {
+        "n": 8,
+        "before": "Free parking: behind the",
+        "after": "",
+        "answers": [
+         "library"
+        ],
+        "why": "\"Members can park free behind the library.\""
+       },
+       {
+        "n": 9,
+        "before": "Induction: ",
+        "after": "at two o'clock",
+        "answers": [
+         "saturday"
+        ],
+        "why": "He is working on Friday, so he says \"Saturday, please\"."
+       },
+       {
+        "n": 10,
+        "before": "Instructor's name:",
+        "after": "",
+        "answers": [
+         "priya"
+        ],
+        "why": "\"One of our instructors, called Priya.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "A coordinator talks to a group of new volunteers at a city farm.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Coordinator",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Morning, everyone, and thank you for giving up your time. My name's Jo and I look after the volunteers here at Brickfield City Farm. Before we walk round, I want to tell you a bit about how the place works."
+     },
+     {
+      "s": "A",
+      "t": "People often assume the farm was set up to teach children where food comes from. We certainly do that now, but it isn't how it began. About thirty years ago this was an empty brickworks, and local residents, who were tired of people dumping rubbish on it, asked the council if they could grow vegetables here instead. The animals and the school visits arrived much later."
+     },
+     {
+      "s": "A",
+      "t": "Money is always a question people ask. We charge nothing at the gate, and we intend to keep it that way. The council gave us a generous grant in the early days, but that's now very small. These days the biggest share of our income comes from the cafe, ahead of donations and the fees we charge for children's parties."
+     },
+     {
+      "s": "A",
+      "t": "So if you're ever asked whether there's an entry charge, the answer is no, although people are very welcome to put something in the box by the gate."
+     },
+     {
+      "s": "A",
+      "t": "Now, your shifts. Each one lasts four hours. We used to ask people to commit to every week, but we found that put a lot of people off. What we ask now is that you come at least twice a month. If you can do more, wonderful."
+     },
+     {
+      "s": "A",
+      "t": "On clothing, we'll lend you gloves and waterproofs, so don't go out and buy any. What we can't provide is footwear, so please come in strong boots. You'd be surprised how many people turn up in canvas shoes."
+     },
+     {
+      "s": "A",
+      "t": "One more thing before the tour. The task that new volunteers tell us they find hardest isn't mucking out, although that's not much fun. It's dealing with visitors who want to feed the animals crisps or bread. You'll need to stop them, politely but firmly, and that takes a bit of practice."
+     },
+     {
+      "s": "A",
+      "t": "We've written a few friendly phrases on a card for you, and it helps to explain why. Bread can make the animals quite ill, and most people are perfectly happy to stop once they understand that."
+     },
+     {
+      "s": "A",
+      "t": "Right, if you look at the plan I've given you, you'll see we're standing at the main gate, at the bottom. The path runs straight ahead of us, up the middle of the site, to the big barn at the far end, which I think you can all see."
+     },
+     {
+      "s": "A",
+      "t": "The first thing I want to point out is the tool store. When you arrive, this is where you'll collect your gloves. It's not the small building immediately to your left as you come in, which is the ticket hut we no longer use. It's on the right of the path, directly opposite the cafe."
+     },
+     {
+      "s": "A",
+      "t": "Then there's the hen run. We moved the hens last spring because foxes were getting in from the railway side. They're now over on the left of the site, just beyond the pond, so between the pond and the barn."
+     },
+     {
+      "s": "A",
+      "t": "Our goats are very popular and very good at escaping. You'll find them in the paddock in the top right hand corner, to the right of the barn. Please always shut both gates behind you."
+     },
+     {
+      "s": "A",
+      "t": "The greenhouse is where we raise seedlings for the vegetable beds. If you go up the path and turn right just before you reach the barn, you'll walk past the vegetable beds, and the greenhouse is at the end of them, against the right hand fence."
+     },
+     {
+      "s": "A",
+      "t": "And finally, the composting area. For obvious reasons we keep it well away from where people eat. It's in the top left hand corner, on the other side of the barn from the goats."
+     },
+     {
+      "s": "A",
+      "t": "That's the layout. There's a first aid box in the cafe and another in the barn. If you're ever unsure about anything, ask one of the staff in green shirts. We would much rather answer the same question five times than have you guess. All right, let's start walking, and we'll say hello to the hens first."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The farm was originally started because local people",
+        "options": [
+         "A wanted children to learn about food.",
+         "B wanted to stop the land being used for dumping.",
+         "C wanted somewhere to keep animals."
+        ],
+        "answer": "B",
+        "why": "Residents were \"tired of people dumping rubbish on it\"; teaching children came later."
+       },
+       {
+        "n": 12,
+        "q": "Most of the farm's income now comes from",
+        "options": [
+         "A a council grant.",
+         "B public donations.",
+         "C the cafe."
+        ],
+        "answer": "C",
+        "why": "\"The biggest share of our income comes from the cafe.\""
+       },
+       {
+        "n": 13,
+        "q": "Volunteers are now asked to come at least",
+        "options": [
+         "A once a week.",
+         "B twice a month.",
+         "C once a month."
+        ],
+        "answer": "B",
+        "why": "Weekly was the old rule; \"What we ask now is that you come at least twice a month.\""
+       },
+       {
+        "n": 14,
+        "q": "What must volunteers provide for themselves?",
+        "options": [
+         "A boots",
+         "B gloves",
+         "C waterproof clothing"
+        ],
+        "answer": "A",
+        "why": "Gloves and waterproofs are lent, but \"What we can't provide is footwear\"."
+       },
+       {
+        "n": 15,
+        "q": "New volunteers say the most difficult job is",
+        "options": [
+         "A cleaning out the animal housing.",
+         "B preventing visitors from giving animals food.",
+         "C keeping the goats from escaping."
+        ],
+        "answer": "B",
+        "why": "The hardest task is \"dealing with visitors who want to feed the animals\"."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 100,
+       "title": "Brickfield City Farm",
+       "notes": "Main gate at the bottom. The path runs from the gate up to the barn. Railway along the left side.",
+       "shapes": [
+        {
+         "x": 36,
+         "y": 4,
+         "w": 28,
+         "h": 14,
+         "name": "Barn"
+        },
+        {
+         "x": 4,
+         "y": 4,
+         "w": 22,
+         "h": 14,
+         "label": "A"
+        },
+        {
+         "x": 74,
+         "y": 4,
+         "w": 22,
+         "h": 18,
+         "label": "B"
+        },
+        {
+         "x": 14,
+         "y": 27,
+         "w": 22,
+         "h": 13,
+         "label": "C"
+        },
+        {
+         "x": 56,
+         "y": 29,
+         "w": 20,
+         "h": 12,
+         "name": "Vegetable beds"
+        },
+        {
+         "x": 80,
+         "y": 29,
+         "w": 16,
+         "h": 14,
+         "label": "D"
+        },
+        {
+         "x": 14,
+         "y": 46,
+         "w": 22,
+         "h": 14,
+         "name": "Pond"
+        },
+        {
+         "x": 4,
+         "y": 46,
+         "w": 8,
+         "h": 14,
+         "label": "E"
+        },
+        {
+         "x": 16,
+         "y": 68,
+         "w": 24,
+         "h": 13,
+         "name": "Cafe"
+        },
+        {
+         "x": 60,
+         "y": 68,
+         "w": 22,
+         "h": 13,
+         "label": "F"
+        },
+        {
+         "x": 32,
+         "y": 86,
+         "w": 12,
+         "h": 9,
+         "label": "G"
+        },
+        {
+         "x": 70,
+         "y": 50,
+         "w": 20,
+         "h": 11,
+         "label": "H"
+        }
+       ]
+      },
+      "items": [
+       {
+        "n": 16,
+        "q": "Tool store",
+        "answer": "F",
+        "why": "It is \"on the right of the path, directly opposite the cafe\"; the hut to the left of the gate is not it."
+       },
+       {
+        "n": 17,
+        "q": "Hen run",
+        "answer": "C",
+        "why": "The hens are \"on the left of the site, just beyond the pond, so between the pond and the barn\"."
+       },
+       {
+        "n": 18,
+        "q": "Goat paddock",
+        "answer": "B",
+        "why": "The goats are \"in the top right hand corner, to the right of the barn\"."
+       },
+       {
+        "n": 19,
+        "q": "Greenhouse",
+        "answer": "D",
+        "why": "It is \"at the end of\" the vegetable beds, \"against the right hand fence\"."
+       },
+       {
+        "n": 20,
+        "q": "Composting area",
+        "answer": "A",
+        "why": "It is \"in the top left hand corner, on the other side of the barn from the goats\"."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "Two students, Maya and Tom, discuss a field study of river water quality with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "T",
+      "name": "Dr Ellis",
+      "gender": "f"
+     },
+     {
+      "id": "M",
+      "name": "Maya",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Tom",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "T",
+      "t": "Come in, both of you. So, you wanted to talk through your plan for the river study. Which river have you settled on?"
+     },
+     {
+      "s": "M",
+      "t": "The Wend. We did look at the canal, because it's right next to campus, but in the end we went with the Wend."
+     },
+     {
+      "s": "T",
+      "t": "And what made you choose it? Ease of access?"
+     },
+     {
+      "s": "B",
+      "t": "Not really. To be honest, it's two bus rides away. What attracted us is that it flows through farmland first and then through the town, so we can compare the two kinds of land use on a single river."
+     },
+     {
+      "s": "T",
+      "t": "Good. That's a much stronger reason than convenience. Have either of you done any fieldwork on water before?"
+     },
+     {
+      "s": "M",
+      "t": "Only a single afternoon in the first year, when we were shown how to collect a sample from a bridge. I don't remember much, apart from getting very wet."
+     },
+     {
+      "s": "B",
+      "t": "I've done none at all, so I've been reading the department handbook and a couple of older student projects to get an idea of what's realistic."
+     },
+     {
+      "s": "T",
+      "t": "That's a good habit. Old projects are useful, mainly because you can see where people ran into trouble. Now, what's your main question?"
+     },
+     {
+      "s": "M",
+      "t": "At first we wanted to ask whether the river is polluted."
+     },
+     {
+      "s": "T",
+      "t": "Which is far too vague."
+     },
+     {
+      "s": "M",
+      "t": "Yes, we realised. Then we thought about looking at changes across the year, but we only have eight weeks. So now it's whether nitrate levels differ between the rural stretch and the urban stretch."
+     },
+     {
+      "s": "T",
+      "t": "That's manageable. How often will you sample?"
+     },
+     {
+      "s": "B",
+      "t": "We'd planned on once a fortnight, but the reading we did suggests that rain has a big effect. So we'll go every week, and also try to get out within a day of any heavy storm."
+     },
+     {
+      "s": "T",
+      "t": "Sensible. What worries you about the equipment?"
+     },
+     {
+      "s": "M",
+      "t": "Well, the handheld meter is easy to use and the department's lending it free. The trouble is that it drifts. If we don't calibrate it before every visit, the readings can't be trusted."
+     },
+     {
+      "s": "T",
+      "t": "Quite right. And keep a written record of each calibration, with the date and who did it. If a result looks strange later on, you'll want to know whether the meter was behaving itself that morning."
+     },
+     {
+      "s": "B",
+      "t": "We can put a column for that on the recording sheet. I was going to design one this week, with space for the calibration and the time of each sample."
+     },
+     {
+      "s": "T",
+      "t": "Do, and try to sample each site at roughly the same time of day, so you're comparing like with like. Now, apart from nitrates, what else will you record? Don't try to measure everything."
+     },
+     {
+      "s": "B",
+      "t": "I was keen on bacteria counts."
+     },
+     {
+      "s": "T",
+      "t": "They need a sterile lab and you haven't had the training, so no."
+     },
+     {
+      "s": "B",
+      "t": "Fair enough. Temperature, then? It's easy."
+     },
+     {
+      "s": "T",
+      "t": "Yes, take temperature, because it affects the other readings."
+     },
+     {
+      "s": "M",
+      "t": "What about heavy metals? There's an old factory site in town."
+     },
+     {
+      "s": "T",
+      "t": "Interesting, but the analysis is expensive and there's no budget. What I would add is the speed of the current. It's quick to measure and it'll help you explain any dilution."
+     },
+     {
+      "s": "B",
+      "t": "All right. So flow and temperature. We'll leave out the others."
+     },
+     {
+      "s": "T",
+      "t": "Good. Now, who's doing what? Let's go through the jobs."
+     },
+     {
+      "s": "M",
+      "t": "Tom and I talked about this on the bus. The risk assessment has to be in before we can go anywhere near the water. I've done two of those for other modules, but Tom never has, so he wants to learn. He's going to write it, and I'll keep out of it."
+     },
+     {
+      "s": "T",
+      "t": "Fine. And contacting the landowners? Some of your sites are on private farms."
+     },
+     {
+      "s": "B",
+      "t": "Maya's family knows one of the farmers, so it makes sense for her to do all of that."
+     },
+     {
+      "s": "M",
+      "t": "Yes, that's mine."
+     },
+     {
+      "s": "T",
+      "t": "What about the statistics?"
+     },
+     {
+      "s": "M",
+      "t": "Neither of us feels confident, frankly. So we're going to work through it side by side. Two heads are better than one."
+     },
+     {
+      "s": "T",
+      "t": "And the maps?"
+     },
+     {
+      "s": "B",
+      "t": "I'll take those. I used the mapping software over the summer."
+     },
+     {
+      "s": "T",
+      "t": "Before we go on, when's your first deadline?"
+     },
+     {
+      "s": "M",
+      "t": "The proposal is due at the end of next week, and the final report is due in the last week of term."
+     },
+     {
+      "s": "T",
+      "t": "Then send me a draft of the proposal by Wednesday, and I'll try to return it with comments the following day. Keep it short. Two pages is plenty. Now, a couple of final points. When you write up, the thing that lets students down most often isn't the data, or even the spelling. It's that they state a cause when all they've shown is a difference."
+     },
+     {
+      "s": "M",
+      "t": "So we shouldn't say farming causes the higher nitrates."
+     },
+     {
+      "s": "T",
+      "t": "You can suggest it, carefully, but you can't claim it. And what will you do next?"
+     },
+     {
+      "s": "B",
+      "t": "I was going to order the sample bottles."
+     },
+     {
+      "s": "T",
+      "t": "Hold on. Visit all your sites first, without any equipment, and check you can actually reach the water safely. There's no point ordering anything until you know how many sites you really have."
+     },
+     {
+      "s": "M",
+      "t": "We'll go on Saturday, then."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "Why did the students choose the River Wend?",
+        "options": [
+         "A It is close to the university.",
+         "B It allows them to compare two types of land use.",
+         "C It has been studied very little."
+        ],
+        "answer": "B",
+        "why": "Tom says it \"flows through farmland first and then through the town, so we can compare the two kinds of land use\"."
+       },
+       {
+        "n": 22,
+        "q": "What is their research question now about?",
+        "options": [
+         "A whether the river is polluted",
+         "B how water quality changes over a year",
+         "C differences in nitrate levels between two stretches"
+        ],
+        "answer": "C",
+        "why": "Maya says \"now it's whether nitrate levels differ between the rural stretch and the urban stretch\"."
+       },
+       {
+        "n": 23,
+        "q": "What concerns Maya about the handheld meter?",
+        "options": [
+         "A Its accuracy changes unless it is calibrated.",
+         "B It is expensive to borrow.",
+         "C It is difficult to operate."
+        ],
+        "answer": "A",
+        "why": "\"The trouble is that it drifts. If we don't calibrate it before every visit...\""
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         24,
+         25
+        ],
+        "q": "Which TWO things will the students measure in addition to nitrates?",
+        "options": [
+         "A bacteria",
+         "B temperature",
+         "C heavy metals",
+         "D speed of the water flow",
+         "E rainfall"
+        ],
+        "answers": [
+         "B",
+         "D"
+        ],
+        "why": "Dr Ellis approves temperature and adds \"the speed of the current\"; Tom confirms \"flow and temperature\"."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will carry out each task? Choose A, B or C.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Maya only"
+       },
+       {
+        "key": "B",
+        "text": "Tom only"
+       },
+       {
+        "key": "C",
+        "text": "Both students together"
+       }
+      ],
+      "items": [
+       {
+        "n": 26,
+        "q": "writing the risk assessment",
+        "answer": "B",
+        "why": "Of Tom, Maya says \"He's going to write it, and I'll keep out of it.\""
+       },
+       {
+        "n": 27,
+        "q": "contacting landowners",
+        "answer": "A",
+        "why": "Tom says it makes sense \"for her to do all of that\", and Maya agrees: \"that's mine\"."
+       },
+       {
+        "n": 28,
+        "q": "doing the statistical analysis",
+        "answer": "C",
+        "why": "\"We're going to work through it side by side.\""
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 29,
+        "q": "According to the tutor, what most often weakens students' reports?",
+        "options": [
+         "A poor quality data",
+         "B claiming a cause without proof",
+         "C careless spelling"
+        ],
+        "answer": "B",
+        "why": "\"They state a cause when all they've shown is a difference.\""
+       },
+       {
+        "n": 30,
+        "q": "What should the students do first?",
+        "options": [
+         "A order sample bottles",
+         "B go to check the sampling sites",
+         "C practise using the meter"
+        ],
+        "answer": "B",
+        "why": "\"Visit all your sites first, without any equipment.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a university lecture on the history of lighthouses.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today's lecture is about lighthouses. They're often treated as picturesque objects, the sort of thing you see on calendars, but I want you to think of them as pieces of technology, which changed a great deal over two thousand years."
+     },
+     {
+      "s": "A",
+      "t": "The most famous ancient example stood at Alexandria, on the Egyptian coast. It was completed in the third century before the common era, and it was probably over a hundred metres tall. Its light came from a fire at the top. Writers describe it as being seen from a great distance, though some of their figures are clearly exaggerated. It stood for many centuries, and what finally brought it down was a series of earthquakes, not war, as people sometimes suppose."
+     },
+     {
+      "s": "A",
+      "t": "The Romans built lighthouses around their empire, and one of them, in north western Spain, is still working today, although its outer walls were replaced in the eighteenth century."
+     },
+     {
+      "s": "A",
+      "t": "Through the medieval period, many coastal lights in Europe were maintained not by governments but by monks, who regarded looking after sailors as a religious duty. The lights themselves were weak, usually wood or coal fires, or clusters of candles."
+     },
+     {
+      "s": "A",
+      "t": "The real engineering challenge came when people tried to build towers not on the shore but out at sea, on rocks that were covered at high tide. The classic case is the Eddystone reef, off the south west of England. The first tower there, finished in 1698, was an elaborate wooden structure. It was swept away in a great storm only five years later, and its designer, who happened to be inside at the time, was lost with it."
+     },
+     {
+      "s": "A",
+      "t": "The second tower was also largely of timber, and it lasted much longer, but it was eventually destroyed by fire. That is a recurring problem when your light source is an open flame."
+     },
+     {
+      "s": "A",
+      "t": "The third tower is the one that engineers still talk about. The man in charge, John Smeaton, built in stone. He took the shape of an oak tree as his model, wide at the base and curving inwards as it rose, which lowered the centre of gravity. He cut the granite blocks so that they locked into one another, rather like pieces of a puzzle, and he experimented until he found a type of lime mortar that would set under water. That work on mortar was important far beyond lighthouses, because it contributed to the development of modern cement."
+     },
+     {
+      "s": "A",
+      "t": "So the towers got stronger. The next problem was the light itself. In the 1780s a new kind of oil lamp appeared, with a circular wick that allowed air to pass through the middle of the flame. It burned far more brightly than candles and produced much less smoke. Mirrors were placed behind the lamps to throw the light out to sea, but mirrors waste a lot of light and they tarnish quickly in salty air."
+     },
+     {
+      "s": "A",
+      "t": "The answer came from a French physicist, Augustin Fresnel, in the 1820s. Instead of one enormous, heavy lens, he designed a lens made of separate rings of glass, set around the lamp. It was thinner and lighter, and it captured light that would otherwise have been lost. You may well have met the same principle in car headlights."
+     },
+     {
+      "s": "A",
+      "t": "Once lights became powerful, a new difficulty arose. A sailor might see a light and not know which one it was. So each lighthouse was given its own pattern of flashes. In many towers the lens was made to rotate, and, to reduce friction, the whole apparatus floated on a bath of mercury, which allowed a very heavy lens to be turned by a simple clockwork mechanism. The keeper had to wind it up every few hours."
+     },
+     {
+      "s": "A",
+      "t": "And that brings us to the keepers. Their lives have been romanticised, but in reality the main complaint in their letters and logbooks was not storms or danger. It was boredom."
+     },
+     {
+      "s": "A",
+      "t": "During the twentieth century, electricity and then automatic controls made keepers unnecessary, and nearly all lighthouses are now unmanned. Many run on solar power. And satellite navigation means ships rely on them far less. Yet few have been switched off entirely, because they remain a backup if electronic systems fail. Meanwhile, a good number of the old keepers' houses have found a second life as holiday accommodation, which helps to pay for their upkeep."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "The history of lighthouses",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 31,
+        "before": "Alexandria: tower was finally brought down by",
+        "after": "",
+        "answers": [
+         "earthquakes"
+        ],
+        "why": "\"What finally brought it down was a series of earthquakes, not war.\""
+       },
+       {
+        "n": 32,
+        "before": "Medieval Europe: many lights were looked after by",
+        "after": "",
+        "answers": [
+         "monks"
+        ],
+        "why": "Lights were maintained \"not by governments but by monks\"."
+       },
+       {
+        "n": 33,
+        "before": "Eddystone: the second tower was destroyed by",
+        "after": "",
+        "answers": [
+         "fire"
+        ],
+        "why": "It \"was eventually destroyed by fire\"."
+       },
+       {
+        "n": 34,
+        "before": "Smeaton's tower: shape based on an",
+        "after": "tree",
+        "answers": [
+         "oak"
+        ],
+        "why": "\"He took the shape of an oak tree as his model.\""
+       },
+       {
+        "n": 35,
+        "before": "Smeaton found a mortar able to set under",
+        "after": "",
+        "answers": [
+         "water"
+        ],
+        "why": "He found \"a type of lime mortar that would set under water\"."
+       },
+       {
+        "n": 36,
+        "before": "New lamp of the 1780s: brighter and gave off less",
+        "after": "",
+        "answers": [
+         "smoke"
+        ],
+        "why": "It \"produced much less smoke\"."
+       },
+       {
+        "n": 37,
+        "before": "Fresnel's lens: made of separate",
+        "after": "of glass",
+        "answers": [
+         "rings"
+        ],
+        "why": "\"A lens made of separate rings of glass.\""
+       },
+       {
+        "n": 38,
+        "before": "Rotating lenses floated on",
+        "after": "to reduce friction",
+        "answers": [
+         "mercury"
+        ],
+        "why": "The apparatus \"floated on a bath of mercury\"."
+       },
+       {
+        "n": 39,
+        "before": "Keepers complained most about",
+        "after": "",
+        "answers": [
+         "boredom"
+        ],
+        "why": "The main complaint \"was not storms or danger. It was boredom.\""
+       },
+       {
+        "n": 40,
+        "before": "Today some keepers' houses are used as holiday",
+        "after": "",
+        "answers": [
+         "accommodation"
+        ],
+        "why": "They \"have found a second life as holiday accommodation\"."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "How honeybees share information",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "A honeybee colony may contain tens of thousands of workers, and it survives only if they can direct one another to food. A single bee that stumbles on a patch of flowering clover is of limited value to the hive if she alone knows where it is. Over the past century, researchers have shown that bees solve this problem with a system of signals that is surprisingly detailed for an insect with a brain smaller than a grain of rice. The best known of these signals is a movement performed on the vertical surface of the comb, usually called the waggle dance."
+     },
+     {
+      "label": "B",
+      "text": "The dance has a simple structure. The returning forager runs forward in a straight line while shaking her body from side to side, then circles back to her starting point and repeats the run, turning alternately to the left and to the right. The information lies mainly in the straight section. Its angle relative to vertical matches the angle between the food source and the sun. A run pointing straight up the comb means that the flowers lie in the direction of the sun; a run pointing straight down means that they lie directly away from it. The length of time spent waggling indicates distance: the longer the run lasts, the further the other bees must fly."
+     },
+     {
+      "label": "C",
+      "text": "Because the hive is dark, the followers cannot watch the dancer in any ordinary sense. Instead they crowd close to her, touching her with their antennae and detecting the air currents and vibrations that she produces. They also pick up the scent of the flowers clinging to her body, and may receive a taste of the nectar she has collected. These chemical clues are not a minor detail. A recruit that leaves the hive with a rough bearing and a memory of a particular smell is far more likely to arrive than one with the bearing alone, since the dance indicates a general area rather than an exact spot."
+     },
+     {
+      "label": "D",
+      "text": "The sun moves across the sky, which creates an obvious difficulty. A forager that danced for several minutes, or that waited in the hive before setting out, would be passing on outdated directions if she did not allow for this movement. Bees do allow for it. They possess an internal clock and gradually alter the angle of their dances as the day goes on. Nor do they need to see the sun itself. When it is hidden by cloud, they can work out its position from the pattern of polarised light in any patch of blue sky, a pattern that human eyes cannot perceive without special equipment."
+     },
+     {
+      "label": "E",
+      "text": "For some years, a number of biologists doubted that followers actually used the information in the dance. They argued that recruits simply flew out and searched for the odour they had smelled on the dancer. The question was eventually tested by fitting departing bees with tiny radar reflectors and tracking their flights. In these experiments, recruits flew towards the location described by the dance even when no flowers or scent were present there. Some were captured as they left the hive and released some distance away; they then flew the instructed direction and distance from the release point, ending up in the wrong place in exactly the way that would be expected if they were following the dance."
+     },
+     {
+      "label": "F",
+      "text": "The dance is also used for decisions that have nothing to do with food. When a colony becomes crowded, the old queen leaves with a large group of workers, which settles temporarily in a cluster, often on a tree branch. Several hundred scouts then fly off to inspect possible homes, such as hollow trunks. Each returning scout dances to advertise the site she has visited, and she dances more persistently for a good one than for a poor one. Other scouts go to check the sites for themselves. Over hours or days, support for the best option tends to grow while the others fade away. No individual compares all the choices, yet the swarm usually selects well."
+     },
+     {
+      "label": "G",
+      "text": "Signals can also work in the opposite direction, to discourage rather than recruit. A bee that has been attacked at a feeding place, for instance by a spider waiting among the petals, may approach a dancer advertising that site and deliver a brief vibrating pulse, sometimes while butting her with her head. The more often a dancer receives this signal, the sooner she is likely to stop. Such findings suggest that the colony does not merely broadcast good news. It continually weighs reports against one another, and this balance of encouragement and restraint may explain how a group of simple individuals can respond so flexibly to a changing landscape."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "In the waggle dance, the duration of the straight run shows how far away the food is.",
+        "answer": "TRUE",
+        "why": "Paragraph B: the length of time spent waggling indicates distance."
+       },
+       {
+        "n": 2,
+        "q": "A dance identifies the precise position of a group of flowers.",
+        "answer": "FALSE",
+        "why": "Paragraph C: the dance indicates a general area rather than an exact spot."
+       },
+       {
+        "n": 3,
+        "q": "Young bees have to learn the waggle dance by copying older ones.",
+        "answer": "NOT GIVEN",
+        "why": "The passage says nothing about how bees acquire the dance."
+       },
+       {
+        "n": 4,
+        "q": "Bees can find the position of the sun only when it is directly visible.",
+        "answer": "FALSE",
+        "why": "Paragraph D: they can work it out from polarised light in blue sky."
+       },
+       {
+        "n": 5,
+        "q": "Bees moved to a new release point flew as if they had started from the hive.",
+        "answer": "TRUE",
+        "why": "Paragraph E: they flew the instructed direction and distance from the release point, ending up in the wrong place."
+       },
+       {
+        "n": 6,
+        "q": "Swarms choose a new home more quickly in warm weather.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F describes the choice of a site but does not mention the effect of temperature."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 7,
+        "before": "Bees following a dance in the dark touch the dancer with their",
+        "after": ".",
+        "answers": [
+         "antennae"
+        ],
+        "why": "Paragraph C: followers crowd close, touching her with their antennae."
+       },
+       {
+        "n": 8,
+        "before": "An internal",
+        "after": "helps a dancer to adjust for the movement of the sun.",
+        "answers": [
+         "clock"
+        ],
+        "why": "Paragraph D: they possess an internal clock."
+       },
+       {
+        "n": 9,
+        "before": "Researchers followed the flights of recruits using small",
+        "after": "reflectors.",
+        "answers": [
+         "radar"
+        ],
+        "why": "Paragraph E: departing bees were fitted with tiny radar reflectors."
+       },
+       {
+        "n": 10,
+        "before": "While a swarm rests in a cluster, a few hundred",
+        "after": "search for a suitable home.",
+        "answers": [
+         "scouts"
+        ],
+        "why": "Paragraph F: several hundred scouts fly off to inspect possible homes."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 11,
+        "q": "What point does the writer make about the smell of flowers on a dancer?",
+        "options": [
+         "A It is more useful than the dance itself.",
+         "B It improves a recruit's chance of reaching the food.",
+         "C It tells followers how much nectar is available.",
+         "D It is detected only by experienced foragers."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: a recruit with a bearing and a memory of the smell is far more likely to arrive."
+       },
+       {
+        "n": 12,
+        "q": "What does the writer say about the swarm's choice of a new home?",
+        "options": [
+         "A The old queen makes the final decision.",
+         "B One scout inspects every site and compares them.",
+         "C A good choice usually emerges without any bee comparing all the options.",
+         "D The site nearest to the old hive is generally chosen."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: no individual compares all the choices, yet the swarm usually selects well."
+       },
+       {
+        "n": 13,
+        "q": "The vibrating signal described in the last paragraph is used to",
+        "options": [
+         "A warn the colony that a spider has entered the hive.",
+         "B ask a dancer to repeat her directions.",
+         "C discourage a bee from advertising a site.",
+         "D recruit more foragers to a rich source."
+        ],
+        "answer": "C",
+        "why": "Paragraph G: the more often a dancer receives it, the sooner she is likely to stop."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "The box that changed world trade",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Before the middle of the twentieth century, loading a cargo ship was slow and exhausting work. Goods arrived at the docks in sacks, barrels, crates and loose bundles of every size. Teams of dockworkers carried or hoisted each item aboard and then arranged it in the hold so that it would not shift at sea. A vessel might spend as long in port as it did crossing an ocean, and every hour tied up at the quay was an hour in which it earned nothing. Breakages were common, and theft was accepted as one of the normal costs of doing business. For merchants, this meant that the cost and uncertainty of shipping could easily wipe out the profit on cheap or bulky products, so that many goods were never traded over long distances at all."
+     },
+     {
+      "label": "B",
+      "text": "The idea of packing goods into large boxes that could be moved as single units was not new. Railway companies and some shipping lines had experimented with such boxes for decades. These early efforts had little effect because each operator used its own dimensions and fittings. A box designed for one company's wagons would not sit securely on another's lorry, let alone in the hold of a foreign ship. Cargo therefore had to be unpacked and repacked at many points along its journey, which removed most of the advantage."
+     },
+     {
+      "label": "C",
+      "text": "The breakthrough is usually credited to an American who had built a large trucking business and had no background in shipping. He saw that the real saving would come from moving the whole box, never its contents, between lorry and ship. In April 1956 a converted oil tanker sailed from New Jersey to Texas carrying fifty-eight metal containers on a specially built deck. Its owner calculated that loading cargo in this way cost a small fraction of what it cost to handle loose goods. He did not claim that the box itself was clever. What mattered, in his view, was that a ship, a lorry and a train should be treated as parts of one journey and not as three separate businesses."
+     },
+     {
+      "label": "D",
+      "text": "Success was far from immediate. Ports needed huge cranes and wide areas of flat ground where containers could be stacked, neither of which the old city docks possessed. Ships had to be rebuilt. Dockworkers' unions, which could see that thousands of jobs were at risk, resisted the change, and in several countries there were long strikes. Shipowners who had invested heavily in conventional vessels were equally reluctant. For more than a decade, containers carried only a modest share of international trade."
+     },
+     {
+      "label": "E",
+      "text": "What turned a clever method into a global system was agreement on measurements. During the 1960s, after lengthy and often bad-tempered negotiations, international bodies settled on standard sizes and on a common design for the corner fittings by which containers are lifted and locked together. The basic unit of twenty feet is still used to describe the capacity of ships. Once any box could be handled by any suitable crane, investors could buy equipment with confidence that it would not quickly become useless. The discussions were difficult because firms that had already bought equipment naturally wanted their own sizes to be adopted, and any other choice would cost them money."
+     },
+     {
+      "label": "F",
+      "text": "The effects on geography were dramatic. Ports that had flourished for centuries, often close to the centres of great cities, lacked room to expand and fell into decline, taking with them the warehouses and neighbourhoods that depended on them. New terminals appeared on what had been marshland or quiet coastline, chosen for deep water and good road and rail links. Some small harbours grew into giants, while their better-known rivals were eventually converted into apartments, offices and museums. The change was painful for communities where several generations of the same family had earned their living on the waterfront, often with a strong sense of identity that had grown up around the work."
+     },
+     {
+      "label": "G",
+      "text": "Cheap transport also altered where things were made. When the cost of moving goods became a tiny part of their final price, a manufacturer no longer needed to be near its customers. A garment might be designed in one country, cut from cloth woven in a second, sewn in a third and sold in a fourth. Consumers gained a wider choice at lower prices. Many industrial towns, however, lost factories that had once been protected simply by distance. Economists still disagree about how much of the growth in world trade since the 1970s should be credited to the container and how much to lower taxes on imports, but few doubt that it played a large part."
+     },
+     {
+      "label": "H",
+      "text": "The system that resulted is efficient but not without weaknesses. Vessels have grown so large that only certain ports and canals can receive them, and a single ship blocking a narrow waterway can delay deliveries across several continents. Trade is often unbalanced, so that large numbers of empty boxes must be carried back to where they are needed, at considerable expense. Because so few containers can be opened for inspection, they have also been used for smuggling. None of these problems seems likely to end the reign of the steel box, but they are a reminder that its advantages come at a price."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has eight paragraphs, A to H. Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "An outsider's successful trial"
+       },
+       {
+        "key": "ii",
+        "text": "Obstacles to wider adoption"
+       },
+       {
+        "key": "iii",
+        "text": "Why earlier attempts failed"
+       },
+       {
+        "key": "iv",
+        "text": "The damage that containers suffer at sea"
+       },
+       {
+        "key": "v",
+        "text": "Shared rules make the difference"
+       },
+       {
+        "key": "vi",
+        "text": "Winners and losers among ports"
+       },
+       {
+        "key": "vii",
+        "text": "Production spreads across the world"
+       },
+       {
+        "key": "viii",
+        "text": "A return to older methods"
+       },
+       {
+        "key": "ix",
+        "text": "Government funding for new ships"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "iii",
+        "why": "Paragraph B explains that early boxes had little effect because operators used different dimensions."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "i",
+        "why": "Paragraph C describes the 1956 voyage organised by a man with no background in shipping."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "why": "Paragraph D lists the problems with ports, ships, unions and owners."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "v",
+        "why": "Paragraph E shows that agreed measurements turned the method into a global system."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "why": "Paragraph F contrasts declining city ports with harbours that grew."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "vii",
+        "why": "Paragraph G explains how manufacturing moved away from customers and across countries."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Which paragraph, A to H, contains the following information? You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       },
+       {
+        "key": "H",
+        "text": "Paragraph H"
+       }
+      ],
+      "items": [
+       {
+        "n": 20,
+        "q": "a mention of goods being stolen",
+        "answer": "A",
+        "why": "Paragraph A says theft was accepted as a normal cost."
+       },
+       {
+        "n": 21,
+        "q": "a reference to industrial action by workers",
+        "answer": "D",
+        "why": "Paragraph D mentions unions and long strikes."
+       },
+       {
+        "n": 22,
+        "q": "an example of new uses for former harbour areas",
+        "answer": "F",
+        "why": "Paragraph F says rivals were converted into apartments, offices and museums."
+       },
+       {
+        "n": 23,
+        "q": "a problem caused by uneven flows of trade",
+        "answer": "H",
+        "why": "Paragraph H says empty boxes must be carried back at considerable expense."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "sentences",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 24,
+        "before": "The 1956 voyage from New Jersey was made by an adapted oil",
+        "after": ".",
+        "answers": [
+         "tanker"
+        ],
+        "why": "Paragraph C: a converted oil tanker sailed from New Jersey to Texas."
+       },
+       {
+        "n": 25,
+        "before": "Container ports require very large",
+        "after": "as well as plenty of level land.",
+        "answers": [
+         "cranes"
+        ],
+        "why": "Paragraph D: ports needed huge cranes and wide areas of flat ground."
+       },
+       {
+        "n": 26,
+        "before": "Agreement was reached on the design of the corner",
+        "after": "used for lifting containers.",
+        "answers": [
+         "fittings"
+        ],
+        "why": "Paragraph E: a common design for the corner fittings."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Are open-plan offices working?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few decisions about working life have been made with as much confidence, and as little evidence, as the removal of office walls. For several decades, employers have been told that open floors encourage people to talk, that talk produces ideas and that ideas produce profit. The argument is attractive, not least to finance departments, since an open floor holds far more desks than a corridor of separate rooms. I do not believe that the open-plan office is always a mistake. I do believe that it has too often been chosen for its price and then defended on other grounds. Once a building has been gutted and refitted, it is very difficult to go back, and so the question deserves more care than it usually receives."
+     },
+     {
+      "label": "B",
+      "text": "Consider the central claim, that removing barriers increases conversation. It seems obvious, yet when researchers at a European business school gave staff electronic badges that recorded who spoke to whom, before and after a move to an open floor, they found that face-to-face contact fell sharply while the volume of email rose. The result is less strange than it appears. A person surrounded by colleagues knows that every remark will be overheard, and many respond by putting on headphones. What looks from the doorway like a sociable room may be a collection of people working hard to ignore one another. A single study of a single company cannot settle the matter, of course, and offices differ enormously. Even so, it should make us wary of anyone who treats the link between open space and teamwork as a law of nature."
+     },
+     {
+      "label": "C",
+      "text": "Noise is the complaint heard most often, but the word is slightly misleading. It is not volume that does the damage so much as intelligible speech. The steady hum of ventilation is easily forgotten, whereas half of a neighbour's telephone conversation is almost impossible to shut out, because the brain keeps trying to supply the missing half. Tasks that depend on holding words in mind, such as drafting a report or checking a contract, suffer most. Routine tasks may be affected very little, and some people even perform them better with company around. This matters because the work most easily disturbed is often the work an organisation values most."
+     },
+     {
+      "label": "D",
+      "text": "Defenders of open offices reply that these are the grumbles of older employees who remember having a room of their own, and that younger staff, raised on crowded libraries and coffee shops, are perfectly content. I find this unconvincing. Choosing to work in a cafe for an afternoon is quite different from being required to sit in one all week. The customer in a cafe can leave when the chatter becomes tiresome, and none of the strangers there is likely to interrupt with a question. It is control over one's surroundings that matters, and that is precisely what the open floor takes away. People who can decide when to be among others and when to be alone tend to cope with a great deal of activity around them. People who cannot are worn down by far less."
+     },
+     {
+      "label": "E",
+      "text": "It would be unfair to deny the other side of the ledger. New recruits can learn a great deal by overhearing how experienced colleagues handle a difficult client. Teams engaged in fast-moving work, where one person's problem is immediately everyone's problem, often prefer to sit together. Managers who are visible are easier to approach. These benefits are real, but notice that they belong to particular people doing particular kinds of work. They offer no support for putting an accountant, a sales team and a software designer in the same echoing space. Even those who gain from sitting together usually need somewhere to retreat to when a difficult piece of work has to be finished."
+     },
+     {
+      "label": "F",
+      "text": "The fashionable remedy is to provide a variety of settings: quiet booths, meeting rooms, soft seating and long shared tables, among which staff move according to the task. In principle this is sensible. In practice it works only if there is enough silence to go round, and there rarely is, because the booths are the first thing to be sacrificed when the budget tightens. It also tends to be combined with the abolition of assigned desks, which creates a fresh irritation. People spend time each morning hunting for somewhere to sit, and may never find the colleagues they were supposed to be collaborating with."
+     },
+     {
+      "label": "G",
+      "text": "What, then, should an organisation do? It should begin by finding out how its employees actually spend their day, instead of copying the layout of a company it admires. It should ask them what prevents them from concentrating, and be prepared to hear answers that cost money. Above all, it should judge a new design by what happens afterwards. A surprising number of firms announce that a refurbishment has been a success before anyone has moved in, and never return to the question. Had a new piece of software been introduced with so little testing, someone would surely have been asked to explain why. Some of the changes that help most are modest ones, such as agreed quiet hours, rules about taking calls elsewhere, or the freedom to work from home on days that call for long concentration."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Saving money has often been the real reason for adopting open-plan offices.",
+        "answer": "YES",
+        "why": "Paragraph A: the design has too often been chosen for its price and then defended on other grounds."
+       },
+       {
+        "n": 28,
+        "q": "Open-plan offices should never be used.",
+        "answer": "NO",
+        "why": "Paragraph A: the writer does not believe it is always a mistake."
+       },
+       {
+        "n": 29,
+        "q": "Background sound from machinery is as distracting as overheard speech.",
+        "answer": "NO",
+        "why": "Paragraph C: a ventilation hum is easily forgotten, whereas speech is almost impossible to shut out."
+       },
+       {
+        "n": 30,
+        "q": "Open offices are more harmful to women than to men.",
+        "answer": "NOT GIVEN",
+        "why": "The writer never compares men and women."
+       },
+       {
+        "n": 31,
+        "q": "The fact that young people work in cafes proves they will be happy in open offices.",
+        "answer": "NO",
+        "why": "Paragraph D: the writer finds this unconvincing because a cafe visit is a choice."
+       },
+       {
+        "n": 32,
+        "q": "Offices with a variety of settings are more expensive to heat than traditional ones.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F discusses varied settings but says nothing about heating."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 33,
+        "q": "What did the study using electronic badges find?",
+        "options": [
+         "A Staff spoke more but sent fewer emails.",
+         "B Both speech and email increased.",
+         "C Staff spoke face to face less and emailed more.",
+         "D Staff overheard less than they had expected."
+        ],
+        "answer": "C",
+        "why": "Paragraph B: face-to-face contact fell sharply while email rose."
+       },
+       {
+        "n": 34,
+        "q": "Why does the writer mention half of a telephone conversation?",
+        "options": [
+         "A to show that phones should be banned from offices",
+         "B to explain why understandable speech is so distracting",
+         "C to suggest that volume is the main problem",
+         "D to show that routine work is impossible in company"
+        ],
+        "answer": "B",
+        "why": "Paragraph C: the brain keeps trying to supply the missing half."
+       },
+       {
+        "n": 35,
+        "q": "In paragraph E, the writer argues that the advantages of open offices",
+        "options": [
+         "A have been invented by managers.",
+         "B apply only to certain people and certain work.",
+         "C outweigh the problems for most firms.",
+         "D are greatest when different departments mix."
+        ],
+        "answer": "B",
+        "why": "Paragraph E: the benefits belong to particular people doing particular kinds of work."
+       },
+       {
+        "n": 36,
+        "q": "What is the writer's main point in the final paragraph?",
+        "options": [
+         "A Firms should copy the most successful companies.",
+         "B Software is more important than office design.",
+         "C Designs should be based on real needs and checked afterwards.",
+         "D Employees should pay for their own quiet space."
+        ],
+        "answer": "C",
+        "why": "Paragraph G: find out how staff spend their day and judge the design by what happens afterwards."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "summary",
+      "title": "Providing a variety of settings",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 37,
+        "before": "One popular solution gives staff a choice of places, including meeting rooms and quiet",
+        "after": ", and lets them move between these as their work requires.",
+        "answers": [
+         "booths"
+        ],
+        "why": "Paragraph F lists quiet booths among the settings."
+       },
+       {
+        "n": 38,
+        "before": "However, there are seldom enough silent areas, since these are usually given up first when the",
+        "after": "is reduced.",
+        "answers": [
+         "budget"
+        ],
+        "why": "Paragraph F: the booths are the first thing to be sacrificed when the budget tightens."
+       },
+       {
+        "n": 39,
+        "before": "The approach is also often linked to removing assigned",
+        "after": ",",
+        "answers": [
+         "desks"
+        ],
+        "why": "Paragraph F: it tends to be combined with the abolition of assigned desks."
+       },
+       {
+        "n": 40,
+        "before": "which means employees waste time and may fail to find the",
+        "after": "they were meant to work with.",
+        "answers": [
+         "colleagues"
+        ],
+        "why": "Paragraph F: they may never find the colleagues they were supposed to collaborate with."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The chart below shows the percentage of household spending on five categories in three countries, Norland, Sudia and Estavia, in one year. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "bar",
+    "title": "Share of household spending by category",
+    "xLabel": "Category",
+    "yLabel": "Share of total spending",
+    "unit": "%",
+    "categories": [
+     "Housing",
+     "Food",
+     "Transport",
+     "Leisure",
+     "Other"
+    ],
+    "series": [
+     {
+      "name": "Norland",
+      "values": [
+       32,
+       14,
+       15,
+       17,
+       22
+      ]
+     },
+     {
+      "name": "Sudia",
+      "values": [
+       18,
+       38,
+       12,
+       7,
+       25
+      ]
+     },
+     {
+      "name": "Estavia",
+      "values": [
+       25,
+       24,
+       21,
+       10,
+       20
+      ]
+     }
+    ]
+   },
+   "model": "The bar chart compares how households in Norland, Sudia and Estavia divided their spending among five categories in a single year.\n\nOverall, each country had a different priority. Housing was the largest of the named categories in Norland and Estavia, whereas food dominated household budgets in Sudia. Norland also stood out for its comparatively high spending on leisure.\n\nIn Norland, housing accounted for 32% of expenditure, well above the figure for Estavia (25%) and Sudia (18%). By contrast, Norland households devoted only 14% of their money to food. Sudia's share was far higher, at 38%, while Estavia fell between the two with 24%.\n\nTurning to the remaining categories, Estavians spent the most on transport, at 21%, compared with 15% in Norland and 12% in Sudia. Leisure took up 17% of budgets in Norland, which was more than double the 7% recorded in Sudia and noticeably higher than Estavia's 10%. Finally, other items made up between a fifth and a quarter of spending in all three countries, with Sudia highest at 25%.",
+   "modelNotes": [
+    "Task Achievement: a clear overview states the main contrast before any detail is given.",
+    "Task Achievement: every figure is taken accurately from the chart and compared, not just listed.",
+    "Coherence and Cohesion: paragraphs are grouped logically, with housing and food first and the other categories second.",
+    "Lexical Resource: spending, expenditure, share, devoted and took up avoid repetition.",
+    "Grammatical Range and Accuracy: contrast clauses with whereas and while, comparative forms and a relative clause are used accurately."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people believe that university education should be free for all students. To what extent do you agree or disagree? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Whether students should pay for university is a question that divides many societies. Although I understand why free tuition appeals to people, I only partly agree with it, because I believe the cost should be shared between the state and those who benefit.\n\nThe strongest argument for free education is fairness. A talented young person from a poor family may reject a degree simply because the thought of a large debt is frightening. Removing fees sends a clear message that ability, rather than income, should determine who studies. Society as a whole also gains from this, since it needs doctors, engineers and teachers, and these graduates later contribute through their work and their taxes.\n\nHowever, making every course free for everyone has serious drawbacks. Higher education is expensive, and the money must come from taxpayers, many of whom never attended university and may earn less than future graduates. If funding is limited, universities could be forced to admit fewer students or enlarge classes, which would harm quality. Primary schools, where inequality often begins, might also receive less support.\n\nIn my view, a better approach is for governments to pay a substantial part of the cost and to ask graduates to repay the remainder only once their salary passes a reasonable level. Full grants could be offered to students from low-income households and to those training for professions with severe shortages, such as nursing. This protects access without placing the whole burden on the public.\n\nIn conclusion, while free tuition is an attractive ideal, I think a shared system is more realistic and fairer, provided that nobody is prevented from studying by a lack of money.",
+   "modelNotes": [
+    "Task Response: the position (partial agreement) is stated in the introduction and kept to the end.",
+    "Task Response: each main idea is developed with a reason and a consequence or example.",
+    "Coherence and Cohesion: one paragraph each for the case for, the case against and the writer's solution.",
+    "Lexical Resource: topic phrases such as free tuition, low-income households and severe shortages are used naturally.",
+    "Grammatical Range and Accuracy: conditional sentences and relative clauses are used accurately."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Where is your hometown?",
+    "sample": "I'm from a medium-sized town about two hours from the capital. It's surrounded by farmland, so it's pretty quiet compared with a big city."
+   },
+   {
+    "q": "What do you like most about it?",
+    "sample": "Probably the fact that everything's within walking distance. I can get to the market, the park and my parents' house in about fifteen minutes."
+   },
+   {
+    "q": "Has your hometown changed much in recent years?",
+    "sample": "Yes, quite a lot actually. There are far more apartment blocks now, and a ring road was built, which has made the centre a bit calmer."
+   },
+   {
+    "q": "Would you like to live there in the future?",
+    "sample": "Maybe later in life. At the moment there aren't many jobs in my field there, but I can imagine going back once I can work remotely."
+   },
+   {
+    "q": "What is a typical weekday like for you?",
+    "sample": "I'm usually up at about half six, I have a quick breakfast and then I catch the train to work. In the evenings I cook, do a bit of studying and try not to stay up too late."
+   },
+   {
+    "q": "Which part of the day do you enjoy most?",
+    "sample": "I'd say early morning. It's the only time nobody's asking me for anything, so I can have my coffee and plan the day in peace."
+   },
+   {
+    "q": "Is your routine different at the weekend?",
+    "sample": "Completely. I sleep in a little, go for a long walk and meet friends, and I deliberately don't look at my work email."
+   },
+   {
+    "q": "Is there anything you'd like to change about your daily routine?",
+    "sample": "I'd love to exercise in the morning rather than at night. The trouble is that I'd have to go to bed much earlier, and I haven't managed that yet."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a skill you learned as an adult.",
+   "points": [
+    "what the skill is",
+    "why you decided to learn it",
+    "how you learned it",
+    "and explain how you felt about learning it as an adult"
+   ],
+   "sample": "I'd like to talk about swimming, which I only learned when I was twenty-eight. As a child I never had lessons, mainly because there wasn't a pool anywhere near us, and for years I just avoided the subject. If friends suggested going to the beach, I'd say I preferred sitting on the sand, which wasn't really true.\n\nWhat changed my mind was a holiday where everyone went out on a boat and jumped into the sea, and I was the only one left on board. I felt a bit ridiculous, so when I got home I signed up for an adult beginners' class at the local leisure centre.\n\nWe met once a week, and the instructor was incredibly patient. She didn't start with strokes at all. We spent the first couple of weeks just learning to put our faces in the water and breathe out slowly. After that came floating, then kicking, and eventually I managed a whole length, though not very elegantly. I also went on Sunday mornings by myself to practise.\n\nTo be honest, at first I found it embarrassing, because children half my size were racing past. But that wore off, and I ended up feeling really proud. I think learning as an adult is harder in some ways, since you're more self-conscious, but you appreciate it much more. It also made me think that it's rarely too late to try something.",
+   "notes": [
+    "It covers all four bullet points in a clear story order.",
+    "A specific moment (the boat) explains the motivation and makes it memorable.",
+    "Past tenses, used to style habits with would, and a range of linking phrases are handled naturally.",
+    "It ends with a reflection, which leads well into Part 3."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do some adults find it difficult to learn new skills?",
+    "sample": "I think a big part of it is time, because work and family take up most of the day. But there's also a psychological side. Adults are used to being competent, so being bad at something feels uncomfortable. Children don't seem to mind making mistakes nearly as much."
+   },
+   {
+    "q": "Which skills do you think are most important in the workplace today?",
+    "sample": "Obviously it depends on the job, but I'd say communication is near the top. You can be brilliant technically, but if you can't explain your ideas, they don't go anywhere. Being able to pick up new software quickly matters a lot as well, since the tools change so often."
+   },
+   {
+    "q": "Should employers pay for their staff's training?",
+    "sample": "On the whole, yes, particularly when the training is directly related to the job. The company benefits from it, so it seems reasonable. Some firms worry that people will leave afterwards, though. One way round that is to ask employees to stay for a certain period."
+   },
+   {
+    "q": "Is learning online as effective as learning in a classroom?",
+    "sample": "It can be, but it asks more of the learner. Online courses are flexible and often much cheaper, which is great for people with jobs. The problem is that lots of people give up halfway. In a classroom you've got a teacher and other students, and that keeps you going."
+   },
+   {
+    "q": "How might the skills people need change in the future?",
+    "sample": "My guess is that routine tasks will increasingly be done by machines. So things like judgement, creativity and dealing with people will probably become more valuable. I also suspect people will have to retrain more than once in their lives, which means knowing how to learn will be a skill in itself."
+   }
+  ]
+ }
+}

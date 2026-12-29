@@ -1,0 +1,1667 @@
+{
+ "id": "exam-02",
+ "title": "Exam 2",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "A woman telephones a removal company to book a van and some storage.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Booking clerk",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good afternoon, Swiftway Removals and Storage, Craig speaking."
+     },
+     {
+      "s": "B",
+      "t": "Hi there. I'm moving house next month and I'd like to book a van, and possibly some storage as well."
+     },
+     {
+      "s": "A",
+      "t": "Have you used us before?"
+     },
+     {
+      "s": "B",
+      "t": "No, I haven't. A neighbour of mine did, last year, and she said your team were very careful, so I thought I'd give you a try."
+     },
+     {
+      "s": "A",
+      "t": "No worries at all. Let me open a booking form. Can I have your name, please?"
+     },
+     {
+      "s": "B",
+      "t": "It's Helen Brannigan."
+     },
+     {
+      "s": "A",
+      "t": "And how do you spell the surname?"
+     },
+     {
+      "s": "B",
+      "t": "Brannigan. B-R-A-double N-I-G-A-N."
+     },
+     {
+      "s": "A",
+      "t": "Thanks, Helen. And what's the date of the move?"
+     },
+     {
+      "s": "B",
+      "t": "I was hoping for the twelfth of May, but the solicitor's just told me we won't get the keys until later, so it'll have to be the 19th."
+     },
+     {
+      "s": "A",
+      "t": "The 19th of May. That's a Friday, and we've still got a van free. Where are we collecting from?"
+     },
+     {
+      "s": "B",
+      "t": "From my flat. It's 14 Juniper Street, and that's Juniper spelled the usual way, J-U-N-I-P-E-R."
+     },
+     {
+      "s": "B",
+      "t": "The new place is only about fifteen minutes away, over in Elmwood, so it shouldn't be a long drive."
+     },
+     {
+      "s": "A",
+      "t": "That helps. I'll get the new address from you nearer the time, once you've had it confirmed. Now, is there a lift in the building you're in at the moment?"
+     },
+     {
+      "s": "B",
+      "t": "There is, but it's out of order more often than not, and I'm on the third floor. I'd assume your people will be using the stairs."
+     },
+     {
+      "s": "A",
+      "t": "I'll note down stairs, then, so the team knows. Now, how much are you moving? Is it a studio, one bedroom, two?"
+     },
+     {
+      "s": "B",
+      "t": "It's two bedrooms. Though the second one is really more of an office. There's also a big wardrobe that only just fitted through the door, and a washing machine."
+     },
+     {
+      "s": "A",
+      "t": "The washing machine's no trouble, but please disconnect it the night before and drain it. If the wardrobe comes apart, it's worth doing that in advance too, because you're paying by the hour. For a two bedroom flat I'd recommend our medium van with two movers. The small one would mean a second trip."
+     },
+     {
+      "s": "B",
+      "t": "What does the medium one cost?"
+     },
+     {
+      "s": "A",
+      "t": "It's 95 dollars an hour, with a minimum booking of three hours."
+     },
+     {
+      "s": "B",
+      "t": "Is that 95 including both movers?"
+     },
+     {
+      "s": "A",
+      "t": "Yes, both of them, and fuel. The only extra would be tolls, if there are any."
+     },
+     {
+      "s": "B",
+      "t": "All right. Are there any particular items you won't take? I've got a piano."
+     },
+     {
+      "s": "A",
+      "t": "We can move a piano, but we need to know in advance, because it takes a third person. What we can't carry at all is paint, gas bottles or anything else that might catch fire."
+     },
+     {
+      "s": "B",
+      "t": "I've got lots of paint left over, so I'll get rid of it. The piano is definitely coming."
+     },
+     {
+      "s": "A",
+      "t": "I'll add a piano to the form. Now, you mentioned storage."
+     },
+     {
+      "s": "B",
+      "t": "Yes. My new place is smaller, so a few things will need to go into storage for a while. Some furniture and a lot of books."
+     },
+     {
+      "s": "A",
+      "t": "Our units are in the warehouse at Fairfield. We have a three square metre unit and a six square metre unit."
+     },
+     {
+      "s": "B",
+      "t": "I think the smaller one would be a squeeze with a sofa. I'll take the six."
+     },
+     {
+      "s": "A",
+      "t": "That one's 180 dollars a month. If you pay for six months up front, you get the first month free."
+     },
+     {
+      "s": "B",
+      "t": "I don't think I'll need it that long. Probably about four months."
+     },
+     {
+      "s": "A",
+      "t": "Four months, fine. We'll just bill you monthly, then."
+     },
+     {
+      "s": "B",
+      "t": "Can I get in there if I need something?"
+     },
+     {
+      "s": "A",
+      "t": "You can, any day between eight and six. All you need is your access code and some photo identification. Most people use their driving licence."
+     },
+     {
+      "s": "B",
+      "t": "Licence. Right. And what about insurance?"
+     },
+     {
+      "s": "A",
+      "t": "Basic cover is included for the move itself. For storage, you'd need to arrange your own, or add ours for a small fee."
+     },
+     {
+      "s": "B",
+      "t": "My home policy covers it, I checked. Is there anything you need from me now?"
+     },
+     {
+      "s": "A",
+      "t": "Only a couple of things. What time would you like the team to arrive?"
+     },
+     {
+      "s": "B",
+      "t": "As early as possible, really. I have to hand the keys back by the afternoon."
+     },
+     {
+      "s": "A",
+      "t": "We can be with you at half past seven."
+     },
+     {
+      "s": "B",
+      "t": "That would be great."
+     },
+     {
+      "s": "A",
+      "t": "And then just a deposit of 50 dollars to hold the date. I'll send you a link by email. And one tip. If you want packing boxes, order them this week. We deliver them free, and they tend to run out at the end of the month."
+     },
+     {
+      "s": "B",
+      "t": "Good idea. Can I have twenty boxes, please?"
+     },
+     {
+      "s": "A",
+      "t": "Twenty boxes. I'll have them dropped round on Tuesday."
+     },
+     {
+      "s": "B",
+      "t": "Perfect. Thanks, Craig."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "Booking form: Swiftway Removals and Storage",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "items": [
+       {
+        "n": 1,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "brannigan"
+        ],
+        "why": "\"Brannigan. B-R-A-double N-I-G-A-N.\""
+       },
+       {
+        "n": 2,
+        "before": "Date of move:",
+        "after": "May",
+        "answers": [
+         "19th",
+         "19",
+         "nineteenth"
+        ],
+        "why": "The twelfth was her first hope, but \"it'll have to be the 19th\"."
+       },
+       {
+        "n": 3,
+        "before": "Collection address: 14",
+        "after": "Street",
+        "answers": [
+         "juniper"
+        ],
+        "why": "\"It's 14 Juniper Street.\""
+       },
+       {
+        "n": 4,
+        "before": "Access: movers will use the",
+        "after": "",
+        "answers": [
+         "stairs"
+        ],
+        "why": "The lift is often out of order, so \"I'll note down stairs\"."
+       },
+       {
+        "n": 5,
+        "before": "Medium van with two movers: $",
+        "after": "per hour",
+        "answers": [
+         "95"
+        ],
+        "why": "\"It's 95 dollars an hour.\""
+       },
+       {
+        "n": 6,
+        "before": "Item that needs a third mover: a",
+        "after": "",
+        "answers": [
+         "piano"
+        ],
+        "why": "She says \"The piano is definitely coming\"; the paint will not be moved."
+       },
+       {
+        "n": 7,
+        "before": "Storage unit: ",
+        "after": "square metres",
+        "answers": [
+         "6",
+         "six"
+        ],
+        "why": "The three metre unit would be a squeeze, so \"I'll take the six\"."
+       },
+       {
+        "n": 8,
+        "before": "To visit storage: access code and photo identification, e.g. driving",
+        "after": "",
+        "answers": [
+         "licence",
+         "license"
+        ],
+        "why": "\"Most people use their driving licence.\""
+       },
+       {
+        "n": 9,
+        "before": "Deposit to hold the date: $",
+        "after": "",
+        "answers": [
+         "50",
+         "fifty"
+        ],
+        "why": "\"just a deposit of 50 dollars to hold the date.\""
+       },
+       {
+        "n": 10,
+        "before": "Boxes to be delivered on",
+        "after": "",
+        "answers": [
+         "tuesday"
+        ],
+        "why": "\"I'll have them dropped round on Tuesday.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "A library manager talks on local radio about the town's new public library.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Library manager",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Thanks for inviting me on. As many listeners will know, the new central library in Harbour Square opens on the first of next month, and I'd like to tell you what's in it."
+     },
+     {
+      "s": "A",
+      "t": "It's been a long wait. The idea was first put to the public almost five years ago, and I should say a big thank you to the hundreds of residents who filled in our survey. Quite a lot of what you'll find inside came directly from your comments."
+     },
+     {
+      "s": "A",
+      "t": "First, a word about the building. People have asked whether we've converted the old post office, which was one of the options discussed. In the end that proved too costly to repair, and the library is an entirely new building on what used to be the bus station. The old library in Church Street will close, and the council plans to use it as offices."
+     },
+     {
+      "s": "A",
+      "t": "What am I most pleased about? Well, we do have more books than before, though not hugely more. The computers are faster, too. But the real change for me is the amount of seating. In the old building you were lucky to find a chair. Now there are places for nearly three hundred people to sit and stay as long as they like."
+     },
+     {
+      "s": "A",
+      "t": "There are also two meeting rooms that community groups can hire. We've already had enquiries from a knitting circle, a chess club and a group who want to practise their Spanish, so if you have something similar in mind, get your request in early."
+     },
+     {
+      "s": "A",
+      "t": "Membership is still free. If you already have a card from the old library, you don't need to apply again. Your card will go on working. What you will need to do is choose a new four figure number for the self service machines, which you can do on your first visit."
+     },
+     {
+      "s": "A",
+      "t": "We've made some changes to borrowing. You can now take out up to fifteen items, and the loan period stays at three weeks. What's gone altogether is the fine for late returns on children's books. We found it was putting families off, and frankly it cost almost as much to collect as it brought in."
+     },
+     {
+      "s": "A",
+      "t": "As for opening hours, we'll be open seven days a week. The late night, which used to be Tuesday, moves to Thursday, when we'll stay open until nine. We chose Thursday because the shops nearby stay open late then as well."
+     },
+     {
+      "s": "A",
+      "t": "A quick word about getting here. There's no car park of our own, I'm afraid, but several bus routes stop right outside, and there are racks for about forty bicycles beside the main doors. The whole building is accessible by wheelchair, with a lift to every level."
+     },
+     {
+      "s": "A",
+      "t": "Now let me take you round. The building has a basement and three floors above ground, and I'll tell you where to find a few things that people have been asking about."
+     },
+     {
+      "s": "A",
+      "t": "The local history collection has had a difficult life, moved from cupboard to cupboard. It's finally got a proper home. I know people expected it to be in the basement, but that's too damp for old paper, so it's right at the top, on the second floor, where the air can be controlled."
+     },
+     {
+      "s": "A",
+      "t": "The children's library is on the ground floor. We did consider putting it upstairs, away from the entrance, but parents told us very clearly that they didn't want to struggle with pushchairs."
+     },
+     {
+      "s": "A",
+      "t": "For students, and for anyone who needs real silence, there are individual study desks. You'll find these on the top floor too, next to the history collection, because it's the calmest part of the building."
+     },
+     {
+      "s": "A",
+      "t": "The cafe was originally planned for the ground floor, beside the children's area. But there were concerns about noise and hot drinks near small children, so it now occupies the first floor, with a lovely view over the harbour."
+     },
+     {
+      "s": "A",
+      "t": "Something quite new for us is the music practice room, with a piano you can book by the hour. That's down in the basement, for reasons I probably don't need to explain."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the official opening is at eleven o'clock on the first, and there'll be story sessions, tours and cake. Do come along. And if you can't make it that day, staff will be giving short guided tours every morning during the first week. You don't need to book. Just ask at the desk."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The new library is",
+        "options": [
+         "A a converted post office.",
+         "B a new building on the site of a bus station.",
+         "C an extension of the old library."
+        ],
+        "answer": "B",
+        "why": "It is \"an entirely new building on what used to be the bus station\"."
+       },
+       {
+        "n": 12,
+        "q": "What is the manager most pleased about?",
+        "options": [
+         "A the larger number of books",
+         "B the faster computers",
+         "C the extra seating"
+        ],
+        "answer": "C",
+        "why": "\"The real change for me is the amount of seating.\""
+       },
+       {
+        "n": 13,
+        "q": "Existing members will need to",
+        "options": [
+         "A apply for a new card.",
+         "B pick a new number for the machines.",
+         "C pay a small fee."
+        ],
+        "answer": "B",
+        "why": "Cards still work, but members \"need to\" choose \"a new four figure number\"."
+       },
+       {
+        "n": 14,
+        "q": "What has changed about borrowing?",
+        "options": [
+         "A There are no late fines on children's books.",
+         "B The loan period is longer.",
+         "C Fewer items can be borrowed."
+        ],
+        "answer": "A",
+        "why": "\"What's gone altogether is the fine for late returns on children's books.\""
+       },
+       {
+        "n": 15,
+        "q": "The library will now close late on",
+        "options": [
+         "A Tuesdays.",
+         "B Thursdays.",
+         "C Saturdays."
+        ],
+        "answer": "B",
+        "why": "The late night \"moves to Thursday\"."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Where in the new library can the following be found? Choose A, B, C or D.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "basement"
+       },
+       {
+        "key": "B",
+        "text": "ground floor"
+       },
+       {
+        "key": "C",
+        "text": "first floor"
+       },
+       {
+        "key": "D",
+        "text": "second floor"
+       }
+      ],
+      "items": [
+       {
+        "n": 16,
+        "q": "local history collection",
+        "answer": "D",
+        "why": "The basement is too damp, so it is \"on the second floor\"."
+       },
+       {
+        "n": 17,
+        "q": "children's library",
+        "answer": "B",
+        "why": "\"The children's library is on the ground floor.\""
+       },
+       {
+        "n": 18,
+        "q": "individual study desks",
+        "answer": "D",
+        "why": "They are \"on the top floor too, next to the history collection\"."
+       },
+       {
+        "n": 19,
+        "q": "cafe",
+        "answer": "C",
+        "why": "Planned for the ground floor, it \"now occupies the first floor\"."
+       },
+       {
+        "n": 20,
+        "q": "music practice room",
+        "answer": "A",
+        "why": "\"That's down in the basement.\""
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "Two students, Priya and Ben, discuss their presentation on research into sleep and memory.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "P",
+      "name": "Priya",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Ben",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "P",
+      "t": "So we've got fifteen minutes for this presentation on sleep and memory, and we haven't decided how to open it."
+     },
+     {
+      "s": "B",
+      "t": "Is that fifteen including questions?"
+     },
+     {
+      "s": "P",
+      "t": "No, there are five minutes for questions afterwards, which is a relief. But it does mean we can't include everything we've read."
+     },
+     {
+      "s": "B",
+      "t": "I thought we could start with the history. You know, the early experiments where people learned lists of nonsense syllables."
+     },
+     {
+      "s": "P",
+      "t": "Everyone does that. What about beginning with a question to the audience? Ask how many of them have stayed up all night before an exam."
+     },
+     {
+      "s": "B",
+      "t": "I like that. Half the room will put their hands up, and then we can tell them why it was a bad idea."
+     },
+     {
+      "s": "P",
+      "t": "And it gets them thinking about their own habits before we've shown them any research at all. So that's our opening. Now, I've been reading the main study, the one with the word pairs."
+     },
+     {
+      "s": "B",
+      "t": "Where one group slept and the other stayed awake?"
+     },
+     {
+      "s": "P",
+      "t": "That's it. What did you make of it?"
+     },
+     {
+      "s": "B",
+      "t": "The result's clear enough, but what bothered me was the timing. The sleep group learned in the evening and was tested in the morning, and the other group did the opposite. So you can't tell whether it's the sleep or just the time of day."
+     },
+     {
+      "s": "P",
+      "t": "Yes. I'd noticed it was only students, but that didn't worry me so much. The time of day thing is a real weakness. We should say so."
+     },
+     {
+      "s": "B",
+      "t": "Did the authors say anything about that themselves?"
+     },
+     {
+      "s": "P",
+      "t": "Only briefly, near the end. They suggested that someone should repeat it with a different design, but I haven't found anyone who has."
+     },
+     {
+      "s": "B",
+      "t": "Then we can put that forward as something worth doing. What about the study on naps?"
+     },
+     {
+      "s": "P",
+      "t": "I found it more convincing, actually, partly because everyone was tested at the same hour. But what surprised me was that even quite a short nap, under an hour, made a measurable difference."
+     },
+     {
+      "s": "B",
+      "t": "That did surprise me. I'd always assumed you needed a full night."
+     },
+     {
+      "s": "P",
+      "t": "Right. And then there's the explanation. Why does sleep help?"
+     },
+     {
+      "s": "B",
+      "t": "The idea is that during deep sleep the brain replays what it did during the day, and the memory gets moved from temporary storage to somewhere more permanent."
+     },
+     {
+      "s": "P",
+      "t": "We mustn't present that as settled. Most of the direct evidence for replay comes from animals."
+     },
+     {
+      "s": "B",
+      "t": "True. So we call it the leading explanation, and say it still needs testing in people."
+     },
+     {
+      "s": "B",
+      "t": "I also wondered about mentioning dreams. People always ask about them."
+     },
+     {
+      "s": "P",
+      "t": "They do, but we haven't read anything solid on dreams, so if someone asks, let's just be honest and say it's outside what we looked at."
+     },
+     {
+      "s": "B",
+      "t": "Fine by me. It's safer than guessing in front of Dr Osei."
+     },
+     {
+      "s": "P",
+      "t": "Perfect. Now, which practical recommendations should we finish with? We've only got time for two."
+     },
+     {
+      "s": "B",
+      "t": "Avoiding screens before bed?"
+     },
+     {
+      "s": "P",
+      "t": "Our reading didn't really support that strongly enough. And cutting out coffee isn't about memory."
+     },
+     {
+      "s": "B",
+      "t": "Keeping regular hours, then. That came up again and again."
+     },
+     {
+      "s": "P",
+      "t": "Yes, definitely. And I'd say spread revision over several days, so there's a night's sleep between sessions."
+     },
+     {
+      "s": "B",
+      "t": "Better than telling them to take a nap, which not everyone can do."
+     },
+     {
+      "s": "P",
+      "t": "Agreed. So regular bedtimes and spreading out study. Now, let's divide up the sections. There are four."
+     },
+     {
+      "s": "B",
+      "t": "I'm happy to do the background."
+     },
+     {
+      "s": "P",
+      "t": "Then I'll leave that to you. What about the method of the main study? I don't mind doing it, since I've read it closely."
+     },
+     {
+      "s": "B",
+      "t": "Yes, you take that one. But the limitations, I think we should both speak there. I'll raise the timing problem and you can add the sample."
+     },
+     {
+      "s": "P",
+      "t": "All right, shared. And the slides?"
+     },
+     {
+      "s": "B",
+      "t": "You're far better at design than I am."
+     },
+     {
+      "s": "P",
+      "t": "I'll do the slides if you do the handout."
+     },
+     {
+      "s": "B",
+      "t": "Deal. So the slides are all yours. Should we use graphs?"
+     },
+     {
+      "s": "P",
+      "t": "One, at most. Last term Dr Osei told us our graphs were too small to read from the back."
+     },
+     {
+      "s": "B",
+      "t": "One large one it is. When shall we rehearse?"
+     },
+     {
+      "s": "P",
+      "t": "Not the night before. We'd be tired, and that would be embarrassing, given the topic. How about Tuesday afternoon?"
+     },
+     {
+      "s": "B",
+      "t": "I've got a lab on Tuesday. Wednesday morning?"
+     },
+     {
+      "s": "P",
+      "t": "Wednesday morning's fine. I'll book a room in the library."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "How do the students decide to begin the presentation?",
+        "options": [
+         "A by describing early experiments",
+         "B by putting a question to the audience",
+         "C by showing a graph"
+        ],
+        "answer": "B",
+        "why": "Priya suggests \"beginning with a question to the audience\" and Ben says \"I like that\"."
+       },
+       {
+        "n": 22,
+        "q": "What does Ben see as the problem with the word-pair study?",
+        "options": [
+         "A Only students took part.",
+         "B The groups were tested at different times of day.",
+         "C The result was unclear."
+        ],
+        "answer": "B",
+        "why": "\"You can't tell whether it's the sleep or just the time of day.\""
+       },
+       {
+        "n": 23,
+        "q": "What surprised both students about the study of naps?",
+        "options": [
+         "A that a short nap had an effect",
+         "B that everyone was tested at the same hour",
+         "C that naps were better than a night's sleep"
+        ],
+        "answer": "A",
+        "why": "\"Even quite a short nap, under an hour, made a measurable difference.\""
+       },
+       {
+        "n": 24,
+        "q": "What do they agree to say about memory replay during sleep?",
+        "options": [
+         "A It has been proved in humans.",
+         "B It is the main explanation but needs more testing in people.",
+         "C It has been rejected by most researchers."
+        ],
+        "answer": "B",
+        "why": "Ben proposes calling it \"the leading explanation\" that \"still needs testing in people\"."
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO recommendations will the students make?",
+        "options": [
+         "A avoid screens before bed",
+         "B drink less coffee",
+         "C go to bed at regular times",
+         "D spread study over several days",
+         "E take a nap after studying"
+        ],
+        "answers": [
+         "C",
+         "D"
+        ],
+        "why": "Priya sums up: \"So regular bedtimes and spreading out study.\""
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will be responsible for each part of the work? Choose A, B or C.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Priya only"
+       },
+       {
+        "key": "B",
+        "text": "Ben only"
+       },
+       {
+        "key": "C",
+        "text": "both students"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "the background",
+        "answer": "B",
+        "why": "Ben offers and Priya says \"I'll leave that to you\"."
+       },
+       {
+        "n": 28,
+        "q": "the method of the main study",
+        "answer": "A",
+        "why": "Ben tells Priya \"you take that one\"."
+       },
+       {
+        "n": 29,
+        "q": "the limitations",
+        "answer": "C",
+        "why": "\"I think we should both speak there.\""
+       },
+       {
+        "n": 30,
+        "q": "the slides",
+        "answer": "A",
+        "why": "Priya says \"I'll do the slides\" and Ben confirms they are all hers."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture on the development of early maps.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "In this series we've been looking at how people organise information, and today I want to turn to maps. The point I'd like you to keep in mind throughout is that a map is never simply a picture of the world. It's a set of choices about what matters."
+     },
+     {
+      "s": "A",
+      "t": "That may sound obvious, but it's easily forgotten, because maps look so confident. As we move through the centuries, try asking yourself three questions of each one. Who made it, who was meant to use it, and what did they leave out?"
+     },
+     {
+      "s": "A",
+      "t": "Some of the oldest objects that have been described as maps are very local. They show fields, watercourses or a settlement, and seem to have had practical purposes, such as recording who owned what. One of the best known early attempts to show the whole world comes from ancient Mesopotamia. It was made on a tablet of clay, and it shows the known lands as a disc surrounded by a ring of water. It's less a guide for travellers than a statement about where its makers stood, which was, naturally, in the middle."
+     },
+     {
+      "s": "A",
+      "t": "Greek scholars took a different approach. Having concluded that the earth was a sphere, they faced the problem of drawing a curved surface on a flat one. The geographer Ptolemy, working in Alexandria in the second century, set out methods for doing this, and he listed the positions of thousands of places using two numbers, which we would now call latitude and longitude. His figures contained serious errors. In particular, he made the earth considerably too small. But the idea of fixing places by numbers was enormously powerful."
+     },
+     {
+      "s": "A",
+      "t": "In medieval Europe, many world maps had a religious purpose. They commonly placed east at the top, which, incidentally, is where our word orientation comes from, and often put the holy city of Jerusalem at the centre. Nobody was expected to find their way with them. They were closer to an encyclopaedia, crowded with stories and strange animals."
+     },
+     {
+      "s": "A",
+      "t": "At the same time, a completely different kind of map was in use at sea. These were sailors' charts, usually drawn on animal skin. Their coastlines are remarkably accurate, and they're covered in a web of straight lines radiating from compass points, which allowed a navigator to set a course from one harbour to another. Inland areas were often left almost blank, because a sailor had no use for them."
+     },
+     {
+      "s": "A",
+      "t": "The arrival of printing changed matters in two ways. Maps became much cheaper, so ordinary merchants could own them. But it also meant that mistakes were copied faithfully, again and again, sometimes for a century or more. One well known example is California, which was shown on many maps as an island long after travellers had reported otherwise."
+     },
+     {
+      "s": "A",
+      "t": "In 1569 the Flemish mapmaker Gerard Mercator published the projection that bears his name. Its great advantage was that a line of constant compass direction appeared as a straight line, which was ideal for navigation. The price of this was distortion. Areas far from the equator are greatly stretched, so that Greenland appears roughly as large as Africa, although Africa is in fact about fourteen times bigger."
+     },
+     {
+      "s": "A",
+      "t": "One great difficulty remained. Sailors could work out their latitude fairly easily from the height of the sun or stars, but longitude defeated them. The solution turned out to lie not in astronomy but in timekeeping. If you know the time at your home port and compare it with local time, you can calculate how far east or west you are. In the eighteenth century an English clockmaker, John Harrison, spent decades building a clock that would stay accurate on a moving ship."
+     },
+     {
+      "s": "A",
+      "t": "Finally, the same century saw governments begin systematic surveys of their own territory, using the method of triangulation, in which distances are calculated from a measured baseline and a series of angles. The main motive, at least at first, was military. An army needs to know where the hills and rivers are. Only later did these surveys become the familiar maps used by walkers. Next week we'll look at what happened when cameras were first taken into the air."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "The development of early maps",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 31,
+        "before": "Mesopotamian world map: made on a tablet of",
+        "after": "",
+        "answers": [
+         "clay"
+        ],
+        "why": "\"It was made on a tablet of clay.\""
+       },
+       {
+        "n": 32,
+        "before": "Greek scholars believed the earth was a",
+        "after": "",
+        "answers": [
+         "sphere"
+        ],
+        "why": "They concluded \"that the earth was a sphere\"."
+       },
+       {
+        "n": 33,
+        "before": "Ptolemy's error: showed the earth as too",
+        "after": "",
+        "answers": [
+         "small"
+        ],
+        "why": "\"He made the earth considerably too small.\""
+       },
+       {
+        "n": 34,
+        "before": "Medieval world maps often had",
+        "after": "at the top",
+        "answers": [
+         "east"
+        ],
+        "why": "\"They commonly placed east at the top.\""
+       },
+       {
+        "n": 35,
+        "before": "Sailors' charts: usually drawn on animal",
+        "after": "",
+        "answers": [
+         "skin"
+        ],
+        "why": "They were \"usually drawn on animal skin\"."
+       },
+       {
+        "n": 36,
+        "before": "Effect of printing: maps became cheaper, but",
+        "after": "were repeated",
+        "answers": [
+         "mistakes"
+        ],
+        "why": "\"Mistakes were copied faithfully, again and again.\""
+       },
+       {
+        "n": 37,
+        "before": "Many maps wrongly showed California as an",
+        "after": "",
+        "answers": [
+         "island"
+        ],
+        "why": "California \"was shown on many maps as an island\"."
+       },
+       {
+        "n": 38,
+        "before": "Mercator projection: helpful for",
+        "after": ", but distorts areas",
+        "answers": [
+         "navigation"
+        ],
+        "why": "Straight compass lines were \"ideal for navigation\"."
+       },
+       {
+        "n": 39,
+        "before": "Longitude problem: solved by an accurate",
+        "after": "",
+        "answers": [
+         "clock"
+        ],
+        "why": "Harrison built \"a clock that would stay accurate on a moving ship\"."
+       },
+       {
+        "n": 40,
+        "before": "First national surveys were mainly for",
+        "after": "reasons",
+        "answers": [
+         "military"
+        ],
+        "why": "\"The main motive, at least at first, was military.\""
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "From wild tuber to world crop",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The potato is now grown in most of the countries of the world, and for many people it is so ordinary that it scarcely seems to have a history. Yet the plant that fills supermarket shelves is the result of thousands of years of selection, much of it carried out in one of the harshest farming environments on earth. Its ancestors were wild species native to the Andes of South America, where small, hard tubers grew among the rocks and grasses of the high mountains. They looked very little like the potatoes sold today, and a traveller might easily have walked past them without imagining that they would ever matter to anyone."
+     },
+     {
+      "label": "B",
+      "text": "Most of those wild plants were unpleasant and some were dangerous to eat. They contained bitter compounds, known as glycoalkaloids, which protected them from insects and fungi but could make a person ill. Cooking does not destroy these substances. Somewhere between seven and ten thousand years ago, people living near Lake Titicaca, on what is now the border of Peru and Bolivia, began to favour plants whose tubers were larger and less bitter, and to replant them. Archaeologists have found starch grains on ancient stone tools which suggest that wild potatoes were being processed even before they were deliberately cultivated. The change did not happen in a single season or in a single valley. It was a gradual process, in which each generation kept the tubers it liked best and discarded others, probably without any idea of how far the plant would eventually be altered."
+     },
+     {
+      "label": "C",
+      "text": "Andean farmers did not settle on a single ideal plant. Fields at different heights faced different dangers, including frost, drought, hail and disease, and a variety that thrived on one slope might fail a short distance above it. Farmers therefore grew many kinds side by side, so that whatever the weather did, something would survive. Thousands of varieties exist in the region today, with skins and flesh in yellow, red, purple and blue. Some are so well suited to particular conditions that they are grown by only a few families. Farmers often exchanged seed tubers with neighbouring communities, which helped to refresh their stock and to spread useful types from one valley to another."
+     },
+     {
+      "label": "D",
+      "text": "The same climate that made farming difficult also provided a way of storing food. Potatoes were spread out on the ground to freeze during the cold nights, then thawed in the daytime sun and trampled to squeeze out the water. After several days of this treatment, and sometimes a period of soaking in running streams to remove bitterness, they became light, dry lumps called chuño, which could be kept for years. These reserves fed workers and soldiers and protected communities against bad harvests. Because chuño weighed much less than fresh potatoes, it was also far easier to carry over long mountain paths, where llamas and people could manage only limited loads."
+     },
+     {
+      "label": "E",
+      "text": "Spanish ships carried potatoes to Europe in the second half of the sixteenth century, but the newcomer was received without enthusiasm. It was not mentioned in the Bible, it grew unseen underground, and it was related to poisonous plants such as deadly nightshade. There was also a practical problem. The plants brought from the mountains near the equator were adapted to days of about twelve hours, and in the long summer days of northern Europe they produced tubers very late in the year. Only after generations of selection did types appear that cropped well in these conditions."
+     },
+     {
+      "label": "F",
+      "text": "Once suitable varieties existed, the advantages became hard to ignore. A field of potatoes could yield far more food than the same field sown with wheat or rye, and it needed little equipment to harvest or cook. Crops hidden in the soil were also less likely to be seized or burned by passing armies. Rulers and reformers began to promote the plant. By the eighteenth century it had become a basic food across much of northern Europe, and historians have linked its spread to a marked growth in population. In some places governments ordered peasants to plant it. In others, persuasion was gentler, with pamphlets explaining how to grow and prepare it, and well-known people serving it at their own tables."
+     },
+     {
+      "label": "G",
+      "text": "This success carried a risk that Andean farmers had long guarded against. Potatoes are usually propagated by planting pieces of an existing tuber, so that each new plant is genetically identical to its parent. In Ireland, where many poor families depended almost entirely on one variety, a disease caused by a water mould arrived in the 1840s and destroyed successive harvests. About a million people died and many more left the country. Plant breeders today continue to search the wild and traditional potatoes of the Andes for genes that offer resistance to this and other threats."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The bitter substances in wild potatoes can be removed simply by cooking them.",
+        "answer": "FALSE",
+        "why": "Paragraph B: cooking does not destroy these substances."
+       },
+       {
+        "n": 2,
+        "q": "Wild potatoes may have been processed before people began to grow them.",
+        "answer": "TRUE",
+        "why": "Paragraph B: starch grains on stone tools suggest processing before deliberate cultivation."
+       },
+       {
+        "n": 3,
+        "q": "Andean farmers reduced risk by growing several varieties together.",
+        "answer": "TRUE",
+        "why": "Paragraph C: many kinds were grown side by side so that something would survive."
+       },
+       {
+        "n": 4,
+        "q": "Purple potatoes are the most nutritious Andean variety.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph C mentions colours but says nothing about nutritional value."
+       },
+       {
+        "n": 5,
+        "q": "The first potatoes brought to Europe were well suited to its summers.",
+        "answer": "FALSE",
+        "why": "Paragraph E: they were adapted to twelve-hour days and produced tubers very late."
+       },
+       {
+        "n": 6,
+        "q": "Potatoes reached Asia before they reached Europe.",
+        "answer": "NOT GIVEN",
+        "why": "The passage does not say when potatoes reached Asia."
+       },
+       {
+        "n": 7,
+        "q": "A potato plant grown from a piece of tuber has the same genes as its parent.",
+        "answer": "TRUE",
+        "why": "Paragraph G: each new plant is genetically identical to its parent."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "notes",
+      "title": "The potato",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 8,
+        "before": "Making chuño: potatoes are left to",
+        "after": "at night",
+        "answers": [
+         "freeze"
+        ],
+        "why": "Paragraph D: they were spread out to freeze during the cold nights."
+       },
+       {
+        "n": 9,
+        "before": "They are then thawed and",
+        "after": "to force out water",
+        "answers": [
+         "trampled"
+        ],
+        "why": "Paragraph D: thawed in the sun and trampled to squeeze out the water."
+       },
+       {
+        "n": 10,
+        "before": "Stored food fed workers and",
+        "after": "",
+        "answers": [
+         "soldiers"
+        ],
+        "why": "Paragraph D: the reserves fed workers and soldiers."
+       },
+       {
+        "n": 11,
+        "before": "Europeans were wary partly because it was related to poisonous plants such as deadly",
+        "after": "",
+        "answers": [
+         "nightshade"
+        ],
+        "why": "Paragraph E: it was related to deadly nightshade."
+       },
+       {
+        "n": 12,
+        "before": "Advantage in wartime: the crop was less likely to be taken or burned by",
+        "after": "",
+        "answers": [
+         "armies"
+        ],
+        "why": "Paragraph F: crops in the soil were less likely to be seized or burned by passing armies."
+       },
+       {
+        "n": 13,
+        "before": "Ireland in the 1840s: harvests destroyed by a disease caused by a water",
+        "after": "",
+        "answers": [
+         "mould"
+        ],
+        "why": "Paragraph G: a disease caused by a water mould."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Growing upwards: the vertical farm",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "In an industrial building on the edge of a city, lettuces are growing in stacked trays that reach almost to the roof. There is no soil and no window. Rows of small lamps give off a pinkish light, fans move the air, and a computer adjusts the temperature, the humidity and the supply of water. Facilities of this kind are usually called vertical farms. Their supporters describe them as a way to produce fresh food close to the people who eat it, on a fraction of the land that conventional agriculture requires, and without regard to the season. The idea has attracted large sums from investors, and a good deal of excited publicity."
+     },
+     {
+      "label": "B",
+      "text": "The plants can be fed in several ways. The most widely used is hydroponics, in which the roots rest in, or are regularly washed by, water containing dissolved minerals. The method is well understood, having been used in greenhouses for many decades, and the equipment is comparatively cheap. Its weakness is that the roots share the same liquid, so that if a disease enters the system it can travel quickly from one tray to the next."
+     },
+     {
+      "label": "C",
+      "text": "In aeroponics the roots hang in the air inside a closed chamber and are sprayed at intervals with a fine mist of nutrient solution. Because they are surrounded by oxygen, plants can grow very quickly, and the method uses even less water than hydroponics. It is, however, unforgiving. The nozzles can become blocked by mineral deposits, and if the spraying stops because of a fault or a power cut, the exposed roots may dry out within hours."
+     },
+     {
+      "label": "D",
+      "text": "A third approach, aquaponics, links plant growing with fish farming. Waste from fish kept in tanks is converted by bacteria into compounds that plants can absorb, and the plants in turn clean the water before it returns to the tanks. The attraction is that one supply of feed produces two kinds of food. In practice the operator has to keep three different groups of living things healthy at once, and conditions that are ideal for the fish are not always ideal for the crop."
+     },
+     {
+      "label": "E",
+      "text": "Whichever method is chosen, the great expense is light. A field receives sunshine free of charge, whereas a windowless farm must pay for every bit of it. Modern light-emitting diodes are far more efficient than older lamps, and growers can select the red and blue wavelengths that plants use most strongly, which explains the unusual colour. Even so, lighting and the cooling needed to remove its heat account for a large share of running costs. A rise in the price of electricity can turn a modest profit into a heavy loss, and several well-funded companies have closed for this reason."
+     },
+     {
+      "label": "F",
+      "text": "The choice of crop is therefore narrow. Leafy greens, herbs and young seedlings are well suited to stacked trays, since they are small, ready in a few weeks and sold largely for their leaves, so that little energy is wasted on parts nobody eats. Wheat, rice and potatoes, which supply most of the world's calories, are a different matter. Growing them under lamps is technically possible, but the cost would be many times the price that anyone would pay. Claims that vertical farms will soon feed whole cities should be read with this in mind."
+     },
+     {
+      "label": "G",
+      "text": "Where the technology does well, it does so for particular reasons. Because the space is sealed, pests are largely excluded and pesticides can usually be dispensed with. Water that the plants give off can be collected from the air and used again, so that consumption may be less than a tenth of that of an open field. In desert states that import most of their vegetables, or in northern towns where winter lasts for half the year, these advantages may outweigh the energy bill. Elsewhere, a simple greenhouse, which uses daylight and adds lamps only when needed, is often the better bargain. The harvest is also predictable, which appeals to shops and restaurants that need the same quantity every week."
+     },
+     {
+      "label": "H",
+      "text": "The future of the industry may depend less on engineering than on the supply of power. Some operators now run their lamps mainly at night, when electricity is cheaper, since the plants do not care what time the outside world thinks it is. Others are locating next to sources of waste heat or signing long contracts with producers of renewable energy. None of this removes the basic fact that plants need a great deal of light. It does suggest that vertical farming is likely to find a place as one tool among several, not as a replacement for the field. Research into crop varieties bred specifically for indoor conditions, which would be compact and quick to mature, is also under way, although progress is likely to be gradual."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Match each statement with the correct growing method, A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "hydroponics"
+       },
+       {
+        "key": "B",
+        "text": "aeroponics"
+       },
+       {
+        "key": "C",
+        "text": "aquaponics"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "A single input leads to two types of product.",
+        "answer": "C",
+        "why": "Paragraph D: one supply of feed produces two kinds of food."
+       },
+       {
+        "n": 15,
+        "q": "Infection can spread easily through a shared liquid.",
+        "answer": "A",
+        "why": "Paragraph B: the roots share the same liquid."
+       },
+       {
+        "n": 16,
+        "q": "A loss of electricity can damage plants very rapidly.",
+        "answer": "B",
+        "why": "Paragraph C: after a power cut exposed roots may dry out within hours."
+       },
+       {
+        "n": 17,
+        "q": "It has a long history of use under glass.",
+        "answer": "A",
+        "why": "Paragraph B: it has been used in greenhouses for many decades."
+       },
+       {
+        "n": 18,
+        "q": "The needs of different organisms may conflict.",
+        "answer": "C",
+        "why": "Paragraph D: ideal conditions for fish are not always ideal for the crop."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "layout": "summary",
+      "title": "Limits and strengths of vertical farms",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "items": [
+       {
+        "n": 19,
+        "before": "The largest cost for an indoor farm is providing",
+        "after": ", which outdoor growers get for nothing.",
+        "answers": [
+         "light",
+         "lighting"
+        ],
+        "why": "Paragraph E: the great expense is light."
+       },
+       {
+        "n": 20,
+        "before": "As a result, suitable crops are mainly leafy vegetables,",
+        "after": "and seedlings.",
+        "answers": [
+         "herbs"
+        ],
+        "why": "Paragraph F: leafy greens, herbs and young seedlings."
+       },
+       {
+        "n": 21,
+        "before": "Because the growing space is closed, chemicals to control",
+        "after": "are rarely needed.",
+        "answers": [
+         "pests"
+        ],
+        "why": "Paragraph G: pests are largely excluded and pesticides can usually be dispensed with."
+       },
+       {
+        "n": 22,
+        "before": "Outside deserts and regions with long winters, an ordinary",
+        "after": "is likely to be better value.",
+        "answers": [
+         "greenhouse"
+        ],
+        "why": "Paragraph G: a simple greenhouse is often the better bargain."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Which paragraph, A to H, contains the following information? You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       },
+       {
+        "key": "H",
+        "text": "Paragraph H"
+       }
+      ],
+      "items": [
+       {
+        "n": 23,
+        "q": "an explanation for the colour of the lamps",
+        "answer": "E",
+        "why": "Paragraph E: growers select red and blue wavelengths, which explains the colour."
+       },
+       {
+        "n": 24,
+        "q": "a reference to businesses that have failed",
+        "answer": "E",
+        "why": "Paragraph E: several well-funded companies have closed."
+       },
+       {
+        "n": 25,
+        "q": "a way of saving money by changing when the lights are on",
+        "answer": "H",
+        "why": "Paragraph H: some operators run lamps mainly at night."
+       },
+       {
+        "n": 26,
+        "q": "a comparison of water use with that of outdoor farming",
+        "answer": "G",
+        "why": "Paragraph G: consumption may be less than a tenth of that of an open field."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Who should keep the past?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Walk through any of the great museums of Europe or North America and you will pass objects that began their existence a very long way off. Some were bought fairly, some were given as presents and some were simply taken, often by soldiers or officials of an empire at the height of its power. Requests for their return are not new, but they have grown louder, and museums that once replied with a polite refusal are finding that this is no longer enough. My own view is that many such objects should go back, though not for every reason that is offered, and not all at once. The question deserves better than the slogans that both sides sometimes offer, because it concerns how we deal with the consequences of history."
+     },
+     {
+      "label": "B",
+      "text": "The defence usually begins with the idea of the universal museum, a place where a visitor can compare the achievements of many civilisations under one roof. It is an attractive ideal, and I would not wish to see it abandoned. A child who stands before an Egyptian carving and then walks into a room of Chinese bronzes learns something that no single national collection could teach. The difficulty is that this universe is located in a handful of wealthy cities. To a student in West Africa who cannot obtain a visa, the claim that a sculpture belongs to all humanity must sound rather hollow. A museum that believes in this ideal ought to ask how it might be shared more widely, through travelling exhibitions, for instance, or partnerships that send major works to places that have rarely seen them."
+     },
+     {
+      "label": "C",
+      "text": "A second argument holds that the objects are safer where they are. In particular cases this may be true, and nobody should send fragile material into a war zone. As a general principle, however, it will not do. Western museums have suffered fires, floods, thefts and clumsy cleaning. Moreover, the argument is seldom applied consistently. Countries that have since built excellent, climate-controlled galleries have often found that the goalposts simply move, and that some other objection is waiting. One may suspect that safety is sometimes offered as a reason when the real motive is simply a wish to keep what one has."
+     },
+     {
+      "label": "D",
+      "text": "Then there is the legal defence: the objects were acquired according to the rules of the time. Where this is accurate, it deserves to be taken seriously, because we should be cautious about judging every past transaction by present standards. But a sale agreed by people who had an army at their door is not much of a sale, and a permit signed by a foreign administrator tells us little about the wishes of those whose property it was. Legality is the beginning of an inquiry and not the end of it. Museums that rest their whole case on old paperwork risk appearing to care more about procedure than about justice."
+     },
+     {
+      "label": "E",
+      "text": "Those who favour return are not always more careful. It is sometimes said that an object can be properly understood only in the place where it was made. If that were so, there would be little point in lending works abroad, and I doubt that anyone seriously wishes to stop such loans. Nor is it always obvious who the rightful recipient is. Kingdoms have vanished and borders have shifted, and a national government may not speak for the community from which a sacred item was removed. These are real problems, but they are reasons for patient negotiation, not for doing nothing."
+     },
+     {
+      "label": "F",
+      "text": "Museums also fear what is often called the floodgates effect: return one item, the argument runs, and the galleries will soon be empty. The experience of institutions that have handed things back gives little support to this. Claims tend to concern particular pieces of special religious or historical weight, not the millions of coins, pots and specimens in storage. In several cases a return has been followed by long-term loans travelling in both directions, and by joint research that had been impossible while the dispute lasted. Visitors, too, seem able to accept an empty case when the reason for it is honestly explained, and a well-made account of why something has gone home may teach them more than the object did."
+     },
+     {
+      "label": "G",
+      "text": "The most useful step, to my mind, is also the least dramatic. Museums should publish full accounts of how each contested object reached them, including the parts that do them no credit. Many have never done so, partly for lack of staff and partly, one suspects, for fear of what they will find. Without that work, argument proceeds on rumour. With it, some objects will prove to have been honestly obtained and can remain with a clear conscience. Others plainly will not, and a museum that claims to serve knowledge can hardly object to knowing. It is slow and unglamorous work, and it deserves proper funding from the governments that support these institutions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 27,
+        "q": "Every object taken from another country should be returned immediately.",
+        "answer": "NO",
+        "why": "Paragraph A: many should go back, though not all at once."
+       },
+       {
+        "n": 28,
+        "q": "Seeing works from different civilisations in one place has educational value.",
+        "answer": "YES",
+        "why": "Paragraph B: a child learns something that no single national collection could teach."
+       },
+       {
+        "n": 29,
+        "q": "Museums should charge foreign visitors less for entry.",
+        "answer": "NOT GIVEN",
+        "why": "The writer mentions visas but never discusses entry charges."
+       },
+       {
+        "n": 30,
+        "q": "Western museums have proved that they can protect objects from all harm.",
+        "answer": "NO",
+        "why": "Paragraph C: they have suffered fires, floods, thefts and clumsy cleaning."
+       },
+       {
+        "n": 31,
+        "q": "The fact that an object was acquired legally settles the question of who should keep it.",
+        "answer": "NO",
+        "why": "Paragraph D: legality is the beginning of an inquiry and not the end of it."
+       },
+       {
+        "n": 32,
+        "q": "Private collectors are harder to persuade than public museums.",
+        "answer": "NOT GIVEN",
+        "why": "Private collectors are not discussed."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for paragraphs B to F from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "A fear that experience does not bear out"
+       },
+       {
+        "key": "ii",
+        "text": "An ideal that not everyone can reach"
+       },
+       {
+        "key": "iii",
+        "text": "Weaknesses in some arguments for return"
+       },
+       {
+        "key": "iv",
+        "text": "The cost of transporting fragile items"
+       },
+       {
+        "key": "v",
+        "text": "Why lawful does not always mean fair"
+       },
+       {
+        "key": "vi",
+        "text": "A doubtful claim about protection"
+       },
+       {
+        "key": "vii",
+        "text": "The public's lack of interest"
+       },
+       {
+        "key": "viii",
+        "text": "Copies as a substitute for originals"
+       }
+      ],
+      "items": [
+       {
+        "n": 33,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "Paragraph B praises the universal museum but notes it is out of reach for many."
+       },
+       {
+        "n": 34,
+        "q": "Paragraph C",
+        "answer": "vi",
+        "why": "Paragraph C questions the claim that objects are safer in Western museums."
+       },
+       {
+        "n": 35,
+        "q": "Paragraph D",
+        "answer": "v",
+        "why": "Paragraph D argues that legal acquisition may still have been unfair."
+       },
+       {
+        "n": 36,
+        "q": "Paragraph E",
+        "answer": "iii",
+        "why": "Paragraph E examines flaws in the case made by those who favour return."
+       },
+       {
+        "n": 37,
+        "q": "Paragraph F",
+        "answer": "i",
+        "why": "Paragraph F says experience gives little support to the floodgates fear."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 38,
+        "q": "Why does the writer mention a student in West Africa?",
+        "options": [
+         "A to show that African museums need more visitors",
+         "B to question whether shared heritage is really open to all",
+         "C to argue that visas should be abolished",
+         "D to suggest that sculpture is best studied at university"
+        ],
+        "answer": "B",
+        "why": "Paragraph B: the claim that a sculpture belongs to all humanity must sound hollow to someone who cannot get there."
+       },
+       {
+        "n": 39,
+        "q": "According to paragraph F, claims for return usually concern",
+        "options": [
+         "A large numbers of stored items.",
+         "B coins and pots.",
+         "C particular objects of special importance.",
+         "D items that are already on loan."
+        ],
+        "answer": "C",
+        "why": "Paragraph F: claims concern particular pieces of special religious or historical weight."
+       },
+       {
+        "n": 40,
+        "q": "What does the writer recommend as the most useful step?",
+        "options": [
+         "A publishing the full history of disputed objects",
+         "B returning items as long-term loans",
+         "C asking governments to decide each case",
+         "D building better galleries in other countries"
+        ],
+        "answer": "A",
+        "why": "Paragraph G: museums should publish full accounts of how each contested object reached them."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The graph below shows the number of visitors, in thousands, to four types of attraction in one region between 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "line",
+    "title": "Annual visitors to four types of attraction",
+    "xLabel": "Year",
+    "yLabel": "Visitors",
+    "unit": "thousands",
+    "categories": [
+     "2000",
+     "2005",
+     "2010",
+     "2015",
+     "2020"
+    ],
+    "series": [
+     {
+      "name": "Museums",
+      "values": [
+       420,
+       440,
+       470,
+       480,
+       490
+      ]
+     },
+     {
+      "name": "Theme parks",
+      "values": [
+       300,
+       380,
+       460,
+       560,
+       620
+      ]
+     },
+     {
+      "name": "Zoos",
+      "values": [
+       350,
+       330,
+       300,
+       270,
+       250
+      ]
+     },
+     {
+      "name": "Historic houses",
+      "values": [
+       200,
+       240,
+       210,
+       260,
+       250
+      ]
+     }
+    ]
+   },
+   "model": "The line graph shows how many people visited museums, theme parks, zoos and historic houses in one region over a twenty-year period from 2000.\n\nOverall, theme parks experienced by far the most dramatic growth and ended the period as the most popular attraction. Museum attendance rose more gently, while zoos were the only category to lose visitors.\n\nIn 2000, museums led with 420,000 visitors, followed by zoos with 350,000 and theme parks with 300,000. Theme park numbers then climbed steadily, overtaking zoos by 2005. By 2015 they had also passed museums, reaching 560,000, and they finished at 620,000, more than double their starting figure. Museums, meanwhile, increased slowly to 490,000.\n\nThe picture was quite different for the other two attractions. Zoo visits fell continuously, from 350,000 to 250,000. Historic houses, which had the smallest audience at the start with 200,000, fluctuated, rising to 240,000 in 2005, dipping to 210,000 and then recovering. As a result, by 2020 they had drawn level with zoos.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the biggest rise, the slower growth and the only fall.",
+    "Task Achievement: key figures and the points where lines cross are reported accurately.",
+    "Coherence and Cohesion: rising attractions and the other two are treated in separate paragraphs with clear links.",
+    "Lexical Resource: climbed, overtaking, fluctuated, dipping and drawn level describe change precisely.",
+    "Grammatical Range and Accuracy: past simple and past perfect are controlled, with participle and relative clauses."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people think that working from home is good for employees, while others believe that it is better to work in an office. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Remote work has become normal for many people, and opinions differ about whether it benefits employees more than office life does. Both arrangements have real strengths, although I believe that a combination of the two is usually best.\n\nThose who favour working from home point first to the time it saves. Someone who previously spent two hours a day commuting can use that time for sleep, exercise or family. It is also easier to concentrate on demanding tasks without constant interruptions, and people can often arrange their day around their own responsibilities. For parents and carers in particular, this flexibility can make the difference between keeping a job and leaving it.\n\nOn the other hand, supporters of the office argue that work is a social activity. New employees learn a great deal by watching experienced colleagues, and problems can often be solved in a few minutes of conversation that would otherwise take a long chain of messages. An office also draws a line between work and private life. People working at their kitchen table may find that they never really stop, and those who live alone can become isolated.\n\nIn my opinion, the best arrangement depends on the person and the job, but most office workers would gain from dividing their week. They could spend two or three days with their team for meetings and training, and keep the remaining days for quiet, individual work at home. This preserves relationships without forcing anyone to travel every day.\n\nIn conclusion, home working offers freedom and focus, while the office provides support and company. A sensible mixture allows employees to enjoy the advantages of both.",
+   "modelNotes": [
+    "Task Response: both views are discussed fully and a clear opinion is given.",
+    "Task Response: ideas are supported with concrete situations such as commuting and training new staff.",
+    "Coherence and Cohesion: each paragraph has one purpose and begins by signalling it.",
+    "Lexical Resource: flexibility, responsibilities, isolated and preserves show range on the topic.",
+    "Grammatical Range and Accuracy: a mix of complex sentences, modals and relative clauses is used accurately."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you enjoy cooking?",
+    "sample": "I do, as long as I'm not in a rush. After a long day it's actually quite relaxing to chop vegetables and put some music on."
+   },
+   {
+    "q": "What kind of food do you eat most often?",
+    "sample": "Mostly rice and vegetable dishes, with chicken or fish a couple of times a week. It's what I grew up with, so it feels easy to make."
+   },
+   {
+    "q": "Who taught you to cook?",
+    "sample": "Mainly my grandmother, although I didn't appreciate it at the time. I picked up the rest from videos and from making plenty of mistakes."
+   },
+   {
+    "q": "Is there a dish you would like to learn to make?",
+    "sample": "I'd really like to make fresh bread. I've tried twice and it came out like a brick, so I clearly need some proper guidance."
+   },
+   {
+    "q": "How do you usually spend your weekends?",
+    "sample": "Saturdays tend to be for errands and cleaning, which isn't very exciting. On Sundays I try to get outdoors, usually for a long walk or a bike ride."
+   },
+   {
+    "q": "Do you prefer a busy weekend or a quiet one?",
+    "sample": "A quiet one, on the whole. My weekdays are pretty full, so I like to have at least one day with nothing planned."
+   },
+   {
+    "q": "Did you spend weekends differently when you were a child?",
+    "sample": "Very differently. We used to visit relatives almost every Sunday, and there'd be a huge lunch with lots of cousins running around."
+   },
+   {
+    "q": "Is there anything you'd like to do more of at weekends?",
+    "sample": "I'd like to see my old friends more often. We keep saying we'll meet up, but somehow it only happens a few times a year."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a place you visited that was different from what you expected.",
+   "points": [
+    "where the place was",
+    "what you expected it to be like",
+    "what it was actually like",
+    "and explain why it was different from your expectations"
+   ],
+   "sample": "I'm going to talk about a small coastal town that I visited about two years ago with a couple of friends. We chose it more or less by accident, because it was cheap and there was a direct bus.\n\nTo be honest, I wasn't expecting much. I'd seen one photo online, which showed a grey harbour and some rather tired-looking buildings, and someone at work had described it as the sort of place where everything closes at five. So I packed two books and assumed I'd spend the weekend reading in the guesthouse while the rain came down.\n\nIt turned out to be nothing like that. The weather was bright and windy, the old harbour had been turned into a food market, and there were painters and musicians all along the front. On the Saturday evening there happened to be a lantern festival, and practically the whole town came out. An elderly man who ran a bakery insisted that we try everything, and then spent half an hour telling us about the fishing fleet his father had worked in.\n\nI think it surprised me because I'd judged it from a single picture, which had probably been taken in the middle of winter. The town had also put a lot of effort into reviving itself, and that simply hadn't reached the internet yet. Since then I've tried not to read too much before I go somewhere.",
+   "notes": [
+    "All four bullet points are covered, with most time on the contrast the question asks about.",
+    "Concrete details such as the lantern festival and the baker make it vivid.",
+    "Past perfect is used naturally to separate expectations from the visit.",
+    "Informal but precise phrases such as more or less and to be honest sound like real speech."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do you think people like to travel?",
+    "sample": "For a lot of people it's simply a break from routine. You're away from your usual responsibilities, so you can relax in a way that's hard to do at home. There's curiosity as well, of course. Seeing how other people live can be really refreshing."
+   },
+   {
+    "q": "How can tourism benefit a local community?",
+    "sample": "The obvious benefit is money and jobs, particularly in areas where there isn't much other industry. It can also pay for things that residents use too, like better roads or restored buildings. And sometimes visitors' interest makes local people prouder of their own traditions."
+   },
+   {
+    "q": "What problems can too many tourists cause?",
+    "sample": "Overcrowding is the main one, I'd say. Rents can shoot up because flats are let to visitors, and ordinary shops get replaced by souvenir stalls. There's also damage to the environment, especially at fragile sites like beaches or ancient ruins. In the end the place can lose what made it attractive."
+   },
+   {
+    "q": "Should governments limit the number of visitors to popular places?",
+    "sample": "In some cases I think they have to. If a site is being physically worn away, a booking system seems perfectly reasonable. What worries me is using high prices to do it, because then only wealthy people can go. A lottery or timed tickets would be fairer."
+   },
+   {
+    "q": "How do you think tourism will change in the future?",
+    "sample": "I expect people will think more carefully about flying, so there may be more holidays closer to home. Technology will probably let people preview places in great detail. I don't believe that'll replace real travel, though. Looking at a mountain on a screen just isn't the same."
+   }
+  ]
+ }
+}

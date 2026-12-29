@@ -1,0 +1,1762 @@
+{
+ "id": "exam-12",
+ "title": "Exam 12",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a woman telephoning a company to hire a marquee for a family party.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Company assistant",
+      "gender": "m"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Fairfield Marquee Hire. How can I help you?"
+     },
+     {
+      "s": "B",
+      "t": "Hello. I'm organising a party for my parents in the summer, and I'd like to hire a marquee. I've never done it before, so I'm not really sure where to start."
+     },
+     {
+      "s": "A",
+      "t": "That's no problem at all. I'll take a few details and then I can give you a rough price."
+     },
+     {
+      "s": "B",
+      "t": "That would be really helpful. My brother's offered to share the cost, so I want to be able to tell him a figure this week."
+     },
+     {
+      "s": "A",
+      "t": "Of course. I can send it to both of you if you like, and there's no obligation to go ahead."
+     },
+     {
+      "s": "A",
+      "t": "So, could I have your name first?"
+     },
+     {
+      "s": "B",
+      "t": "It's Helen Penrose. Penrose is spelled P-E-N-R-O-S-E."
+     },
+     {
+      "s": "A",
+      "t": "Thank you, Mrs Penrose. And what's the occasion, if you don't mind me asking? A birthday?"
+     },
+     {
+      "s": "B",
+      "t": "People always assume that. No, it's their anniversary. They'll have been married for forty years."
+     },
+     {
+      "s": "A",
+      "t": "How lovely. So an anniversary party. And what date did you have in mind?"
+     },
+     {
+      "s": "B",
+      "t": "Well, the actual day is the fourteenth of July, but that's a Wednesday, so we thought we'd have the party on Saturday the seventeenth."
+     },
+     {
+      "s": "A",
+      "t": "Saturday the seventeenth of July. Let me just check. Yes, we have availability. How many guests are you expecting?"
+     },
+     {
+      "s": "B",
+      "t": "I sent out about ninety invitations, but several people can't make it, so I think we'll be looking at seventy."
+     },
+     {
+      "s": "A",
+      "t": "Seventy guests. And would they be sitting down for a meal, or is it more of a standing event?"
+     },
+     {
+      "s": "B",
+      "t": "Sitting down. We're having a proper dinner."
+     },
+     {
+      "s": "A",
+      "t": "Then I'd suggest our medium size. It seats up to eighty comfortably at round tables."
+     },
+     {
+      "s": "B",
+      "t": "Does that leave any room for a band? My father's friends want to play."
+     },
+     {
+      "s": "A",
+      "t": "A small group would squeeze in at one end, as long as nobody brings a piano."
+     },
+     {
+      "s": "A",
+      "t": "Now, where will it be going?"
+     },
+     {
+      "s": "B",
+      "t": "At my parents' house. I first thought of the front lawn, but it slopes quite badly, so it'll have to go in the orchard behind the house. It's nice and flat there."
+     },
+     {
+      "s": "A",
+      "t": "The orchard. That should be fine, as long as the trees are well spaced. How do our vans get in? Is there a gate?"
+     },
+     {
+      "s": "B",
+      "t": "There's a side gate. It's quite narrow, though."
+     },
+     {
+      "s": "A",
+      "t": "Our team can carry the poles through, so don't worry. Now, would you like a floor? It's optional. You can have coconut matting, which is the cheapest, or a wooden floor."
+     },
+     {
+      "s": "B",
+      "t": "Matting sounds tempting, but my grandmother uses a walking frame. I think we'd better have wood."
+     },
+     {
+      "s": "A",
+      "t": "Very sensible. A wooden floor it is. What about lighting? We do fairy lights, spotlights or lanterns."
+     },
+     {
+      "s": "B",
+      "t": "Ooh. My mother loves fairy lights, but we've already borrowed some from a neighbour. So could we have the lanterns?"
+     },
+     {
+      "s": "A",
+      "t": "Lanterns, certainly."
+     },
+     {
+      "s": "A",
+      "t": "They look very pretty once it gets dark, and they're battery powered, so there are no cables hanging about."
+     },
+     {
+      "s": "A",
+      "t": "And will you need heating? Even in July the evenings can turn cold."
+     },
+     {
+      "s": "B",
+      "t": "I'll risk it. But we will need somewhere to plug things in. The caterers want power, and the only socket is a long way from the orchard."
+     },
+     {
+      "s": "A",
+      "t": "In that case you'll want a generator. We can supply one for an extra fee."
+     },
+     {
+      "s": "B",
+      "t": "Yes, please add a generator. When would you put the marquee up?"
+     },
+     {
+      "s": "A",
+      "t": "For a Saturday booking we normally come on the Friday, but that week we're very busy, so it would be Thursday. Is that all right?"
+     },
+     {
+      "s": "B",
+      "t": "Thursday is actually better. It gives us more time to decorate. And when do you take it down?"
+     },
+     {
+      "s": "A",
+      "t": "Monday morning. So the total, including everything you've mentioned, comes to eight hundred and sixty pounds."
+     },
+     {
+      "s": "B",
+      "t": "Right. And is there a deposit?"
+     },
+     {
+      "s": "A",
+      "t": "We used to ask for a quarter of the total, but it's now a flat one hundred and fifty pounds, which you pay when you book. The rest is due a week before the event."
+     },
+     {
+      "s": "B",
+      "t": "Can I pay the deposit by card?"
+     },
+     {
+      "s": "A",
+      "t": "Card payments carry a small charge, I'm afraid. A bank transfer costs nothing."
+     },
+     {
+      "s": "B",
+      "t": "I'll do a transfer, then. Is there anything else I should check?"
+     },
+     {
+      "s": "A",
+      "t": "Just one thing. Before we confirm, one of our staff will need to visit the site, mainly to look for underground water pipes, since our pegs go quite deep."
+     },
+     {
+      "s": "B",
+      "t": "Pipes. Yes, I'll ask my father where they run. Would next week suit for the visit?"
+     },
+     {
+      "s": "A",
+      "t": "I'll email you some times this afternoon."
+     },
+     {
+      "s": "B",
+      "t": "Lovely. Thank you very much for your help."
+     },
+     {
+      "s": "A",
+      "t": "You're very welcome, Mrs Penrose. Goodbye."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "title": "Fairfield Marquee Hire: booking enquiry",
+      "items": [
+       {
+        "n": 1,
+        "before": "Name: Helen",
+        "after": "",
+        "answers": [
+         "penrose"
+        ],
+        "why": "The caller says 'Penrose is spelled P-E-N-R-O-S-E'."
+       },
+       {
+        "n": 2,
+        "before": "Type of event:",
+        "after": "party",
+        "answers": [
+         "anniversary"
+        ],
+        "why": "The assistant suggests a birthday, but she says 'it's their anniversary'."
+       },
+       {
+        "n": 3,
+        "before": "Date:",
+        "after": "July",
+        "answers": [
+         "17",
+         "17th",
+         "seventeenth"
+        ],
+        "why": "The anniversary is on the fourteenth, but the party is 'on Saturday the seventeenth'."
+       },
+       {
+        "n": 4,
+        "before": "Number of guests:",
+        "after": "",
+        "answers": [
+         "70",
+         "seventy"
+        ],
+        "why": "About ninety were invited, but 'we'll be looking at seventy'."
+       },
+       {
+        "n": 5,
+        "before": "Position: in the",
+        "after": "behind the house",
+        "answers": [
+         "orchard"
+        ],
+        "why": "The front lawn slopes, so 'it'll have to go in the orchard'."
+       },
+       {
+        "n": 6,
+        "before": "Floor: made of",
+        "after": "",
+        "answers": [
+         "wood"
+        ],
+        "why": "Matting is rejected: 'I think we'd better have wood'."
+       },
+       {
+        "n": 7,
+        "before": "Lighting:",
+        "after": "",
+        "answers": [
+         "lanterns"
+        ],
+        "why": "They have borrowed fairy lights, so she asks, 'could we have the lanterns?'"
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Which extra item does the customer decide to add?",
+        "options": [
+         "A a heater",
+         "B a generator",
+         "C some fairy lights"
+        ],
+        "answer": "B",
+        "why": "She says 'please add a generator' and declines heating."
+       },
+       {
+        "n": 9,
+        "q": "On which day will the marquee be put up?",
+        "options": [
+         "A Thursday",
+         "B Friday",
+         "C Monday"
+        ],
+        "answer": "A",
+        "why": "Friday is usual, but 'that week we're very busy, so it would be Thursday'."
+       },
+       {
+        "n": 10,
+        "q": "What will the site visitor mainly check for?",
+        "options": [
+         "A overhanging branches",
+         "B the width of the gate",
+         "C water pipes"
+        ],
+        "answer": "C",
+        "why": "The visit is 'mainly to look for underground water pipes'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear a volunteer guide welcoming visitors to a heritage railway.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Guide",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, everyone, and welcome to the Wattle Valley Railway. My name's Carol, and I've been a volunteer here for about eight years. Before you set off to explore, I'd like to tell you a few things about the line and then show you where everything is."
+     },
+     {
+      "s": "A",
+      "t": "We'll only be a few minutes, and there are benches along the wall if anyone would like to sit down while I talk. Toilets are just outside, and there's a printed timetable by the door."
+     },
+     {
+      "s": "A",
+      "t": "The railway opened in eighteen eighty nine. A lot of people assume it was built to carry gold, because there were goldfields not far away, but by the time the track was laid most of the gold had gone. What the line really existed for was timber. The forests up the valley supplied building material to the whole region, and the trains brought the logs down to the coast. Passengers were very much an afterthought."
+     },
+     {
+      "s": "A",
+      "t": "The line closed in nineteen sixty two, and for a long time nothing happened. Then a group of local people got together. The state government didn't offer any money at first, and the big grant we often get asked about didn't arrive until much later. The first stretch of track was restored using money raised by selling individual sleepers. For a small sum, you could have your name attached to one, and thousands of people did."
+     },
+     {
+      "s": "A",
+      "t": "Today we have around two hundred volunteers. We're never short of people who want to drive the trains, as you can imagine. What we really struggle to find are people to maintain the track. It's heavy work, outdoors in all weathers, so if you know anybody, do send them our way."
+     },
+     {
+      "s": "A",
+      "t": "Some of them travel a long way to be here, and a few have been coming every weekend since the very beginning. We run training days each spring, and you don't need any experience to sign up, just sensible boots and a bit of patience."
+     },
+     {
+      "s": "A",
+      "t": "Now, a word about your tickets. Your ticket lets you ride as many times as you like on the day. It doesn't include lunch, and it won't get you onto the footplate with the driver, which has to be booked separately. But it is valid for every train until five o'clock."
+     },
+     {
+      "s": "A",
+      "t": "Right, let's look at your plan. You've come in through the main entrance, which is at the bottom, and the ticket office is straight ahead of you. The railway line runs right across the top, with the platform just below it, and in the middle of the site is our pond."
+     },
+     {
+      "s": "A",
+      "t": "Lots of people want to see the engine shed, where the locomotives are cleaned and repaired. It used to stand at the western end of the platform, but we moved it during last year's works, so you'll now find it at the opposite end, to the east of the platform."
+     },
+     {
+      "s": "A",
+      "t": "If you fancy a coffee before your ride, the cafe is in a very convenient spot, between the platform and the pond. You can sit with your drink and still hear the guard's whistle, so you won't miss the train."
+     },
+     {
+      "s": "A",
+      "t": "Our museum is well worth half an hour. It's housed in an old goods office on the left hand side of the site, level with the pond. You'll see some wonderful photographs of the timber workers in there."
+     },
+     {
+      "s": "A",
+      "t": "Children always love the model railway. It's near the entrance, so as you come in, look to your right. It's in the corner building there. Please note that it only runs on the hour."
+     },
+     {
+      "s": "A",
+      "t": "If you've brought your own lunch, the picnic area is also near the entrance, but on the other side, in the bottom left corner. There's plenty of shade, which you'll be glad of later on."
+     },
+     {
+      "s": "A",
+      "t": "And finally, the gift shop. You might expect it to be next to the ticket office, but there wasn't room. Instead, you'll find it on the right of the pond, directly across the water from the museum."
+     },
+     {
+      "s": "A",
+      "t": "One last reminder. Please stay behind the yellow line on the platform until the train has stopped completely. The first departure is in twenty minutes. Enjoy your day."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "The railway was originally built mainly to transport",
+        "options": [
+         "A gold.",
+         "B timber.",
+         "C passengers."
+        ],
+        "answer": "B",
+        "why": "'What the line really existed for was timber.'"
+       },
+       {
+        "n": 12,
+        "q": "Restoration of the first section of track was paid for by",
+        "options": [
+         "A a government grant.",
+         "B the sale of sleepers.",
+         "C ticket income."
+        ],
+        "answer": "B",
+        "why": "It was restored 'using money raised by selling individual sleepers'."
+       },
+       {
+        "n": 13,
+        "q": "Which volunteers are hardest to recruit?",
+        "options": [
+         "A train drivers",
+         "B track workers",
+         "C tour guides"
+        ],
+        "answer": "B",
+        "why": "'What we really struggle to find are people to maintain the track.'"
+       },
+       {
+        "n": 14,
+        "q": "What does the ordinary ticket allow visitors to do?",
+        "options": [
+         "A travel repeatedly on the same day",
+         "B have lunch at a reduced price",
+         "C ride beside the driver"
+        ],
+        "answer": "A",
+        "why": "'Your ticket lets you ride as many times as you like on the day.'"
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Write the correct letter, A to G, next to Questions 15 to 20.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Wattle Valley Railway: station site",
+       "shapes": [
+        {
+         "x": 0,
+         "y": 0,
+         "w": 100,
+         "h": 6,
+         "name": "Railway line"
+        },
+        {
+         "x": 22,
+         "y": 7,
+         "w": 56,
+         "h": 8,
+         "name": "Platform"
+        },
+        {
+         "x": 40,
+         "y": 32,
+         "w": 20,
+         "h": 13,
+         "name": "Pond"
+        },
+        {
+         "x": 41,
+         "y": 57,
+         "w": 18,
+         "h": 9,
+         "name": "Ticket office"
+        },
+        {
+         "x": 2,
+         "y": 9,
+         "w": 16,
+         "h": 12,
+         "label": "A"
+        },
+        {
+         "x": 82,
+         "y": 9,
+         "w": 16,
+         "h": 12,
+         "label": "B"
+        },
+        {
+         "x": 4,
+         "y": 31,
+         "w": 18,
+         "h": 14,
+         "label": "C"
+        },
+        {
+         "x": 76,
+         "y": 31,
+         "w": 18,
+         "h": 14,
+         "label": "D"
+        },
+        {
+         "x": 4,
+         "y": 53,
+         "w": 18,
+         "h": 14,
+         "label": "E"
+        },
+        {
+         "x": 76,
+         "y": 53,
+         "w": 18,
+         "h": 14,
+         "label": "F"
+        },
+        {
+         "x": 40,
+         "y": 19,
+         "w": 20,
+         "h": 9,
+         "label": "G"
+        }
+       ],
+       "notes": "Main entrance at the bottom of the plan. East is to the right."
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "engine shed",
+        "answer": "B",
+        "why": "It used to be at the western end but is now 'at the opposite end, to the east of the platform'."
+       },
+       {
+        "n": 16,
+        "q": "cafe",
+        "answer": "G",
+        "why": "The cafe is 'between the platform and the pond'."
+       },
+       {
+        "n": 17,
+        "q": "museum",
+        "answer": "C",
+        "why": "It is 'on the left hand side of the site, level with the pond'."
+       },
+       {
+        "n": 18,
+        "q": "model railway",
+        "answer": "F",
+        "why": "'As you come in, look to your right. It's in the corner building there.'"
+       },
+       {
+        "n": 19,
+        "q": "picnic area",
+        "answer": "E",
+        "why": "It is near the entrance 'in the bottom left corner'."
+       },
+       {
+        "n": 20,
+        "q": "gift shop",
+        "answer": "D",
+        "why": "It is 'on the right of the pond, directly across the water from the museum'."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Maya and Ben, discussing a project on regional dialects with their tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Maya",
+      "gender": "f"
+     },
+     {
+      "id": "C",
+      "name": "Ben",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Come in, both of you. So, this is the dialect project. Remind me how you settled on your topic."
+     },
+     {
+      "s": "B",
+      "t": "We started off wanting to look at accents, but that needs really good recording equipment and a lot of phonetics. Then Ben noticed that his grandparents use words for everyday things that he never uses."
+     },
+     {
+      "s": "C",
+      "t": "Like having three different words for a bread roll in one family. That's what got us going. So it's about vocabulary, and how it differs between generations."
+     },
+     {
+      "s": "A",
+      "t": "That's a sensible narrowing. A project of this length can't cover sounds, grammar and words all at once, and vocabulary is something you can actually measure."
+     },
+     {
+      "s": "B",
+      "t": "We also thought people would enjoy talking about it. Everyone seems to have an opinion on what the right word for something is."
+     },
+     {
+      "s": "A",
+      "t": "Good. And have you done a pilot?"
+     },
+     {
+      "s": "C",
+      "t": "We did, with eight people. The main problem wasn't finding volunteers, and the recordings were clear enough. It was that when we asked, what do you call this, people gave us what they thought was the correct word, not the one they'd actually use at home."
+     },
+     {
+      "s": "A",
+      "t": "That's a very common difficulty. How did you get round it?"
+     },
+     {
+      "s": "B",
+      "t": "At first we thought about giving them a written list to tick, but that would only make it worse. Now we show pictures and ask them to tell a short story about what's happening. The words come out much more naturally."
+     },
+     {
+      "s": "A",
+      "t": "And it stops people feeling they're being tested."
+     },
+     {
+      "s": "C",
+      "t": "Exactly. One woman talked for ten minutes about a picture of a muddy child, and used four local words without noticing."
+     },
+     {
+      "s": "A",
+      "t": "Excellent. What did you make of the reading I gave you on dialect surveys?"
+     },
+     {
+      "s": "C",
+      "t": "I liked the maps, but what struck me most was who they'd chosen to interview. It was almost entirely older men from villages, people who'd never moved away. So it tells you very little about towns."
+     },
+     {
+      "s": "B",
+      "t": "Which is why we want our sample to include people who have moved."
+     },
+     {
+      "s": "A",
+      "t": "Be careful there. If you include everyone, you'll have too many variables for a project this size."
+     },
+     {
+      "s": "B",
+      "t": "We could limit it to people who've lived in the city for at least ten years."
+     },
+     {
+      "s": "A",
+      "t": "That would work. Now, what are you predicting?"
+     },
+     {
+      "s": "C",
+      "t": "I expected young people to have lost the local words completely. But in the pilot they knew most of them. They just didn't use them with friends."
+     },
+     {
+      "s": "B",
+      "t": "So our prediction now is that the difference is between knowing a word and using it."
+     },
+     {
+      "s": "A",
+      "t": "That's much more interesting."
+     },
+     {
+      "s": "A",
+      "t": "It also means you'll need two sets of questions, one about what people recognise and another about what they say themselves. Keep them short, or your speakers will get tired."
+     },
+     {
+      "s": "B",
+      "t": "We were thinking of twenty words altogether."
+     },
+     {
+      "s": "A",
+      "t": "That sounds manageable."
+     },
+     {
+      "s": "A",
+      "t": "Now let's talk about the write up. There are a couple of things students often get wrong. What do you plan to include in the report?"
+     },
+     {
+      "s": "C",
+      "t": "A full transcript of every interview?"
+     },
+     {
+      "s": "A",
+      "t": "No, a few extracts will do. And you don't need a long history of the language either."
+     },
+     {
+      "s": "B",
+      "t": "What about the ethics form? We've got signed consent from everyone."
+     },
+     {
+      "s": "A",
+      "t": "That must go in an appendix, yes. That's one of the two essentials. The other is a clear account of how you chose your speakers, because without that the reader can't judge your results. A statistical test would be nice, but with your numbers it isn't expected."
+     },
+     {
+      "s": "C",
+      "t": "Okay. Should we divide up the work now?"
+     },
+     {
+      "s": "A",
+      "t": "I would."
+     },
+     {
+      "s": "B",
+      "t": "Ben, you've got family in the area, so could you do the recruiting?"
+     },
+     {
+      "s": "C",
+      "t": "Actually, I think you should. My relatives all talk the same way, and you know people at the community centre. I'd rather take on the transcription. I did some last year."
+     },
+     {
+      "s": "B",
+      "t": "All right, I'll find the speakers. What about designing the picture cards?"
+     },
+     {
+      "s": "C",
+      "t": "We've both got ideas, so let's do those together."
+     },
+     {
+      "s": "B",
+      "t": "Fine. And the literature review?"
+     },
+     {
+      "s": "C",
+      "t": "You've read more of it than I have."
+     },
+     {
+      "s": "B",
+      "t": "True, but I'll be busy recruiting. You have it."
+     },
+     {
+      "s": "C",
+      "t": "Fair enough. I'll write the review."
+     },
+     {
+      "s": "A",
+      "t": "And the analysis?"
+     },
+     {
+      "s": "B",
+      "t": "Both of us. We want to check each other's decisions."
+     },
+     {
+      "s": "A",
+      "t": "Very wise. Send me a draft of your method by the end of the month."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What led the students to choose their topic?",
+        "options": [
+         "A Ben noticed words in his family that he did not use.",
+         "B They had access to good recording equipment.",
+         "C Maya wanted to study phonetics."
+        ],
+        "answer": "A",
+        "why": "'Ben noticed that his grandparents use words for everyday things that he never uses.'"
+       },
+       {
+        "n": 22,
+        "q": "What was the main problem in the pilot study?",
+        "options": [
+         "A It was hard to find volunteers.",
+         "B People offered words they considered correct.",
+         "C The recordings were unclear."
+        ],
+        "answer": "B",
+        "why": "People gave 'what they thought was the correct word, not the one they'd actually use'."
+       },
+       {
+        "n": 23,
+        "q": "How will the students now collect words?",
+        "options": [
+         "A by giving people a list to tick",
+         "B by asking people to describe pictures in a story",
+         "C by recording family conversations"
+        ],
+        "answer": "B",
+        "why": "'Now we show pictures and ask them to tell a short story.'"
+       },
+       {
+        "n": 24,
+        "q": "What did Ben notice most about the earlier surveys?",
+        "options": [
+         "A the quality of the maps",
+         "B the narrow range of people interviewed",
+         "C the age of the data"
+        ],
+        "answer": "B",
+        "why": "'What struck me most was who they'd chosen to interview.'"
+       }
+      ]
+     },
+     {
+      "type": "multi",
+      "instructions": "Choose TWO letters, A to E.",
+      "items": [
+       {
+        "n": [
+         25,
+         26
+        ],
+        "q": "Which TWO things does the tutor say the report must include?",
+        "options": [
+         "A full interview transcripts",
+         "B a history of the language",
+         "C the consent forms",
+         "D an explanation of how speakers were selected",
+         "E a statistical test"
+        ],
+        "answers": [
+         "C",
+         "D"
+        ],
+        "why": "The ethics form 'must go in an appendix', and the other essential is 'how you chose your speakers'."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Who will be responsible for each task? Choose A, B or C. You may use any letter more than once.",
+      "reuse": true,
+      "options": [
+       {
+        "key": "A",
+        "text": "Maya"
+       },
+       {
+        "key": "B",
+        "text": "Ben"
+       },
+       {
+        "key": "C",
+        "text": "both students"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "finding speakers",
+        "answer": "A",
+        "why": "Maya agrees: 'I'll find the speakers.'"
+       },
+       {
+        "n": 28,
+        "q": "transcription",
+        "answer": "B",
+        "why": "Ben says, 'I'd rather take on the transcription.'"
+       },
+       {
+        "n": 29,
+        "q": "designing picture cards",
+        "answer": "C",
+        "why": "Ben suggests 'let's do those together' and Maya agrees."
+       },
+       {
+        "n": 30,
+        "q": "literature review",
+        "answer": "B",
+        "why": "Ben ends with 'I'll write the review.'"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a lecture about soil and why it matters.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today I want to talk about something that most of us walk over every day without a second thought, and that is soil. People often use the word dirt, as though it were something to be cleaned away. In fact soil is one of the most complex systems we know, and our food supply rests on it."
+     },
+     {
+      "s": "A",
+      "t": "I'll cover what soil is made of, how it forms, what lives in it, why it is valuable, and finally how it is being lost and what can be done about that."
+     },
+     {
+      "s": "A",
+      "t": "Let's begin with what it is made of. In a healthy sample, a little under half of the volume is mineral material, that is, fragments of broken rock. You might imagine that nearly all the rest would be solid too, but about half of the total volume is actually pore space, filled with either water or air. The remaining few per cent is organic matter, the remains of plants and animals in various stages of decay."
+     },
+     {
+      "s": "A",
+      "t": "The mineral particles come in three sizes. Sand is the coarsest, silt is in the middle, and clay is the finest. The proportion of these determines what we call the texture. Sandy soil drains very quickly. Clay, on the other hand, holds on to water, but it can also hold on to it so tightly that plant roots cannot get it. The soils farmers prize most are called loams, which contain a balanced mixture of all three."
+     },
+     {
+      "s": "A",
+      "t": "Soil is formed extremely slowly. Weather breaks up rock, through frost, heat and rain. Living things help too. Lichens release weak acids that eat into bare stone. A single centimetre of topsoil can take several hundred years to develop, so on a human timescale it is not really a renewable resource."
+     },
+     {
+      "s": "A",
+      "t": "Now, the living part. A teaspoon of good soil may contain more microorganisms than there are people on Earth. Bacteria are the most numerous, but I want to draw your attention to fungi. Many of them form partnerships with plants. Their fine threads extend far beyond the roots and bring the plant phosphorus, and in return the plant supplies the fungus with sugar."
+     },
+     {
+      "s": "A",
+      "t": "Then there are the larger creatures, above all earthworms. As they move, they create channels that let water drain downwards, and they pull dead leaves below the surface, where other organisms can break them down. Charles Darwin was fascinated by them and spent many years measuring how much soil they bring to the surface."
+     },
+     {
+      "s": "A",
+      "t": "He concluded that, over long periods, these humble animals could move an enormous weight of earth, enough to bury stones and even parts of old buildings."
+     },
+     {
+      "s": "A",
+      "t": "Why does all this matter? Food is the obvious answer, but it is not the only one. Soil acts as a filter, cleaning water as it passes through on its way to underground supplies. It also reduces the risk of flooding, since a healthy soil behaves like a sponge. And it is a vast store of carbon. There is more carbon held in the world's soils than in the atmosphere and all living plants combined, which is why it has become such an important subject in discussions about climate."
+     },
+     {
+      "s": "A",
+      "t": "Unfortunately, soil is being lost much faster than it forms. The chief cause is erosion. Wind carries some away, but water is responsible for more, particularly where land is left bare after harvest. A second problem is compaction. Heavy machinery presses the particles together, squeezing out the air spaces, so that roots struggle to penetrate. A third, especially in dry regions that depend on irrigation, is the build up of salt, which is left behind when water evaporates."
+     },
+     {
+      "s": "A",
+      "t": "What can be done? Some of the most effective measures are surprisingly simple. One is to grow what are called cover crops, plants sown not to be sold but to protect the ground between harvests. Another is to reduce ploughing. Turning the soil was long regarded as essential, yet it exposes organic matter to the air and breaks up those fungal networks I mentioned. A third is to plant rows of trees as windbreaks. None of these is new. What is new is our ability to measure the benefits, and that may persuade more people to adopt them."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "title": "Soil and why it matters",
+      "items": [
+       {
+        "n": 31,
+        "before": "About half of the volume of healthy soil is",
+        "after": "space holding water or air",
+        "answers": [
+         "pore"
+        ],
+        "why": "'About half of the total volume is actually pore space.'"
+       },
+       {
+        "n": 32,
+        "before": "Soils with a balanced mixture of sand, silt and clay are called",
+        "after": "",
+        "answers": [
+         "loams"
+        ],
+        "why": "'The soils farmers prize most are called loams.'"
+       },
+       {
+        "n": 33,
+        "before": "Formation:",
+        "after": "produce acids that wear away bare rock",
+        "answers": [
+         "lichens"
+        ],
+        "why": "'Lichens release weak acids that eat into bare stone.'"
+       },
+       {
+        "n": 34,
+        "before": "Fungi supply plants with",
+        "after": "and receive sugar",
+        "answers": [
+         "phosphorus"
+        ],
+        "why": "Their threads 'bring the plant phosphorus'."
+       },
+       {
+        "n": 35,
+        "before": "Earthworms make",
+        "after": "that help water to drain",
+        "answers": [
+         "channels"
+        ],
+        "why": "'They create channels that let water drain downwards.'"
+       },
+       {
+        "n": 36,
+        "before": "Soil holds more",
+        "after": "than the atmosphere and living plants together",
+        "answers": [
+         "carbon"
+        ],
+        "why": "'There is more carbon held in the world's soils than in the atmosphere and all living plants combined.'"
+       },
+       {
+        "n": 37,
+        "before": "Main cause of loss:",
+        "after": "",
+        "answers": [
+         "erosion"
+        ],
+        "why": "'The chief cause is erosion.'"
+       },
+       {
+        "n": 38,
+        "before": "In irrigated dry regions,",
+        "after": "accumulates",
+        "answers": [
+         "salt"
+        ],
+        "why": "He describes 'the build up of salt, which is left behind when water evaporates'."
+       },
+       {
+        "n": 39,
+        "before": "Protection: grow",
+        "after": "crops between harvests",
+        "answers": [
+         "cover"
+        ],
+        "why": "'One is to grow what are called cover crops.'"
+       },
+       {
+        "n": 40,
+        "before": "Protection: do less",
+        "after": "",
+        "answers": [
+         "ploughing",
+         "plowing"
+        ],
+        "why": "'Another is to reduce ploughing.'"
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "How the horse joined the human world",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Few animals have altered human history as thoroughly as the horse. Until the arrival of the steam engine, nothing moved people, messages or armies overland more quickly. Yet the question of where and when horses were first brought under human control has proved remarkably difficult to answer. Cattle, sheep and goats changed visibly in size and shape soon after they were domesticated, leaving clear signs in the archaeological record. Early domestic horses, by contrast, looked almost exactly like their wild relatives, and a bone alone rarely reveals whether its owner lived free or in a corral. Archaeologists therefore have to rely on indirect evidence, gathering small clues from several sources and weighing them against one another."
+     },
+     {
+      "label": "B",
+      "text": "For thousands of years before anyone tamed them, horses were simply prey. Hunters on the grasslands of Europe and Asia killed them in large numbers for meat and hides, and painted them on the walls of caves. As the climate warmed at the end of the last ice age, forests spread across much of Europe and the open country that horses preferred began to shrink. The animals survived in greatest numbers on the steppe, the vast belt of treeless grassland stretching from the Black Sea eastwards towards Mongolia. It was here, most researchers agree, that the close relationship between horses and people began. Killing a herd animal of this size could feed a group for many days, and bone heaps at some ancient hunting grounds show that the practice continued over a very long period. None of this required any control over living horses."
+     },
+     {
+      "label": "C",
+      "text": "One of the most discussed sites lies in northern Kazakhstan, where people living about 5,500 years ago left behind huge quantities of horse bone. Excavators found traces of what appear to have been enclosures, together with soil unusually rich in the chemicals that animal dung leaves behind. Fragments of pottery contained fatty residues that came from mare's milk, and since it is hard to imagine anyone milking a wild mare, this was widely taken as strong evidence of herding. Some teeth also showed a type of wear that might have been caused by a bit, the mouthpiece used to steer a horse, although other specialists have argued that natural dental faults can produce very similar marks. The inhabitants lived in settled villages rather than following herds from place to place, and they appear to have depended on horses for much of their diet. A few researchers suggest that some were ridden in order to hunt their wild cousins."
+     },
+     {
+      "label": "D",
+      "text": "Genetic research has since complicated the picture. When scientists compared DNA from ancient remains with that of modern animals, they found that the Kazakh horses were not the ancestors of today's domestic breeds. Instead, their descendants are the Przewalski's horses of Mongolia, long regarded as the last truly wild horses on Earth. The ancestors of nearly all modern horses came from further west, from the lower reaches of the Volga and Don rivers. Around 4,200 years ago this particular population began to spread with extraordinary speed, and within a few centuries it had replaced almost every other kind of horse from Spain to Siberia. The finding surprised many specialists, who had expected the earliest evidence of herding and the ancestry of modern breeds to point to the same place."
+     },
+     {
+      "label": "E",
+      "text": "Why did this one line prove so successful? The genetic data offer two clues. One change is linked to the animals' temperament, apparently making them calmer and less likely to panic. Another is associated with a stronger back, which would have allowed them to carry a rider for longer without injury. Breeders of the period could not have known anything about genes, but by choosing which animals to mate, generation after generation, they were selecting these qualities. The pace of breeding also increased. The interval between generations shortened, which suggests that people were deliberately producing foals from young animals in order to meet a growing demand."
+     },
+     {
+      "label": "F",
+      "text": "The consequences were far reaching. Light two-wheeled chariots with spoked wheels appeared on the steppe and were soon adopted by rulers in western Asia, Egypt and China. Riding, at first perhaps used mainly for managing herds, later made possible mounted armies and the great nomadic confederations of the grasslands. Horses also carried goods, ideas, languages and diseases across distances that would previously have taken many months to cover. A herder on foot with a dog can look after perhaps a couple of hundred sheep; on horseback the same person can manage several times that number. Societies that could obtain horses gained an advantage over those that could not, and rulers far from the grasslands went to great expense to import them."
+     },
+     {
+      "label": "G",
+      "text": "Much remains uncertain. Bit wear, milk residues and bone measurements can each be interpreted in more than one way, and large areas of the steppe have never been excavated. Some researchers now argue that domestication should not be thought of as a single event at all, but as a long series of experiments, several of which were abandoned. On this view, the people of ancient Kazakhstan did manage horses successfully, but their achievement was eventually overtaken by a rival population that was better suited to the needs of a changing world. New methods, such as the analysis of proteins preserved in the hard deposits on human teeth, which can reveal whether a person drank horse milk, may settle some of these questions."
+     }
+    ],
+    "groups": [
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 1,
+        "q": "The bodies of horses changed noticeably soon after they were first domesticated.",
+        "answer": "FALSE",
+        "why": "Paragraph A: early domestic horses looked almost exactly like wild ones."
+       },
+       {
+        "n": 2,
+        "q": "Cave paintings show horses more often than any other animal.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph B mentions cave paintings of horses but makes no comparison with other animals."
+       },
+       {
+        "n": 3,
+        "q": "The spread of forests reduced the land that suited horses in Europe.",
+        "answer": "TRUE",
+        "why": "Paragraph B: forests spread and the open country horses preferred began to shrink."
+       },
+       {
+        "n": 4,
+        "q": "All specialists accept that the marks on the Kazakh horse teeth were made by bits.",
+        "answer": "FALSE",
+        "why": "Paragraph C: other specialists argue natural dental faults can produce similar marks."
+       },
+       {
+        "n": 5,
+        "q": "Most modern domestic horses are descended from the horses kept in ancient Kazakhstan.",
+        "answer": "FALSE",
+        "why": "Paragraph D: they were not the ancestors of today's domestic breeds."
+       },
+       {
+        "n": 6,
+        "q": "Przewalski's horses are smaller than modern domestic horses.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D discusses their ancestry but says nothing about their size."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the summary below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "summary",
+      "title": "The success of one population",
+      "items": [
+       {
+        "n": 7,
+        "before": "DNA suggests that the horses which spread so widely had a calmer",
+        "after": ", probably because breeders repeatedly chose such animals.",
+        "answers": [
+         "temperament"
+        ],
+        "why": "Paragraph E: one change is linked to the animals' temperament."
+       },
+       {
+        "n": 8,
+        "before": "They also had a stronger",
+        "after": ", so they could be ridden for longer.",
+        "answers": [
+         "back"
+        ],
+        "why": "Paragraph E: a change associated with a stronger back."
+       },
+       {
+        "n": 9,
+        "before": "People seem to have bred from young animals to satisfy rising",
+        "after": ".",
+        "answers": [
+         "demand"
+        ],
+        "why": "Paragraph E: to meet a growing demand."
+       },
+       {
+        "n": 10,
+        "before": "Soon, light",
+        "after": "with spoked wheels were being used by rulers in several regions.",
+        "answers": [
+         "chariots"
+        ],
+        "why": "Paragraph F: light two-wheeled chariots with spoked wheels."
+       },
+       {
+        "n": 11,
+        "before": "Riding eventually allowed the creation of mounted",
+        "after": ".",
+        "answers": [
+         "armies"
+        ],
+        "why": "Paragraph F: riding later made possible mounted armies."
+       },
+       {
+        "n": 12,
+        "before": "Horses also helped to carry goods, ideas, languages and",
+        "after": "over long distances.",
+        "answers": [
+         "diseases"
+        ],
+        "why": "Paragraph F: goods, ideas, languages and diseases."
+       },
+       {
+        "n": 13,
+        "before": "In addition, a mounted herder could look after far more",
+        "after": "than one on foot.",
+        "answers": [
+         "sheep"
+        ],
+        "why": "Paragraph F: a herder on horseback can manage several times as many sheep."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Quiet by design: how noise cancellation works",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Anyone who has worn a modern pair of noise-cancelling headphones on an aircraft will remember the moment of switching them on. The deep roar of the engines does not fade so much as fall away, leaving voices and the clink of cups oddly distinct. The effect can seem almost magical, but the principle behind it has been understood for a very long time. Sound travels as a wave of changing air pressure, in which regions where the air is squeezed together alternate with regions where it is spread out. If a second wave can be produced whose high pressure coincides exactly with the low pressure of the first, the two will add up to very little. Scientists call this destructive interference, and it can be demonstrated in a school laboratory with two loudspeakers and a steady tone. The difficulty lies in doing it outside the laboratory, where sounds change from one moment to the next."
+     },
+     {
+      "label": "B",
+      "text": "Patents describing this idea were filed as early as the 1930s, but the electronics of the day were far too slow and bulky to put it into practice. Real progress came in the 1950s and afterwards, when engineers worked on headsets for pilots. In a noisy cockpit, instructions from the ground could easily be missed, and years of exposure to engine noise damaged the hearing of many aircrew. The first practical headsets were expensive, heavy and hungry for power, and only when microchips became small and cheap did the technology reach ordinary passengers. Early sets also needed a separate box of equipment, which was acceptable in an aircraft but hardly something a commuter would wish to carry about."
+     },
+     {
+      "label": "C",
+      "text": "A typical earcup contains one or more tiny microphones, a processor and a loudspeaker. A microphone on the outside picks up sound before it reaches the ear. The processor calculates a signal that is the mirror image of that sound, and the speaker plays it alongside whatever music or speech the wearer wants to hear. Many designs add a second microphone inside the cup to measure what is actually arriving at the ear, so that errors can be corrected. All of this must happen within a tiny fraction of a second, because a correction that arrives late may no longer match the noise it was meant to remove. The processor is in effect making a continual series of predictions, adjusting its output many thousands of times each second. Because no two people's heads and ears are the same shape, some manufacturers have also added a routine that measures the fit of the cup and alters the signal to suit it."
+     },
+     {
+      "label": "D",
+      "text": "That requirement explains why the technology does not treat all sounds equally. Low-pitched noises, such as engines, ventilation systems and the rumble of a train, have long waves that change relatively slowly, giving the electronics time to respond. They also tend to be repetitive and therefore predictable. A baby's cry or a sudden shout consists of short, rapidly changing waves, and a delay of even a tiny fraction of a millisecond can put the opposing signal out of step. Manufacturers therefore rely on the padding of the earcup to block higher frequencies, a method usually described as passive, and reserve the active electronics for the lower ones. Combining the two approaches gives a far better result than either could achieve alone. It also means that a poor seal around the ear, caused for example by the arm of a pair of spectacles, can noticeably weaken the overall effect."
+     },
+     {
+      "label": "E",
+      "text": "The same principle is now used well beyond headphones. Some cars play counter signals through their sound systems to reduce engine drone, which allows makers to leave out heavy insulating material and so save fuel. Certain propeller aircraft have speakers built into the cabin walls. Cancelling noise throughout a large open space is far harder, however. A wave that is weakened at one spot may be strengthened a short distance away, so an office or a garden cannot simply be silenced by placing a device in the middle of it. Success is most likely where the listener's head stays in a known position. Engineers have experimented with placing speakers in the headrests of seats, close to the passenger's ears, where conditions can be predicted more reliably."
+     },
+     {
+      "label": "F",
+      "text": "Some users report an unpleasant sensation of pressure, as though they were descending in a lift, even though measurements show that the air pressure inside the cup has not changed. One explanation is that the brain normally expects low-frequency sound to be present and interprets its sudden absence as a change in pressure. There are practical concerns as well. A pedestrian who cannot hear an approaching vehicle is at risk, and for this reason many products now include a setting that deliberately lets outside sound through. Advice from hearing specialists is generally positive, since listeners in noisy places are less tempted to turn up the volume, but they suggest taking breaks if discomfort persists."
+     },
+     {
+      "label": "G",
+      "text": "Researchers are currently trying to make such devices more selective. Instead of removing everything that can be removed, a future headset might learn to suppress traffic while preserving a colleague's voice or a fire alarm. This requires software that can recognise different kinds of sound, and the processing involved consumes considerable battery power. Early trials at a university in Denmark suggest that listeners welcome the idea but disagree sharply about which sounds they wish to keep, which may prove a more stubborn problem than any of the engineering."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Choose the correct heading for paragraphs A to G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Discomfort and danger for wearers"
+       },
+       {
+        "key": "ii",
+        "text": "Why some noises are harder to remove than others"
+       },
+       {
+        "key": "iii",
+        "text": "The basic physics of opposing waves"
+       },
+       {
+        "key": "iv",
+        "text": "A comparison of prices"
+       },
+       {
+        "key": "v",
+        "text": "An old idea waiting for better equipment"
+       },
+       {
+        "key": "vi",
+        "text": "Uses in vehicles and the limits of open spaces"
+       },
+       {
+        "key": "vii",
+        "text": "The parts inside the device and what each does"
+       },
+       {
+        "key": "viii",
+        "text": "Towards devices that choose what we hear"
+       },
+       {
+        "key": "ix",
+        "text": "Public objections to the technology"
+       },
+       {
+        "key": "x",
+        "text": "How earplugs were first developed"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph A",
+        "answer": "iii",
+        "why": "Paragraph A explains pressure waves and how two of them can add up to very little."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph B",
+        "answer": "v",
+        "why": "Paragraph B: patents existed in the 1930s but electronics were not yet capable."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph C",
+        "answer": "vii",
+        "why": "Paragraph C describes microphones, processor and speaker."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph D",
+        "answer": "ii",
+        "why": "Paragraph D contrasts low-pitched and high-pitched noises."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph E",
+        "answer": "vi",
+        "why": "Paragraph E covers cars, aircraft and the difficulty of large open spaces."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph F",
+        "answer": "i",
+        "why": "Paragraph F describes a feeling of pressure and risk to pedestrians."
+       },
+       {
+        "n": 20,
+        "q": "Paragraph G",
+        "answer": "viii",
+        "why": "Paragraph G discusses more selective devices."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 21,
+        "before": "Early work on practical headsets was intended to help",
+        "after": "hear instructions.",
+        "answers": [
+         "pilots",
+         "aircrew"
+        ],
+        "why": "Paragraph B: engineers worked on headsets for pilots."
+       },
+       {
+        "n": 22,
+        "before": "The signal produced by the processor is a",
+        "after": "image of the incoming noise.",
+        "answers": [
+         "mirror"
+        ],
+        "why": "Paragraph C: the mirror image of that sound."
+       },
+       {
+        "n": 23,
+        "before": "Higher-pitched sounds are mainly blocked by the",
+        "after": "of the earcup.",
+        "answers": [
+         "padding"
+        ],
+        "why": "Paragraph D: manufacturers rely on the padding."
+       },
+       {
+        "n": 24,
+        "before": "In some cars the method means that heavy",
+        "after": "material is not needed.",
+        "answers": [
+         "insulating"
+        ],
+        "why": "Paragraph E: makers can leave out heavy insulating material."
+       },
+       {
+        "n": 25,
+        "before": "The sense of pressure may arise because the",
+        "after": "misreads the lack of low sounds.",
+        "answers": [
+         "brain"
+        ],
+        "why": "Paragraph F: the brain interprets the absence as a change in pressure."
+       },
+       {
+        "n": 26,
+        "before": "More selective headsets would use a great deal of",
+        "after": "power.",
+        "answers": [
+         "battery"
+        ],
+        "why": "Paragraph G: the processing consumes considerable battery power."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "In defence of looking back",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "The word nostalgia was coined in 1688 by a Swiss medical student who wanted a name for the misery he observed in soldiers serving far from home. He joined the Greek words for return and for pain, and he meant it quite literally as a disease, one that could cause fever, refusal of food and, he believed, death. For well over a century afterwards physicians proposed remedies ranging from leeches to a prompt journey home. The meaning has since drifted from a longing for a place to a longing for a time, yet the suspicion attached to it has never entirely lifted. To call a policy or a film nostalgic is rarely a compliment. Some army doctors reported whole units affected by it after hearing a familiar song."
+     },
+     {
+      "label": "B",
+      "text": "The complaint is easy to state. Memory edits generously. The summers of childhood were not really endless, the neighbours of forty years ago were not uniformly kind, and anyone who yearns for an earlier period usually forgets its dentistry. A person absorbed in an improved version of the past may neglect the present, and a society that does so may be persuaded to restore arrangements that were never as comfortable as they are remembered. I accept all of this as a risk. I do not accept that it is the whole story, or even the larger part of it. These are not trivial objections, and anyone who defends the emotion without acknowledging them is being sentimental about sentiment."
+     },
+     {
+      "label": "C",
+      "text": "Over the past two decades psychologists have examined nostalgia experimentally, typically by asking one group of volunteers to write about a fondly remembered event and another to write about an ordinary one. The first group tends afterwards to report feeling more closely connected to other people, more confident that life is meaningful and, somewhat unexpectedly, more optimistic about the future. Researchers at a university in southern England also found that people are more likely to turn to such memories when they are lonely or anxious. This timing matters. It suggests that the feeling is not the cause of low mood, as was once supposed, but a response to it, rather as shivering is a response to cold. Similar patterns have since been reported from several countries and across a wide range of ages, although the particular memories people choose naturally differ. Holidays, family meals and music appear again and again."
+     },
+     {
+      "label": "D",
+      "text": "Some caution is needed. Most of these studies measure effects only minutes after the writing task, many of the participants are students, and a volunteer asked to recall something precious may well guess what answer is hoped for. Nor does everyone benefit. People who are prone to persistent worry sometimes come away from the exercise feeling worse, apparently because the contrast between then and now is what strikes them. It would be rash to prescribe an hour with the photograph album to anyone who is seriously depressed. We also know rather little about what happens over months or years, because very few studies have followed the same people for long enough to say. A brief lift in mood after ten minutes of writing is not the same thing as a lasting change."
+     },
+     {
+      "label": "E",
+      "text": "Even so, the evidence seems to me strong enough to shift the burden of argument. What a nostalgic memory usually contains is not a place or an object but other people, and very often a moment in which the rememberer was wanted or useful. Recalling it is a way of reminding oneself that such a thing has happened and can therefore happen again. A widower who thinks about dancing with his wife is not necessarily refusing to live without her. He may be gathering the courage to accept an invitation. There is something hopeful in this. The person remembering is not simply mourning what has gone, but taking stock of what he or she has been capable of, and of the kind of life that has proved worth living."
+     },
+     {
+      "label": "F",
+      "text": "Commercial and political users have noticed the power of the emotion, and here my sympathy ends. A biscuit sold in packaging copied from the 1950s does little harm. A campaign that invites voters to recover a golden age is another matter, since it borrows the warmth of private memory and attaches it to claims about history that are often false. Many of those who respond were not even alive during the years in question. The remedy, however, is not to sneer at the longing but to question the account of the past that is offered with it. The past offered in such campaigns is usually tidy, with its conflicts and hardships removed, and it rarely comes with any practical account of how it could be rebuilt."
+     },
+     {
+      "label": "G",
+      "text": "What, then, should an individual do? There is no need to seek nostalgia deliberately, and certainly no need to apologise when it arrives. The useful test is what happens next. If a memory leads someone to telephone an old friend, cook a family recipe or simply feel less alone on a difficult evening, it has done honest work. If it leaves them convinced that nothing now can ever be as good, it is time to look up. The past makes a fine place to visit and a poor one to settle in. Sharing the memory with someone who was there, or with someone who was not but is curious, seems to me better still than revisiting it in silence."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "Which paragraph, A to G, contains the following information?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Paragraph A"
+       },
+       {
+        "key": "B",
+        "text": "Paragraph B"
+       },
+       {
+        "key": "C",
+        "text": "Paragraph C"
+       },
+       {
+        "key": "D",
+        "text": "Paragraph D"
+       },
+       {
+        "key": "E",
+        "text": "Paragraph E"
+       },
+       {
+        "key": "F",
+        "text": "Paragraph F"
+       },
+       {
+        "key": "G",
+        "text": "Paragraph G"
+       }
+      ],
+      "items": [
+       {
+        "n": 27,
+        "q": "a description of the usual method used in experiments",
+        "answer": "C",
+        "why": "Paragraph C: one group writes about a fond memory and another about an ordinary one."
+       },
+       {
+        "n": 28,
+        "q": "examples of treatments once recommended",
+        "answer": "A",
+        "why": "Paragraph A: remedies ranging from leeches to a journey home."
+       },
+       {
+        "n": 29,
+        "q": "a group of people who may be harmed by dwelling on happy memories",
+        "answer": "D",
+        "why": "Paragraph D: people prone to persistent worry sometimes feel worse."
+       },
+       {
+        "n": 30,
+        "q": "a way of judging whether a particular memory has been helpful",
+        "answer": "G",
+        "why": "Paragraph G: the useful test is what happens next."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 31,
+        "q": "The dangers of idealising the past are completely imaginary.",
+        "answer": "NO",
+        "why": "Paragraph B: the writer accepts all of this as a risk."
+       },
+       {
+        "n": 32,
+        "q": "Older people experience nostalgia more often than younger people do.",
+        "answer": "NOT GIVEN",
+        "why": "No paragraph compares how often different age groups feel it."
+       },
+       {
+        "n": 33,
+        "q": "There are weaknesses in the research that has been carried out on nostalgia.",
+        "answer": "YES",
+        "why": "Paragraph D: short-term measures, student participants and possible guessing."
+       },
+       {
+        "n": 34,
+        "q": "Nostalgic memories are mainly about material possessions.",
+        "answer": "NO",
+        "why": "Paragraph E: they usually contain other people, not a place or an object."
+       },
+       {
+        "n": 35,
+        "q": "Using old-fashioned packaging to sell food is a serious problem.",
+        "answer": "NO",
+        "why": "Paragraph F: it does little harm."
+       },
+       {
+        "n": 36,
+        "q": "Schools ought to do more to teach people about the realities of the past.",
+        "answer": "NOT GIVEN",
+        "why": "The writer says nothing about schools."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 37,
+        "q": "What does the writer say about the meaning of the word nostalgia?",
+        "options": [
+         "A It has always referred to a past time.",
+         "B It has moved from a longing for a place to a longing for a time.",
+         "C It is now generally used as praise.",
+         "D It was first used by soldiers."
+        ],
+        "answer": "B",
+        "why": "Paragraph A: the meaning has drifted from place to time."
+       },
+       {
+        "n": 38,
+        "q": "Why does the writer compare nostalgia to shivering?",
+        "options": [
+         "A to show that it is beyond conscious control",
+         "B to suggest that it is a symptom of illness",
+         "C to argue that it is a reaction to discomfort rather than its cause",
+         "D to explain why it is common in winter"
+        ],
+        "answer": "C",
+        "why": "Paragraph C: it is not the cause of low mood but a response to it."
+       },
+       {
+        "n": 39,
+        "q": "The example of the widower is used to show that remembering can",
+        "options": [
+         "A prevent a person from moving on.",
+         "B prepare a person to take part in life again.",
+         "C make grief disappear.",
+         "D replace the need for company."
+        ],
+        "answer": "B",
+        "why": "Paragraph E: he may be gathering the courage to accept an invitation."
+       },
+       {
+        "n": 40,
+        "q": "How does the writer think misleading political appeals to the past should be answered?",
+        "options": [
+         "A by ridiculing those who feel the longing",
+         "B by banning such campaigns",
+         "C by challenging the version of history presented",
+         "D by ignoring them"
+        ],
+        "answer": "C",
+        "why": "Paragraph F: question the account of the past that is offered."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The table below shows information about health spending in five countries in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "table",
+    "title": "Health spending in five countries",
+    "xLabel": "Country",
+    "yLabel": "",
+    "unit": "",
+    "categories": [
+     "Country A",
+     "Country B",
+     "Country C",
+     "Country D",
+     "Country E"
+    ],
+    "series": [
+     {
+      "name": "Per person in 2000 (US$)",
+      "values": [
+       2600,
+       1900,
+       1200,
+       600,
+       150
+      ]
+     },
+     {
+      "name": "Per person in 2020 (US$)",
+      "values": [
+       5800,
+       4300,
+       2700,
+       1500,
+       600
+      ]
+     },
+     {
+      "name": "Share of GDP in 2020 (%)",
+      "values": [
+       12,
+       10,
+       9,
+       7,
+       4
+      ]
+     },
+     {
+      "name": "Paid by government in 2020 (%)",
+      "values": [
+       55,
+       78,
+       72,
+       60,
+       35
+      ]
+     }
+    ]
+   },
+   "model": "The table compares health expenditure in five nations, giving the amount spent per person in 2000 and 2020, together with the proportion of GDP devoted to health and the government's share of the cost in 2020.\n\nOverall, spending per head rose substantially in every country. Country A was the largest spender throughout, whereas Country E spent by far the least.\n\nIn 2000, Country A spent US$2,600 per person, compared with US$1,900 in Country B and US$1,200 in Country C. By 2020 these figures had climbed to US$5,800, US$4,300 and US$2,700 respectively. The increases in the two lowest spenders were proportionally greater: Country D's outlay grew from US$600 to US$1,500, while Country E's quadrupled from US$150 to US$600.\n\nIn 2020, the share of GDP followed the same ranking, falling from 12% in Country A to just 4% in Country E. Government funding, however, showed a different pattern. It was highest in Country B, at 78%, and Country C, at 72%. In Country A the state paid only 55%, despite its high spending, and Country E had the lowest figure, at 35%.",
+   "modelNotes": [
+    "Task Achievement: a clear overview states the two main trends before any detail.",
+    "Task Achievement: figures are selected and compared rather than copied cell by cell.",
+    "Coherence and Cohesion: one paragraph deals with spending per person and another with the 2020 percentages.",
+    "Lexical Resource: varies expressions such as expenditure, outlay, spender and devoted to.",
+    "Grammatical Range and Accuracy: uses past tenses accurately with whereas, while and despite."
+   ]
+  },
+  "task2": {
+   "prompt": "Some people think that zoos are cruel and should be closed. Others believe that they play an important role in protecting animals. Discuss both these views and give your own opinion. Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Whether zoos deserve a place in modern society is a question that divides opinion. While some regard them as prisons for animals, others see them as vital to conservation. In my view, zoos can be justified, but only when they meet demanding standards.\n\nThose who oppose zoos point mainly to the suffering that captivity can cause. Animals that would naturally travel great distances, such as elephants or polar bears, are confined to enclosures that are tiny by comparison. Many develop repetitive behaviour, like pacing up and down, which is widely read as a sign of distress. Critics also argue that visitors learn very little from watching a bored creature behind glass, particularly now that excellent wildlife documentaries show animals behaving normally in their own habitats.\n\nSupporters, on the other hand, stress what zoos can achieve. Some species have been saved from disappearing altogether because they were bred in captivity and later returned to the wild; the Arabian oryx is a well-known example. Zoos also fund research and field projects, and a child who has stood close to a tiger may grow up caring far more about its survival than one who has only seen it on a screen.\n\nI find the second argument persuasive, but not for every institution. A zoo that keeps animals simply to attract crowds is difficult to defend. By contrast, one that provides spacious, stimulating environments, concentrates on threatened species and contributes money to protecting habitats does genuine good. Governments should therefore inspect zoos rigorously and close those that fall short.\n\nIn conclusion, although the concerns about cruelty are serious, abolishing all zoos would remove an important tool for conservation. Reforming them seems a wiser course than closing them.",
+   "modelNotes": [
+    "Task Response: both views are developed fairly and the writer's position is stated early and repeated consistently.",
+    "Coherence and Cohesion: each body paragraph has one clear purpose, signalled by its first sentence.",
+    "Lexical Resource: topic vocabulary such as captivity, enclosures, habitats and conservation is used precisely.",
+    "Grammatical Range and Accuracy: relative clauses, passives and contrast structures are controlled well.",
+    "Task Response: the opinion adds a condition, which shows judgement rather than simple agreement."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "Do you have a pet at the moment?",
+    "sample": "Not at the moment, no. I live in a flat and I'm out most of the day, so it wouldn't really be fair on an animal."
+   },
+   {
+    "q": "Did you have pets when you were a child?",
+    "sample": "Yes, we had a rather grumpy cat called Pepper. She mostly ignored me, but I was very fond of her all the same."
+   },
+   {
+    "q": "Which animals are popular as pets in your country?",
+    "sample": "Dogs are probably the most common, especially in the suburbs where people have gardens. In the city centre you see more cats and fish."
+   },
+   {
+    "q": "Would you prefer a dog or a cat?",
+    "sample": "A dog, I think. I'd enjoy having a reason to get out for a walk, even though they need a lot more attention."
+   },
+   {
+    "q": "Do you think children should look after pets?",
+    "sample": "I think so, as long as an adult keeps an eye on things. It teaches them that another living creature depends on them."
+   },
+   {
+    "q": "Is it expensive to keep a pet where you live?",
+    "sample": "It can be. The food isn't too bad, but a visit to the vet can be a real shock."
+   },
+   {
+    "q": "Are there any animals you wouldn't want as a pet?",
+    "sample": "Snakes, definitely. I know some people find them fascinating, but I wouldn't sleep well with one in the house."
+   },
+   {
+    "q": "Why do you think people become so attached to their pets?",
+    "sample": "I suppose it's because pets are so uncomplicated. They're pleased to see you however your day has gone."
+   }
+  ],
+  "part2": {
+   "topic": "Describe a decision you found hard to make.",
+   "points": [
+    "what the decision was",
+    "when you had to make it",
+    "why it was difficult",
+    "and explain how you feel about the decision now"
+   ],
+   "sample": "I'd like to talk about the time I had to decide whether to leave my first proper job. This was about three years ago. I'd been working at an accountancy firm for a couple of years, and I was offered a place on a full-time course in urban planning, which is something I'd been curious about for ages. What made it so hard was that the job was actually fine. It wasn't as if I hated going in. My colleagues were friendly, the pay was decent, and I was about to be promoted. My parents thought I'd be mad to give that up, and to be honest, part of me agreed with them. I'd also have to manage on my savings for eighteen months, which was pretty frightening. I remember making one of those lists with two columns, and it didn't help at all, because both sides came out roughly equal. In the end what settled it was a conversation with an older friend. She asked me which choice I'd be more upset about missing when I was fifty, and I knew the answer straight away. So I handed in my notice. Looking back, I'm really glad I did it. Money was tight for a while, and there were some evenings when I wondered what on earth I'd done, but I enjoy my work far more now, and I think I learned that I can cope with a bit of uncertainty.",
+   "notes": [
+    "All four points are covered in a natural order, with the longest part on why it was hard.",
+    "Informal phrases such as to be honest and for ages suit speech.",
+    "Tenses move accurately between past events, past in the past and present feelings."
+   ]
+  },
+  "part3": [
+   {
+    "q": "What kinds of decisions do young people find most difficult?",
+    "sample": "I'd say the ones about study and work. At eighteen or so you're asked to choose a direction when you've hardly seen what's out there. And there's a feeling that you can't change your mind later, which isn't really true. That pressure is probably what makes it so hard."
+   },
+   {
+    "q": "Is it better to make decisions quickly or slowly?",
+    "sample": "It depends what's at stake. For small things, like what to eat, spending ages is just a waste of energy. With something like buying a house, though, I'd want to sleep on it. Having said that, you can think about something for so long that the opportunity disappears."
+   },
+   {
+    "q": "Should people ask others for advice before making important decisions?",
+    "sample": "Generally, yes, because other people can see things you're too close to notice. The trick is choosing who to ask. Someone who's been through it is far more useful than someone who just has strong opinions. In the end, though, you're the one who has to live with the result."
+   },
+   {
+    "q": "Why do some people avoid making decisions?",
+    "sample": "I think it's mostly fear of getting it wrong. If you don't choose, you can't be blamed, or at least it feels that way. Some people may also have grown up with parents who decided everything for them. Of course, not deciding is a kind of decision in itself."
+   },
+   {
+    "q": "Do you think computers will make more decisions for us in the future?",
+    "sample": "They already do, really, when you think about what we watch or which route we drive. I expect that'll spread to things like money and health. It could be helpful, but I'd be uneasy if nobody could explain how a decision had been reached. For anything serious, I'd want a person to have the final say."
+   }
+  ]
+ }
+}

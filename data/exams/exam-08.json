@@ -1,0 +1,1759 @@
+{
+ "id": "exam-08",
+ "title": "Exam 8",
+ "listening": {
+  "parts": [
+   {
+    "part": 1,
+    "context": "You will hear a man telephoning about renting a holiday cottage.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Claire",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Customer",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Good morning, Saltmarsh Cottages, Claire speaking."
+     },
+     {
+      "s": "B",
+      "t": "Good morning. I'm ringing about renting a holiday cottage for my family. I've been looking at your website."
+     },
+     {
+      "s": "A",
+      "t": "Lovely. Did you have a particular cottage in mind?"
+     },
+     {
+      "s": "B",
+      "t": "I was looking at the one called Curlew Cottage, but I wasn't sure it'd be big enough. There are five of us."
+     },
+     {
+      "s": "A",
+      "t": "Curlew only sleeps four, I'm afraid. Heron Cottage sleeps six."
+     },
+     {
+      "s": "B",
+      "t": "Then Heron it is. Is it free in August?"
+     },
+     {
+      "s": "A",
+      "t": "Let me check. We let by the week. The week starting the eighth of August has gone, but I have the week from the 15th."
+     },
+     {
+      "s": "B",
+      "t": "The fifteenth of August would suit us."
+     },
+     {
+      "s": "A",
+      "t": "Good. Let me take some details. What's your surname?"
+     },
+     {
+      "s": "B",
+      "t": "It's Haverford. H-A-V-E-R-F-O-R-D."
+     },
+     {
+      "s": "A",
+      "t": "And what day would you like to arrive? Our lets normally start on a Saturday, but we can sometimes do Friday."
+     },
+     {
+      "s": "B",
+      "t": "We've got a long drive, so Saturday is better. Actually, my wife finishes work early on Fridays. But no, let's stick with Saturday. It's less of a rush."
+     },
+     {
+      "s": "A",
+      "t": "Saturday arrival. The house is ready from 4 o'clock."
+     },
+     {
+      "s": "B",
+      "t": "Not 3? I thought the website said 3."
+     },
+     {
+      "s": "A",
+      "t": "It did until this spring. It's 4 now, to give the cleaners more time."
+     },
+     {
+      "s": "B",
+      "t": "Fine. And the price for that week?"
+     },
+     {
+      "s": "A",
+      "t": "August is our high season. It's 840 pounds for the week. You'd pay a deposit of 200 pounds now and the rest six weeks before you come."
+     },
+     {
+      "s": "B",
+      "t": "Does that include everything? Heating, electricity?"
+     },
+     {
+      "s": "A",
+      "t": "Electricity is included, and so is bed linen. Towels aren't, so bring your own. If you light the wood burner, we do charge for logs, though I doubt you'll want it in August."
+     },
+     {
+      "s": "B",
+      "t": "Towels, right. What about the kitchen?"
+     },
+     {
+      "s": "A",
+      "t": "It's well equipped. There's a cooker, a fridge-freezer and a dishwasher. People sometimes ask about a washing machine. There isn't one in the cottage, but there's a shared one in the old barn."
+     },
+     {
+      "s": "B",
+      "t": "That's useful to know. Now, we have a dog. Is that a problem?"
+     },
+     {
+      "s": "A",
+      "t": "We allow one dog in Heron. There's an extra charge of 30 pounds for the week. We just ask that it stays downstairs and off the furniture."
+     },
+     {
+      "s": "B",
+      "t": "He'll be disappointed, but that's all right. Is there a garden?"
+     },
+     {
+      "s": "A",
+      "t": "There is, and it's enclosed, with a stone wall all round. It's not very large, but there's a table and chairs."
+     },
+     {
+      "s": "B",
+      "t": "How far is it to the beach? The website said a short walk."
+     },
+     {
+      "s": "A",
+      "t": "It's about ten minutes on foot. You follow the lane past the church. There's a shorter way across the fields, but it gets very muddy."
+     },
+     {
+      "s": "B",
+      "t": "And shops?"
+     },
+     {
+      "s": "A",
+      "t": "The village has a bakery, which is excellent. For a supermarket you need to drive into Wexby, about six miles away. There's also a farmers' market in the village on Wednesdays."
+     },
+     {
+      "s": "B",
+      "t": "Wednesdays. We'll look out for that. Is there anything to do if it rains?"
+     },
+     {
+      "s": "A",
+      "t": "The children usually enjoy the lifeboat museum. It's small, but you can climb aboard one of the old boats."
+     },
+     {
+      "s": "B",
+      "t": "They'd love that. Is it expensive?"
+     },
+     {
+      "s": "A",
+      "t": "It's free, though they welcome donations."
+     },
+     {
+      "s": "B",
+      "t": "And parking at the cottage?"
+     },
+     {
+      "s": "A",
+      "t": "There's room for one car beside the house. If you have a second, it would have to go in the village car park."
+     },
+     {
+      "s": "B",
+      "t": "Just the one. What happens about keys?"
+     },
+     {
+      "s": "A",
+      "t": "There's a key safe next to the back door. I'll email you the code a few days before you arrive."
+     },
+     {
+      "s": "B",
+      "t": "Is there an internet connection? My eldest has some college work to do while we're away."
+     },
+     {
+      "s": "A",
+      "t": "There is, and it's reasonably good in the front room. It gets patchy upstairs, because the walls are very thick. Mobile signal is poor in the whole village, I'm afraid, though you can usually get something if you stand by the harbour."
+     },
+     {
+      "s": "B",
+      "t": "She'll have to sit in the front room, then. And what about bedrooms? Who sleeps where?"
+     },
+     {
+      "s": "A",
+      "t": "There are three bedrooms upstairs: a double, a twin and a room with bunk beds. There's no cot, but we can borrow one if you ever need it."
+     },
+     {
+      "s": "B",
+      "t": "No, they're all well past that. What if we have a problem during the week?"
+     },
+     {
+      "s": "A",
+      "t": "You ring me, or my husband if I don't answer. We live just up the road, so one of us can normally be there within half an hour. There's also a folder on the kitchen table with instructions for the cooker and the heating, and a few suggestions for walks."
+     },
+     {
+      "s": "B",
+      "t": "Perfect. Can I pay the deposit by bank transfer?"
+     },
+     {
+      "s": "A",
+      "t": "Of course. I'll send the account details with your confirmation."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+      "wordLimit": "ONE WORD AND/OR A NUMBER",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 1,
+        "before": "Cottage:",
+        "after": "Cottage",
+        "answers": [
+         "heron"
+        ],
+        "why": "Curlew only sleeps four; he says: Then Heron it is."
+       },
+       {
+        "n": 2,
+        "before": "Week beginning:",
+        "after": "August",
+        "answers": [
+         "15",
+         "15th",
+         "fifteenth"
+        ],
+        "why": "The week from the eighth of August has gone; Claire offers the week from the 15th."
+       },
+       {
+        "n": 3,
+        "before": "Surname:",
+        "after": "",
+        "answers": [
+         "haverford"
+        ],
+        "why": "He spells it: H-A-V-E-R-F-O-R-D."
+       },
+       {
+        "n": 4,
+        "before": "Arrival time: from",
+        "after": "pm",
+        "answers": [
+         "4",
+         "four"
+        ],
+        "why": "It was 3 until this spring; it's 4 now."
+       },
+       {
+        "n": 5,
+        "before": "Price for the week: £",
+        "after": "",
+        "answers": [
+         "840"
+        ],
+        "why": "It's 840 pounds for the week; 200 is only the deposit."
+       },
+       {
+        "n": 6,
+        "before": "Guests must bring their own",
+        "after": "",
+        "answers": [
+         "towels"
+        ],
+        "why": "Towels aren't included, so bring your own."
+       },
+       {
+        "n": 7,
+        "before": "Extra charge for a dog: £",
+        "after": "",
+        "answers": [
+         "30"
+        ],
+        "why": "There's an extra charge of 30 pounds."
+       },
+       {
+        "n": 8,
+        "before": "Way to the beach: follow the lane past the",
+        "after": "",
+        "answers": [
+         "church"
+        ],
+        "why": "You follow the lane past the church."
+       },
+       {
+        "n": 9,
+        "before": "Farmers' market held on",
+        "after": "",
+        "answers": [
+         "wednesdays",
+         "wednesday"
+        ],
+        "why": "A farmers' market in the village on Wednesdays."
+       },
+       {
+        "n": 10,
+        "before": "Rainy day idea: the",
+        "after": "museum",
+        "answers": [
+         "lifeboat"
+        ],
+        "why": "The children usually enjoy the lifeboat museum."
+       }
+      ],
+      "title": "Holiday cottage booking"
+     }
+    ]
+   },
+   {
+    "part": 2,
+    "context": "You will hear the manager of a new swimming pool talking to local people before it opens.",
+    "accent": "en-AU",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Dean",
+      "gender": "m"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Hello, everyone. I'm Dean, the manager of the new Northfield Pool, and thank you for coming to this preview evening. We open to the public on Monday, and I'd like to tell you what to expect before you look round."
+     },
+     {
+      "s": "A",
+      "t": "Many of you will remember the old baths on Canal Street. They were much loved, but they were also leaking, and the cost of repairing the roof was what finally persuaded the council that it made more sense to start again. People often assume the old building was closed because not enough people used it, but in fact numbers had been rising."
+     },
+     {
+      "s": "A",
+      "t": "The new main pool is 25 metres long with six lanes. There's a smaller learner pool too, which is kept a few degrees warmer. The feature I'm proudest of, though, is the moving floor in the learner pool. It can be raised or lowered, so that one hour it's shallow enough for toddlers and the next it's deep enough for an aqua fitness class."
+     },
+     {
+      "s": "A",
+      "t": "Opening hours. We're open from half past six in the morning on weekdays. The early sessions are for lane swimming only, so please don't bring young children then. Family swimming is on Saturday and Sunday afternoons."
+     },
+     {
+      "s": "A",
+      "t": "Tickets. You can pay at the desk, but I'd encourage you to book online, especially at weekends, as we limit the number of people in the water. If you join as a member, you can book eight days ahead, whereas non-members can book five days ahead."
+     },
+     {
+      "s": "A",
+      "t": "We've also got lessons starting in two weeks. They're already popular, and the only classes that still have spaces are those for adult beginners. So if you've always wanted to learn, now's your chance."
+     },
+     {
+      "s": "A",
+      "t": "Now, a couple of rules. Lockers no longer take coins. You'll be given a wristband at reception which locks and unlocks them, so don't go looking for a pound. And please, no outdoor shoes beyond the changing area."
+     },
+     {
+      "s": "A",
+      "t": "Let me help you find your way. If you look at the plan, the main entrance is at the bottom, and you come straight into the foyer. Reception is facing you as you walk in."
+     },
+     {
+      "s": "A",
+      "t": "The large rectangle right across the top of the plan is the main pool. You can't miss it. Down the left-hand side there are three rooms. The one in the top left corner, next to the main pool, is the learner pool. Below that, in the middle of the left side, are the changing rooms. They're all private cubicles, so families can change together. And the room nearest the entrance on that side is the café, which you can use even if you're not swimming."
+     },
+     {
+      "s": "A",
+      "t": "On the right-hand side there are also three rooms. The one in the top right corner is the plant room, where all the filters and pumps are, and it's strictly staff only. People sometimes think that's where the sauna is, because it feels warm as you walk past. The sauna and steam room are actually in the next room down, in the middle of the right side. You need to be over sixteen to use them."
+     },
+     {
+      "s": "A",
+      "t": "Below the sauna, to the right of the entrance, is a room we call the studio. We'll use it for exercise classes and children's parties."
+     },
+     {
+      "s": "A",
+      "t": "Lastly, the first aid room. It's the small room in the middle of the building, between reception and the main pool, where our lifeguards can reach it quickly from either pool."
+     },
+     {
+      "s": "A",
+      "t": "A word about parking, too, since several of you have asked. The car park is shared with the health centre next door, so it gets busy on weekday mornings. It's free for two hours if you enter your registration number at reception. There are also racks for around thirty bicycles beside the entrance, and the number 14 bus stops right outside."
+     },
+     {
+      "s": "A",
+      "t": "Finally, we'd love to hear what you think. Rather than sending an email, please fill in one of the cards at reception while the visit is fresh in your mind. Right, let's have a look."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 11,
+        "q": "Why was the old pool replaced?",
+        "options": [
+         "A too few people were using it",
+         "B the roof was too expensive to repair",
+         "C it was too small for lessons"
+        ],
+        "answer": "B",
+        "why": "The cost of repairing the roof persuaded the council to start again."
+       },
+       {
+        "n": 12,
+        "q": "What is Dean most proud of?",
+        "options": [
+         "A the length of the main pool",
+         "B the temperature of the water",
+         "C a floor that can change height"
+        ],
+        "answer": "C",
+        "why": "The feature I'm proudest of is the moving floor."
+       },
+       {
+        "n": 13,
+        "q": "Members have the advantage of being able to",
+        "options": [
+         "A book further in advance.",
+         "B swim before the pool opens.",
+         "C use lockers free of charge."
+        ],
+        "answer": "A",
+        "why": "Members can book eight days ahead; non-members five."
+       },
+       {
+        "n": 14,
+        "q": "Which lessons still have places?",
+        "options": [
+         "A toddler classes",
+         "B children's classes",
+         "C classes for adult beginners"
+        ],
+        "answer": "C",
+        "why": "The only classes that still have spaces are those for adult beginners."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Label the plan below. Choose the correct letter, A to H, for each place.",
+      "options": [
+       {
+        "key": "A",
+        "text": "A"
+       },
+       {
+        "key": "B",
+        "text": "B"
+       },
+       {
+        "key": "C",
+        "text": "C"
+       },
+       {
+        "key": "D",
+        "text": "D"
+       },
+       {
+        "key": "E",
+        "text": "E"
+       },
+       {
+        "key": "F",
+        "text": "F"
+       },
+       {
+        "key": "G",
+        "text": "G"
+       },
+       {
+        "key": "H",
+        "text": "H"
+       }
+      ],
+      "figure": {
+       "type": "plan",
+       "w": 100,
+       "h": 70,
+       "title": "Northfield Pool",
+       "shapes": [
+        {
+         "x": 24,
+         "y": 4,
+         "w": 52,
+         "h": 20,
+         "label": "A"
+        },
+        {
+         "x": 2,
+         "y": 4,
+         "w": 20,
+         "h": 20,
+         "label": "B"
+        },
+        {
+         "x": 2,
+         "y": 27,
+         "w": 26,
+         "h": 18,
+         "label": "C"
+        },
+        {
+         "x": 2,
+         "y": 48,
+         "w": 26,
+         "h": 18,
+         "label": "D"
+        },
+        {
+         "x": 78,
+         "y": 4,
+         "w": 20,
+         "h": 20,
+         "label": "E"
+        },
+        {
+         "x": 72,
+         "y": 27,
+         "w": 26,
+         "h": 18,
+         "label": "F"
+        },
+        {
+         "x": 72,
+         "y": 48,
+         "w": 26,
+         "h": 18,
+         "label": "G"
+        },
+        {
+         "x": 41,
+         "y": 29,
+         "w": 18,
+         "h": 12,
+         "label": "H"
+        },
+        {
+         "x": 38,
+         "y": 47,
+         "w": 24,
+         "h": 8,
+         "name": "Reception"
+        },
+        {
+         "x": 40,
+         "y": 59,
+         "w": 20,
+         "h": 7,
+         "name": "Foyer"
+        }
+       ],
+       "notes": "Entrance at bottom"
+      },
+      "items": [
+       {
+        "n": 15,
+        "q": "learner pool",
+        "answer": "B",
+        "why": "The one in the top left corner, next to the main pool, is the learner pool."
+       },
+       {
+        "n": 16,
+        "q": "changing rooms",
+        "answer": "C",
+        "why": "In the middle of the left side are the changing rooms."
+       },
+       {
+        "n": 17,
+        "q": "café",
+        "answer": "D",
+        "why": "The room nearest the entrance on that side is the café."
+       },
+       {
+        "n": 18,
+        "q": "sauna and steam room",
+        "answer": "F",
+        "why": "In the middle of the right side; the top right room is the plant room."
+       },
+       {
+        "n": 19,
+        "q": "studio",
+        "answer": "G",
+        "why": "Below the sauna, to the right of the entrance, is the studio."
+       },
+       {
+        "n": 20,
+        "q": "first aid room",
+        "answer": "H",
+        "why": "The small room in the middle of the building, between reception and the main pool."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 3,
+    "context": "You will hear two students, Ben and Ana, discussing the design of a survey with their sociology tutor.",
+    "accent": "en-US",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Tutor",
+      "gender": "f"
+     },
+     {
+      "id": "B",
+      "name": "Ben",
+      "gender": "m"
+     },
+     {
+      "id": "C",
+      "name": "Ana",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Come and sit down, both of you. You wanted to talk about the survey for your sociology module."
+     },
+     {
+      "s": "B",
+      "t": "Yes. We've got a draft questionnaire and we'd like to check it before we send it out."
+     },
+     {
+      "s": "C",
+      "t": "We're looking at how students' part-time jobs affect their social lives."
+     },
+     {
+      "s": "A",
+      "t": "And where did the idea come from?"
+     },
+     {
+      "s": "C",
+      "t": "I suppose you'd expect us to say it came from the lectures. But really it was because Ben works three nights a week in a restaurant, and he kept turning down invitations."
+     },
+     {
+      "s": "B",
+      "t": "It's true. I wondered whether that was just me."
+     },
+     {
+      "s": "A",
+      "t": "That's a fine starting point, as long as you don't assume everyone's like you. Who are you going to ask?"
+     },
+     {
+      "s": "B",
+      "t": "We were going to post a link on the student forum and take whoever replied."
+     },
+     {
+      "s": "A",
+      "t": "What's the weakness in that?"
+     },
+     {
+      "s": "C",
+      "t": "People who work a lot of hours won't have time to fill it in?"
+     },
+     {
+      "s": "A",
+      "t": "Possibly. More generally, you've no control over who answers. People with strong feelings are likelier to respond."
+     },
+     {
+      "s": "B",
+      "t": "So should we try to get a random sample from the university records?"
+     },
+     {
+      "s": "A",
+      "t": "You won't be given access to those. What you can do is decide in advance how many you want from each year of study, and keep going until you've filled each group. It isn't random, but it stops one group swamping the others."
+     },
+     {
+      "s": "C",
+      "t": "How many do we need?"
+     },
+     {
+      "s": "A",
+      "t": "For a module project, I'd rather have 80 careful responses than 500 careless ones. And before we look at the questions, have you thought about ethics?"
+     },
+     {
+      "s": "C",
+      "t": "We've said answers will be anonymous."
+     },
+     {
+      "s": "A",
+      "t": "Are they? Your form asks for a student number."
+     },
+     {
+      "s": "B",
+      "t": "We thought we'd need it to stop people answering twice."
+     },
+     {
+      "s": "A",
+      "t": "That's a reasonable worry, but you can't promise anonymity and collect identifying details. Remove it, and accept the small risk."
+     },
+     {
+      "s": "B",
+      "t": "Can we go through the questions?"
+     },
+     {
+      "s": "A",
+      "t": "Certainly. Your first one asks, don't you agree that part-time work damages friendships?"
+     },
+     {
+      "s": "C",
+      "t": "Ah. It sounds as if we've already decided."
+     },
+     {
+      "s": "A",
+      "t": "Precisely. It pushes people towards yes. Ask how work has affected their friendships, and allow for the answer that it's helped."
+     },
+     {
+      "s": "B",
+      "t": "What about question four? How often do you socialise?"
+     },
+     {
+      "s": "A",
+      "t": "The difficulty there is the choice of answers. Often, sometimes and rarely mean different things to different people. Give numbers, such as how many evenings in the past week."
+     },
+     {
+      "s": "C",
+      "t": "And the one about income?"
+     },
+     {
+      "s": "A",
+      "t": "I'd ask why you need it at all. If it doesn't help you answer your research question, leave it out. People dislike being asked, and some will give up at that point."
+     },
+     {
+      "s": "B",
+      "t": "We'll cut it."
+     },
+     {
+      "s": "A",
+      "t": "How long does it take to complete?"
+     },
+     {
+      "s": "C",
+      "t": "About fifteen minutes."
+     },
+     {
+      "s": "A",
+      "t": "Too long. Aim for five. And before you send anything out, try it on a handful of people who aren't in the sample, and ask them to tell you which questions puzzled them."
+     },
+     {
+      "s": "B",
+      "t": "We hadn't planned a pilot, but that makes sense."
+     },
+     {
+      "s": "C",
+      "t": "And we need approval, don't we?"
+     },
+     {
+      "s": "A",
+      "t": "Yes, from the department, before you contact anyone. It usually takes about ten days."
+     },
+     {
+      "s": "B",
+      "t": "Ten days! Then what should we do while we wait?"
+     },
+     {
+      "s": "C",
+      "t": "I could start reading the previous research."
+     },
+     {
+      "s": "A",
+      "t": "Do. And Ben, you might work out how you'll analyse the answers, because that's much easier to plan now than after the data has arrived. Don't start interviewing people informally in the meantime; that would count as collecting data."
+     },
+     {
+      "s": "A",
+      "t": "And keep a short diary of what you do and when. If something goes wrong, say the response is much lower than you hoped, you can explain what happened and what you changed. Examiners don't expect a student survey to be perfect."
+     },
+     {
+      "s": "C",
+      "t": "That's a relief, because I'm sure ours won't be."
+     },
+     {
+      "s": "A",
+      "t": "What they do expect is that you know where its weaknesses are."
+     },
+     {
+      "s": "B",
+      "t": "What should the final report concentrate on?"
+     },
+     {
+      "s": "A",
+      "t": "Not on the percentages for their own sake. I'm interested in how you interpret them, and in what you can't conclude. If students with jobs go out less, that doesn't prove the job is the cause."
+     },
+     {
+      "s": "C",
+      "t": "Maybe they took the job because they didn't go out much."
+     },
+     {
+      "s": "A",
+      "t": "Exactly the kind of thing I hope you'll discuss. Send me the revised form on Thursday."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 21,
+        "q": "What gave the students the idea for their topic?",
+        "options": [
+         "A a lecture on friendship",
+         "B Ben's own experience",
+         "C a discussion on a student forum"
+        ],
+        "answer": "B",
+        "why": "It was because Ben works three nights a week and kept turning down invitations."
+       },
+       {
+        "n": 22,
+        "q": "What does the tutor suggest about the sample?",
+        "options": [
+         "A use university records to choose people at random",
+         "B collect as many replies as possible",
+         "C set a target number for each year group"
+        ],
+        "answer": "C",
+        "why": "Decide in advance how many you want from each year of study."
+       },
+       {
+        "n": 23,
+        "q": "The tutor says the students should not ask for a student number because",
+        "options": [
+         "A people may not remember it.",
+         "B they have promised that answers are anonymous.",
+         "C it would make the form too long."
+        ],
+        "answer": "B",
+        "why": "You can't promise anonymity and collect identifying details."
+       },
+       {
+        "n": 24,
+        "q": "What is wrong with the first question?",
+        "options": [
+         "A It encourages a particular answer.",
+         "B It is too long.",
+         "C It uses a technical term."
+        ],
+        "answer": "A",
+        "why": "It pushes people towards yes."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "What does the tutor advise about each of the following? Choose your answers from the box and write the correct letter, A to G, for each.",
+      "options": [
+       {
+        "key": "A",
+        "text": "remove it from the form"
+       },
+       {
+        "key": "B",
+        "text": "use figures instead of vague words"
+       },
+       {
+        "key": "C",
+        "text": "make it much shorter"
+       },
+       {
+        "key": "D",
+        "text": "test it on a few people first"
+       },
+       {
+        "key": "E",
+        "text": "obtain permission before contacting anyone"
+       },
+       {
+        "key": "F",
+        "text": "leave it until the data has arrived"
+       },
+       {
+        "key": "G",
+        "text": "add more possible answers"
+       }
+      ],
+      "items": [
+       {
+        "n": 25,
+        "q": "question about how often students socialise",
+        "answer": "B",
+        "why": "Give numbers, such as how many evenings in the past week."
+       },
+       {
+        "n": 26,
+        "q": "question about income",
+        "answer": "A",
+        "why": "If it doesn't help you answer your research question, leave it out."
+       },
+       {
+        "n": 27,
+        "q": "time taken to complete the form",
+        "answer": "C",
+        "why": "Fifteen minutes is too long; aim for five."
+       },
+       {
+        "n": 28,
+        "q": "the finished questionnaire",
+        "answer": "D",
+        "why": "Try it on a handful of people who aren't in the sample."
+       },
+       {
+        "n": 29,
+        "q": "the department",
+        "answer": "E",
+        "why": "Approval is needed from the department before you contact anyone."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B or C.",
+      "items": [
+       {
+        "n": 30,
+        "q": "What does the tutor most want to see in the report?",
+        "options": [
+         "A careful interpretation of the results",
+         "B a large number of tables",
+         "C proof that jobs reduce social life"
+        ],
+        "answer": "A",
+        "why": "I'm interested in how you interpret them, and in what you can't conclude."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "part": 4,
+    "context": "You will hear part of a biology lecture about animal camouflage.",
+    "accent": "en-GB",
+    "speakers": [
+     {
+      "id": "A",
+      "name": "Lecturer",
+      "gender": "f"
+     }
+    ],
+    "script": [
+     {
+      "s": "A",
+      "t": "Today's topic is camouflage, the ways in which animals avoid being seen, or at least avoid being recognised. Those aren't quite the same thing, as we'll find."
+     },
+     {
+      "s": "A",
+      "t": "The simplest strategy is background matching. An animal's colour and pattern resemble the surface it usually rests on: a green caterpillar on a leaf, a sandy lizard in a desert. The best known example of how this can change comes from the peppered moth in Britain. Most were pale and speckled, which hid them well on tree trunks covered in lichen. When industrial pollution killed the lichen and darkened the bark with soot, a black form, previously rare, became much more common, apparently because birds now picked off the pale ones. As the air became cleaner, the pale form recovered."
+     },
+     {
+      "s": "A",
+      "t": "Matching the background isn't enough on its own, because a solid object lit from above casts a shadow on its lower side, and that shading gives away its shape. Many animals counter this with what we call countershading: they're darker on top and paler underneath, which flattens their appearance. You see it in deer, in many fish, and in sharks."
+     },
+     {
+      "s": "A",
+      "t": "The third strategy is disruptive coloration. Here the animal has bold patches, often of strongly contrasting colours, which run to the edge of the body. These break up the outline. The eye detects the patches but fails to join them into the shape of an animal. Experiments with artificial moths made of card, pinned to trees, have shown that birds find those with patterns touching the edges less often than those with similar patterns kept in the middle. A related trick is to hide the eye, which is otherwise very conspicuous, with a dark stripe running across it."
+     },
+     {
+      "s": "A",
+      "t": "Then there's masquerade. Here the animal may be seen perfectly well, but it's mistaken for something of no interest. Some insects look exactly like twigs or dead leaves. There are caterpillars that resemble bird droppings, which few predators want to investigate. Masquerade often depends on behaviour as much as appearance. A stick insect that sways gently, as though moved by the wind, is far more convincing than one that walks briskly."
+     },
+     {
+      "s": "A",
+      "t": "Indeed, movement is the great enemy of concealment. A perfectly matched animal becomes obvious as soon as it moves. This has led to the suggestion that some patterns, such as the stripes of zebras, work by confusing a predator about speed or direction. It's an appealing idea, sometimes called motion dazzle, but I should say that the evidence for zebras is weak. There is rather better support for the view that stripes deter biting flies."
+     },
+     {
+      "s": "A",
+      "t": "Some animals can change their appearance. Arctic foxes and hares grow white coats for winter. That takes weeks, and it's triggered largely by the length of the day, which creates a problem in a warming climate, since a white hare on brown ground is very easy to spot. At the other extreme are cuttlefish and octopuses, which can change in less than a second. Their skin contains thousands of tiny sacs of pigment, each surrounded by muscles under the control of the nervous system. Curiously, many of these animals appear to be colour blind, and how they achieve such good matches is still not fully understood."
+     },
+     {
+      "s": "A",
+      "t": "I should add a word about how researchers test these ideas, because it's easy to be fooled by our own eyes. A pattern that looks brilliantly hidden to a person may be perfectly obvious to a bird, which sees ultraviolet light that we can't. So biologists now photograph animals with specially adapted cameras and then use models of a predator's vision to estimate what it would actually detect. They also run field trials, putting out artificial prey and counting which ones survive. Neither approach is perfect. The models simplify how brains work, and a card moth doesn't behave like a real one. But together they've turned a subject that was once full of appealing stories into one where claims can be checked."
+     },
+     {
+      "s": "A",
+      "t": "Finally, remember that camouflage is aimed at a particular viewer. A tiger's orange coat looks vivid to us, but its main prey, such as deer, can't distinguish orange from green. To them, the tiger is much harder to pick out. So whenever we judge whether something is well hidden, we have to ask: hidden from whom?"
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Write ONE WORD ONLY for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 31,
+        "before": "Pale peppered moths were hidden on trunks covered in",
+        "after": "",
+        "answers": [
+         "lichen"
+        ],
+        "why": "Tree trunks covered in lichen."
+       },
+       {
+        "n": 32,
+        "before": "Pollution darkened the bark with",
+        "after": "",
+        "answers": [
+         "soot"
+        ],
+        "why": "Darkened the bark with soot."
+       },
+       {
+        "n": 33,
+        "before": "Countershading: darker on top and",
+        "after": "underneath",
+        "answers": [
+         "paler"
+        ],
+        "why": "Darker on top and paler underneath."
+       },
+       {
+        "n": 34,
+        "before": "Disruptive patterns break up the animal's",
+        "after": "",
+        "answers": [
+         "outline"
+        ],
+        "why": "These break up the outline."
+       },
+       {
+        "n": 35,
+        "before": "A dark stripe may be used to hide the",
+        "after": "",
+        "answers": [
+         "eye"
+        ],
+        "why": "A related trick is to hide the eye."
+       },
+       {
+        "n": 36,
+        "before": "Masquerade: some insects resemble dead leaves or",
+        "after": "",
+        "answers": [
+         "twigs"
+        ],
+        "why": "Some insects look exactly like twigs or dead leaves."
+       },
+       {
+        "n": 37,
+        "before": "Zebra stripes may discourage biting",
+        "after": "",
+        "answers": [
+         "flies"
+        ],
+        "why": "Stripes deter biting flies."
+       },
+       {
+        "n": 38,
+        "before": "Seasonal coat change is triggered mainly by the length of the",
+        "after": "",
+        "answers": [
+         "day"
+        ],
+        "why": "It's triggered largely by the length of the day."
+       },
+       {
+        "n": 39,
+        "before": "Cuttlefish change quickly using sacs of",
+        "after": "in the skin",
+        "answers": [
+         "pigment"
+        ],
+        "why": "Tiny sacs of pigment."
+       },
+       {
+        "n": 40,
+        "before": "Deer cannot tell orange apart from",
+        "after": "",
+        "answers": [
+         "green"
+        ],
+        "why": "Deer can't distinguish orange from green."
+       }
+      ],
+      "title": "Types of camouflage"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "passages": [
+   {
+    "title": "Salt in human history",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Salt is now so cheap that it is scattered on icy roads by the lorry load, and it is easy to forget that for most of history it had to be obtained with considerable labour. The human body cannot manage without it, since sodium is needed for the working of nerves and muscles. People who lived mainly by hunting could obtain enough from meat. When communities began to farm and to depend heavily on grain and vegetables, they usually needed an additional supply, both for themselves and for their livestock. Cattle, sheep and horses share this need, and farmers in many places still put out blocks of salt for their animals to lick."
+     },
+     {
+      "label": "B",
+      "text": "Salt was produced in several ways. Where the climate was hot and dry, seawater could be let into shallow ponds and left until the sun had driven off the water. In cooler, wetter places this was rarely practical, and brine from the sea or from salt springs was boiled in pans over fires, a method that consumed enormous quantities of wood. Near some of these works, whole forests were cut down, and fuel could be a bigger expense than labour. Some producers therefore let the brine drip over walls of brushwood first, so that the wind removed part of the water before boiling began. In some regions people dug solid rock salt from the ground. Mines in the Austrian Alps were being worked well before the Roman period, and the salt has preserved wooden tools, leather bags and even pieces of clothing left behind by the miners."
+     },
+     {
+      "label": "C",
+      "text": "Its chief value in the past was not flavour but preservation. Salt draws water out of food and so prevents the growth of many of the organisms that cause decay. With it, meat could be kept through the winter, butter could be stored, and fish caught in northern waters could be carried hundreds of miles inland. Fishing fleets took salt to sea so that the catch could be treated before it spoiled. The great trade in salted herring and cod made several European ports rich. A household that could not preserve its food in autumn faced a hungry spring, and so salt was stored with care and measured out exactly."
+     },
+     {
+      "label": "D",
+      "text": "Something so necessary attracted the attention of rulers. A tax on salt was easy to collect, because production was concentrated in a few places, and hard to avoid, because everyone had to buy it. In France before the revolution of 1789, the salt tax was especially resented. Rates differed sharply from one province to another, which encouraged smuggling, and in some areas each household was obliged to buy a minimum amount whether it needed it or not. Officials were empowered to search houses, and large numbers of people were punished each year for dealing in salt illegally. Complaints about the tax featured prominently among the grievances collected shortly before the revolution. In India, British controls on the making and sale of salt became a focus of opposition, and in 1930 Mohandas Gandhi led a march of more than three hundred kilometres to the coast, where he broke the law by gathering salt."
+     },
+     {
+      "label": "E",
+      "text": "Salt also shaped trade routes. In West Africa, where it was scarce south of the Sahara, camel caravans carried heavy slabs from desert mines to markets where they were exchanged for gold and other goods. The journeys could last for weeks, and they depended on knowing exactly where the wells were. In some markets, pieces of salt were also used as a form of money. In Europe, a number of roads and towns owe their names to the traffic in salt. It is often said that Roman soldiers were paid in salt, and that this is the origin of the English word salary. The word does come from the Latin for salt, but there is no good evidence that soldiers received their wages in that form."
+     },
+     {
+      "label": "F",
+      "text": "Industrial methods eventually removed salt's scarcity. Deep drilling made it possible to pump brine from underground deposits, and new forms of preservation, first canning and then refrigeration, reduced the need to salt food. Today only a small share of the world's salt is eaten. Most goes into the chemical industry, where it is a raw material for products ranging from glass to soap, or is used to keep roads clear. The modern concern is no longer too little salt in the diet but too much, although one addition has brought clear benefits: since the 1920s, many countries have added iodine to table salt, greatly reducing a disease that causes the neck to swell. For a material that once moved armies of tax collectors and long lines of camels, this is a remarkably quiet ending."
+     }
+    ],
+    "groups": [
+     {
+      "type": "gap",
+      "instructions": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "notes",
+      "items": [
+       {
+        "n": 1,
+        "before": "Hot climates: water removed by the",
+        "after": "",
+        "answers": [
+         "sun"
+        ],
+        "why": "Paragraph B: the sun had driven off the water."
+       },
+       {
+        "n": 2,
+        "before": "Cooler places: boiling brine used large amounts of",
+        "after": "",
+        "answers": [
+         "wood"
+        ],
+        "why": "Paragraph B: consumed enormous quantities of wood."
+       },
+       {
+        "n": 3,
+        "before": "Alpine mines: salt has preserved tools, bags and pieces of",
+        "after": "",
+        "answers": [
+         "clothing"
+        ],
+        "why": "Paragraph B: even pieces of clothing."
+       },
+       {
+        "n": 4,
+        "before": "Main historical use of salt:",
+        "after": "of food",
+        "answers": [
+         "preservation"
+        ],
+        "why": "Paragraph C: not flavour but preservation."
+       },
+       {
+        "n": 5,
+        "before": "Trade in salted herring and",
+        "after": "enriched some ports",
+        "answers": [
+         "cod"
+        ],
+        "why": "Paragraph C: salted herring and cod."
+       },
+       {
+        "n": 6,
+        "before": "France: different tax rates led to",
+        "after": "",
+        "answers": [
+         "smuggling"
+        ],
+        "why": "Paragraph D: which encouraged smuggling."
+       },
+       {
+        "n": 7,
+        "before": "West Africa: slabs of salt were exchanged for",
+        "after": "and other goods",
+        "answers": [
+         "gold"
+        ],
+        "why": "Paragraph E: exchanged for gold."
+       }
+      ],
+      "title": "Salt: production, use and trade"
+     },
+     {
+      "type": "tfng",
+      "instructions": "Do the following statements agree with the information in the passage? Choose TRUE, FALSE or NOT GIVEN.",
+      "items": [
+       {
+        "n": 8,
+        "q": "Hunting communities needed to add more salt to their food than farming communities did.",
+        "answer": "FALSE",
+        "why": "Paragraph A: hunters got enough from meat; farmers usually needed extra."
+       },
+       {
+        "n": 9,
+        "q": "The Austrian mines were first opened by the Romans.",
+        "answer": "FALSE",
+        "why": "Paragraph B: they were being worked well before the Roman period."
+       },
+       {
+        "n": 10,
+        "q": "Gandhi's march ended with his arrest on the beach.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph D says he broke the law but does not describe an arrest."
+       },
+       {
+        "n": 11,
+        "q": "There is solid proof that Roman soldiers received salt as their wages.",
+        "answer": "FALSE",
+        "why": "Paragraph E: there is no good evidence."
+       },
+       {
+        "n": 12,
+        "q": "Most salt produced today is not used as food.",
+        "answer": "TRUE",
+        "why": "Paragraph F: only a small share is eaten."
+       },
+       {
+        "n": 13,
+        "q": "Iodine added to salt costs manufacturers very little.",
+        "answer": "NOT GIVEN",
+        "why": "Paragraph F mentions the benefit but not the cost."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "How bridges are tested for safety",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Most people cross bridges without giving them a moment's thought, which is perhaps the highest compliment an engineer can receive. That confidence depends on work which is largely invisible. A bridge is tested in one sense before it exists, checked again as it is built, and then examined for as long as it stands, because materials that are perfectly sound on the opening day do not remain so for ever. Testing therefore has two purposes: to confirm that the structure does what its designers intended, and to notice, early enough, when it has begun to do something else."
+     },
+     {
+      "label": "B",
+      "text": "Before construction, engineers calculate the forces the structure must resist: its own weight, the traffic, changes of temperature, wind, flowing water and, in some places, earthquakes. Computer models carry out much of this work, but for long and slender bridges a physical model is often built as well and placed in a wind tunnel. The need for this was made painfully clear in 1940, when a suspension bridge in the American state of Washington twisted itself apart in a wind that was strong but far from exceptional. Its thin, solid deck had behaved rather like the wing of an aircraft. The model is scaled so that its stiffness and weight, not merely its shape, correspond to those of the real thing. Designers can then alter the profile of the deck and observe at once whether it remains steady."
+     },
+     {
+      "label": "C",
+      "text": "A finished bridge is frequently given a load test before the public is admitted. Lorries filled with sand or gravel are driven into agreed positions, sometimes dozens of them at once, while instruments measure how far the deck bends. The figure matters less than the comparison. If the movement is close to what was predicted, and the structure returns to its original position when the lorries leave, the engineers have good reason to believe that it is behaving as designed. A deck that stayed slightly bent would be a serious warning. The test is usually carried out at night or early in the morning, when the sun is not heating one part of the structure more than another and so distorting the readings."
+     },
+     {
+      "label": "D",
+      "text": "Throughout its life, the commonest check is also the oldest: a trained person looking at it. Inspectors search for cracks, rust, loose bolts, blocked drains and signs that the supports have shifted. They may tap concrete with a hammer, since a hollow note suggests that a layer has separated inside. Where the piers stand in a river, divers or underwater cameras examine whether the current has washed away the bed around the foundations, a process known as scour, which is among the most frequent causes of bridge failure. A full inspection of a large bridge may take weeks and require cranes, boats or specialists who hang from ropes. What they find is recorded and photographed, so that a crack can be compared with its appearance on the previous visit and any growth detected."
+     },
+     {
+      "label": "E",
+      "text": "Much damage, however, cannot be seen. Steel can develop tiny cracks through fatigue, the effect of being loaded and unloaded millions of times. To find these, technicians use methods borrowed from other industries. Ultrasonic testing sends high-frequency sound into the metal and records the echoes, which change if there is a flaw. Radar can reveal the position of steel bars inside concrete and show places where water has collected. None of these methods requires the structure to be cut open. The results need an experienced operator to interpret them, since an echo from a harmless weld can look much like one from a crack."
+     },
+     {
+      "label": "F",
+      "text": "Increasingly, bridges are also fitted with sensors that report continuously. Devices measure strain, tilt and vibration, and a change in the way a bridge naturally vibrates may indicate that some part has weakened. The attraction is obvious, but so is the difficulty. A single large bridge can produce a vast quantity of data, much of it reflecting nothing more than sunshine warming one side of the deck or a heavy lorry passing. Sorting genuine warnings from this background requires skill, and sensors are therefore a supplement to inspection rather than a replacement for it. Engineers usually need many months of readings before they know what is normal for a particular structure."
+     },
+     {
+      "label": "G",
+      "text": "The weakest link is often not the science but the budget. In many countries a large number of bridges were built within a few decades of one another and are now ageing together, while the sums available for maintenance have failed to keep pace. Repairing a small fault early is far cheaper than dealing with it later, yet prevention produces nothing that a politician can open with a ribbon. Some authorities now rank their bridges by the likelihood of failure and the disruption that closure would cause, and spend accordingly. It is a sensible method, though it cannot make an inadequate budget adequate."
+     }
+    ],
+    "groups": [
+     {
+      "type": "match",
+      "instructions": "The passage has seven paragraphs, A to G. Choose the correct heading for paragraphs B to G from the list of headings below.",
+      "options": [
+       {
+        "key": "i",
+        "text": "Trying out the completed structure"
+       },
+       {
+        "key": "ii",
+        "text": "Checking a design before building begins"
+       },
+       {
+        "key": "iii",
+        "text": "Money as an obstacle"
+       },
+       {
+        "key": "iv",
+        "text": "What the eye and the hand can find"
+       },
+       {
+        "key": "v",
+        "text": "Looking beneath the surface"
+       },
+       {
+        "key": "vi",
+        "text": "Constant monitoring and its limits"
+       },
+       {
+        "key": "vii",
+        "text": "How bridges are built over deep water"
+       },
+       {
+        "key": "viii",
+        "text": "Training the next generation of inspectors"
+       }
+      ],
+      "items": [
+       {
+        "n": 14,
+        "q": "Paragraph B",
+        "answer": "ii",
+        "why": "B describes calculations and wind tunnel models before construction."
+       },
+       {
+        "n": 15,
+        "q": "Paragraph C",
+        "answer": "i",
+        "why": "C describes load testing a finished bridge."
+       },
+       {
+        "n": 16,
+        "q": "Paragraph D",
+        "answer": "iv",
+        "why": "D concerns visual inspection and hammer tapping."
+       },
+       {
+        "n": 17,
+        "q": "Paragraph E",
+        "answer": "v",
+        "why": "E describes methods that find hidden damage."
+       },
+       {
+        "n": 18,
+        "q": "Paragraph F",
+        "answer": "vi",
+        "why": "F covers continuous sensors and the difficulty of the data."
+       },
+       {
+        "n": 19,
+        "q": "Paragraph G",
+        "answer": "iii",
+        "why": "G says budgets have not kept pace."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Answer the questions below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+      "wordLimit": "NO MORE THAN TWO WORDS",
+      "layout": "short",
+      "items": [
+       {
+        "n": 20,
+        "before": "In what piece of equipment are physical models of long bridges often tested?",
+        "after": "",
+        "answers": [
+         "wind tunnel"
+        ],
+        "why": "Paragraph B: placed in a wind tunnel."
+       },
+       {
+        "n": 21,
+        "before": "What is the name for the washing away of the river bed around foundations?",
+        "after": "",
+        "answers": [
+         "scour"
+        ],
+        "why": "Paragraph D: a process known as scour."
+       },
+       {
+        "n": 22,
+        "before": "What is the name for the effect on steel of being loaded and unloaded very many times?",
+        "after": "",
+        "answers": [
+         "fatigue"
+        ],
+        "why": "Paragraph E: fatigue, the effect of being loaded and unloaded millions of times."
+       },
+       {
+        "n": 23,
+        "before": "Which method can show where steel bars lie inside concrete?",
+        "after": "",
+        "answers": [
+         "radar"
+        ],
+        "why": "Paragraph E: radar can reveal the position of steel bars."
+       }
+      ]
+     },
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 24,
+        "q": "In a load test, engineers are mainly interested in",
+        "options": [
+         "A how many lorries the bridge can hold before it breaks.",
+         "B whether the movement matches what was expected.",
+         "C the weight of the sand and gravel.",
+         "D how quickly traffic can cross."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: the figure matters less than the comparison."
+       },
+       {
+        "n": 25,
+        "q": "Why might an inspector strike concrete with a hammer?",
+        "options": [
+         "A to remove rust",
+         "B to tighten bolts",
+         "C to measure its age",
+         "D to detect separation inside it"
+        ],
+        "answer": "D",
+        "why": "Paragraph D: a hollow note suggests a layer has separated."
+       },
+       {
+        "n": 26,
+        "q": "What does the writer say about sensors?",
+        "options": [
+         "A They support human inspection but do not replace it.",
+         "B They are too expensive for large bridges.",
+         "C They are unaffected by the weather.",
+         "D They have made load tests unnecessary."
+        ],
+        "answer": "A",
+        "why": "Paragraph F: a supplement to inspection rather than a replacement."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "title": "Is multitasking a myth?",
+    "paragraphs": [
+     {
+      "label": "A",
+      "text": "Job advertisements ask for it, students claim it, and most of us practise it daily: the ability to do several things at once. A great deal of laboratory work suggests that the claim is, for the most part, mistaken. When two tasks both require thought, we do not perform them together. We switch between them, and each switch has a price. I accept that conclusion, but the popular version of it, that multitasking is simply impossible, goes further than the evidence and is less useful than it sounds. The difference matters, because a slogan that says something cannot be done gives people little help in deciding what to do."
+     },
+     {
+      "label": "B",
+      "text": "The basic finding is easy to reproduce. Ask people to sort cards by colour, then by shape, and they will be quick at either. Ask them to alternate, and they slow down and make more errors, even when they know exactly when the change is coming. Part of the cost arises because the mind has to put away one set of rules and take out another. Part arises because the previous task lingers, so that for a moment we are still thinking about what we have just left. These delays may be only fractions of a second, but a working day can contain hundreds of them. Nor does a warning that a change is coming allow people to avoid the cost entirely, although it does reduce it."
+     },
+     {
+      "label": "C",
+      "text": "Why, then, are so many people convinced that they are good at it? One reason is that switching feels like activity. An afternoon spent leaping between messages, a report and a telephone call leaves a sense of having been busy, which is easily confused with having achieved something. Another is that we are poor judges of our own lapses. The sentence that was not taken in leaves no trace to remind us that we missed it. Some studies have found that those who multitask most often with phones and screens perform no better, and sometimes worse, at ignoring irrelevant information than those who rarely do. I would be cautious here, since such studies cannot tell us which came first: the habit or the weakness. There may also be a more comfortable explanation: answering a message provides a small, immediate reward, whereas progress on a long report often cannot be felt for hours."
+     },
+     {
+      "label": "D",
+      "text": "Driving provides the most serious test. Many drivers believe that a hands-free telephone solves the problem, because both hands remain on the wheel. The difficulty was never mainly in the hands. A conversation with someone who cannot see the road competes for the attention needed to notice a child stepping out. Laws that forbid holding a phone but permit talking through a speaker are therefore built on a misunderstanding, and they may do harm by suggesting that one is safe. A passenger, by contrast, tends to fall silent when the road becomes difficult, something a distant caller has no way of knowing to do."
+     },
+     {
+      "label": "E",
+      "text": "Yet it would be wrong to say that people can never do two things together. We walk and talk without difficulty. An experienced cook can stir a sauce while listening to the radio. The point is that one of each pair has become so well practised that it demands very little conscious attention. Practice can move a surprising range of activities into this category, as anyone who has learned to touch type will know. When something unexpected happens, however, the automatic task reclaims our attention, and the conversation stops in mid-sentence. There are also reports of a small number of so-called supertaskers who show almost no cost. I find these intriguing, but they are rare, and the trouble is that far more people believe they belong to this group than possibly can. For everyone else, two demands that compete for the same ability, such as reading one message while listening to another, remain difficult however often we try."
+     },
+     {
+      "label": "F",
+      "text": "What should be done with this knowledge? I am not persuaded by those who propose that offices should ban interruptions, since some work consists largely of responding to other people. Nor do I think that individuals can solve everything by willpower, when so many devices are designed to summon them. A more modest aim is to decide which tasks deserve undivided attention and to protect those, perhaps for no more than an hour at a time, while allowing the rest to be interrupted. That requires no heroic self-control, only an honest admission that we are less capable than we feel. Employers could help by not treating an instant reply as a mark of commitment."
+     }
+    ],
+    "groups": [
+     {
+      "type": "mcq",
+      "instructions": "Choose the correct letter, A, B, C or D.",
+      "items": [
+       {
+        "n": 27,
+        "q": "What is the writer's view of the claim that multitasking is impossible?",
+        "options": [
+         "A It is entirely correct.",
+         "B It is completely false.",
+         "C It overstates what research shows.",
+         "D It applies only to students."
+        ],
+        "answer": "C",
+        "why": "Paragraph A: the popular version goes further than the evidence."
+       },
+       {
+        "n": 28,
+        "q": "In the card sorting task described, people who alternate",
+        "options": [
+         "A are slower even when they can predict the change.",
+         "B make fewer errors over time.",
+         "C prefer sorting by colour.",
+         "D forget the rules completely."
+        ],
+        "answer": "A",
+        "why": "Paragraph B: even when they know exactly when the change is coming."
+       },
+       {
+        "n": 29,
+        "q": "One reason people overrate their ability is that",
+        "options": [
+         "A they are praised by employers.",
+         "B they do not notice what they have missed.",
+         "C switching is easier with screens.",
+         "D busy people achieve more."
+        ],
+        "answer": "B",
+        "why": "Paragraph C: we are poor judges of our own lapses."
+       },
+       {
+        "n": 30,
+        "q": "The writer mentions touch typing as an example of",
+        "options": [
+         "A a task that can never become automatic.",
+         "B a skill that requires full attention.",
+         "C an activity that interrupts conversation.",
+         "D something that practice can make nearly effortless."
+        ],
+        "answer": "D",
+        "why": "Paragraph E: practice can move activities into this category."
+       }
+      ]
+     },
+     {
+      "type": "match",
+      "instructions": "Complete each sentence with the correct ending, A to F.",
+      "options": [
+       {
+        "key": "A",
+        "text": "because it cannot show which caused which."
+       },
+       {
+        "key": "B",
+        "text": "because it encourages a false sense of safety."
+       },
+       {
+        "key": "C",
+        "text": "when something unexpected occurs."
+       },
+       {
+        "key": "D",
+        "text": "because the hands are not free."
+       },
+       {
+        "key": "E",
+        "text": "since some jobs involve constantly dealing with people."
+       },
+       {
+        "key": "F",
+        "text": "when the radio is too loud."
+       }
+      ],
+      "items": [
+       {
+        "n": 31,
+        "q": "The writer is cautious about the research on heavy phone users",
+        "answer": "A",
+        "why": "Paragraph C: such studies cannot tell us which came first."
+       },
+       {
+        "n": 32,
+        "q": "A law allowing hands-free calls may be harmful",
+        "answer": "B",
+        "why": "Paragraph D: suggesting that one is safe."
+       },
+       {
+        "n": 33,
+        "q": "A well-practised activity takes back our attention",
+        "answer": "C",
+        "why": "Paragraph E: when something unexpected happens."
+       },
+       {
+        "n": 34,
+        "q": "A ban on interruptions in offices would be unsuitable",
+        "answer": "E",
+        "why": "Paragraph F: some work consists largely of responding to other people."
+       }
+      ]
+     },
+     {
+      "type": "ynng",
+      "instructions": "Do the following statements agree with the views of the writer? Choose YES, NO or NOT GIVEN.",
+      "items": [
+       {
+        "n": 35,
+        "q": "The impression of being busy can be mistaken for real progress.",
+        "answer": "YES",
+        "why": "Paragraph C: a sense of having been busy is easily confused with achievement."
+       },
+       {
+        "n": 36,
+        "q": "Young people switch between tasks more skilfully than older people.",
+        "answer": "NOT GIVEN",
+        "why": "The passage makes no comparison by age."
+       },
+       {
+        "n": 37,
+        "q": "The main danger of phoning while driving lies in using the hands.",
+        "answer": "NO",
+        "why": "Paragraph D: the difficulty was never mainly in the hands."
+       },
+       {
+        "n": 38,
+        "q": "Many people wrongly believe that they are supertaskers.",
+        "answer": "YES",
+        "why": "Paragraph E: far more people believe they belong to this group than possibly can."
+       },
+       {
+        "n": 39,
+        "q": "Individuals could solve the problem entirely through willpower.",
+        "answer": "NO",
+        "why": "Paragraph F: the writer does not think willpower can solve everything."
+       }
+      ]
+     },
+     {
+      "type": "gap",
+      "instructions": "Complete the sentences below. Choose ONE WORD ONLY from the passage for each answer.",
+      "wordLimit": "ONE WORD ONLY",
+      "layout": "sentences",
+      "items": [
+       {
+        "n": 40,
+        "before": "The writer suggests protecting important tasks, possibly for up to an",
+        "after": "at a time.",
+        "answers": [
+         "hour"
+        ],
+        "why": "Paragraph F: for no more than an hour at a time."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "task1": {
+   "prompt": "The table below shows the average number of cinema visits per person per year in five countries in 1995, 2005 and 2015. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+   "chart": {
+    "type": "table",
+    "title": "Average cinema visits per person per year",
+    "xLabel": "Country",
+    "yLabel": "Visits",
+    "unit": "visits per person",
+    "categories": [
+     "Arlandia",
+     "Belmora",
+     "Corvia",
+     "Dravia",
+     "Estmark"
+    ],
+    "series": [
+     {
+      "name": "1995",
+      "values": [
+       4.2,
+       2.1,
+       1.0,
+       3.0,
+       1.6
+      ]
+     },
+     {
+      "name": "2005",
+      "values": [
+       4.8,
+       2.9,
+       1.9,
+       2.8,
+       1.5
+      ]
+     },
+     {
+      "name": "2015",
+      "values": [
+       3.9,
+       3.4,
+       3.1,
+       2.2,
+       1.6
+      ]
+     }
+    ]
+   },
+   "model": "The table gives information about how often the average person went to the cinema in five countries at ten-year intervals between 1995 and 2015.\n\nOverall, Arlandia had the highest attendance in all three years, although its lead had narrowed considerably by the end. Attendance rose in Belmora and Corvia, fell in Dravia and remained almost unchanged in Estmark.\n\nIn 1995, people in Arlandia made 4.2 visits a year, well ahead of Dravia with 3.0 and Belmora with 2.1. Arlandia's figure reached a peak of 4.8 in 2005 before dropping to 3.9 a decade later. Dravia declined steadily, ending the period at 2.2 visits.\n\nThe most striking growth occurred in Corvia. Its residents went to the cinema only once a year on average in 1995, the lowest figure in the table, but by 2015 this had more than tripled to 3.1. Belmora also saw a consistent increase, reaching 3.4. By contrast, Estmark showed very little movement, with between 1.5 and 1.6 visits in each of the three years, which left it in last place in 2015.",
+   "modelNotes": [
+    "Task Achievement: the overview identifies the leader and the direction of change in each country.",
+    "Task Achievement: figures are selected rather than copied out in full.",
+    "Coherence and Cohesion: countries are grouped by trend, which makes comparison easy.",
+    "Lexical Resource: varied expressions such as narrowed, reached a peak and very little movement.",
+    "Grammatical Range and Accuracy: past perfect and participle clauses are used correctly."
+   ]
+  },
+  "task2": {
+   "prompt": "In many towns and cities, public transport services are being reduced because there is not enough money to run them. What problems does this cause, and what measures could be taken to solve them? Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+   "model": "Cuts to bus and train services have become common in places where local budgets are under pressure. This creates difficulties for both individuals and the wider community, but there are realistic ways of addressing them.\n\nThe most immediate problem is that people without cars lose access to essential places. Teenagers, many elderly residents and those on low incomes may find it hard to reach work, college or a doctor. A nurse who finishes a shift late at night, for instance, may have to pay for a taxi or give up the job. A second problem is that those who can drive are likely to do so more, which worsens congestion and air pollution. Fewer services can also start a downward spiral, because an unreliable timetable drives passengers away, income falls and further cuts follow.\n\nOne solution is to find a more stable source of money. Some cities charge drivers for entering the busiest areas, or for parking at large workplaces, and spend the revenue on buses. This has the advantage of discouraging car use while improving the alternative. Another measure is to run services more efficiently. In rural areas, where large buses often travel almost empty, small vehicles that can be booked in advance might serve more people at a lower cost. National governments could also provide funding over several years rather than one, so that operators can plan and invest.\n\nIn conclusion, reducing public transport isolates vulnerable people and adds to traffic. These effects can be limited if authorities raise reliable funds, partly from road users, and adapt services to the number of people who actually need them.",
+   "modelNotes": [
+    "Task Response: both parts of the question, problems and solutions, are answered in full.",
+    "Task Response: each solution is linked to a problem and explained.",
+    "Coherence and Cohesion: separate paragraphs with clear signposting such as the most immediate problem.",
+    "Lexical Resource: topic vocabulary including congestion, revenue and downward spiral.",
+    "Grammatical Range and Accuracy: conditionals, modals and relative clauses are used accurately."
+   ]
+  }
+ },
+ "speaking": {
+  "part1": [
+   {
+    "q": "What kind of clothes do you usually wear?",
+    "sample": "Pretty casual ones, to be honest. Jeans and a comfortable top, unless I've got something formal on."
+   },
+   {
+    "q": "Do you wear different clothes at weekends?",
+    "sample": "A bit. At work I try to look reasonably smart, but on Saturday I'll happily wear the same old jumper all day."
+   },
+   {
+    "q": "Do you enjoy shopping for clothes?",
+    "sample": "Not really. I find changing rooms a chore, so I tend to buy several of something once I know it fits."
+   },
+   {
+    "q": "Are colours important to you when you choose clothes?",
+    "sample": "Fairly. I stick to darker colours mostly, because everything goes together and I don't have to think in the morning."
+   },
+   {
+    "q": "Have your clothes changed since you were younger?",
+    "sample": "Definitely. As a teenager I wanted to look like my friends, whereas now comfort wins every time."
+   },
+   {
+    "q": "Do you think clothes say something about a person?",
+    "sample": "Sometimes, yes. You can often guess what someone's job or hobbies are, though it's easy to get it wrong."
+   },
+   {
+    "q": "Is there traditional clothing in your country?",
+    "sample": "There is, and people bring it out for weddings and festivals. I like wearing it, but I wouldn't want to commute in it."
+   },
+   {
+    "q": "Do you ever give clothes away?",
+    "sample": "Yes, a couple of times a year I take a bag to a charity shop. It makes me feel slightly better about what I bought."
+   }
+  ],
+  "part2": {
+   "topic": "Describe an object you use every day.",
+   "points": [
+    "what the object is",
+    "how you got it",
+    "what you use it for",
+    "and explain why it is important to you"
+   ],
+   "sample": "The thing I'd like to describe is a flask, a plain dark green one that keeps drinks hot. It's nothing special to look at, and there's a fairly large dent near the bottom from the time I dropped it on a station platform.\n\nI got it from my aunt when I started my first proper job. I had a long bus journey, and she said I'd end up spending half my wages on coffee if I didn't take my own. At the time I thought it was a slightly boring present, if I'm honest, and it sat in a cupboard for a few weeks.\n\nNow I use it every single day. In the morning I make tea, fill it up and put it in my bag, and it's still hot at lunchtime, which amazes me even after all these years. In summer I put cold water and a slice of lemon in it instead. It's also been on walks, on night shifts and to a couple of job interviews.\n\nI suppose it matters to me partly for practical reasons, because I've saved money and thrown away far fewer paper cups. But it's also tied up with my aunt, who's the sort of person who notices what you'll actually need. Whenever I unscrew the lid, I half expect to hear her saying, I told you so.",
+   "notes": [
+    "Gives a physical detail, the dent, which makes the object real.",
+    "Follows the four points in order without sounding like a list.",
+    "Spoken features such as if I'm honest and I suppose.",
+    "Ends on a personal reason rather than only a practical one."
+   ]
+  },
+  "part3": [
+   {
+    "q": "Why do people buy things they don't need?",
+    "sample": "Part of it is just habit, I think, especially now that buying something takes two taps. There's also the little lift you get from having something new. Unfortunately it wears off quickly, so people go and get it again."
+   },
+   {
+    "q": "How much does advertising affect what people buy?",
+    "sample": "More than most of us admit. I'd like to think I ignore it, but when I'm choosing between two similar products I usually pick the name I've heard of. That familiarity is exactly what advertisers pay for."
+   },
+   {
+    "q": "Are people more wasteful than they were in the past?",
+    "sample": "In general, yes. My grandparents would repair a kettle or a pair of shoes, whereas now it's often cheaper to replace them. That isn't entirely people's fault, because a lot of things aren't designed to be mended."
+   },
+   {
+    "q": "Can a society be successful if people consume less?",
+    "sample": "I'd argue it can, but the change wouldn't be painless, since many jobs depend on people spending. If the money moved towards services, such as repairs or care, rather than disposable goods, that might work."
+   },
+   {
+    "q": "Do you think young people care about brands?",
+    "sample": "Many do, because a brand can be a way of fitting in. But I've also noticed that second-hand clothes are fashionable now, which would have been unthinkable to some of my friends a few years ago."
+   }
+  ]
+ }
+}
