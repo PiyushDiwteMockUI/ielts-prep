@@ -36,17 +36,19 @@
     const out = new Uint8Array(size); let at = 0; parts.forEach(p => { out.set(p, at); at += p.length; });
     return out;
   }
+  /* a copy is tied to its own id, so a row copied under another id cannot be opened */
+  const gcm = (iv, id) => id ? { name: 'AES-GCM', iv, additionalData: new TextEncoder().encode(id) } : { name: 'AES-GCM', iv };
   /* state -> one flag byte, the 12 byte IV and the ciphertext, as base64url */
-  async function pack(state, key) {
+  async function pack(state, key, id) {
     let bytes = new TextEncoder().encode(JSON.stringify(state)), flag = 0;
     if (typeof CompressionStream === 'function') { try { bytes = await through(new CompressionStream('deflate-raw'), bytes); flag = 1; } catch (e) { /* kept uncompressed */ } }
-    const iv = crypto.getRandomValues(new Uint8Array(12)), sealed = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, bytes));
+    const iv = crypto.getRandomValues(new Uint8Array(12)), sealed = new Uint8Array(await crypto.subtle.encrypt(gcm(iv, id), key, bytes));
     const out = new Uint8Array(13 + sealed.length); out[0] = flag; out.set(iv, 1); out.set(sealed, 13);
     return b64(out);
   }
-  async function unpack(payload, key) {
+  async function unpack(payload, key, id) {
     const all = unb64(payload);
-    let bytes = new Uint8Array(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: all.slice(1, 13) }, key, all.slice(13)));
+    let bytes = new Uint8Array(await crypto.subtle.decrypt(gcm(all.slice(1, 13), id), key, all.slice(13)));
     if (all[0] === 1) bytes = await through(new DecompressionStream('deflate-raw'), bytes);
     const s = JSON.parse(new TextDecoder().decode(bytes));
     if (!s || typeof s !== 'object' || !s.profile) throw new Error('not a backup');
@@ -68,9 +70,11 @@
   /* the newest backup for this id, or null when there is none. Throws when the answer cannot be trusted. */
   async function fetchBackup(k) {
     const sets = L.completeSets(await readRows(k.id), k.id);
-    for (const s of sets) { try { return await unpack(s.payload, k.key); } catch (e) { /* damaged: try the one before */ } }
-    if (sets.length) throw new Error('no copy could be opened'); // never treated as "no backup", which would allow overwriting it
-    return null;
+    // the saved time inside the scrambled copy decides which is newest, never the label on the row; a time in the future is not believed
+    let best = null; const limit = Date.now() + 86400000;
+    for (const s of sets.slice(0, 8)) { try { const c = await unpack(s.payload, k.key, k.id); if (c.savedAt <= limit && (!best || c.savedAt > best.savedAt)) best = c; } catch (e) { /* damaged or not ours: skipped */ } }
+    if (sets.length && !best) throw new Error('no copy could be opened'); // never treated as "no backup", which would allow overwriting it
+    return best;
   }
 
   /* ---------- what this browser knows about the backup ---------- */
@@ -93,6 +97,7 @@
 
   /* puts a copy from online on this device; it keeps its own saved time */
   function adopt(remote, name, id) {
+    if (st.state.attempts.length || st.state.xp) { try { localStorage.setItem('ielts-trainer-v1-before-load', JSON.stringify(st.state)); } catch (e) { /* no room for the spare copy */ } }
     st.state = st.clean(remote); st.state.profile.name = name; seen = st.state.attempts.length;
     const m = { id, pulledOk: true }; verified(m, st.state.savedAt); setMeta(m);
     session = { name: L.nameKey(name), id }; stopTimer(); st.persist();
@@ -131,7 +136,7 @@
     const m = meta(), savedAt = st.state.savedAt;
     if (!force && savedAt === m.lastPushedAt) return savedAt === m.verifiedSavedAt;
     if (!leaving && !force && inExam() && Date.now() - lastPushAt < EXAM_GAP) { later(lastPushAt + EXAM_GAP - Date.now()); return false; }
-    const who = session, k = await derive(myName()), saveId = L.saveStamp(Date.now()), rows = L.backupRows(k.id, saveId, await pack(st.state, k.key));
+    const who = session, k = await derive(myName()), saveId = L.saveStamp(Date.now()), rows = L.backupRows(k.id, saveId, await pack(st.state, k.key, k.id));
     lastPushAt = Date.now();
     const record = fn => { if (session !== who) return false; const now = meta(); if (now.id !== who.id) return false; fn(now); setMeta(now); changed(); return true; };
     if (leaving) {

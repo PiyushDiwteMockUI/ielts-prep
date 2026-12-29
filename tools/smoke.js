@@ -308,7 +308,7 @@ function answerAll(groups, wrongOnes) {
 
   /* ---------- the online backup, as two devices ---------- */
   const snap = () => new Map(disk), use = m => { disk.clear(); m.forEach((v, k) => disk.set(k, v)); };
-  const newest = async name => { const k = await ctx.App.cloud.derive(name); const sets = vm.runInContext('Logic', ctx).completeSets(cloud.rows, k.id); return sets.length ? ctx.App.cloud.unpack(sets[0].payload, k.key) : null; };
+  const newest = async name => { const k = await ctx.App.cloud.derive(name); const sets = vm.runInContext('Logic', ctx).completeSets(cloud.rows, k.id); return sets.length ? ctx.App.cloud.unpack(sets[0].payload, k.key, k.id) : null; };
   cloud.rows.length = 0; disk.clear(); net.down = true;
   await boot(); await typeName('Test Learner'); await waitFor(() => /Set up your study plan/.test(text()), 'A setup'); await setUp(); S().xp = 50; ctx.App.store.save(); await backUp(); assert.equal((await newest('test learner')).xp, 50); const oldA = snap(); clean('device A');
 
